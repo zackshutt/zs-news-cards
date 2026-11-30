@@ -1,19 +1,68 @@
 {
- "updated": "2026-11-22",
- "note": "Reference set for the banger QC check. The weekly optimizer refreshes this every Sunday: top 6 FB / top 5 X card posts by 14-day ratio over the trailing 30 days (current design only), with real metrics pulled Nov 22, 2026. Paths are repo-root files.",
+ "updated": "2026-11-29",
+ "note": "Reference set for the banger QC check, refreshed by the optimizer Nov 29 (copied from claude/zs-news-card-bangers-pending.json by the Nov 30 10:41am scan).",
  "fb": [
-  {"file": "2026-11-16-kfc-gta6-funeral-fb.png", "metric": "2.13M views (24.8x)", "why": "real absurd scene full-bleed (coffin, KFC sign), GTA 6 badge, one fake-obituary clip"},
-  {"file": "2026-11-17-gabe-gates-of-hell-fb.png", "metric": "1.54M views (17.9x)", "why": "famous face fills frame, one quote clip with highlighted words, hero framing"},
-  {"file": "2026-11-05-discord-rust-fb.png", "metric": "1.33M views (46.6x)", "why": "giant brand logo on brand color, one UI receipt with the number boxed"},
-  {"file": "2026-11-04-altman-out-of-context-fb.png", "metric": "991K views (34.7x)", "why": "famous face close-up, recreated post clip, said-vs-said headline"},
-  {"file": "2026-10-30-altman-ram-fb.png", "metric": "913K views (38.8x)", "why": "face mid-sentence, the RAM sticks as the clip, quote in accent"},
-  {"file": "2026-11-08-ram-altman-v2-fb.png", "metric": "873K views (22.4x)", "why": "face plus recreated email receipt, EVERY. SINGLE. DAY. stamp, villain headline"}
+  {
+   "file": "2026-11-05-discord-rust-fb.png",
+   "metric": "1.33M views (46.6x)",
+   "why": "giant brand logo on brand color, one UI receipt with the number boxed, CTO admission headline"
+  },
+  {
+   "file": "2026-11-27-gta6-pc-multiplayer-fb.png",
+   "metric": "4.08M views (34.9x)",
+   "why": "real split-screen scene full-bleed, game UI tags and FPS counter drawn on, no receipt clip"
+  },
+  {
+   "file": "2026-11-04-altman-out-of-context-fb.png",
+   "metric": "991K views (34.7x)",
+   "why": "famous face close-up, recreated post clip, said-vs-said villain headline"
+  },
+  {
+   "file": "2026-11-24-discord-auto-clips-fb.png",
+   "metric": "3.14M views (28.1x)",
+   "why": "giant Discord mark on blurple, one recreated post receipt, it listens to you hook"
+  },
+  {
+   "file": "2026-11-16-kfc-gta6-funeral-fb.png",
+   "metric": "2.14M views (24.9x)",
+   "why": "real absurd scene full-bleed (coffin, KFC sign), GTA 6 badge, one obituary clip"
+  },
+  {
+   "file": "2026-11-26-nvidia-621-black-screens-fb.png",
+   "metric": "2.88M views (24.6x)",
+   "why": "Jensen face plus the dead laptop screen, driver number as the receipt, fix-that-broke-it take"
+  }
  ],
  "x": [
-  {"file": "2026-11-17-gabe-gates-of-hell-x2.png", "image1": "2026-11-17-gabe-gates-of-hell-xr.jpg", "metric": "42,053 likes (336x)", "why": "giant Steam logo on Steam blue as image 1, Gabe face plus one quote on the card"},
-  {"file": "2026-11-06-amd-dc-first-x2.png", "image1": "2026-11-06-amd-dc-first-xr.jpg", "metric": "2,700 likes (68x)", "why": "the viewer's Radeon card full-bleed as image 1, CEO admission headline"},
-  {"file": "2026-11-04-altman-so-much-ram-v3-x2.png", "image1": "2026-11-04-altman-so-much-ram-v3-xr.jpg", "metric": "1,379 likes (54x)", "why": "face as image 1, quote card, villain framing"},
-  {"file": "2026-10-30-altman-ram-x2.png", "image1": "2026-10-30-altman-ram-xr.jpg", "metric": "1,138 likes (60x)", "why": "RAM sticks on white as image 1, face plus quote on the card"},
-  {"file": "2026-11-07-ea-vault-x2.png", "image1": "2026-11-07-ea-vault-v2-xr.jpg", "metric": "1,713 likes (35x)", "why": "real photo of the find as image 1, Road Rash nostalgia on the card"}
+  {
+   "file": "2026-11-17-gabe-gates-of-hell-x2.png",
+   "image1": "2026-11-17-gabe-gates-of-hell-xr.jpg",
+   "metric": "41,975 likes (336x)",
+   "why": "giant Steam logo on Steam blue as image 1, Gabe face plus one quote on the card"
+  },
+  {
+   "file": "2026-11-06-amd-dc-first-x2.png",
+   "image1": "2026-11-06-amd-dc-first-xr.jpg",
+   "metric": "2,693 likes (68x)",
+   "why": "the viewer's Radeon card full-bleed as image 1, CEO admission headline"
+  },
+  {
+   "file": "2026-11-04-altman-so-much-ram-v3-x2.png",
+   "image1": "2026-11-04-altman-so-much-ram-v3-xr.jpg",
+   "metric": "1,377 likes (54x)",
+   "why": "face as image 1, quote card, villain framing"
+  },
+  {
+   "file": "2026-11-07-ea-vault-x2.png",
+   "image1": "2026-11-07-ea-vault-v2-xr.jpg",
+   "metric": "1,712 likes (35x)",
+   "why": "real photo of the find as image 1, Road Rash nostalgia on the card"
+  },
+  {
+   "file": "2026-11-15-ram-hawks-x2.png",
+   "image1": "2026-11-15-ram-hawks-xr.jpg",
+   "metric": "3,103 likes (25.6x)",
+   "why": "Corsair RAM stick full-bleed as image 1, judge quote with hawks highlighted, jab take"
+  }
  ]
 }
