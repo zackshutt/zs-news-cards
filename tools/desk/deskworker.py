@@ -1,0 +1,583 @@
+#!/usr/bin/env python3
+"""Voyager desk worker (runs on Voyager-1; thinks with the brain on Voyager-2 and qwen in local Ollama).
+
+Answers three kinds of work the cloud card runs drop into zackshutt/zs-news-cards, checked every 60 s:
+  1. GATE   scan/gate/requests.json     -> scan/gate/results/<id>.json
+     The brain scores a draft card next to our FB bangers + the best recent competitor posts.
+  2. ASSET  scan/asset-requests.json    -> scan/asset-results/<id>.json + assets/req/<id>/r<round><a|b|c>.jpg
+     Any non-face image (product, game moment, event/stage, scene). Brave image search, size/sharpness
+     gate, local vision model scores it against Claude's direction, top 3 filed.
+  3. INSPO  scan/inspo/queue.jsonl      -> scan/inspo/breakdowns.jsonl + scan/inspo/img/<id>.jpg
+     Downloads competitor post images and has the brain say why each one works.
+Priority: gate, then asset, then at most INSPO_PER_PASS inspo posts, so a card run never waits on homework.
+Voyager never edits the request files; it only writes results, so cloud pushes rebase cleanly.
+
+Source of truth is the Voyager-1 copy (~/newsdesk/desk/deskworker.py); the repo copy is a mirror.
+Env (from ~/newsdesk/config.env plus the run command):
+  GITHUB_TOKEN, BRAVE_API_KEY, MODEL (Ollama vision model, default qwen3.6:35b)
+  BRAIN_URL (default http://10.0.10.18:8000/v1), BRAIN_KEY_FILE (default /desk/brain_key)
+  OLLAMA_URL (default http://127.0.0.1:11434), DESK_DIR (default /desk), DESK_POLL_SEC (60)
+Usage: deskworker.py loop | once | status      flags: --dry (no push), --fake (no network models/search; tests)
+"""
+import base64, datetime as dt, hashlib, io, json, os, re, subprocess, sys, time, urllib.parse, urllib.request
+
+PHX = dt.timezone(dt.timedelta(hours=-7))
+DESK = os.environ.get('DESK_DIR', '/desk')
+REPO = os.path.join(DESK, 'repo')
+WORK = os.path.join(DESK, 'work')
+LOG = os.path.join(DESK, 'desk.log')
+STATE = os.path.join(DESK, 'state.json')
+BRAIN_URL = os.environ.get('BRAIN_URL', 'http://10.0.10.18:8000/v1').rstrip('/')
+BRAIN_KEY_FILE = os.environ.get('BRAIN_KEY_FILE', os.path.join(DESK, 'brain_key'))
+OLLAMA = os.environ.get('OLLAMA_URL', 'http://127.0.0.1:11434').rstrip('/')
+VMODEL = os.environ.get('MODEL', 'qwen3.6:35b')
+POLL = int(os.environ.get('DESK_POLL_SEC', '60'))
+INSPO_PER_PASS = int(os.environ.get('INSPO_PER_PASS', '3'))
+ASSET_MIN_SCORE = float(os.environ.get('ASSET_MIN_SCORE', '4.5'))
+REMOTE = 'github.com/zackshutt/zs-news-cards.git'
+UA = 'Mozilla/5.0 (X11; Linux aarch64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131 Safari/537.36'
+ARGS = set(a for a in sys.argv[1:] if a.startswith('--'))
+DRY, FAKE = '--dry' in ARGS, '--fake' in ARGS
+JUDGE_BUSY = (23 * 60 + 15, 23 * 60 + 45)  # brain belongs to the nightly judge then (Phoenix minutes)
+
+
+# ---------------------------------------------------------------- plumbing
+def log(msg):
+    line = f"{dt.datetime.now(dt.timezone.utc).strftime('%Y-%m-%d %H:%M:%S')}Z {msg}"
+    print(line, flush=True)
+    try:
+        with open(LOG, 'a') as f:
+            f.write(line + '\n')
+    except OSError:
+        pass
+
+
+def now():
+    return dt.datetime.now(dt.timezone.utc).isoformat(timespec='seconds')
+
+
+def git(*a, check=True):
+    r = subprocess.run(['git', *a], cwd=REPO, capture_output=True, text=True)
+    if check and r.returncode:
+        raise RuntimeError(f"git {' '.join(a[:2])} failed: {(r.stderr or r.stdout).strip()[-300:]}")
+    return r.stdout.strip()
+
+
+def remote_url():
+    if os.environ.get('DESK_REMOTE'):  # tests: a local bare repo
+        return os.environ['DESK_REMOTE']
+    tok = os.environ.get('GITHUB_TOKEN', '').strip()
+    return f'https://x-access-token:{tok}@{REMOTE}' if tok else f'https://{REMOTE}'
+
+
+def sync_repo():
+    if not os.path.isdir(os.path.join(REPO, '.git')):
+        os.makedirs(DESK, exist_ok=True)
+        subprocess.run(['git', 'clone', '--depth', '50', remote_url(), REPO], check=True, capture_output=True)
+    git('remote', 'set-url', 'origin', remote_url())
+    git('fetch', '--depth', '50', 'origin', 'main')
+    git('checkout', '-q', '-B', 'main', 'origin/main')
+    git('reset', '-q', '--hard', 'origin/main')
+    git('config', 'user.name', 'Voyager desk')
+    git('config', 'user.email', 'zackshutt@users.noreply.github.com')
+
+
+def publish(msg, paths):
+    """Commit, rebase on GitHub's main, push; True only once the commit is really on GitHub."""
+    git('add', '--', *paths)
+    if not git('status', '--porcelain', '--', *paths):
+        return True
+    git('commit', '-q', '-m', msg)
+    if DRY:
+        log(f'publish --dry: {msg}')
+        return True
+    for attempt in range(4):
+        try:
+            git('fetch', '--depth', '50', 'origin', 'main')
+            git('rebase', '-q', 'origin/main')
+            git('push', '-q', 'origin', 'HEAD:main')
+            git('fetch', '--depth', '50', 'origin', 'main')
+            if git('rev-list', 'origin/main..HEAD') == '':
+                log(f"pushed {git('rev-parse', '--short', 'HEAD')}: {msg}")
+                return True
+        except RuntimeError as e:
+            log(f'publish attempt {attempt + 1} failed: {e}')
+            git('rebase', '--abort', check=False)
+        time.sleep(5 * (attempt + 1))
+    log('publish FAILED; will redo the work next pass')
+    git('reset', '-q', '--hard', 'origin/main', check=False)
+    return False
+
+
+def rj(rel, default):
+    p = os.path.join(REPO, rel)
+    try:
+        return json.load(open(p, encoding='utf-8'))
+    except (OSError, ValueError):
+        return default
+
+
+def wj(rel, obj):
+    p = os.path.join(REPO, rel)
+    os.makedirs(os.path.dirname(p), exist_ok=True)
+    json.dump(obj, open(p, 'w', encoding='utf-8'), indent=1, ensure_ascii=False)
+
+
+def jl(rel):
+    p = os.path.join(REPO, rel)
+    out = []
+    if os.path.exists(p):
+        for ln in open(p, encoding='utf-8'):
+            if ln.strip():
+                try:
+                    out.append(json.loads(ln))
+                except ValueError:
+                    pass
+    return out
+
+
+def state():
+    try:
+        return json.load(open(STATE))
+    except (OSError, ValueError):
+        return {'shown': {}, 'inspo_fail': {}}
+
+
+def save_state(s):
+    json.dump(s, open(STATE, 'w'), indent=1)
+
+
+def fetch(url, timeout=30, headers=None):
+    req = urllib.request.Request(url, headers={'User-Agent': UA, **(headers or {})})
+    return urllib.request.urlopen(req, timeout=timeout).read()
+
+
+# ---------------------------------------------------------------- images
+def decode(raw):
+    import cv2, numpy as np
+    return cv2.imdecode(np.frombuffer(raw, np.uint8), cv2.IMREAD_COLOR)
+
+
+def jpeg(im, maxside, q=85):
+    import cv2
+    h, w = im.shape[:2]
+    s = min(1.0, maxside / max(h, w))
+    if s < 1:
+        im = cv2.resize(im, (int(w * s), int(h * s)), interpolation=cv2.INTER_AREA)
+    ok, buf = cv2.imencode('.jpg', im, [cv2.IMWRITE_JPEG_QUALITY, q])
+    return buf.tobytes() if ok else None
+
+
+def b64_file(rel, maxside=1024):
+    p = os.path.join(REPO, rel)
+    if not os.path.exists(p):
+        return None
+    im = decode(open(p, 'rb').read())
+    if im is None:
+        return None
+    return base64.b64encode(jpeg(im, maxside)).decode()
+
+
+def sharpness(im):
+    import cv2
+    g = cv2.cvtColor(im, cv2.COLOR_BGR2GRAY)
+    s = 800 / max(g.shape)
+    if s < 1:
+        g = cv2.resize(g, (int(g.shape[1] * s), int(g.shape[0] * s)))
+    return float(cv2.Laplacian(g, cv2.CV_64F).var())
+
+
+def ahash(im):
+    import cv2
+    g = cv2.resize(cv2.cvtColor(im, cv2.COLOR_BGR2GRAY), (8, 8), interpolation=cv2.INTER_AREA)
+    m = g.mean()
+    return ''.join('1' if v > m else '0' for v in g.flatten())
+
+
+def near_dup(h, seen):
+    return any(sum(a != b for a, b in zip(h, s)) <= 5 for s in seen)
+
+
+# ---------------------------------------------------------------- models
+def parse_json(text):
+    if not text:
+        return None
+    m = re.search(r'\{.*\}', text, re.S)
+    if not m:
+        return None
+    for s in (m.group(0), re.sub(r',\s*([}\]])', r'\1', m.group(0))):
+        try:
+            return json.loads(s)
+        except ValueError:
+            pass
+    return None
+
+
+def judge_window():
+    t = dt.datetime.now(PHX)
+    return JUDGE_BUSY[0] <= t.hour * 60 + t.minute < JUDGE_BUSY[1]
+
+
+def brain(content, max_tokens=5000, fake=None):
+    """content: list of OpenAI content parts (text + image_url). Returns the parsed JSON dict or None."""
+    if FAKE:
+        return fake
+    key = open(BRAIN_KEY_FILE).read().strip()
+    body = {'model': 'brain', 'messages': [{'role': 'user', 'content': content}], 'max_tokens': max_tokens,
+            'temperature': 0.3, 'chat_template_kwargs': {'enable_thinking': True, 'medium_effort': True}}
+    for attempt in range(3):
+        try:
+            req = urllib.request.Request(BRAIN_URL + '/chat/completions', data=json.dumps(body).encode(),
+                                         headers={'Content-Type': 'application/json', 'Authorization': 'Bearer ' + key})
+            r = json.loads(urllib.request.urlopen(req, timeout=900).read())
+            out = parse_json((r['choices'][0]['message'].get('content') or '').strip())
+            if out:
+                return out
+            log('brain: no JSON back (thinking ate the budget?), retrying bigger')
+            body['max_tokens'] = int(body['max_tokens'] * 1.6)
+        except Exception as e:
+            log(f'brain call failed ({attempt + 1}/3): {e}')
+            time.sleep(20)
+    return None
+
+
+def img_part(b64):
+    return {'type': 'image_url', 'image_url': {'url': 'data:image/jpeg;base64,' + b64}}
+
+
+def vision(prompt, b64, fake=None):
+    """Local Ollama vision model (fast, on Voyager-1). Returns parsed JSON or None."""
+    if FAKE:
+        return fake
+    body = {'model': VMODEL, 'stream': False, 'format': 'json', 'think': False,
+            'options': {'temperature': 0.2, 'num_ctx': 8192},
+            'messages': [{'role': 'user', 'content': prompt, 'images': [b64]}]}
+    try:
+        req = urllib.request.Request(OLLAMA + '/api/chat', data=json.dumps(body).encode(),
+                                     headers={'Content-Type': 'application/json'})
+        r = json.loads(urllib.request.urlopen(req, timeout=300).read())
+        return parse_json(r.get('message', {}).get('content', ''))
+    except Exception as e:
+        log(f'vision call failed: {e}')
+        return None
+
+
+def brave_images(q, count=24):
+    if FAKE:
+        d = os.environ.get('FAKE_IMG_DIR', '')
+        return [{'img': 'file://' + os.path.join(d, f), 'page': 'fake://' + f, 'title': f}
+                for f in sorted(os.listdir(d))] if d else []
+    key = os.environ.get('BRAVE_API_KEY', '').strip()
+    if not key:
+        log('no BRAVE_API_KEY')
+        return []
+    url = 'https://api.search.brave.com/res/v1/images/search?' + urllib.parse.urlencode(
+        {'q': q, 'count': count, 'safesearch': 'strict', 'spellcheck': 0})
+    try:
+        r = json.loads(fetch(url, headers={'Accept': 'application/json', 'X-Subscription-Token': key}))
+    except Exception as e:
+        log(f'brave search failed for {q!r}: {e}')
+        return []
+    out = []
+    for x in r.get('results', []):
+        img = (x.get('properties') or {}).get('url') or (x.get('thumbnail') or {}).get('src')
+        if img:
+            out.append({'img': img, 'page': x.get('url') or x.get('source') or '', 'title': x.get('title', '')})
+    return out
+
+
+# ---------------------------------------------------------------- 1. gate
+GATE_RUBRIC = """You are the last check before a news card goes out on the Zack Shutt Facebook page (tech and gaming news for gamers and PC builders; the audience reacts, shares and argues).
+The FIRST image is the DRAFT. The next images are REFERENCES that already won big: our own bangers and the best recent competitor posts, each with its numbers.
+Judge the draft at phone size, the way a person scrolling Facebook sees it for half a second. Be tough: most drafts are not bangers. A 9 or 10 means it is as strong as the best reference.
+
+Draft details:
+{details}
+
+Zack's own design corrections (these win over everything):
+{lessons}
+
+Score each check 0, 1 or 2:
+ subject: ONE giant subject a gamer recognizes in half a second (famous face close-up, giant brand mark on brand color, the hardware itself tight, the real scene) fills the photo area.
+ receipt: at most one receipt clip, readable at phone size, away from the subject (2 if none is needed and none is used).
+ headline: famous name/thing in the first words, a number, quote or villain, readable, makes you need to know more.
+ take: a line people will smash like on or argue with, not a summary.
+ reaction_bait: there is a side to take, a "wait what", or a friend to tag.
+ punch: next to the references it has the same contrast, saturation and scroll-stop; not quieter, busier or more homemade.
+score = the sum of the six checks scaled to 0-10 (sum / 12 * 10), rounded to one decimal; then move it by at most 1 point either way for your overall gut read.
+
+Reply with ONLY this JSON:
+{{"checks": {{"subject": [0-2, "why"], "receipt": [0-2, "why"], "headline": [0-2, "why"], "take": [0-2, "why"], "reaction_bait": [0-2, "why"], "punch": [0-2, "why"]}},
+ "score": 0.0, "verdict": "banger" | "maybe" | "miss",
+ "one_line": "the single biggest reason it will or won't pop",
+ "fixes": ["up to 3 concrete changes, most important first, e.g. 'crop the face to fill 70% of the photo area'"],
+ "closest_reference": "which reference it is most like and whether it is weaker or stronger"}}"""
+
+
+def lessons_brief(limit=2500):
+    p = os.path.join(REPO, 'docs', 'design-lessons.md')
+    if not os.path.exists(p):
+        return '(none)'
+    txt = open(p, encoding='utf-8').read().split('## Nightly judge')[0]
+    zack = [ln.strip() for ln in txt.splitlines() if ln.startswith('- 20') and 'Zack' in ln]
+    out = '\n'.join(z[:400] for z in zack)
+    return out[:limit] or '(none)'
+
+
+def references(platform, n_own=4, n_inspo=3):
+    refs = []
+    for b in rj('scan/bangers.json', {}).get(platform, [])[:n_own]:
+        f = b.get('file')
+        b64 = f and b64_file(f, 768)
+        if b64:
+            refs.append((b64, f"OUR BANGER: {b.get('metric')}; {b.get('why')}"))
+    bd = {x['id']: x for x in jl('scan/inspo/breakdowns.jsonl') if x.get('image')}
+    q = [r for r in jl('scan/inspo/queue.jsonl') if r['id'] in bd and r.get('platform') == platform]
+    q.sort(key=lambda r: (r.get('ratio') or 0, r.get('eng') or 0), reverse=True)
+    for r in q[:n_inspo]:
+        b64 = b64_file(bd[r['id']]['image'], 768)
+        if b64:
+            why = (bd[r['id']].get('breakdown') or {}).get('why_it_works', '')
+            refs.append((b64, f"COMPETITOR {r['page']}: {r['eng']} engagements, {r.get('ratio')}x its page median; {why}"))
+    return refs
+
+
+def do_gate(req, st):
+    t0 = time.time()
+    b64 = b64_file(req['card'], 1024)
+    res = {'id': req['id'], 'card': req['card'], 'round': req.get('round', 1), 'mode': req.get('mode'), 'at': now()}
+    if not b64:
+        res.update(score=None, verdict='error', one_line=f"card {req['card']} not found in the repo")
+    else:
+        details = '\n'.join(f'{k}: {req[k]}' for k in ('platform', 'headline', 'take', 'story', 'bg_source', 'lane') if req.get(k))
+        refs = references(req.get('platform', 'fb'))
+        content = [{'type': 'text', 'text': GATE_RUBRIC.format(details=details, lessons=lessons_brief())},
+                   {'type': 'text', 'text': 'DRAFT:'}, img_part(b64)]
+        for rb, label in refs:
+            content += [{'type': 'text', 'text': 'REFERENCE: ' + label}, img_part(rb)]
+        out = brain(content, fake={'checks': {k: [1, 'fake'] for k in ('subject', 'receipt', 'headline', 'take', 'reaction_bait', 'punch')},
+                                   'score': 5.0, 'verdict': 'maybe', 'one_line': 'fake', 'fixes': ['fake fix'], 'closest_reference': 'fake'})
+        if not out:
+            res.update(score=None, verdict='error', one_line='brain gave no answer')
+        else:
+            try:
+                checks = out.get('checks') or {}
+                raw = sum(float(v[0] if isinstance(v, list) else v) for v in checks.values())
+                base = round(raw / 12 * 10, 1) if checks else None
+                s = float(out.get('score', base))
+                if base is not None:
+                    s = max(base - 1, min(base + 1, s))  # keep the gut read within a point of the checks
+                out['score'] = round(max(0.0, min(10.0, s)), 1)
+            except Exception:
+                pass
+            res.update(out)
+            res['refs'] = len(refs)
+    res['secs'] = round(time.time() - t0, 1)
+    wj(f"scan/gate/results/{req['id']}.json", res)
+    ok = publish(f"gate {req['id']}: {res.get('score')} {res.get('verdict')}", [f"scan/gate/results/{req['id']}.json"])
+    log(f"GATE {req['id']} {req['card']} -> {res.get('score')} {res.get('verdict')} ({res['secs']}s)")
+    return ok
+
+
+# ---------------------------------------------------------------- 2. asset
+ASSET_PROMPT = """You are a photo editor picking the background image for a viral tech/gaming news card (4:5 Facebook card, the image fills the frame behind a headline).
+Wanted: {kind} - {subject}
+Direction: {direction}
+Avoid: {avoid}
+{feedback}
+Score this image. Reply with ONLY JSON:
+{{"match": 0-10 (how exactly it matches the subject AND the direction; wrong subject = 0),
+ "scroll_stop": 0-10 (would it stop a gamer's thumb at phone size: one big clear subject, contrast, drama),
+ "clean": 0-10 (no watermarks, no baked-in text or UI overlays, not a collage, not blurry, not a tiny subject),
+ "has_people": true/false,
+ "note": "one short line: what it shows and the main flaw"}}"""
+
+
+def queries_for(req):
+    if req.get('queries'):
+        return req['queries'][:3]
+    s = req['subject']
+    extra = {'product': 'official press photo', 'game': 'screenshot', 'event': 'stage photo',
+             'scene': 'photo', 'screenshot': 'screenshot'}.get(req.get('kind'), '')
+    return [f'{s} {extra}'.strip()]
+
+
+def do_asset(req, st):
+    t0 = time.time()
+    rid, rnd = req['id'], req.get('round', 1)
+    shown = st['shown'].setdefault(rid, {'urls': [], 'hashes': []})
+    res = rj(f'scan/asset-results/{rid}.json', {'id': rid, 'subject': req['subject'], 'rounds': []})
+    results, seen = [], set(shown['urls'])
+    for q in queries_for(req):
+        for x in brave_images(q):
+            if x['img'] not in seen:
+                seen.add(x['img'])
+                results.append(x)
+    os.makedirs(WORK, exist_ok=True)
+    gated = []
+    for x in results[:40]:
+        try:
+            raw = open(x['img'][7:], 'rb').read() if x['img'].startswith('file://') else fetch(x['img'], 25)
+            im = decode(raw)
+        except Exception:
+            continue
+        if im is None:
+            continue
+        h, w = im.shape[:2]
+        if min(h, w) < (700 if req.get('kind') == 'screenshot' else 900) or sharpness(im) < 60:
+            continue
+        hsh = ahash(im)
+        if near_dup(hsh, shown['hashes'] + [g['hash'] for g in gated]):
+            continue
+        gated.append({**x, 'im': im, 'hash': hsh, 'w': w, 'h': h})
+    fb = f"Feedback on the last round (fix this): {req['feedback']}" if req.get('feedback') else ''
+    like = ''
+    if req.get('like'):
+        like = ' The look to match is a competitor post that did well; aim for the same kind of image.'
+    prompt = ASSET_PROMPT.format(kind=req.get('kind'), subject=req['subject'], direction=req['direction'] + like,
+                                 avoid=req.get('avoid') or 'watermarks, text overlays, collages', feedback=fb)
+    scored = []
+    for g in gated[:16]:
+        v = vision(prompt, base64.b64encode(jpeg(g['im'], 1024)).decode(),
+                   fake={'match': 7, 'scroll_stop': 6, 'clean': 8, 'has_people': False, 'note': 'fake'})
+        if not v:
+            continue
+        try:
+            sc = round(0.5 * float(v['match']) + 0.3 * float(v['scroll_stop']) + 0.2 * float(v['clean']), 2)
+        except Exception:
+            continue
+        if float(v.get('match', 0)) < 3:
+            sc = min(sc, 3.0)
+        scored.append((sc, v, g))
+    scored.sort(key=lambda t: t[0], reverse=True)
+    cands, files = [], []
+    for i, (sc, v, g) in enumerate([s for s in scored if s[0] >= ASSET_MIN_SCORE][:3]):
+        rel = f"assets/req/{rid}/r{rnd}{'abc'[i]}.jpg"
+        os.makedirs(os.path.join(REPO, os.path.dirname(rel)), exist_ok=True)
+        open(os.path.join(REPO, rel), 'wb').write(jpeg(g['im'], 2400, 92))
+        files.append(rel)
+        cands.append({'file': rel, 'score': sc, 'match': v.get('match'), 'scroll_stop': v.get('scroll_stop'),
+                      'clean': v.get('clean'), 'has_people': v.get('has_people'), 'note': v.get('note'),
+                      'source': g['page'], 'url': g['img'], 'size': f"{g['w']}x{g['h']}"})
+    for g in gated:
+        shown['urls'].append(g['img'])
+    shown['hashes'] += [g['hash'] for _, _, g in scored[:3]]
+    shown['urls'] = shown['urls'][-400:]
+    res['rounds'] = [r for r in res['rounds'] if r.get('round') != rnd] + [{
+        'round': rnd, 'searched': len(results), 'passed_gate': len(gated), 'scored': len(scored),
+        'best_score': scored[0][0] if scored else None, 'secs': round(time.time() - t0, 1),
+        'direction': req['direction'], 'candidates': cands}]
+    res.update(round=rnd, status='answered' if cands else 'nothing-good', at=now())
+    wj(f'scan/asset-results/{rid}.json', res)
+    ok = publish(f"asset request {rid} r{rnd}: {len(cands)} candidates", [f'scan/asset-results/{rid}.json', *files])
+    if ok:
+        save_state(st)
+    log(f"ASSET {rid} r{rnd} {req['subject']!r}: searched {len(results)}, gate {len(gated)}, scored {len(scored)}, filed {len(cands)}")
+    return ok
+
+
+# ---------------------------------------------------------------- 3. inspo
+INSPO_PROMPT = """This post did well on a competitor's {platform} page ({page}: {eng} engagements, {ratio} its page's normal).
+Post text: {text}
+Break down WHY the image works, as a designer who makes viral tech/gaming news cards would. Be specific and visual.
+Reply with ONLY JSON:
+{{"subject": "what the eye lands on first", "subject_type": "face|logo|hardware|game-scene|screenshot|meme|text-only|other",
+ "face_person": "name if a recognizable person, else empty", "subject_fill": "rough % of the frame the subject fills",
+ "layout": "where the headline, subject and any clips sit", "text_on_image": "the words on the image, short",
+ "headline_style": "e.g. quote, number, villain, question, 'wait what'", "hook_type": "why someone stops: outrage, flex, nostalgia, money, drama, humor, curiosity",
+ "colors": "the palette and contrast", "receipt": "any screenshot/clip used as proof, or none",
+ "why_it_works": "2 sentences", "steal_this": "ONE concrete move a ZS card could copy tomorrow",
+ "avoid": "anything that works for them but would hurt a ZS card, or empty"}}"""
+
+
+def do_inspo(row, st):
+    rid = row['id']
+    rel = f'scan/inspo/img/{rid}.jpg'
+    if not row.get('image_url'):
+        bd = {'id': rid, 'at': now(), 'error': 'no image_url'}
+    else:
+        try:
+            raw = open(row['image_url'][7:], 'rb').read() if row['image_url'].startswith('file://') else fetch(row['image_url'], 30)
+            im = decode(raw)
+            assert im is not None
+        except Exception as e:
+            n = st['inspo_fail'].get(rid, 0) + 1
+            st['inspo_fail'][rid] = n
+            save_state(st)
+            if n < 3:
+                log(f'INSPO {rid} image fetch failed ({n}/3): {e}')
+                return False
+            im = None
+        if im is None:
+            bd = {'id': rid, 'at': now(), 'error': 'image would not download (expired CDN link?)'}
+        else:
+            os.makedirs(os.path.join(REPO, 'scan/inspo/img'), exist_ok=True)
+            open(os.path.join(REPO, rel), 'wb').write(jpeg(im, 640, 80))  # phone-size reference copy
+            prompt = INSPO_PROMPT.format(platform=row.get('platform'), page=row.get('page'), eng=row.get('eng'),
+                                         ratio=f"{row['ratio']}x" if row.get('ratio') else 'well above',
+                                         text=(row.get('text') or '')[:400])
+            out = brain([{'type': 'text', 'text': prompt}, img_part(base64.b64encode(jpeg(im, 1024)).decode())],
+                        max_tokens=4000, fake={'subject': 'fake', 'why_it_works': 'fake', 'steal_this': 'fake'})
+            bd = {'id': rid, 'at': now(), 'image': rel, 'breakdown': out or {}, 'error': '' if out else 'brain gave no answer'}
+    p = os.path.join(REPO, 'scan/inspo/breakdowns.jsonl')
+    with open(p, 'a', encoding='utf-8') as f:
+        f.write(json.dumps(bd, ensure_ascii=False) + '\n')
+    paths = ['scan/inspo/breakdowns.jsonl'] + ([rel] if bd.get('image') else [])
+    ok = publish(f"inspo breakdown {rid} ({row.get('page')})", paths)
+    log(f"INSPO {rid} {row.get('page')}: {'ok' if not bd.get('error') else bd['error']}")
+    return ok
+
+
+# ---------------------------------------------------------------- loop
+def pending():
+    gates = [r for r in rj('scan/gate/requests.json', {'requests': []}).get('requests', [])
+             if r.get('status') == 'open' and rj(f"scan/gate/results/{r['id']}.json", {}).get('round', 0) < r.get('round', 1)]
+    assets = [r for r in rj('scan/asset-requests.json', {'requests': []}).get('requests', [])
+              if r.get('status') == 'open' and rj(f"scan/asset-results/{r['id']}.json", {}).get('round', 0) < r.get('round', 1)]
+    done = {b['id'] for b in jl('scan/inspo/breakdowns.jsonl')}
+    inspo = [r for r in jl('scan/inspo/queue.jsonl') if r['id'] not in done]
+    return gates, assets, inspo
+
+
+def once():
+    sync_repo()
+    st = state()
+    gates, assets, inspo = pending()
+    busy = judge_window() and not FAKE
+    for r in gates:
+        if busy:
+            log('gate waiting: nightly judge has the brain'); break
+        do_gate(r, st)
+    for r in assets:
+        sync_repo()
+        do_asset(r, st)
+    if not busy:
+        for r in inspo[:INSPO_PER_PASS]:
+            sync_repo()
+            if pending()[0]:  # a gate came in meanwhile: it goes first
+                break
+            do_inspo(r, st)
+    return len(gates) + len(assets) + len(inspo)
+
+
+def status():
+    sync_repo()
+    g, a, i = pending()
+    print(f'open gates {len(g)}, open asset rounds {len(a)}, inspo posts waiting {len(i)}')
+    if os.path.exists(LOG):
+        print(''.join(open(LOG).readlines()[-10:]))
+
+
+def loop():
+    log(f'desk up: poll {POLL}s, vision {VMODEL}, brain {BRAIN_URL}')
+    while True:
+        try:
+            once()
+        except Exception as e:
+            log(f'pass failed: {e!r}')
+        time.sleep(POLL)
+
+
+if __name__ == '__main__':
+    cmd = next((a for a in sys.argv[1:] if not a.startswith('--')), 'once')
+    {'loop': loop, 'once': once, 'status': status}[cmd]()

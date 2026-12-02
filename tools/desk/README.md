@@ -1,0 +1,35 @@
+# Voyager desk: pre-post gate, any-image requests, competitor breakdowns
+
+Zack, Dec 2, 2026: "how proactive can we be to only put out bangers on fb using the spark and claude to work together back and forth to get most of the work done".
+
+Cloud Claude directs and judges; Voyager does the downloading and the grinding. Everything goes through this repo, no open ports. One worker on Voyager-1 (`deskworker.py`, container `desk`) checks GitHub every 60 s and answers, in this order:
+
+| Queue (cloud writes) | Cloud tool | Voyager answers | What Voyager does |
+|---|---|---|---|
+| `scan/gate/requests.json` | `tools/gate.py` | `scan/gate/results/<id>.json` | Brain (Nemotron VL, Voyager-2) scores the draft card next to our FB bangers + the top recent competitor posts: six checks 0-2, score 0-10, verdict, up to 3 fixes. About 1 to 2 min. |
+| `scan/asset-requests.json` | `tools/assetreq.py` | `scan/asset-results/<id>.json` + `assets/req/<id>/r<round><a/b/c>.jpg` | Any non-face image: Brave image search, size/sharpness gate, near-duplicate check, local qwen vision scores match / scroll-stop / clean, top 3 filed. Each later round skips what it already showed. |
+| `scan/inspo/queue.jsonl` | `tools/inspo.py` | `scan/inspo/breakdowns.jsonl` + `scan/inspo/img/<id>.jpg` | Downloads each competitor post image, keeps a 640px reference copy, brain says why it works and the one move to steal. Max 3 per pass, never while a gate is waiting. |
+
+Faces stay on `tools/facereq.py` (facefinder container, unchanged).
+
+## The loop, per card (hourly scan)
+1. Pick the story; check `python3 tools/inspo.py top --days 7` for what's winning right now.
+2. Photo: face -> `facereq.py`; anything else you can't get from official sources -> `assetreq.py ask ... [--like scan/inspo/img/<id>.jpg]`. Keep working, then `wait`, judge on the built card, `more` with feedback (max 3 rounds), `done --pick`.
+3. Build, layout scan, QC, banger check as usual.
+4. `python3 tools/gate.py ask --card <png> --headline ... --take ... --story ... --bg-source ...` then `gate.py wait <id>`. It prints what to do for the current mode in `scan/gate/config.json`:
+   - `shadow` (start): log the score in the pitch and `vars.gate`; nothing blocked.
+   - `enforce`: below the bar -> apply the fixes, rebuild, ask again (max 2 reworks), then skip the story.
+   - `hold`: below the bar -> pitch it to Zack as held, with the fixes.
+   If `wait` times out, don't block the run; say so in the pitch.
+5. After a week of shadow scores, `python3 tools/gate.py calib` lines gate scores up against real results (`scan/judge/cards.jsonl`) to set the bar.
+
+## Competitor watch (daily)
+Pages are in `scan/inspo/pages.json` (Zack's list). FB pages are read in Zack's Chrome like a person scrolling, never scraped; X accounts through the X API. Log a post only if it is clearly beating its page's normal numbers (aim for 3x+ the page median, at least 24 h old), with its image URL. The cloud never downloads the images; Voyager does. Images in `scan/inspo/img/` are reference only: never put one on a ZS card.
+
+## On the box (Voyager-1; the box copy is the source of truth, this is a mirror)
+- `~/newsdesk/desk/deskworker.py`, clone in `~/newsdesk/desk/repo`, log `~/newsdesk/desk/desk.log`, state `~/newsdesk/desk/state.json`, brain key `~/newsdesk/desk/brain_key` (copy of Voyager-2 `~/brain/api_key`, chmod 600).
+- Container `desk` from the `facefinder:latest` image (has git, cv2, Ollama access on the host network):
+  `sg docker -c "docker run -d --name desk --restart unless-stopped --network host --user $(id -u):$(id -g) -e HOME=/desk -v $HOME/newsdesk/desk:/desk --env-file $HOME/newsdesk/config.env facefinder:latest python /desk/deskworker.py loop"`
+- Status: `... python /desk/deskworker.py status`; log: `tail -n 30 ~/newsdesk/desk/desk.log`.
+- The brain is shared: the nightly judge holds it 11:15 to 11:45 pm Phoenix, so the desk pauses gate and inspo work then.
+- Test without models: `deskworker.py once --fake --dry` (with `DESK_REMOTE` set to a local bare repo and `FAKE_IMG_DIR` to a folder of jpgs).
