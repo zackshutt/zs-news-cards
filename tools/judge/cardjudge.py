@@ -148,12 +148,12 @@ def image_b64(card):
     return base64.b64encode(raw).decode() if len(raw) < 4_000_000 else None
 
 
-def brain(messages, max_tokens=6000, effort=True):
+def brain(messages, max_tokens=6000, effort=True, think=True):
     if FAKE:
         return '{"fake": true}'
     key = open(BRAIN_KEY_FILE).read().strip()
     body = {'model': 'brain', 'messages': messages, 'max_tokens': max_tokens, 'temperature': 0.4,
-            'chat_template_kwargs': {'enable_thinking': True, 'medium_effort': effort}}
+            'chat_template_kwargs': {'enable_thinking': think, 'medium_effort': effort}}
     req = urllib.request.Request(BRAIN_URL + '/chat/completions', data=json.dumps(body).encode(),
                                  headers={'Content-Type': 'application/json', 'Authorization': 'Bearer ' + key})
     for attempt in range(3):
@@ -248,7 +248,11 @@ def judge_card(card, base, brief):
         content.append({'type': 'image_url', 'image_url': {'url': 'data:image/jpeg;base64,' + img}})
     else:
         content[0]['text'] += '\n\n(No image available for this card: judge from the caption and logged vars, and say so.)'
-    out = parse_json(brain([{'role': 'system', 'content': SYSTEM}, {'role': 'user', 'content': content}], 6000))
+    msgs = [{'role': 'system', 'content': SYSTEM}, {'role': 'user', 'content': content}]
+    out = parse_json(brain(msgs, 6000))
+    if not out and not FAKE:
+        log(f"{card['key']}: no usable JSON, retrying once without thinking")
+        out = parse_json(brain(msgs, 2500, think=False))
     if FAKE:
         out = {'subject': 'face' if 'face' in (card.get('bg_class') or '') else 'hardware', 'face_person': None,
                'subject_fill': '60%', 'what_it_shows': 'fake', 'verdict': 'flat', 'why': 'fake run',
@@ -308,17 +312,23 @@ def summarize(day, judged_now, table, cards_all, brief, prev):
            f"{json.dumps(table, ensure_ascii=False, indent=1)}\n\n"
            f"YOUR LAST ENTRIES (do not repeat them unless tonight adds evidence; say so if it does):\n{prev or '(none yet)'}\n\n"
            "Write the night's lessons for the card builders. Rules: at most 3 lessons; each names the cards behind it and its n; "
-           "anything with n < 3 is a lead, say 'lead'; never contradict Zack's corrections; never propose a retired element "
+           "n is an integer count of cards behind the lesson and lead is true when n < 3; never contradict Zack's corrections; never propose a retired element "
            "(trend charts, number panels, scoreboards, splits, stamps as the main design); no em dashes; plain words. "
            "Also one line comparing face-req (Voyager's on-request photos) vs face-lib (the standing face library) vs logo "
            "cards using the table, with n, or 'not enough face-req cards yet (n=..)'. Return JSON only:\n"
-           '{"headline": "one line, under 110 characters", "lessons": [{"text": "...", "cards": ["slug"], "n": 0}], '
+           '{"headline": "one line, under 110 characters", "lessons": [{"text": "...", "cards": ["slug"], "n": 2, "lead": true}], '
            '"photo_sources": "one line", "watch_next": "one line: what to check on the next cards"}')
     out = parse_json(brain([{'role': 'system', 'content': SYSTEM}, {'role': 'user', 'content': ask}], 10000))
     if FAKE:
         out = {'headline': 'fake run', 'lessons': [{'text': 'fake lesson', 'cards': [], 'n': 1}],
                'photo_sources': 'not enough face-req cards yet (n=0)', 'watch_next': 'fake'}
     return out
+
+
+def nlabel(l):
+    n = l.get('n')
+    lead = l.get('lead') if isinstance(l.get('lead'), bool) else (not isinstance(n, int) or n < 3)
+    return f"n={n if isinstance(n, int) else '?'}" + (', lead' if lead else '')
 
 
 def clean(s):
@@ -328,7 +338,7 @@ def clean(s):
 def write_lessons(day, summ, n_cards):
     path = os.path.join(REPO, 'docs', 'design-lessons.md')
     txt = open(path, encoding='utf-8').read() if os.path.exists(path) else '# ZS news-card design lessons\n'
-    lessons = '; '.join(f"{clean(l.get('text'))} (n={l.get('n')}: {', '.join(l.get('cards') or [])})"
+    lessons = '; '.join(f"{clean(l.get('text'))} ({nlabel(l)}: {', '.join(l.get('cards') or [])})"
                         for l in (summ.get('lessons') or [])[:3])
     entry = (f"- {day} ({n_cards} cards judged): {lessons}. Photo sources: {clean(summ.get('photo_sources'))}. "
              f"Watch next: {clean(summ.get('watch_next'))}. [report](../scan/judge/reports/{day}.md)")
@@ -350,7 +360,7 @@ def write_report(day, base, judged_now, table, summ, cards_all):
          f"X median card likes {base.get('x_likes_med7')} (n={base.get('x_n7')}). Stats pulled {base.get('pulled_at')}.", '',
          '## Lessons (observations, not rules)']
     for l in summ.get('lessons') or []:
-        L.append(f"- {clean(l.get('text'))} (n={l.get('n')}: {', '.join(l.get('cards') or [])})")
+        L.append(f"- {clean(l.get('text'))} ({nlabel(l)}: {', '.join(l.get('cards') or [])})")
     L += ['', f"Photo sources: {clean(summ.get('photo_sources'))}", '', f"Watch next: {clean(summ.get('watch_next'))}", '',
           '## Photo source comparison (all graded cards on file)', '', '| platform | photo source | n | median | best | worst |',
           '|---|---|---|---|---|---|']
