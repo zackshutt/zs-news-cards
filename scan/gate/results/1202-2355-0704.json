@@ -1,0 +1,44 @@
+{
+ "id": "1202-2355-0704",
+ "card": "2026-11-27-lab-gigabyte-rgb-stutter-fb.png",
+ "round": 1,
+ "mode": "shadow",
+ "at": "2026-12-02T23:56:06+00:00",
+ "checks": {
+  "subject": [
+   1,
+   "Busy dark PC interior with RGB; no famous face or giant brand mark on brand color, and the actual stutter message is a small popup rather than the hero subject."
+  ],
+  "receipt": [
+   1,
+   "One Gigabyte Control Center popup receipt is present and roughly readable, but it overlaps the subject and competes with the FPS/temp callouts."
+  ],
+  "headline": [
+   2,
+   "Names Gigabyte and Nvidia up front with the stutter villain; clear enough to make a scroller want to know more."
+  ],
+  "take": [
+   2,
+   "\"RGB was supposed to add FPS.\" is a jab, not a safe summary, and invites likes/arguing."
+  ],
+  "reaction_bait": [
+   2,
+   "RGB vs. performance on Nvidia GPUs gives PC builders a side to take and friends to tag."
+  ],
+  "punch": [
+   1,
+   "Darker, busier, and more homemade-looking than the clean high-contrast brand-color bangers; quieter at phone size."
+  ]
+ },
+ "score": 7.0,
+ "verdict": "maybe",
+ "one_line": "Strong headline and take, but the cluttered dark hardware photo lacks the instant, famous-subject scroll-stop of the top cards.",
+ "fixes": [
+  "Replace the busy PC photo with a famous face close-up or a giant Gigabyte/Nvidia brand mark on a saturated brand color filling 70% of the frame.",
+  "Make the 'Your RGB is causing stutter' popup the single clear receipt, boxed and moved away from the subject, readable at phone size.",
+  "Punch up contrast/saturation so the card matches the bangers' scroll-stop rather than looking like a darker, busier screenshot."
+ ],
+ "closest_reference": "Most like the Discord RAM banger (giant brand mark on brand color + one UI receipt); weaker because it uses a cluttered hardware photo instead of a clean brand mark.",
+ "refs": 4,
+ "secs": 62.5
+}
