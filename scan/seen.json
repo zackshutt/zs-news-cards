@@ -22990,5 +22990,137 @@
   "first": "testingcatalog",
   "heat": null,
   "flagged": "2026-12-02T14:55Z"
+ },
+ {
+  "key": "jensen-vance-board-reinstate-technology-14054-heating-sameas-trump-jensen-reinstate-politics-skip",
+  "flagged": "2026-12-02T17:46Z",
+  "hit": null,
+  "lane": "politics",
+  "tribal": false,
+  "found_via": [
+   "reddit-heat:HEATING",
+   "reddit-rising:technology"
+  ],
+  "first": "r/technology (TMZ)",
+  "heat": 5902
+ },
+ {
+  "key": "steam-ai-slop-83pct-under-10ccu-heating-5605-dataonly-hit6-bench",
+  "flagged": "2026-12-02T17:46Z",
+  "hit": 6,
+  "lane": "steam-valve",
+  "tribal": false,
+  "found_via": [
+   "reddit-heat:HEATING",
+   "reddit-rising:pcmasterrace",
+   "reddit-rising:Steam",
+   "gn:finalist"
+  ],
+  "first": "GamesRadar (Dec 1 ~21:00Z)",
+  "heat": 3699
+ },
+ {
+  "key": "tsmc-gpu-price-hike-10-15pct-q1-2027-pcmr-972-rumor-noactor-hit5-bench",
+  "flagged": "2026-12-02T17:46Z",
+  "hit": 5,
+  "lane": "parts-price-watch",
+  "tribal": false,
+  "found_via": [
+   "reddit-heat:HEATING",
+   "reddit-rising:pcmasterrace",
+   "gn:finalist",
+   "x-vel:tsmc"
+  ],
+  "first": "respawnfirst",
+  "heat": 700
+ },
+ {
+  "key": "dan-houser-new-aaa-satire-breakout-1825-gtacap-hit4-bench",
+  "flagged": "2026-12-02T17:46Z",
+  "hit": 4,
+  "lane": "gta6-watch",
+  "tribal": false,
+  "found_via": [
+   "reddit-heat:BREAKOUT",
+   "reddit-rising:PS5"
+  ],
+  "first": "IGN",
+  "heat": 1265
+ },
+ {
+  "key": "nvidia-ballroom-h200-meeks-pcmr-1884-politics-skip",
+  "flagged": "2026-12-02T17:46Z",
+  "hit": null,
+  "lane": "politics",
+  "tribal": false,
+  "found_via": [
+   "reddit-heat:HEATING"
+  ],
+  "first": "biggo",
+  "heat": 1005
+ },
+ {
+  "key": "bernie-ai-national-emergency-technology-2951-politics-skip",
+  "flagged": "2026-12-02T17:46Z",
+  "hit": null,
+  "lane": "politics",
+  "tribal": false,
+  "found_via": [
+   "reddit-heat:HEATING"
+  ],
+  "first": "Axios",
+  "heat": 2041
+ },
+ {
+  "key": "twitch-ceo-clancy-steps-down-wario-713-gossip-hit3-bench",
+  "flagged": "2026-12-02T17:46Z",
+  "hit": 3,
+  "lane": "exec-quote",
+  "tribal": false,
+  "found_via": [
+   "x-watch:Wario64",
+   "bsky:wario64.bsky.social",
+   "x-watch:Dexerto"
+  ],
+  "first": "Twitch blog via Wario64",
+  "heat": null
+ },
+ {
+  "key": "ea-iron-man-reveal-tomorrow-wario-2279-trailer-skip",
+  "flagged": "2026-12-02T17:46Z",
+  "hit": null,
+  "lane": "none",
+  "tribal": false,
+  "found_via": [
+   "x-watch:Wario64",
+   "bsky:wario64.bsky.social"
+  ],
+  "first": "Wario64",
+  "heat": null
+ },
+ {
+  "key": "amodei-slow-pace-ai-chatgpt-2403-noangle-hit3-bench",
+  "flagged": "2026-12-02T17:46Z",
+  "hit": 3,
+  "lane": "ai-tech-consumer",
+  "tribal": false,
+  "found_via": [
+   "reddit-rising:ChatGPT"
+  ],
+  "first": "r/ChatGPT",
+  "heat": 322
+ },
+ {
+  "key": "eac-linux-v2-fortnite-breakout-650-sameas-fortnite-linux-recirc",
+  "flagged": "2026-12-02T17:46Z",
+  "hit": null,
+  "lane": "steam-valve",
+  "tribal": true,
+  "found_via": [
+   "reddit-heat:BREAKOUT",
+   "bsky:theverge.com"
+  ],
+  "first": "Epic Online Services blog",
+  "heat": 508
  }
 ]
