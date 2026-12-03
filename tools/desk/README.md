@@ -29,7 +29,8 @@ Pages are in `scan/inspo/pages.json` (Zack's list). FB pages are read in Zack's 
 ## On the box (Voyager-1; the box copy is the source of truth, this is a mirror)
 - `~/newsdesk/desk/deskworker.py`, clone in `~/newsdesk/desk/repo`, log `~/newsdesk/desk/desk.log`, state `~/newsdesk/desk/state.json`, brain key `~/newsdesk/desk/brain_key` (copy of Voyager-2 `~/brain/api_key`, chmod 600).
 - Container `desk` from the `facefinder:latest` image (has git, cv2, Ollama access on the host network):
-  `sg docker -c "docker run -d --name desk --restart unless-stopped --network host --user $(id -u):$(id -g) -e HOME=/desk -v $HOME/newsdesk/desk:/desk --env-file $HOME/newsdesk/config.env facefinder:latest python /desk/deskworker.py loop"`
+  `sg docker -c "docker run -d --name desk --restart unless-stopped --network host --user $(id -u):$(id -g) -e HOME=/desk -e BRAIN_SLOTS=6 -e DESK_PAR=6 -e VISION_PAR=4 -v $HOME/newsdesk/desk:/desk -v $HOME/newsdesk/locks:/locks --env-file $HOME/newsdesk/config.env facefinder:latest python /desk/deskworker.py loop"`
+  Parallel (Dec 3): brain vLLM runs at max-num-seqs 6, so `brain()` takes one of BRAIN_SLOTS flock slots (`/locks/brain.lock.0..5`, shared with artdesk), DESK_PAR gate/asset jobs run at once, VISION_PAR qwen scoring calls at once (match OLLAMA_NUM_PARALLEL=4). Git pushes and state saves are serialized inside the worker. The GitHub token goes in an auth header from the env (`git_env()`), never in .git/config or the remote URL.
 - Status: `... python /desk/deskworker.py status`; log: `tail -n 30 ~/newsdesk/desk/desk.log`.
 - The brain is shared: the nightly judge holds it 11:15 to 11:45 pm Phoenix, so the desk pauses gate and inspo work then.
 - Test without models: `deskworker.py once --fake --dry` (with `DESK_REMOTE` set to a local bare repo and `FAKE_IMG_DIR` to a folder of jpgs).

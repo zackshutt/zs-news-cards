@@ -20,6 +20,8 @@ Env (from ~/newsdesk/config.env plus the run command):
 Usage: deskworker.py loop | once | status      flags: --dry (no push), --fake (no network models/search; tests)
 """
 import base64, datetime as dt, hashlib, io, json, os, re, subprocess, sys, time, urllib.parse, urllib.request
+import threading
+from concurrent.futures import ThreadPoolExecutor
 
 PHX = dt.timezone(dt.timedelta(hours=-7))
 DESK = os.environ.get('DESK_DIR', '/desk')
@@ -34,6 +36,12 @@ VMODEL = os.environ.get('MODEL', 'qwen3.6:35b')
 POLL = int(os.environ.get('DESK_POLL_SEC', '60'))
 INSPO_PER_PASS = int(os.environ.get('INSPO_PER_PASS', '3'))
 ASSET_MIN_SCORE = float(os.environ.get('ASSET_MIN_SCORE', '4.5'))
+# Parallel by default (Zack, Dec 3): the brain batches, so don't queue jobs one by one.
+DESK_PAR = int(os.environ.get('DESK_PAR', '6'))      # gate/asset jobs at once
+VISION_PAR = int(os.environ.get('VISION_PAR', '4'))  # qwen scoring calls at once (match OLLAMA_NUM_PARALLEL)
+FETCH_PAR = int(os.environ.get('FETCH_PAR', '12'))   # image downloads at once
+GIT_LOCK = threading.RLock()
+STATE_LOCK = threading.Lock()
 REMOTE = 'github.com/zackshutt/zs-news-cards.git'
 UA = 'Mozilla/5.0 (X11; Linux aarch64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131 Safari/537.36'
 ARGS = set(a for a in sys.argv[1:] if a.startswith('--'))
@@ -95,6 +103,11 @@ def sync_repo():
 
 
 def publish(msg, paths):
+    with GIT_LOCK:
+        return _publish_unlocked(msg, paths)
+
+
+def _publish_unlocked(msg, paths):
     """Commit, rebase on GitHub's main, push; True only once the commit is really on GitHub."""
     git('add', '--', *paths)
     if not git('status', '--porcelain', '--', *paths):
@@ -106,7 +119,7 @@ def publish(msg, paths):
     for attempt in range(4):
         try:
             git('fetch', '--depth', '50', 'origin', 'main')
-            git('rebase', '-q', 'origin/main')
+            git('rebase', '-q', '--autostash', 'origin/main')
             git('push', '-q', 'origin', 'HEAD:main')
             git('fetch', '--depth', '50', 'origin', 'main')
             if git('rev-list', 'origin/main..HEAD') == '':
@@ -156,6 +169,15 @@ def state():
 
 
 def save_state(s):
+    with STATE_LOCK:
+        for _ in range(5):
+            try:
+                return _save_state_unlocked(s)
+            except RuntimeError:  # dict changed size mid-dump (another job); try again
+                time.sleep(0.05)
+
+
+def _save_state_unlocked(s):
     json.dump(s, open(STATE, 'w'), indent=1)
 
 
@@ -239,8 +261,17 @@ class brain_lock:
         d = os.environ.get('LOCK_DIR', '/locks')
         if os.path.isdir(d):
             import fcntl
-            self.f = open(os.path.join(d, 'brain.lock'), 'a')
-            fcntl.flock(self.f, fcntl.LOCK_EX)
+            slots = max(1, int(os.environ.get('BRAIN_SLOTS', '6')))
+            while True:
+                for i in range(slots):
+                    f = open(os.path.join(d, f'brain.lock.{i}'), 'a')
+                    try:
+                        fcntl.flock(f, fcntl.LOCK_EX | fcntl.LOCK_NB)
+                        self.f = f
+                        return self
+                    except OSError:
+                        f.close()
+                time.sleep(0.5)
         return self
 
     def __exit__(self, *exc):
@@ -447,12 +478,15 @@ def do_asset(req, st):
                 results.append(x)
     os.makedirs(WORK, exist_ok=True)
     gated = []
-    for x in results[:40]:
+    def _load(x):
         try:
             raw = open(x['img'][7:], 'rb').read() if x['img'].startswith('file://') else fetch(x['img'], 25)
-            im = decode(raw)
+            return decode(raw)
         except Exception:
-            continue
+            return None
+    with ThreadPoolExecutor(max_workers=max(1, FETCH_PAR)) as _ex:
+        _ims = list(_ex.map(_load, results[:40]))
+    for x, im in zip(results[:40], _ims):
         if im is None:
             continue
         h, w = im.shape[:2]
@@ -469,9 +503,11 @@ def do_asset(req, st):
     prompt = ASSET_PROMPT.format(kind=req.get('kind'), subject=req['subject'], direction=req['direction'] + like,
                                  avoid=req.get('avoid') or 'watermarks, text overlays, collages', feedback=fb)
     scored = []
-    for g in gated[:16]:
-        v = vision(prompt, base64.b64encode(jpeg(g['im'], 1024)).decode(),
-                   fake={'match': 7, 'scroll_stop': 6, 'clean': 8, 'has_people': False, 'note': 'fake'})
+    _vin = gated[:16]
+    _vfake = {'match': 7, 'scroll_stop': 6, 'clean': 8, 'has_people': False, 'note': 'fake'}
+    with ThreadPoolExecutor(max_workers=max(1, VISION_PAR)) as _ex:
+        _vs = list(_ex.map(lambda g: vision(prompt, base64.b64encode(jpeg(g['im'], 1024)).decode(), fake=_vfake), _vin))
+    for g, v in zip(_vin, _vs):
         if not v:
             continue
         try:
@@ -576,13 +612,17 @@ def once():
     st = state()
     gates, assets, inspo = pending()
     busy = judge_window() and not FAKE
-    for r in gates:
-        if busy:
-            log('gate waiting: nightly judge has the brain'); break
-        do_gate(r, st)
-    for r in assets:
-        sync_repo()
-        do_asset(r, st)
+    if gates and busy:
+        log('gate waiting: nightly judge has the brain')
+    jobs = ([] if busy else [(do_gate, r) for r in gates]) + [(do_asset, r) for r in assets]
+    if jobs:
+        with ThreadPoolExecutor(max_workers=max(1, DESK_PAR)) as ex:
+            futs = [ex.submit(fn, r, st) for fn, r in jobs]  # gates submitted first
+            for f in futs:
+                try:
+                    f.result()
+                except Exception as e:
+                    log(f'job failed: {e!r}')
     if not busy:
         for r in inspo[:INSPO_PER_PASS]:
             sync_repo()
@@ -603,11 +643,12 @@ def status():
 def loop():
     log(f'desk up: poll {POLL}s, vision {VMODEL}, brain {BRAIN_URL}')
     while True:
+        n = 0
         try:
-            once()
+            n = once()
         except Exception as e:
             log(f'pass failed: {e!r}')
-        time.sleep(POLL)
+        time.sleep(5 if n else POLL)
 
 
 if __name__ == '__main__':
