@@ -1,0 +1,56 @@
+{
+ "id": "1203-0621-d705",
+ "subject": "WSM Windows Subsystem for macOS GitHub project running Mac apps on Windows",
+ "rounds": [
+  {
+   "round": 1,
+   "searched": 37,
+   "passed_gate": 15,
+   "scored": 15,
+   "best_score": 8.7,
+   "secs": 84.1,
+   "direction": "a screenshot of macOS apps like Safari running in their own windows on the Windows 11 taskbar, or the GitHub repo page with its star count",
+   "candidates": [
+    {
+     "file": "assets/req/1203-0621-d705/r1a.jpg",
+     "score": 8.7,
+     "match": 10,
+     "scroll_stop": 7,
+     "clean": 8,
+     "has_people": false,
+     "note": "Perfect subject match showing macOS running on Windows, but the browser UI and taskbar clutter slightly reduce visual impact.",
+     "source": "https://www.v2ex.com/t/1261799",
+     "url": "https://i.imgur.com/ogfa0HR.png",
+     "size": "1919x1079"
+    },
+    {
+     "file": "assets/req/1203-0621-d705/r1b.jpg",
+     "score": 8.6,
+     "match": 10,
+     "scroll_stop": 6,
+     "clean": 9,
+     "has_people": false,
+     "note": "Shows the exact WSM macOS-on-Windows file explorer UI, but the dark theme and small text make it visually flat for a social media card.",
+     "source": "https://github.com/renzyxx/WacOS",
+     "url": "https://github.com/renzyxx/WacOS/raw/main/docs/screenshots/finder.png",
+     "size": "1280x820"
+    },
+    {
+     "file": "assets/req/1203-0621-d705/r1c.jpg",
+     "score": 8.2,
+     "match": 9,
+     "scroll_stop": 7,
+     "clean": 8,
+     "has_people": false,
+     "note": "Shows the WSM project running Apple Arcade with clear UI and branding, but the dark background and small text reduce scroll-stopping impact.",
+     "source": "https://onedigital.mx/2026/12/02/wsm-apps-macos-windows",
+     "url": "https://raw.githubusercontent.com/mxhm11cr/WSM/main/assets/screenshots/s2.png",
+     "size": "1919x1078"
+    }
+   ]
+  }
+ ],
+ "round": 1,
+ "status": "answered",
+ "at": "2026-12-03T06:23:14+00:00"
+}
