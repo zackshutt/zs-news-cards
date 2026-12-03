@@ -1,0 +1,42 @@
+{
+ "id": "1203-0104-f226",
+ "card": "2026-12-03-nova-lake-52-core-v2-fb.png",
+ "round": 1,
+ "mode": "enforce",
+ "at": "2026-12-03T01:11:14+00:00",
+ "checks": {
+  "subject": [
+   2,
+   "Intel Core Ultra hardware fills the frame; brand mark and product are instantly recognizable at phone size"
+  ],
+  "receipt": [
+   1,
+   "One leak spec pill is used and readable, but it sits directly on top of the CPU subject instead of away from it"
+  ],
+  "headline": [
+   2,
+   "Intel leads with 52-core and 288MB numbers plus AMD X3D as the villain; scannable and curiosity-driving"
+  ],
+  "take": [
+   2,
+   "\"New socket again? Of course it is.\" is a clear jab that invites likes and arguments"
+  ],
+  "reaction_bait": [
+   2,
+   "New-socket fatigue and Intel vs AMD gives readers a side to take and friends to tag"
+  ],
+  "punch": [
+   2,
+   "High contrast, dark saturated field, yellow accents match the banger style; not quieter or homemade"
+  ]
+ },
+ "score": 9.2,
+ "verdict": "banger",
+ "one_line": "Strong Intel/AMD leak framing with a jab take, but the spec receipt overlaps the hardware subject instead of sitting beside it.",
+ "fixes": [
+  "Move the leaked-spec receipt pill off the CPU and into a clean lower area so the hardware face stays unobstructed"
+ ],
+ "closest_reference": "Most like the Discord RAM banger (giant brand mark on brand color + one boxed-number receipt); slightly weaker because the subject is a product render rather than a giant logo and the receipt covers the subject.",
+ "refs": 7,
+ "secs": 87.7
+}
