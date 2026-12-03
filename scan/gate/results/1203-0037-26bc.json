@@ -1,0 +1,44 @@
+{
+ "id": "1203-0037-26bc",
+ "card": "2026-12-03-macos-on-windows-v2-fb.png",
+ "round": 1,
+ "mode": "enforce",
+ "at": "2026-12-03T00:38:52+00:00",
+ "checks": {
+  "subject": [
+   1,
+   "Apple logo is big but faded in background; the macOS window + Windows taskbar composite is recognizable but busy and doesn't fill the frame like a giant brand mark or famous face."
+  ],
+  "receipt": [
+   2,
+   "No receipt clip is needed or used; the 767-star detail stays in the copy rather than cluttering the photo area."
+  ],
+  "headline": [
+   1,
+   "Starts with 'Someone' (anonymous) and has no number, quote, or villain in the first words; 'WSL for Mac' is descriptive but not scroll-stopping."
+  ],
+  "take": [
+   2,
+   "'Apple's lawyers are already typing...' is a clear jab that invites likes and arguments, not a safe summary."
+  ],
+  "reaction_bait": [
+   2,
+   "Mac apps on Windows plus the lawyer threat gives people a side to take and something to tag a friend about."
+  ],
+  "punch": [
+   1,
+   "Next to the bangers it reads quieter and more homemade—a faded logo over a window composite—rather than high-contrast, saturated, scroll-stopping art."
+  ]
+ },
+ "score": 7.5,
+ "verdict": "maybe",
+ "one_line": "The take and bait are solid, but the anonymous headline and generic composite image keep it from matching the bangers' instant impact.",
+ "fixes": [
+  "Swap the photo for the actual WSM GitHub icon/README as a giant centered subject on brand color, like the competitor WSM card.",
+  "Lead the headline with a known name or number (e.g., 'WSM' or '767 stars') instead of 'Someone'.",
+  "Keep the lawyer take but make the visual contrast and saturation match the top references."
+ ],
+ "closest_reference": "Competitor RammCodes WSM card (image 6)—same subject, but our draft is weaker because it uses a generic macOS-on-Windows composite instead of the actual tool icon and a weaker headline.",
+ "refs": 7,
+ "secs": 199.7
+}
