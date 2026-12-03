@@ -13,6 +13,8 @@ scan/inspo/breakdowns.jsonl. These images are reference only: never put one on a
         [--views N] [--page-median 600] [--posted-at 2026-12-02T15:00Z]
         (X: --likes --reposts --replies --quotes --bookmarks --impressions instead of reactions/comments/shares)
   python3 tools/inspo.py add-json FILE.json     a list of the same fields (keys as above, snake_case)
+  python3 tools/inspo.py add-fb --page "VideoCardz" FILE   FILE = what tools/inspo_fb.js returned on that
+                                  page; keeps posts at 2.5x+ the page's median (150+ engagements), top 3
   python3 tools/inspo.py top [--days 7] [--n 15]
                                   -> best posts by ratio with Voyager's breakdowns: the input for design moves
   python3 tools/inspo.py pending  posts Voyager hasn't broken down yet
@@ -80,6 +82,27 @@ def add_json(a):
     add_rows([row_from(d) for d in json.load(open(a.file))])
 
 
+def add_fb(a):
+    """Decode what tools/inspo_fb.js returned for one page, pick its standouts, queue them for Voyager."""
+    import statistics
+    raw = open(a.file, encoding="utf-8").read().strip().strip('"')
+    raw = raw.replace("~E~", "=").replace("~A~", "&").replace("~Q~", "?").replace('\\"', '"')
+    d = json.loads(raw)
+    posts = d["posts"] if isinstance(d, dict) else d
+    for p in posts:
+        p["eng"] = (p.get("reactions") or 0) + (p.get("comments") or 0) + (p.get("shares") or 0)
+    n = d.get("n", len(posts)) if isinstance(d, dict) else len(posts)
+    if n < 5:
+        print(f"{a.page}: only {n} image posts seen, too few to judge what's above normal; skipped")
+        return
+    med = max(d.get("median") if isinstance(d, dict) and "median" in d else statistics.median(p["eng"] for p in posts), 1)
+    wins = sorted([p for p in posts if p["eng"] >= a.min_ratio * med and p["eng"] >= a.min_eng],
+                  key=lambda p: p["eng"], reverse=True)[:a.max]
+    print(f"{a.page}: {n} image posts, median {med:g} engagements, {len(wins)} standouts")
+    if wins:
+        add_rows([row_from({**p, "page": a.page, "platform": "fb", "page_median": med}) for p in wins])
+
+
 def top(a):
     pull()
     cut = (datetime.datetime.now(datetime.timezone.utc) - datetime.timedelta(days=a.days)).isoformat()
@@ -118,6 +141,9 @@ if __name__ == "__main__":
         p.add_argument("--" + k, type=int)
     p.set_defaults(f=add)
     p = sp.add_parser("add-json"); p.add_argument("file"); p.set_defaults(f=add_json)
+    p = sp.add_parser("add-fb"); p.add_argument("--page", required=True); p.add_argument("file")
+    p.add_argument("--min-ratio", type=float, default=2.5); p.add_argument("--min-eng", type=int, default=150)
+    p.add_argument("--max", type=int, default=3); p.set_defaults(f=add_fb)
     p = sp.add_parser("top"); p.add_argument("--days", type=int, default=7); p.add_argument("--n", type=int, default=15); p.set_defaults(f=top)
     p = sp.add_parser("pending"); p.set_defaults(f=pending)
     a = ap.parse_args()
