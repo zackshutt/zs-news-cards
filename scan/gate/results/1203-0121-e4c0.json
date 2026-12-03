@@ -1,0 +1,42 @@
+{
+ "id": "1203-0121-e4c0",
+ "card": "2026-12-03-shrek5-ai-v2-fb.png",
+ "round": 1,
+ "mode": "enforce",
+ "at": "2026-12-03T01:21:34+00:00",
+ "checks": {
+  "subject": [
+   1,
+   "Dragon and Shrek are recognizable but it's a low-res teaser frame; no giant famous face or brand mark fills the photo area."
+  ],
+  "receipt": [
+   2,
+   "No receipt clip is needed or used; the AI claim has no evidence anyway."
+  ],
+  "headline": [
+   1,
+   "Shrek is up front but the headline is long, has no number/quote/villain, and doesn't strongly create a need-to-know gap at a glance."
+  ],
+  "take": [
+   2,
+   "A clear jab—'Shrek 2 looked better 22 years ago'—that nostalgic gamers will like or argue with."
+  ],
+  "reaction_bait": [
+   2,
+   "Strong bait: AI blame vs. animator dispute, 'hand turns into foot' wait-what, and Shrek fans to tag."
+  ],
+  "punch": [
+   0,
+   "Beside the bangers it reads quieter, blurrier, and more homemade; low-res teaser lacks the saturated, scroll-stopping contrast of the references."
+  ]
+ },
+ "score": 6.7,
+ "verdict": "maybe",
+ "one_line": "The take and bait are solid, but the low-res, non-face subject and weak punch keep it from banger territory.",
+ "fixes": [
+  "Replace the low-res teaser with a real Shrek/Dragon close-up or DreamWorks hero art filling 70%+ of the photo area on a dark saturated field."
+ ],
+ "closest_reference": "Most like the Sam Altman face banger (image 4), but weaker because it lacks a giant famous face and uses a blurry teaser instead of a scroll-stopping photo.",
+ "refs": 7,
+ "secs": 53.8
+}
