@@ -1,0 +1,42 @@
+{
+ "id": "1203-0553-2b2e",
+ "card": "cards/2026-12-03/x/04_nova-lake-x2.png",
+ "round": 1,
+ "mode": "enforce",
+ "at": "2026-12-03T05:53:36+00:00",
+ "checks": {
+  "subject": [
+   2,
+   "Intel Core Ultra hardware fills the frame; recognizable brand mark on the product itself, readable at phone size."
+  ],
+  "receipt": [
+   1,
+   "One leak spec strip is used but it is overlaid on top of the CPU subject rather than kept away from it."
+  ],
+  "headline": [
+   2,
+   "Intel and AMD X3D in the first words, 52-core/288MB numbers, villain framing, big and readable."
+  ],
+  "take": [
+   2,
+   "\"New socket again? Of course it is.\" is a clear jab that invites likes and arguments."
+  ],
+  "reaction_bait": [
+   2,
+   "New socket controversy plus Intel vs AMD cache war gives a clear side to take."
+  ],
+  "punch": [
+   2,
+   "High-contrast yellow/black on saturated blue matches the reference bangers' scroll-stopping energy."
+  ]
+ },
+ "score": 9.2,
+ "verdict": "banger",
+ "one_line": "Clean hardware subject and strong Intel-vs-AMD framing make it scroll-stopping, though the spec strip sits on top of the subject.",
+ "fixes": [
+  "Move the LEAKED spec strip off the CPU so the hardware subject is unobstructed"
+ ],
+ "closest_reference": "Nvidia SSD hardware banger — about equal, slightly weaker due to the receipt overlapping the subject.",
+ "refs": 4,
+ "secs": 87.6
+}
