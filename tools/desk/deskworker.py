@@ -230,6 +230,25 @@ def judge_window():
     return JUDGE_BUSY[0] <= t.hour * 60 + t.minute < JUDGE_BUSY[1]
 
 
+class brain_lock:
+    """One brain call at a time across Voyager-1 containers (desk, artdesk): exclusive flock on
+    LOCK_DIR/brain.lock. Skips quietly when LOCK_DIR isn't mounted. artdesk calls brain() from here,
+    so the lock lives inside brain() only (don't wrap callers, or they double-lock)."""
+    def __enter__(self):
+        self.f = None
+        d = os.environ.get('LOCK_DIR', '/locks')
+        if os.path.isdir(d):
+            import fcntl
+            self.f = open(os.path.join(d, 'brain.lock'), 'a')
+            fcntl.flock(self.f, fcntl.LOCK_EX)
+        return self
+
+    def __exit__(self, *exc):
+        if self.f:
+            self.f.close()  # closing releases the flock
+        return False
+
+
 def brain(content, max_tokens=5000, fake=None):
     """content: list of OpenAI content parts (text + image_url). Returns the parsed JSON dict or None."""
     if FAKE:
@@ -241,7 +260,8 @@ def brain(content, max_tokens=5000, fake=None):
         try:
             req = urllib.request.Request(BRAIN_URL + '/chat/completions', data=json.dumps(body).encode(),
                                          headers={'Content-Type': 'application/json', 'Authorization': 'Bearer ' + key})
-            r = json.loads(urllib.request.urlopen(req, timeout=900).read())
+            with brain_lock():
+                r = json.loads(urllib.request.urlopen(req, timeout=900).read())
             out = parse_json((r['choices'][0]['message'].get('content') or '').strip())
             if out:
                 return out
