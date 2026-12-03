@@ -15,7 +15,7 @@ posts (scan/inspo/), scores six checks 0-2, and names the fixes.
   python3 tools/gate.py list      open gate requests
   python3 tools/gate.py calib     joins gate scores with real results in scan/judge/cards.jsonl
 
-Mode and bar live in scan/gate/config.json (Voyager never edits it):
+Mode and bar live in scan/gate/config.json (Voyager never edits it). Zack picked enforce, bar 8 (Dec 2):
   shadow  : score is logged and shown in the pitch; nothing is blocked (default until Zack says go)
   enforce : below the bar -> apply the fixes and re-ask (max 2 reworks), still below -> skip the story
   hold    : below the bar -> pitch it to Zack as "held: below the bar" and let him call it

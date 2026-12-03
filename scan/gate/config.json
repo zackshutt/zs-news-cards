@@ -1,6 +1,6 @@
 {
- "mode": "shadow",
- "bar": 7.0,
+ "mode": "enforce",
+ "bar": 8.0,
  "max_reworks": 2,
- "note": "Zack picks the mode. shadow = score and log only. enforce = rework below the bar, then skip. hold = below the bar goes to Zack."
+ "note": "Zack picked enforce, Dec 2, 2026. Bar 8 because a known 0.22x flop scored 7.0 and a 28x banger 10.0 on the first real test. Re-check the bar with `gate.py calib` once ~10 gated cards have results. shadow = score and log only. enforce = rework below the bar (max 2), then skip. hold = below the bar goes to Zack."
 }
