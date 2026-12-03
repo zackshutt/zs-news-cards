@@ -1,0 +1,44 @@
+{
+ "id": "1203-0118-b844",
+ "card": "2026-12-03-hl3-2011-leak-v3-fb.png",
+ "round": 1,
+ "mode": "enforce",
+ "at": "2026-12-03T01:18:28+00:00",
+ "checks": {
+  "subject": [
+   1,
+   "Lambda logo is recognizable but it's a logo, not a famous face filling the frame; the actual leaked map is shoved into a tiny corner inset, so nothing dominates at phone size."
+  ],
+  "receipt": [
+   2,
+   "No receipt clip is used or needed; the small map inset is subject evidence, not a readable receipt."
+  ],
+  "headline": [
+   2,
+   "Half-Life 3 and Valve lead, 2011 is the number, Valve is the villain; big, readable, curiosity gap."
+  ],
+  "take": [
+   2,
+   "Valve, just count to three already. is the classic jab gamers know and will like/argue with, not a summary."
+  ],
+  "reaction_bait": [
+   2,
+   "Half-Life 3 is eternal bait: believe it or not, real or fake, tag a friend, wait what."
+  ],
+  "punch": [
+   1,
+   "Orange/black contrast is okay, but next to the face-filled and giant-logo bangers it looks busier and more homemade; the tiny inset kills scroll-stop."
+  ]
+ },
+ "score": 8.0,
+ "verdict": "maybe",
+ "one_line": "Strong headline and take, but the photo area lacks a face or dominant hero image like the winning references.",
+ "fixes": [
+  "Replace the logo-plus-tiny-inset with a Gabe Newell close-up or full-bleed leaked map filling 70%+ of the photo area.",
+  "Box the year/number in the headline like the Discord bangers (2011).",
+  "Drop the small corner screenshot; make one real map image the hero instead of a generated background."
+ ],
+ "closest_reference": "Most like the Discord RAM banger (giant brand mark + one receipt + boxed number), but weaker because it has no face and the leaked map is a tiny inset rather than the hero.",
+ "refs": 7,
+ "secs": 100.3
+}
