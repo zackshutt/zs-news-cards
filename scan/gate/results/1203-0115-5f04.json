@@ -1,0 +1,44 @@
+{
+ "id": "1203-0115-5f04",
+ "card": "2026-12-03-shrek5-ai-fb.png",
+ "round": 1,
+ "mode": "enforce",
+ "at": "2026-12-03T01:16:57+00:00",
+ "checks": {
+  "subject": [
+   1,
+   "Dragon and Shrek are recognizable, but it's a busy low-res teaser frame rather than one giant famous face/brand mark filling the photo area at phone size."
+  ],
+  "receipt": [
+   2,
+   "No receipt clip is used; for an animation-error claim a frame diff would help, but none is strictly required and none is present."
+  ],
+  "headline": [
+   2,
+   "Shrek 5 leads with a famous name, includes the 'hand turns into a foot' wait-what and the AI villain, and is readable at a glance."
+  ],
+  "take": [
+   1,
+   "'Not AI. Still cursed though.' is a mild hedge, not the jab, gamer-reference joke, or top-reply line Zack wants; it's too safe."
+  ],
+  "reaction_bait": [
+   2,
+   "Clear sides to take (AI vs. animator error, cursed vs. fine), a 'wait what' moment, and Shrek fans to tag."
+  ],
+  "punch": [
+   1,
+   "Yellow-on-black pops, but next to the bangers the low-res teaser photo reads as quieter, busier, and more homemade than the tight brand/face/hardware shots."
+  ]
+ },
+ "score": 7.5,
+ "verdict": "maybe",
+ "one_line": "The headline and bait are solid, but the low-res multi-character photo and weak, hedgy take keep it below banger level.",
+ "fixes": [
+  "Replace the low-res teaser frame with a tight close-up of Dragon's hand/foot or Shrek's face filling most of the photo area.",
+  "Rework the take into a sharper jab or gamer-reference line instead of 'Not AI. Still cursed though.'",
+  "Add a side-by-side frame receipt showing the hand vs. foot so the claim has visual proof at phone size."
+ ],
+ "closest_reference": "Most like the Sam Altman 'said-vs-said' banger (image 4) structure—famous face/character plus controversy plus Zack quote—but weaker on subject tightness and take punch.",
+ "refs": 7,
+ "secs": 70.5
+}
