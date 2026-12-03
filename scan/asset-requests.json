@@ -260,6 +260,58 @@
    "created": "2026-12-03T05:44:42+00:00",
    "closed": "2026-12-03T05:47:37+00:00",
    "picked": "assets/req/1202-2244-adc2/r1c.jpg"
+  },
+  {
+   "id": "1203-0621-c06b",
+   "kind": "screenshot",
+   "subject": "Twitch CEO Dan Clancy stepping down announcement",
+   "tag": "twitch-receipt",
+   "direction": "the announcement itself: Clancy's post or the news headline screenshot, or the Twitch logo on a phone/screen. A receipt, not a portrait",
+   "avoid": "portraits of Clancy (card already uses one), stock office photos",
+   "queries": [
+    "Dan Clancy stepping down Twitch CEO",
+    "Twitch CEO Clancy steps down announcement"
+   ],
+   "like": "",
+   "round": 1,
+   "feedback": "",
+   "status": "open",
+   "created": "2026-12-03T06:21:16+00:00"
+  },
+  {
+   "id": "1203-0621-b6f3",
+   "kind": "product",
+   "subject": "Intel Nova Lake Core Ultra 9 4990X leaked spec sheet",
+   "tag": "novalake-receipt",
+   "direction": "the leaked spec table or slide for Nova Lake-S showing 52 cores, 288MB bLLC cache and 175W, readable, tight crop, works as a square",
+   "avoid": "Intel logo renders, CPU glamour shots like the card already uses, watermarks",
+   "queries": [
+    "Nova Lake 52 core 288MB leak table",
+    "Core Ultra 9 4990X specs leak",
+    "Nova Lake-S bLLC SKU list"
+   ],
+   "like": "",
+   "round": 1,
+   "feedback": "",
+   "status": "open",
+   "created": "2026-12-03T06:21:16+00:00"
+  },
+  {
+   "id": "1203-0621-d705",
+   "kind": "screenshot",
+   "subject": "WSM Windows Subsystem for macOS GitHub project running Mac apps on Windows",
+   "tag": "wsm-receipt",
+   "direction": "a screenshot of macOS apps like Safari running in their own windows on the Windows 11 taskbar, or the GitHub repo page with its star count",
+   "avoid": "plain Apple logos, generic MacBook photos",
+   "queries": [
+    "WSM Windows Subsystem for macOS",
+    "run Mac apps on Windows 11 GitHub WSM screenshot"
+   ],
+   "like": "",
+   "round": 1,
+   "feedback": "",
+   "status": "open",
+   "created": "2026-12-03T06:21:16+00:00"
   }
  ]
 }
