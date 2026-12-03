@@ -1,0 +1,44 @@
+{
+ "id": "1203-0035-4035",
+ "rounds": [
+  {
+   "round": 1,
+   "at": 1796258242.568905,
+   "secs": 113,
+   "searched": 24,
+   "passed_gate": 3,
+   "scored": 3,
+   "best_score": 7.85,
+   "direction": "Twitch CEO Dan Clancy on stage at TwitchCon or in an interview, face clear and well lit, slight wistful or awkward smile, tight head and shoulders, Twitch purple in the background ideal",
+   "candidates": [
+    {
+     "file": "assets/faces/dan-clancy/farewell-r1b.jpg",
+     "tag": "farewell-r1b",
+     "score": 6.85,
+     "expression_match": 7,
+     "scroll_stop": 6,
+     "clean": 8,
+     "note": "Good face, but wrong background color.",
+     "source": "thenextweb.com",
+     "url": "https://media.thenextweb.com/2026/12/dan-clancy-speaking-twitchcon-2026-san-diego.avif"
+    },
+    {
+     "file": "assets/faces/dan-clancy/farewell-r1c.jpg",
+     "tag": "farewell-r1c",
+     "score": 6.85,
+     "expression_match": 7,
+     "scroll_stop": 6,
+     "clean": 8,
+     "note": "Good face clarity but lacks requested purple background.",
+     "source": "fortune.com",
+     "url": "https://fortune.com/img-assets/wp-content/uploads/2024/06/GettyImages-2071882830-e1719318644882.jpg?format=webp&w=1440&quality=75"
+    }
+   ]
+  }
+ ],
+ "person": "Dan Clancy",
+ "slug": "dan-clancy",
+ "round": 1,
+ "status": "answered",
+ "updated": 1796258242.5689175
+}
