@@ -1,0 +1,44 @@
+{
+ "id": "1203-0554-31c5",
+ "card": "cards/2026-12-03/x/10_shrek5-ai-x2.png",
+ "round": 1,
+ "mode": "enforce",
+ "at": "2026-12-03T05:55:21+00:00",
+ "checks": {
+  "subject": [
+   1,
+   "Shrek and Dragon are recognizable, but it's a movie-still scene rather than a giant famous face or brand mark filling the frame; at phone size the characters are small and the frame is busy"
+  ],
+  "receipt": [
+   2,
+   "No receipt clip is needed or used; the visual itself is the story"
+  ],
+  "headline": [
+   2,
+   "Shrek 5 leads, includes the hand/foot 'wait what' and AI villain framing, readable and curiosity-driving"
+  ],
+  "take": [
+   2,
+   "'Shrek 2 looked better 22 years ago' is a clear nostalgic jab people will like or argue with, not a safe summary"
+  ],
+  "reaction_bait": [
+   2,
+   "Clear sides: blame AI vs. it's just animation, plus Shrek fans to tag and a 'hand turns into foot' hook"
+  ],
+  "punch": [
+   1,
+   "Darker, lower-contrast and busier than the bangers; next to giant Gabe/Steam/CEO-face cards it reads as a softer, more homemade movie still"
+  ]
+ },
+ "score": 8.3,
+ "verdict": "maybe",
+ "one_line": "The Shrek/Dragon still is recognizable but too small and dark next to the giant-face/logo bangers, so it won't stop the scroll as hard.",
+ "fixes": [
+  "Crop to a giant close-up of Shrek's face (or the Dragon hand/foot glitch) filling ~70% of the photo area",
+  "Brighten and saturate the image onto a dark high-contrast field so it pops at phone size",
+  "Make the AI-drama label larger or replace it with the glitch detail as the visual focus"
+ ],
+ "closest_reference": "Most like the Gabe/Steam banger (giant recognizable subject + quote card), but weaker because the subject is a busy movie still rather than a giant famous face or brand mark on brand color.",
+ "refs": 4,
+ "secs": 98.7
+}
