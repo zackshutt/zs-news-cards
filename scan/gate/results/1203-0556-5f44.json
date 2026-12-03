@@ -1,0 +1,44 @@
+{
+ "id": "1203-0556-5f44",
+ "card": "cards/2026-12-03/x/03_mindseye-x2.png",
+ "round": 1,
+ "mode": "enforce",
+ "at": "2026-12-03T05:57:20+00:00",
+ "checks": {
+  "subject": [
+   1,
+   "Face fills the frame, but it is a game-character render from a flopped title, not an instantly recognizable celebrity/brand mark at phone size."
+  ],
+  "receipt": [
+   2,
+   "No receipt clip is needed or used; keeps the card clean."
+  ],
+  "headline": [
+   2,
+   "MindsEye leads, $200 million number and villain studio suing a YouTuber make it scannable and curiosity-gap driven."
+  ],
+  "take": [
+   2,
+   "\"MindsEye reviewed itself.\" is a jab people will like or argue with, not a safe summary."
+  ],
+  "reaction_bait": [
+   2,
+   "Studio vs. YouTuber drama with a big dollar figure gives clear sides to take and friends to tag."
+  ],
+  "punch": [
+   1,
+   "Dark, moody face and lower saturation read quieter and more homemade next to the bright, high-contrast bangers."
+  ]
+ },
+ "score": 8.3,
+ "verdict": "maybe",
+ "one_line": "Strong headline and take, but the dark game-character face lacks the instant recognition and scroll-stopping punch of the top cards.",
+ "fixes": [
+  "Replace the dark game render with a bright, saturated real/famous face or the MindsEye brand mark filling 70%+ of the photo area.",
+  "Raise contrast and saturation so the card matches the bangers at phone size.",
+  "Keep the $200 million and villain framing in the headline; consider making the take punchier, e.g. \"Studio sues a critic for reviewing its own flop.\""
+ ],
+ "closest_reference": "Most like the Sam Altman RAM banger (face + quote card + villain framing), but weaker because the subject is an unrecognizable game character and the image is darker/quieter.",
+ "refs": 4,
+ "secs": 65.7
+}
