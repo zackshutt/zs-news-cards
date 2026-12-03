@@ -207,16 +207,17 @@
    "kind": "scene",
    "subject": "giant US AI data center campus",
    "tag": "dc-hero",
-   "direction": "inside a real AI data center: endless rows of Nvidia GPU server racks with glowing lights, symmetrical aisle, fills frame, saturated, sharp",
-   "avoid": "people, stock illustrations, 3D renders, server-rack-only close-ups, text overlays, watermarks, maps; people, renders, stock illustrations, text, logos of non-Nvidia brands, empty white server rooms",
+   "direction": "real data center server aisle, glowing blue or green rack lights, dark, symmetrical, fills frame",
+   "avoid": "people, stock illustrations, 3D renders, server-rack-only close-ups, text overlays, watermarks, maps; people, renders, stock illustrations, text, logos of non-Nvidia brands, empty white server rooms; people, 3D renders, illustrations, text overlays, watermarks",
    "queries": [
-    "Nvidia GB200 NVL72 racks data center",
-    "xAI Colossus server racks",
-    "AI data center GPU racks aisle"
+    "data center server aisle blue lights",
+    "server racks glowing dark aisle photo",
+    "Microsoft AI data center racks",
+    "Meta AI research supercluster racks"
    ],
    "like": "",
-   "round": 2,
-   "feedback": "The aerial reads small and quiet at phone size next to our bangers. Want a tight, punchy interior instead: an AI data center server aisle packed with glowing racks of Nvidia GPU servers, strong blue/green light, symmetrical aisle running to a vanishing point, racks filling the whole frame, high contrast",
+   "round": 3,
+   "feedback": "Round 2 found nothing. Drop the Nvidia-branded requirement: any real photo of a data center server aisle with glowing rack lights, dark and moody, racks fill the frame",
    "status": "open",
    "created": "2026-12-03T05:34:35+00:00"
   }
