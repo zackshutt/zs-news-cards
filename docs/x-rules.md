@@ -9,6 +9,7 @@ Zack's numbers come from public metrics as of Dec 3. Competitor numbers cover No
 - **Two images, both 1:1 (1080x1080).**
   - Image 1 is the clean subject with no text: a face, the product, the scene, or a tight receipt.
   - Image 2 is the square headline card with Zack's take.
+  - **Safe margin on image 2:** keep all card text and the take row inside the middle 945px of the width (about 68px clear on each side). In a 2-image post X crops each image to about 7:8, which cuts the sides. Build the card at 945x945 and center it on a 1080x1080 canvas over a blurred fill, or lay it out with 68px side padding. Single-image posts show the full square and don't need it.
 - **The caption is 250 to 280 characters in 3 to 5 short blocks** separated by blank lines:
   - Line 1 is the hook, with the famous name in the first three words.
   - The middle is 1 or 2 fact lines.
