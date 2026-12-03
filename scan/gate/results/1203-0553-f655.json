@@ -1,0 +1,44 @@
+{
+ "id": "1203-0553-f655",
+ "card": "cards/2026-12-03/x/03_mindseye-x2.png",
+ "round": 1,
+ "mode": "enforce",
+ "at": "2026-12-03T05:53:36+00:00",
+ "checks": {
+  "subject": [
+   1,
+   "A face fills the frame, but it is dark, moody, eyes-closed, and not a famous/recognizable person or brand at half a second; a gamer scrolling won't know who this is."
+  ],
+  "receipt": [
+   2,
+   "No receipt clip is used and none is needed; the lawsuit itself is the story."
+  ],
+  "headline": [
+   2,
+   "Leads with the thing ($200 MILLION, studio suing a YouTuber), has a villain and a big number, readable at phone size."
+  ],
+  "take": [
+   1,
+   "\"MindsEye reviewed itself\" is a jab rather than a summary, but it is mild and requires context to land."
+  ],
+  "reaction_bait": [
+   2,
+   "Studio vs. YouTuber lawsuit gives an obvious side to take and a \"wait what\" moment."
+  ],
+  "punch": [
+   1,
+   "Bold yellow/white text pops, but the photo area is dark and low-contrast next to the bright, tight reference faces/logos; reads quieter and moodier."
+  ]
+ },
+ "score": 7.5,
+ "verdict": "maybe",
+ "one_line": "The headline and bait are strong, but the dark, unrecognizable subject photo fails the half-second recognition test that the winning references pass.",
+ "fixes": [
+  "Replace the dark render with a bright, tight recognizable face (YouTuber or studio figure) filling 70%+ of the photo area",
+  "Sharpen the take into a clearer jab or line the top replies would say",
+  "Add a small readable lawsuit/receipt clip away from the subject if it aids the \"sueing for $200M\" claim"
+ ],
+ "closest_reference": "Most like the Gabe/Doom face-plus-quote villain card; weaker because its subject is not famous, bright, or instantly recognizable.",
+ "refs": 4,
+ "secs": 92.9
+}
