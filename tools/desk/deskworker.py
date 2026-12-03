@@ -56,8 +56,21 @@ def now():
     return dt.datetime.now(dt.timezone.utc).isoformat(timespec='seconds')
 
 
+def git_env():
+    # token goes in an auth header via env, never in argv, .git/config or the remote URL
+    env = dict(os.environ)
+    tok = env.get('GITHUB_TOKEN', '').strip()
+    if tok and not env.get('DESK_REMOTE'):
+        b = base64.b64encode(f'x-access-token:{tok}'.encode()).decode()
+        env.update({'GIT_CONFIG_COUNT': '1',
+                    'GIT_CONFIG_KEY_0': 'http.https://github.com/.extraheader',
+                    'GIT_CONFIG_VALUE_0': f'AUTHORIZATION: basic {b}'})
+    env['GIT_TERMINAL_PROMPT'] = '0'
+    return env
+
+
 def git(*a, check=True):
-    r = subprocess.run(['git', *a], cwd=REPO, capture_output=True, text=True)
+    r = subprocess.run(['git', *a], cwd=REPO, capture_output=True, text=True, env=git_env())
     if check and r.returncode:
         raise RuntimeError(f"git {' '.join(a[:2])} failed: {(r.stderr or r.stdout).strip()[-300:]}")
     return r.stdout.strip()
@@ -66,14 +79,13 @@ def git(*a, check=True):
 def remote_url():
     if os.environ.get('DESK_REMOTE'):  # tests: a local bare repo
         return os.environ['DESK_REMOTE']
-    tok = os.environ.get('GITHUB_TOKEN', '').strip()
-    return f'https://x-access-token:{tok}@{REMOTE}' if tok else f'https://{REMOTE}'
+    return f'https://{REMOTE}'
 
 
 def sync_repo():
     if not os.path.isdir(os.path.join(REPO, '.git')):
         os.makedirs(DESK, exist_ok=True)
-        subprocess.run(['git', 'clone', '--depth', '50', remote_url(), REPO], check=True, capture_output=True)
+        subprocess.run(['git', 'clone', '--depth', '50', remote_url(), REPO], check=True, capture_output=True, env=git_env())
     git('remote', 'set-url', 'origin', remote_url())
     git('fetch', '--depth', '50', 'origin', 'main')
     git('checkout', '-q', '-B', 'main', 'origin/main')
