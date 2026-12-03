@@ -1,0 +1,44 @@
+{
+ "id": "1203-0044-7011",
+ "card": "2026-12-03-macos-on-windows-v3-fb.png",
+ "round": 1,
+ "mode": "enforce",
+ "at": "2026-12-03T00:50:19+00:00",
+ "checks": {
+  "subject": [
+   1,
+   "Apple logo is recognizable and on brand blue, but the inset Mac Arcade window competes with it, so the photo area is busier than the clean giant-mark bangers"
+  ],
+  "receipt": [
+   1,
+   "No visual receipt clip is used; the key proof (772 stars) lives only in the headline text instead of a boxed, phone-readable number like the Discord 290.2 MB card"
+  ],
+  "headline": [
+   1,
+   "Leads with Apple and includes 772, but reads like a standard PSA rather than a villain/quote-led hook that forces a click"
+  ],
+  "take": [
+   2,
+   "\"Apple's lawyers are already typing...\" is a jab people will like or argue with, not a safe summary"
+  ],
+  "reaction_bait": [
+   2,
+   "Mac apps on Windows plus Apple-lawyers angle gives a clear side to take and a wait-what factor for PC builders and Mac users"
+  ],
+  "punch": [
+   1,
+   "Blue/yellow contrast is okay, but the composition is quieter and more homemade next to the saturated, single-subject reference bangers"
+  ]
+ },
+ "score": 6.7,
+ "verdict": "maybe",
+ "one_line": "The take is strong, but the cluttered logo-plus-window subject and missing boxed-number receipt make it look weaker than the 1M+ reference cards.",
+ "fixes": [
+  "Make the Apple logo fill the photo area and remove the busy Mac-window inset so the subject reads instantly at phone size",
+  "Add a visual receipt: a boxed \"772 stars\" GitHub badge near but away from the subject, like the Discord 290.2 MB number box",
+  "Rework the headline to lead with the villain/jab and make the number explicit, e.g. \"Apple's lawyers vs. a free tool with 772 stars in a day\""
+ ],
+ "closest_reference": "Image 2 (Discord, 1.33M views) — giant brand mark on brand color with one boxed number receipt; the draft is weaker because its subject is split between the logo and an inset window and it has no boxed number receipt.",
+ "refs": 7,
+ "secs": 114.5
+}
