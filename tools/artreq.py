@@ -11,8 +11,8 @@ then the brain picks the top 3 next to scan/bangers.json.
         --direction "overheating disaster, orange glow, dark room, close and dramatic" \
         [--format fb|x|yt] [--story "one line on the story/take"] [--kind scene|object|concept|texture] \
         [--avoid "..."] [--n 20] [--prompts "full prompt 1" "full prompt 2" ...]
-                                    -> prints the request id (about 3 to 6 min for 20 options)
-  python3 tools/artreq.py wait ID [--timeout 600]   -> top 3 with scores, brain's why, and the contact sheet
+                                    -> prints the request id (about 10 min for 20 options)
+  python3 tools/artreq.py wait ID [--timeout 900]   -> top 3 with scores, brain's why, and the contact sheet
   python3 tools/artreq.py more ID --feedback "too busy, want one clean object and more empty space up top"
   python3 tools/artreq.py done ID [--pick assets/art/<id>/r1a.jpg]
   python3 tools/artreq.py list
@@ -138,7 +138,7 @@ if __name__ == "__main__":
     p.add_argument("--format", default="fb", choices=["fb", "x", "yt"]); p.add_argument("--kind", default="scene", choices=KINDS)
     p.add_argument("--story"); p.add_argument("--avoid"); p.add_argument("--n", type=int, default=20)
     p.add_argument("--prompts", nargs="*"); p.set_defaults(f=ask)
-    p = sp.add_parser("wait"); p.add_argument("id"); p.add_argument("--timeout", type=int, default=600); p.set_defaults(f=wait)
+    p = sp.add_parser("wait"); p.add_argument("id"); p.add_argument("--timeout", type=int, default=900); p.set_defaults(f=wait)
     p = sp.add_parser("more"); p.add_argument("id"); p.add_argument("--feedback", required=True)
     p.add_argument("--direction"); p.add_argument("--avoid"); p.add_argument("--prompts", nargs="*")
     p.add_argument("--force", action="store_true"); p.set_defaults(f=more)
