@@ -1,0 +1,44 @@
+{
+ "id": "1203-0403-11ee",
+ "card": "2026-12-03-amd-cto-ram-v2-fb.png",
+ "round": 1,
+ "mode": "enforce",
+ "at": "2026-12-03T11:03:46+00:00",
+ "checks": {
+  "subject": [
+   2,
+   "giant AMD mark on brand red fits the brand-color logo criterion, but a logo is still weaker than the face/hardware close-ups that dominate the top bangers"
+  ],
+  "receipt": [
+   1,
+   "a Mark Papermaster quote box is used and is small at phone size; it competes with the subject rather than sitting cleanly aside"
+  ],
+  "headline": [
+   2,
+   "AMD leads, villain framing (you buying fewer PCs), all-caps and readable, creates a need-to-know gap"
+  ],
+  "take": [
+   2,
+   "Bulldozer jab is exactly the gamer-reference jab Zack wants; argumentative, not a summary"
+  ],
+  "reaction_bait": [
+   2,
+   "clear side to take—AMD abandoning PC gamers for server RAM—invites likes, tags, and arguments"
+  ],
+  "punch": [
+   1,
+   "red is saturated but the logo-plus-quote-box layout reads quieter and more homemade next to the face/hardware bangers"
+  ]
+ },
+ "score": 8.0,
+ "verdict": "maybe",
+ "one_line": "strong headline and take, but the logo-only subject lacks the famous-face stopping power of the top references",
+ "fixes": [
+  "replace the AMD logo with a tight close-up of Mark Papermaster or an AMD CPU/GPU hero image filling 70% of the photo area",
+  "shrink or remove the quote-box receipt so the subject and headline dominate at phone size",
+  "punch up saturation/contrast and add a hardware or face element to match the scroll-stop of the 1M+ cards"
+ ],
+ "closest_reference": "the Discord logo banger (1.33M, image 2) — weaker, because it has no face and a smaller, less central receipt",
+ "refs": 7,
+ "secs": 60.2
+}
