@@ -1,0 +1,44 @@
+{
+ "id": "1203-0049-b489",
+ "card": "2026-12-03-hl3-2011-leak-fb.png",
+ "round": 1,
+ "mode": "enforce",
+ "at": "2026-12-03T01:11:14+00:00",
+ "checks": {
+  "subject": [
+   1,
+   "A dark, busy leaked map screenshot; at phone size it is not a famous face, giant brand mark, or instantly recognizable hardware, so it will not register in half a second."
+  ],
+  "receipt": [
+   2,
+   "No receipt clip is needed or used; the leak claim stands on the headline."
+  ],
+  "headline": [
+   2,
+   "VALVE and HALF-LIFE 3 lead, with 2011 and LEAKED — famous name, number, and a hook that makes you need to know more."
+  ],
+  "take": [
+   2,
+   "\"Valve, just count to three already\" is a known meme jab people will like or argue with, not a safe summary."
+  ],
+  "reaction_bait": [
+   2,
+   "A Half-Life 3 leak is the ultimate \"wait what\" for PC gamers; tag-a-friend and argue-in-comments bait."
+  ],
+  "punch": [
+   1,
+   "Darker, busier, and more homemade/wiki-screenshot than the neon brand-logo or famous-face bangers; quieter at phone size."
+  ]
+ },
+ "score": 7.8,
+ "verdict": "maybe",
+ "one_line": "The headline and take are strong, but the dark, unrecognizable map screenshot will not stop a scroll like a face or giant brand mark.",
+ "fixes": [
+  "Replace the photo with a Gabe Newell close-up or the Valve logo on brand color filling the frame.",
+  "Add a yellow LEAK tag and keep VALVE/HALF-LIFE 3/2011 in the first words of the headline.",
+  "Box or highlight the year/leak evidence as a single readable receipt next to (not over) the subject."
+ ],
+ "closest_reference": "Most like the GTA 6 modders real-scene banger, but weaker because it is a single dark leak screenshot rather than a clear, recognizable, high-contrast scene.",
+ "refs": 7,
+ "secs": 122.5
+}
