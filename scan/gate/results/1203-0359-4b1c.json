@@ -1,0 +1,44 @@
+{
+ "id": "1203-0359-4b1c",
+ "card": "2026-12-03-amd-cto-ram-x2.png",
+ "round": 1,
+ "mode": "enforce",
+ "at": "2026-12-03T11:00:35+00:00",
+ "checks": {
+  "subject": [
+   1,
+   "RAM sticks (Trident Z5 RGB) are hardware-tight and recognizable to PC builders, but at phone size they are not a famous face, giant brand mark on brand color, or an instantly iconic scene; quieter than the face/logo bangers."
+  ],
+  "receipt": [
+   1,
+   "One Papermaster quote clip is present, but it overlaps the hardware subject and reads small at phone size rather than sitting cleanly away from the focal image."
+  ],
+  "headline": [
+   1,
+   "Starts with AMD, which is a known brand, but it is a safe summary with no number, quote hook, or villain framing; it does not create a need-to-know-more gap."
+  ],
+  "take": [
+   2,
+   "Strong jab: 'We carried AMD through Bulldozer. This is the thanks?' references a gamers-known failure and invites likes/arguments rather than summarizing."
+  ],
+  "reaction_bait": [
+   2,
+   "Clear side to take (loyal PC builders vs. server-first AMD), a 'wait what' dynamic, and taggable friends who lived through Bulldozer."
+  ],
+  "punch": [
+   1,
+   "Next to the face/logo reference bangers it reads quieter and more like standard tech-news homework; contrast is fine but not scroll-stopping at thumbnail scale."
+  ]
+ },
+ "score": 6.5,
+ "verdict": "maybe",
+ "one_line": "It leans on RAM hardware and a dry AMD headline instead of a face or villain, so it will not stop the scroll like the face-based bangers.",
+ "fixes": [
+  "Replace the RAM hero with a famous face close-up (Papermaster or Lisa Su) filling ~70% of the photo area.",
+  "Rework the headline to be villain/number-led, e.g. 'AMD just threw PC gamers under the bus for servers.'",
+  "Move the Papermaster receipt off the subject and make it readable at phone size."
+ ],
+ "closest_reference": "Most like the Lisa Su 'data center first' banger (image 3), but weaker: that card used Su's face and the 'PC gamers are officially plan B' take, while this draft uses hardware and a safer headline.",
+ "refs": 7,
+ "secs": 120.7
+}
