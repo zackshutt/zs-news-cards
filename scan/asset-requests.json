@@ -207,17 +207,16 @@
    "kind": "scene",
    "subject": "giant US AI data center campus",
    "tag": "dc-hero",
-   "direction": "a real hyperscale AI data center campus in the US, aerial or low-angle exterior at dusk or night, massive warehouse buildings lit up, cooling towers or power substation visible, fills the frame, moody dark sky, sharp and high resolution",
-   "avoid": "people, stock illustrations, 3D renders, server-rack-only close-ups, text overlays, watermarks, maps",
+   "direction": "inside a real AI data center: endless rows of Nvidia GPU server racks with glowing lights, symmetrical aisle, fills frame, saturated, sharp",
+   "avoid": "people, stock illustrations, 3D renders, server-rack-only close-ups, text overlays, watermarks, maps; people, renders, stock illustrations, text, logos of non-Nvidia brands, empty white server rooms",
    "queries": [
-    "Stargate Abilene data center aerial",
-    "hyperscale data center aerial night",
-    "Meta data center aerial",
-    "xAI Colossus Memphis aerial"
+    "Nvidia GB200 NVL72 racks data center",
+    "xAI Colossus server racks",
+    "AI data center GPU racks aisle"
    ],
    "like": "",
-   "round": 1,
-   "feedback": "",
+   "round": 2,
+   "feedback": "The aerial reads small and quiet at phone size next to our bangers. Want a tight, punchy interior instead: an AI data center server aisle packed with glowing racks of Nvidia GPU servers, strong blue/green light, symmetrical aisle running to a vanishing point, racks filling the whole frame, high contrast",
    "status": "open",
    "created": "2026-12-03T05:34:35+00:00"
   }
