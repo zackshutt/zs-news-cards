@@ -1,0 +1,348 @@
+{
+ "date": "2026-12-02",
+ "base": {
+  "pulled_at": "2026-12-03T05:09Z",
+  "fb_eng_med14": 573.5,
+  "fb_views_med14": 122127.5,
+  "fb_n14": 44,
+  "x_likes_med7": 159.0,
+  "x_n7": 10,
+  "errors": 0
+ },
+ "summary": {
+  "headline": "Big readable subjects beat busy small art, and logo-only cards stay flat",
+  "lessons": [
+   {
+    "text": "A brand mark by itself does not carry a card; X logo cards median 0.55 (n=2) and the FB logo card was flat at 1.01.",
+    "cards": [
+     "lenovo-chatgpt",
+     "razer-ssd"
+    ],
+    "n": 2,
+    "lead": true
+   },
+   {
+    "text": "A meme face with a boxed receipt can still hit without a famous face, as razer-ssd did at 5.91x.",
+    "cards": [
+     "razer-ssd"
+    ],
+    "n": 1,
+    "lead": true
+   },
+   {
+    "text": "Busy split screens, small screenshots, dense charts, and tiny logos go flat or miss next to one big readable subject.",
+    "cards": [
+     "rockstar-thanks",
+     "nvidia-gsync-tweaks",
+     "lenovo-chatgpt",
+     "gta6-streams",
+     "razer-ssd"
+    ],
+    "n": 5,
+    "lead": false
+   }
+  ],
+  "photo_sources": "No face-req or face-lib cards are in the table yet (face-req n=0, face-lib n=0); logo cards are FB n=1 median 1.01 and X n=2 median 0.55.",
+  "watch_next": "Check if face-req close-ups lift the flat hardware and logo cards above the 1.3x hit band."
+ },
+ "table": [
+  {
+   "platform": "fb",
+   "photo_source": "hardware",
+   "n": 2,
+   "median_ratio": 0.71,
+   "best": 1.29,
+   "worst": 0.12
+  },
+  {
+   "platform": "fb",
+   "photo_source": "infographic",
+   "n": 1,
+   "median_ratio": 0.61,
+   "best": 0.61,
+   "worst": 0.61
+  },
+  {
+   "platform": "fb",
+   "photo_source": "logo",
+   "n": 1,
+   "median_ratio": 1.01,
+   "best": 1.01,
+   "worst": 1.01
+  },
+  {
+   "platform": "fb",
+   "photo_source": "meme",
+   "n": 1,
+   "median_ratio": 5.91,
+   "best": 5.91,
+   "worst": 5.91
+  },
+  {
+   "platform": "fb",
+   "photo_source": "scene",
+   "n": 1,
+   "median_ratio": 0.21,
+   "best": 0.21,
+   "worst": 0.21
+  },
+  {
+   "platform": "fb",
+   "photo_source": "text",
+   "n": 1,
+   "median_ratio": 0.7,
+   "best": 0.7,
+   "worst": 0.7
+  },
+  {
+   "platform": "fb",
+   "photo_source": "unknown",
+   "n": 1,
+   "median_ratio": 0.22,
+   "best": 0.22,
+   "worst": 0.22
+  },
+  {
+   "platform": "x",
+   "photo_source": "hardware",
+   "n": 2,
+   "median_ratio": 1.28,
+   "best": 1.31,
+   "worst": 1.25
+  },
+  {
+   "platform": "x",
+   "photo_source": "logo",
+   "n": 2,
+   "median_ratio": 0.55,
+   "best": 0.75,
+   "worst": 0.34
+  },
+  {
+   "platform": "x",
+   "photo_source": "unknown",
+   "n": 1,
+   "median_ratio": 0.31,
+   "best": 0.31,
+   "worst": 0.31
+  }
+ ],
+ "cards": {
+  "fb:656551117547269_122208536750913141": {
+   "subject": "key-art",
+   "face_person": null,
+   "subject_fill": "about 65%",
+   "what_it_shows": "Jason and Lucia official key art above a Rockstar \"Thank you to the community...\" tweet receipt, with a red Take-Two takedown badge and a Zack quote card below",
+   "verdict": "flat",
+   "why": "It hit exactly the 14-day median engagement of 573 (449 reactions, 114 comments, 10 shares) with 150,891 views at 1.24x, so views moved but engagement did not convert to a hit. The jab story and receipt clip match banger ingredients, but the zoomed-out blurred character art does not read a face in one glance like the 4.08M GTA 6 multiplayer banger, so the scroll-stopping emotion is missing.",
+   "design_points": [
+    "The red \"3,007 copies taken down\" badge and yellow-highlighted quote give the receipt clip strong contrast and a clear number.",
+    "The character art fills the top but is zoomed out with blurred edges, so neither face reads as a close-up emotion at phone size.",
+    "The Zack quote card at the bottom adds a second voice but competes with the brand receipt for attention.",
+    "Using official Rockstar art is safe but less scroll-stopping than a real scene or famous face close-up."
+   ],
+   "one_change": "Swap the blurred zoomed-out key art for a tight, clean close-up of Jason or Lucia (or the real split-screen scene used by the 4.08M GTA 6 banger) so the face reads the emotion instantly and the jab lands harder.",
+   "had_image": true,
+   "judged": "2026-12-02",
+   "ratio_at_judge": 1.0
+  },
+  "fb:656551117547269_122208319742913141": {
+   "subject": "scene",
+   "face_person": null,
+   "subject_fill": "60%",
+   "what_it_shows": "a split-screen OLED monitor comparing NVIDIA default (flicker at 60 Hz) with the free fix (steady), plus an NVIDIA G-Sync Tweaks settings receipt clip",
+   "verdict": "miss",
+   "why": "It earned 120 engagement (96 reactions, 12 comments, 12 shares) on 53,376 views, which is 0.21x the 14-day median card of 573.5, below the 0.4x miss threshold and far short of the 1K reactions or 100 shares needed for a hit. The niche driver-tweak PSA used a busy split-screen hardware scene instead of the famous face or giant brand mark that drives the top bangers, so it failed to stop the scroll despite a concrete receipt clip.",
+   "design_points": [
+    "The before/after split screen with FPS and refresh readouts makes the flicker problem concrete but the two panels are small and compete for attention.",
+    "The NVIDIA G-Sync Tweaks receipt clip is legible and gives the free-tool fix a tangible, boxed hook.",
+    "There is no recognizable face and no giant brand mark on brand color, unlike the 4.08M GTA6 scene and 2.88M Jensen bangers this card was checked against.",
+    "The long headline with yellow highlights and the Zack quote add credibility but soften the villain framing that works best on FB."
+   ],
+   "one_change": "Replace the busy split-screen monitor with a Jensen face close-up or a giant NVIDIA logo on brand color, keep one boxed receipt number, and shorten the headline to a punchier admission-style hook.",
+   "had_image": true,
+   "judged": "2026-12-02",
+   "ratio_at_judge": 0.21
+  },
+  "x:2127517366439260430": {
+   "subject": "hardware",
+   "face_person": null,
+   "subject_fill": "65%",
+   "what_it_shows": "A split before/after of an OLED monitor showing flicker at 60≈120Hz default versus steady 60Hz with the NVIDIA G-SYNC Tweaks receipt overlaid.",
+   "verdict": "flat",
+   "why": "It landed at 1.25x the X 7-day median likes (198 vs 159), which is flat, because it uses a busy split-screen hardware receipt and a tiny avatar instead of the banger pattern of a giant face or logo as image 1; the useful driver-fix story and boxed FPS numbers help but the tall dense layout does not stop a scroll like the 336x Steam-logo or face cards.",
+   "design_points": [
+    "split screen before/after communicates the fix in one glance",
+    "boxed 60 vs 60≈120Hz numbers work as a mini receipt",
+    "tall two-image X format uses more feed height but is dense at phone size",
+    "Zack avatar is too small to be a face hook and the headline is a long all-caps text block"
+   ],
+   "one_change": "Make image 1 a single full-bleed close-up of the flickering OLED screen with the G-SYNC receipt overlaid, dropping the split screen and long headline block.",
+   "had_image": true,
+   "judged": "2026-12-02",
+   "ratio_at_judge": 1.25
+  },
+  "fb:656551117547269_122208268106913141": {
+   "subject": "hardware",
+   "face_person": null,
+   "subject_fill": "45%",
+   "what_it_shows": "Two RTX graphics cards centered under a big red +44% banner, with a price-rise headline and a Zack Shutt quote box at the bottom.",
+   "verdict": "miss",
+   "why": "The card earned 67 engagement (61 reactions, 3 comments, 3 shares) against a 14-day FB median of 573.5, about 0.12x, which is well below the miss threshold of 0.4x. It relies on a composed product hero and a jab take about prices rising, lacking the famous face, receipt clip, or absurd scene that the bangers use to stop a scroll.",
+   "design_points": [
+    "The red +44% banner is high-contrast and reads instantly, but it frames a price-increase story rather than a cheaper-card payoff.",
+    "The GPUs fill the middle cleanly yet carry no personality or recognizable face, so they do not compete with face-led bangers.",
+    "The bottom quote box mimics a receipt but is not boxed as a single number, weakening the receipt pattern that drives top cards.",
+    "The dark background and NEWS pill make it look like a tracker infographic rather than a scroll-stopping social card."
+   ],
+   "one_change": "Swap the composed hardware background for a recognizable face close-up (such as Jensen) with the +44% boxed as the receipt number, turning it into a face-led villain card.",
+   "had_image": true,
+   "judged": "2026-12-02",
+   "ratio_at_judge": 0.12
+  },
+  "fb:656551117547269_122208019550913141": {
+   "subject": "logo",
+   "face_person": null,
+   "subject_fill": "20%",
+   "what_it_shows": "Lenovo logo over a dark Windows Start menu with ChatGPT circled in red, plus an OpenAI Help Center receipt clip highlighting $100 per qualifying seat",
+   "verdict": "flat",
+   "why": "Engagement of 582 is 1.01x the 14-day median of 573.5, squarely in the flat band, and it misses the hit threshold of 1K reactions or 100 shares with 512 reactions and 32 shares. It borrows the receipt-clip and highlighted-dollar design from bangers, but the busy small screenshot and isolated logo do not stop a scroll the way a giant face or full-bleed scene does, and the bottom Zack quote with sad emoji adds no emotional scale.",
+   "design_points": [
+    "The red Lenovo logo on white is high-contrast and instantly identifies the brand at the top.",
+    "The red circle around ChatGPT in the Start menu directs attention to the preinstall detail.",
+    "The receipt clip with yellow-highlighted $100 per qualifying seat gives a concrete number hook.",
+    "The Zack face is a tiny bottom circle and the sad emoji is weak, so there is no large recognizable human subject like the top cards."
+   ],
+   "one_change": "Make the Lenovo brand and ChatGPT menu full-bleed and larger so the subject fills the frame, or swap the bottom quote block for a large recognizable face, matching the banger face/logo scale.",
+   "had_image": true,
+   "judged": "2026-12-02",
+   "ratio_at_judge": 1.01
+  },
+  "fb:656551117547269_122208043316913141": {
+   "subject": "text",
+   "face_person": null,
+   "subject_fill": "unknown (no image)",
+   "what_it_shows": "GitHub took down 3,007 GTA 6 PC port repos for Take-Two, caption-driven news card",
+   "verdict": "flat",
+   "why": "Engagement of 401 is 0.7x the 14-day median of 573.5, putting it at the flat band, while views are only 1.12x median so the story drew eyes but not reactions. With no logged photo source and no face, logo, hardware, or scene to stop a scroll, it underperforms the bangers that all lead with a strong visual subject.",
+   "design_points": [
+    "No photo source or vars were logged, so the visual subject is unknown and likely missing",
+    "A caption-only takedown story lacks the face/logo/scene treatment used in 4 of the 6 FB bangers",
+    "GTA 6 plus a repo takedown is a strong story but the card converted views into engagement poorly at 0.7x"
+   ],
+   "one_change": "Add a strong visual subject such as GTA 6 key art or a GitHub/Take-Two logo on brand color with a receipt clip boxing the 3,007 takedown number, matching the banger pattern",
+   "had_image": false,
+   "judged": "2026-12-02",
+   "ratio_at_judge": 0.7
+  },
+  "x:2126839467419812056": {
+   "subject": "logo",
+   "face_person": null,
+   "subject_fill": "45%",
+   "what_it_shows": "A white Lenovo logo on a solid red background with a small white Lenovo wordmark pill below it.",
+   "verdict": "miss",
+   "why": "The card got 54 likes, which is 0.34x the X 7-day median of 159, putting it below the miss threshold of 0.4x. It shows only a brand mark with no face, hardware, scene, or receipt, so the ChatGPT preinstall story is invisible and gives a scroller nothing to react to compared with the bangers that lead with faces, products, or clips.",
+   "design_points": [
+    "The logo fills the frame but reads like a brand advertisement rather than news.",
+    "There is no face, product, receipt, or hook to carry the Lenovo ChatGPT take.",
+    "The wordmark pill is small and low in the frame and adds no information.",
+    "Logo-on-color fits archetype C but this story needs a person or device to stop the scroll."
+   ],
+   "one_change": "Replace the logo with a real Lenovo laptop or a receipt clip showing ChatGPT preinstalled, plus a headline that states the take.",
+   "had_image": true,
+   "judged": "2026-12-02",
+   "ratio_at_judge": 0.34
+  },
+  "fb:656551117547269_122207951084913141": {
+   "subject": "infographic",
+   "face_person": null,
+   "subject_fill": "65%",
+   "what_it_shows": "Four small streamer portraits sit above a full-bleed chart showing GTA 6 peak viewers falling from 7.1M to 863K (-88%), with a Zack Shutt quote card at the bottom.",
+   "verdict": "below",
+   "why": "The card scored 350 engagement, 0.61x the FB median of 573.5, putting it in the below band. It relies on a data-dense chart and small faces rather than the famous-face-close-up or absurd full-bleed scene that drives the bangers, so it did not stop the scroll as hard.",
+   "design_points": [
+    "The four streamer heads at top are too small to read as one emotion in a single glance.",
+    "The 7.1M and 863K figures with the -88% badge are high-contrast and legible at phone size.",
+    "The chart occupies most of the frame but is information-dense, competing with the headline for attention.",
+    "The Zack quote adds a personality hook but sits below the fold of the visual impact.",
+    "No receipt clip or brand mark anchors the take the way the top FB cards do."
+   ],
+   "one_change": "Replace the four small streamer portraits with one recognizable face filling the photo area, or switch to a real GTA 6 scene full-bleed with the -88% number overlaid, to match the banger formula.",
+   "had_image": true,
+   "judged": "2026-12-02",
+   "ratio_at_judge": 0.61
+  },
+  "fb:656551117547269_122207949866913141": {
+   "subject": "hardware",
+   "face_person": null,
+   "subject_fill": "45%",
+   "what_it_shows": "RAM sticks over a price chart with $475 today, ~$630 2027 peak, and ~$315 2028, under a bold yellow headline.",
+   "verdict": "flat",
+   "why": "Engagement of 738 is 1.29x the 573.5 FB median, landing just inside the flat band and just under the 1.3x above threshold. The hardware subject and boxed price receipt echo banger design, but there is no famous face filling the frame and the forecast take lacks the villain/admission hook that drives the top cards.",
+   "design_points": [
+    "RAM sticks occupy the top third but are small product shots rather than a full-bleed recognizable scene.",
+    "The price chart with boxed $630 peak and $315 low is the strongest element and copies the banger receipt style.",
+    "Yellow and white all-caps headline reads quickly at phone size.",
+    "The Zack quote circle at the bottom is small and adds little compared with a large face close-up."
+   ],
+   "one_change": "Replace the small Zack quote block with a large recognizable face close-up to match the face-filled-frame pattern of the top FB bangers.",
+   "had_image": true,
+   "judged": "2026-12-02",
+   "ratio_at_judge": 1.29
+  },
+  "x:2126705495163482262": {
+   "subject": "logo",
+   "face_person": null,
+   "subject_fill": "12%",
+   "what_it_shows": "The Razer triple-snake logo on a green background above a Task Manager process list showing rzappengine.exe by Razer Inc. with one row boxed at 3.2 GB I/O write bytes.",
+   "verdict": "flat",
+   "why": "It landed at 120 likes, which is 0.75x the X 7-day median of 159, inside the flat band of 0.7 to 1.3x. The design borrows the banger receipt idea with a boxed 3.2 GB number and the Razer brand color, but the logo is small, the process list is dense small text that does not read at scroll speed, and there is no face or bold on-card hook to carry the niche Razer-after-Nvidia SSD story.",
+   "design_points": [
+    "Razer logo on brand-green gives instant brand ID but occupies only about an eighth of the frame.",
+    "The yellow-boxed 3.2 GB row mimics the boxed-number receipt pattern that works on FB bangers.",
+    "The Task Manager window is dense, small, and hard to parse on a phone feed.",
+    "The story lives in the caption rather than on the card, so a scroller gets no clear take in one second."
+   ],
+   "one_change": "Enlarge and simplify the receipt so the 3.2 GB figure dominates the card, or pair a big Razer hardware shot with a much larger highlighted number so the SSD-write take reads instantly.",
+   "had_image": true,
+   "judged": "2026-12-02",
+   "ratio_at_judge": 0.75
+  },
+  "fb:656551117547269_122207869652913141": {
+   "subject": "meme",
+   "face_person": null,
+   "subject_fill": "50%",
+   "what_it_shows": "A crying Wojak meme wearing a Razer headset on a green Razer background, with two SSDs floating left, a process receipt at top showing rzappengine.exe at 3.2 GB, and a Zack Shutt quote badge at bottom.",
+   "verdict": "hit",
+   "why": "The meme face reads betrayal instantly and the headset ties it to Razer audio, while the receipt clip gives the concrete 3.2 GB proof that drives comments and shares. It lacks a real famous face or full-bleed scene like the top bangers, but the recognizable meme plus the villain quote still pushed engagement to 5.91x the median.",
+   "design_points": [
+    "The crying Wojak with Razer headset fills about half the frame and sells the emotion in one glance.",
+    "The top process receipt acts like the boxed-number proof used by bangers, grounding the meme in a real number.",
+    "Green background with the faint Razer snake keeps the brand color dominant without distracting from the face.",
+    "The Zack quote badge adds a personality take but sits small at the bottom and does not drive the scroll stop."
+   ],
+   "one_change": null,
+   "had_image": true,
+   "judged": "2026-12-02",
+   "ratio_at_judge": 5.91
+  },
+  "x:2126673763970269489": {
+   "subject": "hardware",
+   "face_person": null,
+   "subject_fill": "80%",
+   "what_it_shows": "three angled RGB gaming RAM sticks (G.Skill TridentZ, Corsair Vengeance, Kingston Fury Beast) against a dark background",
+   "verdict": "above",
+   "why": "It earned 208 likes, 1.31x the X 7-day median of 159, landing just in the above band. The full-bleed hardware shot matches the Ram Hawks and AMD DC bangers, but it carries no price receipt, quote, or story hook to sell the RAM-price-cut take, so it only modestly beat baseline.",
+   "design_points": [
+    "three sticks fill nearly the whole frame with RGB color contrast on black",
+    "brand names are legible and the angled layout feels dynamic",
+    "no text overlay, receipt clip, or price visual ties the image to the 2028 headline",
+    "generic product lineup lacks a single focal moment or villain/hero framing"
+   ],
+   "one_change": "add a price-receipt or half-price-in-2028 hook overlay so the image visually proves the caption instead of just showing RAM",
+   "had_image": true,
+   "judged": "2026-12-02",
+   "ratio_at_judge": 1.31
+  }
+ }
+}
