@@ -29,6 +29,21 @@
    "status": "open",
    "mode": "shadow",
    "created": "2026-12-02T23:55:36+00:00"
+  },
+  {
+   "id": "1203-0037-26bc",
+   "platform": "fb",
+   "card": "2026-12-03-macos-on-windows-v2-fb.png",
+   "slug": "macos-on-windows",
+   "headline": "Someone built a free WSL for Mac that runs macOS apps right on Windows",
+   "take": "Apple's lawyers are already typing...",
+   "story": "A dev released WSM (Windows Subsystem for macOS) on GitHub, a free tool that runs a macOS VM in the background and shows Mac apps like Safari and the Mac App Store in their own windows on the Windows taskbar; 767 stars in a day",
+   "bg_source": "other",
+   "lane": "windows-tweak-psa",
+   "round": 1,
+   "status": "open",
+   "mode": "enforce",
+   "created": "2026-12-03T00:37:15+00:00"
   }
  ]
 }
