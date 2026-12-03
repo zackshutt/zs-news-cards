@@ -1,0 +1,44 @@
+{
+ "id": "1203-0403-95af",
+ "card": "2026-12-03-amd-cto-ram-v2-x2.png",
+ "round": 1,
+ "mode": "enforce",
+ "at": "2026-12-03T11:03:46+00:00",
+ "checks": {
+  "subject": [
+   2,
+   "AMD logo is a giant brand mark on brand red, instantly recognizable at phone size"
+  ],
+  "receipt": [
+   1,
+   "One quote receipt is used and the yellow-highlighted line is readable, but the name/title is small at thumbnail scale"
+  ],
+  "headline": [
+   2,
+   "Starts with AMD, frames PC buyers as the loser and servers as the winner, readable and curiosity-driving"
+  ],
+  "take": [
+   2,
+   "Bulldozer jab is a gamer reference and an argument people will like or fight over"
+  ],
+  "reaction_bait": [
+   2,
+   "PC gamers vs servers, 'you buying fewer PCs' gives a clear side to take and a friend to tag"
+  ],
+  "punch": [
+   2,
+   "High-contrast red/white/yellow matches the top AMD bangers; not quieter, busier, or homemade"
+  ]
+ },
+ "score": 9.2,
+ "verdict": "banger",
+ "one_line": "The AMD-on-red subject stops the scroll, but the card copies the winning AMD-executive structure while using a logo instead of a face.",
+ "fixes": [
+  "Replace the logo photo area with a tight close-up of Mark Papermaster's face filling ~70% of the frame",
+  "Keep the yellow-highlighted quote but place it away from the face so both read at phone size",
+  "Keep the Bulldozer take; it is the strongest part"
+ ],
+ "closest_reference": "Image 3 (AMD CEO 'data center first' banger) — same executive-quote/villain-headline structure, weaker because it uses a logo instead of a face",
+ "refs": 7,
+ "secs": 101.7
+}
