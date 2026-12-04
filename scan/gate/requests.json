@@ -869,6 +869,21 @@
    "status": "open",
    "mode": "enforce",
    "created": "2026-12-04T19:24:46+00:00"
+  },
+  {
+   "id": "1204-1924-964d",
+   "platform": "fb",
+   "card": "2026-12-04-amd-polaris-ssd-fix-fb.png",
+   "slug": "amd-polaris-ssd-fix",
+   "headline": "AMD just patched the driver bug wearing out SSDs on old RX 580 and Vega cards",
+   "take": "The RX 580 refuses to die. Your SSD almost did.",
+   "story": "AMD's new driver for RX 400/500 and Vega/Radeon VII fixes excessive idle writes to the system drive, extending its SSD-wear fix to older cards (saga: drivers writing to your SSD)",
+   "bg_source": "other",
+   "lane": "windows-tweak-psa",
+   "round": 1,
+   "status": "open",
+   "mode": "enforce",
+   "created": "2026-12-04T19:24:48+00:00"
   }
  ]
 }
