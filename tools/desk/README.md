@@ -10,6 +10,8 @@ Cloud Claude directs and judges; Voyager does the downloading and the grinding. 
 | `scan/asset-requests.json` | `tools/assetreq.py` | `scan/asset-results/<id>.json` + `assets/req/<id>/r<round><a/b/c>.jpg` | Any non-face image: Brave image search, size/sharpness gate, near-duplicate check, local qwen vision scores match / scroll-stop / clean, top 3 filed. Each later round skips what it already showed. |
 | `scan/inspo/queue.jsonl` | `tools/inspo.py` | `scan/inspo/breakdowns.jsonl` + `scan/inspo/img/<id>.jpg` | Downloads each competitor post image, keeps a 640px reference copy, brain says why it works and the one move to steal. Max 3 per pass, never while a gate is waiting. |
 
+**Dec 4, 2026:** every FB card follows `docs/fb-rules.md` (binding; score STORY DEMAND before building). The gate checks the story too.
+
 Faces stay on `tools/facereq.py` (facefinder container, unchanged).
 
 ## The loop, per card (hourly scan)
