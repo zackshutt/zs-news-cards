@@ -1,0 +1,40 @@
+{
+ "id": "1204-0356-828c",
+ "card": "2026-12-04-nvidia-621-47-v2-fb.png",
+ "round": 1,
+ "mode": "enforce",
+ "at": "2026-12-04T10:57:16+00:00",
+ "checks": {
+  "story": [
+   4,
+   "Gamers vs NVIDIA tribal villain, direct stakes (their own GPU/SSD/PC), PSA/fix winning kind, and part of the running SSD-eating driver saga; none of the loser categories."
+  ],
+  "subject": [
+   2,
+   "Jensen Huang is a known face filling the frame, big enough to read instantly, with the Wccftech quote box leaving room as the receipt."
+  ],
+  "receipt": [
+   1,
+   "One readable Wccftech quote clip proving the 617.42 rollback; only a single clip and the small body text is hard to read at phone size."
+  ],
+  "headline": [
+   2,
+   "NVIDIA leads with the villain name and the stakes (black screens, crashes, SSD writes), bold and readable at a glance."
+  ],
+  "punch": [
+   1,
+   "Dark face-plus-quote-box layout is quieter and busier than the bright, clean, giant-logo banger references; less scroll-stopping at half a second."
+  ]
+ },
+ "score": 8.3,
+ "verdict": "maybe",
+ "one_line": "A strong driver-PSA story with NVIDIA as the villain, but the dark cluttered quote-box design lacks the bright, clean scroll-stop of the bangers.",
+ "fixes": [
+  "box the 621.47 driver number and add a second readable receipt clip (e.g., a user black-screen/SSD-write photo)",
+  "brighten and saturate the image, simplify/enlarge the Wccftech quote box so it reads at phone size",
+  "keep NVIDIA first in the headline and make the rollback instruction the take"
+ ],
+ "closest_reference": "Image 4 (Sam Altman famous-face close-up with a recreated post clip and villain headline) — weaker because its receipt is smaller, darker, and less clean than that bright banger.",
+ "refs": 7,
+ "secs": 109.7
+}
