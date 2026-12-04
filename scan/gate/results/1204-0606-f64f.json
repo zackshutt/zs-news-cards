@@ -1,0 +1,40 @@
+{
+ "id": "1204-0606-f64f",
+ "card": "2026-12-04-nvidia-621-47-v3-fb.png",
+ "round": 1,
+ "mode": "enforce",
+ "at": "2026-12-04T13:07:48+00:00",
+ "checks": {
+  "story": [
+   4,
+   "Gamers vs NVIDIA, direct stakes (their own PC/SSD/games), PSA/fix lane, and a running SSD-eating-driver saga; none of the loser categories."
+  ],
+  "subject": [
+   2,
+   "Jensen Huang is a known face filling the top half, instantly readable as NVIDIA, leaving room for the receipt below."
+  ],
+  "receipt": [
+   1,
+   "One Wccftech quote box proves the rollback advice, but it's small and sits behind the face; no second readable proof clip."
+  ],
+  "headline": [
+   2,
+   "NVIDIA leads with the villain and the stakes (black screens, crashes, SSD writes) in big bold phone-readable type."
+  ],
+  "punch": [
+   1,
+   "Dark Jensen photo reads quieter and more homemade than the bright giant-logo/face bangers; yellow highlights help but contrast is lower."
+  ]
+ },
+ "score": 8.3,
+ "verdict": "maybe",
+ "one_line": "Strong driver-rollback story and villain headline, but the dark single-face photo and one small receipt clip read quieter than the bright bangers.",
+ "fixes": [
+  "Add a second readable receipt clip showing the 621.47 crash/SSD-write loop or a user report to prove the claim.",
+  "Brighten/saturate the photo area or add a high-contrast 621.47 vs 617.42 version badge for scroll-stopping punch.",
+  "Enlarge the Wccftech receipt so it's legible at phone size without covering Jensen's face."
+ ],
+ "closest_reference": "Most like the Sam Altman face + said-vs-said villain banger (image 4), but weaker: it lacks the big bright brand mark and has only one small receipt clip.",
+ "refs": 7,
+ "secs": 134.1
+}
