@@ -11,11 +11,34 @@
    "best_score": 3.95,
    "direction": "stern, unsmiling, serious expression, looking at camera or slightly off, like he is about to send a cease and desist; tight head and shoulders, dark or neutral background",
    "candidates": []
+  },
+  {
+   "round": 2,
+   "at": 1796383452.6585915,
+   "secs": 15,
+   "searched": 24,
+   "passed_gate": 2,
+   "scored": 2,
+   "best_score": 8.3,
+   "direction": "stern, unsmiling, serious expression, looking at camera or slightly off, like he is about to send a cease and desist; tight head and shoulders, dark or neutral background Feedback on the previous round (fix this): fine to be neutral-serious instead of stern; any clean, recent, sharp head-and-shoulders shot where he is not smiling, e.g. CNBC or Bloomberg interview frames, earnings call or conference stage",
+   "candidates": [
+    {
+     "file": "assets/faces/strauss-zelnick/stern-r2a.jpg",
+     "tag": "stern-r2a",
+     "score": 8.3,
+     "expression_match": 9,
+     "scroll_stop": 7,
+     "clean": 9,
+     "note": "Serious expression, but background is too busy.",
+     "source": "businessinsider.com",
+     "url": "https://i.insider.com/69f8d477ab24bc0b23a190f5?width=1300&format=jpeg&auto=webp"
+    }
+   ]
   }
  ],
  "person": "Strauss Zelnick",
  "slug": "strauss-zelnick",
- "round": 1,
- "status": "nothing-good",
- "updated": 1796383368.8210475
+ "round": 2,
+ "status": "answered",
+ "updated": 1796383452.6585975
 }
