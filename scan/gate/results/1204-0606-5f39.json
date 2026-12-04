@@ -1,0 +1,40 @@
+{
+ "id": "1204-0606-5f39",
+ "card": "2026-12-04-nvidia-621-47-v3-x2.png",
+ "round": 1,
+ "mode": "enforce",
+ "at": "2026-12-04T13:07:48+00:00",
+ "checks": {
+  "story": [
+   4,
+   "Gamers vs NVIDIA, direct stakes (their PC/SSD/games), PSA/fix + running saga of SSD-eating drivers, none of the loser categories"
+  ],
+  "subject": [
+   2,
+   "Jensen Huang face fills the frame holding a real GPU; known face plus hardware, readable at a glance"
+  ],
+  "receipt": [
+   1,
+   "Only one Wccftech quote clip and it is small at phone size; needs to be bigger or paired with a second readable proof clip"
+  ],
+  "headline": [
+   2,
+   "NVIDIA leads with the villain/stakes (black screens, crashes, SSD writes) in big readable type"
+  ],
+  "punch": [
+   2,
+   "Dark saturated field with yellow highlights and NEWS badge matches reference contrast and scroll-stop"
+  ]
+ },
+ "score": 9.2,
+ "verdict": "banger",
+ "one_line": "Strong tribal driver-PSA story with a famous face, but the single tiny Wccftech receipt clip is the weak link at phone size.",
+ "fixes": [
+  "enlarge the Wccftech receipt clip or add a second readable receipt showing driver 621.47 / SSD write behavior",
+  "keep NVIDIA and the driver version up front in the headline",
+  "make sure the take bubble stays legible over the dark background"
+ ],
+ "closest_reference": "our Lisa Su / AMD CEO banger (face + big quote card + villain framing); the draft is weaker because its receipt clip is smaller and less dominant than the reference quote cards",
+ "refs": 7,
+ "secs": 100.4
+}
