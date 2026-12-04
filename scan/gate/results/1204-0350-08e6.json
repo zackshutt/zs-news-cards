@@ -1,0 +1,40 @@
+{
+ "id": "1204-0350-08e6",
+ "card": "2026-12-04-nvidia-621-47-x2.png",
+ "round": 1,
+ "mode": "enforce",
+ "at": "2026-12-04T10:54:21+00:00",
+ "checks": {
+  "story": [
+   4,
+   "Gamers vs NVIDIA, direct stakes (their PC/SSD/games), PSA/fix and a running SSD-eating-driver saga; no loser category"
+  ],
+  "subject": [
+   1,
+   "RTX 5090 product render fills the frame; it's hardware but not a face or real screenshot and leaves little room for receipts"
+  ],
+  "receipt": [
+   1,
+   "One small Wccftech quote box proving the rollback; readable but a single, cluttered clip at phone size"
+  ],
+  "headline": [
+   2,
+   "NVIDIA leads with villain + stakes (black screens, crashes, SSD writes) in big readable yellow/white"
+  ],
+  "punch": [
+   1,
+   "High-contrast green/yellow on black, but a generic hardware render reads quieter and more homemade than the face-led bangers"
+  ]
+ },
+ "score": 7.5,
+ "verdict": "maybe",
+ "one_line": "Strong driver-outrage story and headline, but the hardware render and tiny receipt clip lack the face-led scroll-stop of the bangers.",
+ "fixes": [
+  "swap the RTX render for a real user screenshot/photo of a black-screened PC or a known face filling the frame",
+  "add a second readable receipt clip showing the SSD write loop or crash report",
+  "keep the NVIDIA villain + 617.42 fix in the headline and take"
+ ],
+ "closest_reference": "most like the AMD Lisa Su CEO banger (face + quote receipt, villain framing), but weaker because it uses a hardware render instead of a face/real screenshot",
+ "refs": 7,
+ "secs": 160.6
+}
