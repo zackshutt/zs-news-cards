@@ -1,0 +1,40 @@
+{
+ "id": "1204-1132-eb08",
+ "card": "2026-12-04-roblox-explorer-v2-fb.png",
+ "round": 1,
+ "mode": "enforce",
+ "at": "2026-12-04T11:33:25+00:00",
+ "checks": {
+  "story": [
+   4,
+   "Gamers vs Roblox/Microsoft over invasive anti-cheat; direct stakes on the viewer's own PC; villain-quote/company-vs-gamers winning kind; not a loser category"
+  ],
+  "subject": [
+   2,
+   "Real Windows Explorer screenshot plus recognizable Roblox logo, but the dialog body text is small at phone size and the logo is a brand mark rather than a face/hardware"
+  ],
+  "receipt": [
+   1,
+   "One readable receipt (the Explorer error dialog); no second clip such as Raymond Chen's admission or the flagged driver to prove the claim"
+  ],
+  "headline": [
+   2,
+   "Leads with 'Microsoft engineer' and names Roblox + Windows Explorer stakes; big and readable"
+  ],
+  "punch": [
+   2,
+   "High-contrast dark/yellow treatment comparable to the bangers; not quieter or busier"
+  ]
+ },
+ "score": 9.2,
+ "verdict": "banger",
+ "one_line": "Strong villain/stakes framing, but a single small receipt clip keeps it just below the face/logo bangers.",
+ "fixes": [
+  "Add a second readable, boxed receipt clip (Raymond Chen's quote/post or the flagged anti-cheat driver) like the Discord number receipt",
+  "Enlarge the Windows Explorer dialog text so it reads at phone size",
+  "Replace the corner Roblox logo with a known face close-up (Raymond Chen or Zack) to match top face bangers"
+ ],
+ "closest_reference": "Most like the Discord banger (brand logo + one UI receipt), but weaker: no boxed figure, smaller receipt text, and no face.",
+ "refs": 7,
+ "secs": 168.2
+}
