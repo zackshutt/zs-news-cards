@@ -6,7 +6,7 @@ Cloud Claude directs and judges; Voyager does the downloading and the grinding. 
 
 | Queue (cloud writes) | Cloud tool | Voyager answers | What Voyager does |
 |---|---|---|---|
-| `scan/gate/requests.json` | `tools/gate.py` | `scan/gate/results/<id>.json` | Brain (Nemotron VL, Voyager-2) scores the draft card next to our FB bangers + the top recent competitor posts: six checks 0-2, score 0-10, verdict, up to 3 fixes. About 1 to 2 min. |
+| `scan/gate/requests.json` | `tools/gate.py` | `scan/gate/results/<id>.json` | Brain (Nemotron VL, Voyager-2) scores the draft card next to our FB bangers + the top recent competitor posts: five checks (story 0-4; subject, receipt, headline, punch 0-2; Dec 4 recalibration), score 0-10, verdict, up to 3 fixes. About 1 to 2 min. |
 | `scan/asset-requests.json` | `tools/assetreq.py` | `scan/asset-results/<id>.json` + `assets/req/<id>/r<round><a/b/c>.jpg` | Any non-face image: Brave image search, size/sharpness gate, near-duplicate check, local qwen vision scores match / scroll-stop / clean, top 3 filed. Each later round skips what it already showed. |
 | `scan/inspo/queue.jsonl` | `tools/inspo.py` | `scan/inspo/breakdowns.jsonl` + `scan/inspo/img/<id>.jpg` | Downloads each competitor post image, keeps a 640px reference copy, brain says why it works and the one move to steal. Max 3 per pass, never while a gate is waiting. |
 

@@ -360,20 +360,19 @@ Draft details:
 Zack's own design corrections (these win over everything):
 {lessons}
 
-Score each check 0, 1 or 2:
- subject: ONE giant subject a gamer recognizes in half a second (famous face close-up, giant brand mark on brand color, the hardware itself tight, the real scene) fills the photo area.
- receipt: at most one receipt clip, readable at phone size, away from the subject (2 if none is needed and none is used).
- headline: famous name/thing in the first words, a number, quote or villain, readable, makes you need to know more.
- take: a line people will smash like on or argue with, not a summary.
- reaction_bait: there is a side to take, a "wait what", or a friend to tag.
+Score each check (Dec 4, 2026 recalibration: a backtest of 169 cards showed the story decides earnings; the old take and reaction_bait checks scored 2 on nearly every card, so they are gone):
+ story (0-4): will the STORY pull, judged from the story line and headline, not the design. +1 tribal (gamers vs a company or person they love or hate), +1 direct stakes (it hits the viewer's own PC, console, games, data or money), +1 a winning kind (villain quote, PSA or fix, company vs gamers, gamer win, leak, or a new chapter of a running saga like SSD-eating drivers, Altman and RAM, Discord, GTA 6), +1 none of the losers (industry or business news, a price or data card with no villain, nostalgia, a random absurd one-off, politics).
+ subject: a known face, the real screenshot, or the hardware, big enough to read in half a second but leaving room for the receipts (about half the photo area). Game key art or a meme filling the whole frame = 0.
+ receipt: 1 or 2 readable receipt clips that prove the story (2). None when the scene needed proof, or clips too small or cluttered to read = 0 or 1.
+ headline: the famous name or a quote in the first words, with the villain or the stakes; readable at phone size.
  punch: next to the references it has the same contrast, saturation and scroll-stop; not quieter, busier or more homemade.
-score = the sum of the six checks scaled to 0-10 (sum / 12 * 10), rounded to one decimal; then move it by at most 1 point either way for your overall gut read.
+score = the sum of the five checks (max 12) scaled to 0-10 (sum / 12 * 10), rounded to one decimal; then move it by at most 1 point either way for your overall gut read.
 
 Reply with ONLY this JSON:
-{{"checks": {{"subject": [0-2, "why"], "receipt": [0-2, "why"], "headline": [0-2, "why"], "take": [0-2, "why"], "reaction_bait": [0-2, "why"], "punch": [0-2, "why"]}},
+{{"checks": {{"story": [0-4, "why"], "subject": [0-2, "why"], "receipt": [0-2, "why"], "headline": [0-2, "why"], "punch": [0-2, "why"]}},
  "score": 0.0, "verdict": "banger" | "maybe" | "miss",
  "one_line": "the single biggest reason it will or won't pop",
- "fixes": ["up to 3 concrete changes, most important first, e.g. 'crop the face to fill 70% of the photo area'"],
+ "fixes": ["up to 3 concrete changes, most important first, e.g. 'put the driver changelog line in a second receipt clip'; if story is 2 or less, the first fix is 'pick a stronger story', since design can't save it"],
  "closest_reference": "which reference it is most like and whether it is weaker or stronger"}}"""
 
 
@@ -418,7 +417,7 @@ def do_gate(req, st):
                    {'type': 'text', 'text': 'DRAFT:'}, img_part(b64)]
         for rb, label in refs:
             content += [{'type': 'text', 'text': 'REFERENCE: ' + label}, img_part(rb)]
-        out = brain(content, fake={'checks': {k: [1, 'fake'] for k in ('subject', 'receipt', 'headline', 'take', 'reaction_bait', 'punch')},
+        out = brain(content, fake={'checks': {k: [1, 'fake'] for k in ('story', 'subject', 'receipt', 'headline', 'punch')},
                                    'score': 5.0, 'verdict': 'maybe', 'one_line': 'fake', 'fixes': ['fake fix'], 'closest_reference': 'fake'})
         if not out:
             res.update(score=None, verdict='error', one_line='brain gave no answer')

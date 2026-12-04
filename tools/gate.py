@@ -5,7 +5,7 @@ Zack, Dec 2, 2026: "how proactive can we be to only put out bangers on fb using 
 to work together back and forth". After the card passes the layout scan, QC and banger check, and
 BEFORE pitching it, ask the brain (Nemotron VL on Voyager-2, through the desk worker on Voyager-1)
 for an independent read. It sees the draft next to our FB bangers and the best recent competitor
-posts (scan/inspo/), scores six checks 0-2, and names the fixes.
+posts (scan/inspo/), scores five checks (story 0-4, subject, receipt, headline, punch 0-2), and names the fixes.
 
   python3 tools/gate.py ask --card 2026-12-03-foo-fb.png [--platform fb] --headline "..." --take "..." \
         [--story "one line: what happened"] [--slug foo] [--bg-source face-req] [--lane steam-valve]
