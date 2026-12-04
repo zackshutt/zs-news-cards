@@ -1,0 +1,40 @@
+{
+ "id": "1204-1125-b8e0",
+ "card": "2026-12-04-taketwo-14k-repos-fb.png",
+ "round": 1,
+ "mode": "enforce",
+ "at": "2026-12-04T11:25:38+00:00",
+ "checks": {
+  "story": [
+   4,
+   "Gamers vs Take-Two (villain they hate), direct stakes for PC gamers wanting GTA 6, company-vs-gamers / GTA 6 running saga, and not a dry business or nostalgia loser."
+  ],
+  "subject": [
+   2,
+   "Strauss Zelnick is a known face filling the frame, readable at phone size, leaving room for receipts."
+  ],
+  "receipt": [
+   1,
+   "One readable text-overlay receipt states the 14,000 number, but it repeats the headline rather than showing actual GitHub/DMCA proof the scene needs."
+  ],
+  "headline": [
+   2,
+   "TAKE-TWO leads with the villain name and the GTA 6 PC stakes, big and readable at phone size."
+  ],
+  "punch": [
+   1,
+   "Yellow highlight and dark face help, but the layout is busier and more homemade than the clean giant-logo/full-bleed bangers."
+  ]
+ },
+ "score": 8.3,
+ "verdict": "maybe",
+ "one_line": "Strong GTA 6 villain story and a Strauss face, but the single text receipt and cluttered layout keep it below the clean bangers.",
+ "fixes": [
+  "Replace the text-overlay receipt with a readable GitHub DMCA/takedown-notice screenshot as a second receipt clip to prove the 14,000 number.",
+  "Tighten the phone-size layout: darken behind the face, enlarge or remove the corner GitHub logo, and box \"nearly 14,000\" like the references.",
+  "Lead the headline with the villain and stakes (already close) so the number hits in the first glance."
+ ],
+ "closest_reference": "Reference 4 (Sam Altman famous-face close-up with a recreated post clip and said-vs-said villain headline); weaker because its receipt is an actual recreated post and the face/headline read cleaner at small size.",
+ "refs": 7,
+ "secs": 332.1
+}
