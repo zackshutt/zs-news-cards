@@ -11,11 +11,56 @@
    "best_score": null,
    "direction": "Satya Nadella smiling confidently, a little smug, like he thinks AI coding is the future and he's sold on it; tight head and shoulders, on stage or interview, dark or mid background, face big and sharp",
    "candidates": []
+  },
+  {
+   "round": 2,
+   "at": 1796412159.3584735,
+   "secs": 15,
+   "searched": 24,
+   "passed_gate": 4,
+   "scored": 4,
+   "best_score": 8.85,
+   "direction": "Satya Nadella smiling confidently, a little smug, like he thinks AI coding is the future and he's sold on it; tight head and shoulders, on stage or interview, dark or mid background, face big and sharp Feedback on the previous round (fix this): round 1 found nothing past the face gate. any clear, sharp, front-facing Satya Nadella head-and-shoulders photo works; smiling preferred",
+   "candidates": [
+    {
+     "file": "assets/faces/satya-nadella/smug-vibe-r2a.jpg",
+     "tag": "smug-vibe-r2a",
+     "score": 8.85,
+     "expression_match": 9,
+     "scroll_stop": 8,
+     "clean": 10,
+     "note": "Sharp, confident headshot on white background.",
+     "source": "news.microsoft.com",
+     "url": "https://msftstories.thesourcemediaassets.com/2019/01/satya-nadella-ceo-event-details-timeline.jpg"
+    },
+    {
+     "file": "assets/faces/satya-nadella/smug-vibe-r2b.jpg",
+     "tag": "smug-vibe-r2b",
+     "score": 8.85,
+     "expression_match": 9,
+     "scroll_stop": 8,
+     "clean": 10,
+     "note": "Sharp, confident expression on plain background.",
+     "source": "news.microsoft.com",
+     "url": "https://news.microsoft.com/source/wp-content/uploads/2024/07/MS-Exec-Nadella-Satya-2017-08-31-22-scaled.jpg"
+    },
+    {
+     "file": "assets/faces/satya-nadella/smug-vibe-r2c.jpg",
+     "tag": "smug-vibe-r2c",
+     "score": 8.65,
+     "expression_match": 9,
+     "scroll_stop": 8,
+     "clean": 9,
+     "note": "Sharp, confident, and perfectly framed for a news card.",
+     "source": "fortune.com",
+     "url": "https://content.fortune.com/wp-content/uploads/2016/11/nad12_a.jpg?format=webp&w=1440&q=100"
+    }
+   ]
   }
  ],
  "person": "Satya Nadella",
  "slug": "satya-nadella",
- "round": 1,
- "status": "nothing-good",
- "updated": 1796412019.4626186
+ "round": 2,
+ "status": "answered",
+ "updated": 1796412159.3584788
 }
