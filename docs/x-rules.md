@@ -194,3 +194,6 @@ Animators say it's classic squash and stretch, the same trick as Elsa's braid.
 DreamWorks hasn't responded.
 
 Shrek 2 looked better 22 years ago.
+
+## Volume and topic (Dec 4 review)
+Don't mirror every FB card to X. The Dec 3 batch (10 news cards, 2-image format) did a median 1.5K impressions vs 9.7K for the week before. Post 3-4 X image posts a day max: the strongest hardware/PC story plus PSA, tool or "here's how to fix it" posts, which earn the bookmarks X rewards. Skip X for non-PC one-offs (Xerox, Shrek, Twitch exec news).

@@ -19,7 +19,7 @@ The brain's blind "how far will it spread" gut score did NOT predict results. Us
 - Drivers and apps writing to your SSD (Nvidia, Razer, who's next)
 - RAM prices and Sam Altman
 - Discord changes (Auto Clips, the rebuild)
-- GTA 6 (once a day max, not as key art)
+- GTA 6 (once a day max, not as key art). The PC-port/DMCA thread is burnt out: Nov 27 $408, then $14, $6, $3.57 (GTX 1060), $0.59 (Take-Two 14K repos, Dec 4). Skip port/DMCA chapters unless it's a real launch or Rockstar itself.
 
 ## Design
 - Subject: a known face at about half the photo area, or the real screenshot, or the hardware. No game key art as the subject, no meme filling the whole frame.
@@ -40,3 +40,5 @@ Industry and business news (IPOs, earnings, AI-industry), price/data with no vil
 
 ## Gate
 The pre-post gate (tools/gate.py) now scores story 0-4 + subject, receipt, headline, punch 0-2 each (max 12, scaled to 10). Bar 8, enforce. A weak story can't pass on looks.
+Grade and calibrate only on FB numbers 36h+ old. Cards bloom late: Blizzard classics team was 22K views at 10h and 576K / $77.55 at 28h; Sony rage-quit 76K at 8h, 132K at 27h. The Dec 4 recalibration used Blizzard as a flop (new rubric 4.2); it was the #2 earner of Dec 3, so recheck that test case before trusting the new rubric's low scores.
+Unknown exec face = no lift: Twitch CEO card (big Dan Clancy face, gate 10) made $2.56. The face rule means faces gamers already know (Gabe, Jensen, Altman, Nadella-level).
