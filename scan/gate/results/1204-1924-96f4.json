@@ -1,0 +1,40 @@
+{
+ "id": "1204-1924-96f4",
+ "card": "2026-12-04-doordash-ai-hack-fb.png",
+ "round": 1,
+ "mode": "enforce",
+ "at": "2026-12-04T19:25:38+00:00",
+ "checks": {
+  "story": [
+   2,
+   "DoorDash is not a gaming tribal target; direct stakes on personal data (+1) but it's not a company-vs-gamers/PSA/fix winning kind for PC builders, and it reads like industry business news rather than a saga (+1 none-of-losers only)"
+  ],
+  "subject": [
+   0,
+   "Giant DoorDash logo on a gradient is exactly the logo/gradient 'workslop' Zack rejected; not a known face, real screenshot, or hardware, and DoorDash isn't a scroll-stopping brand for gamers"
+  ],
+  "receipt": [
+   1,
+   "One highlighted news excerpt clip proves the breach, but body copy is small at phone size and there's no second readable receipt or boxed number"
+  ],
+  "headline": [
+   0,
+   "Opens with 'DoorDash' (not a famous name to this audience) and generic 'hackers'; no quote or villain name in the first words"
+  ],
+  "punch": [
+   1,
+   "Red-on-red contrast is readable but quieter and more homemade than the reference bangers; lacks the vitality of a face, split-screen, or boxed receipt"
+  ]
+ },
+ "score": 3.3,
+ "verdict": "miss",
+ "one_line": "A DoorDash logo card with no face, no gaming tribal hook, and no readable proof won't stop a gamer scrolling.",
+ "fixes": [
+  "pick a stronger story",
+  "swap the logo for a real face/hardware screenshot or the actual breach notification UI",
+  "add a second readable receipt clip with the exposed-data line boxed"
+ ],
+ "closest_reference": "most like the Discord logo bangers (images 2 and 5), but weaker because DoorDash isn't a gaming/platform brand and lacks a boxed number receipt or famous face",
+ "refs": 7,
+ "secs": 152.0
+}
