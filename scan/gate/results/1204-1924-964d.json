@@ -1,0 +1,40 @@
+{
+ "id": "1204-1924-964d",
+ "card": "2026-12-04-amd-polaris-ssd-fix-fb.png",
+ "round": 1,
+ "mode": "enforce",
+ "at": "2026-12-04T19:25:38+00:00",
+ "checks": {
+  "story": [
+   4,
+   "Tribal (gamers vs AMD), direct stakes (viewer's own SSD/PC), a winning kind (PSA/fix in the running SSD-eating-driver saga), and none of the loser categories."
+  ],
+  "subject": [
+   2,
+   "Real hardware (RX 580-class card) fills the frame and is instantly readable as a graphics card, with the release-notes receipt separated above it."
+  ],
+  "receipt": [
+   1,
+   "One receipt clip exists (the highlighted driver release-notes line), but it's small and only partly readable at phone size; no second clip boxes the key number/quote."
+  ],
+  "headline": [
+   2,
+   "Leads with AMD (known name) and names the villain/stakes (driver bug wearing out SSDs on old RX 580/Vega) in big, phone-readable type."
+  ],
+  "punch": [
+   1,
+   "Yellow highlights and the red AMD logo give some contrast, but the dark card photo plus multiple stacked elements make it busier and quieter than the giant-logo/face bangers."
+  ]
+ },
+ "score": 8.3,
+ "verdict": "maybe",
+ "one_line": "Strong story and headline, but the tiny release-notes receipt and dark hardware photo undercut scroll-stop at phone size.",
+ "fixes": [
+  "Make the driver changelog line a larger, boxed second receipt clip so 'excessive writes to the system drive' reads instantly.",
+  "Brighten/saturate the hardware shot or swap in a higher-contrast hero/face to match banger punch.",
+  "Lead the headline with the villain/stakes even harder (e.g., 'AMD's driver was eating your SSD')"
+ ],
+ "closest_reference": "Our Discord banger (1.33M views): giant brand logo plus one boxed UI receipt. This draft is weaker—smaller receipt, hardware instead of a giant logo, and lower contrast.",
+ "refs": 7,
+ "secs": 144.8
+}
