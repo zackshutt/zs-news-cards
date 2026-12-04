@@ -1,0 +1,40 @@
+{
+ "id": "1204-0350-26ff",
+ "card": "2026-12-04-nvidia-621-47-fb.png",
+ "round": 1,
+ "mode": "enforce",
+ "at": "2026-12-04T10:50:33+00:00",
+ "checks": {
+  "story": [
+   4,
+   "Gamers vs NVIDIA, direct stakes (their own PC/games/SSD/money), a PSA/fix and a running SSD-eating-driver saga; none of the loser categories."
+  ],
+  "subject": [
+   1,
+   "It is hardware (RTX 5090), but it is a generic beauty shot that does not show the black-screen/SSD-write problem and leaves the proof crammed into a small corner box rather than about half the frame."
+  ],
+  "receipt": [
+   1,
+   "There is a Wccftech quote box, but at phone size the highlighted “617.42 / stable drivers” text is too small to read in half a second, so it barely functions as proof."
+  ],
+  "headline": [
+   2,
+   "Opens with the famous villain name NVIDIA and the stakes (black screens, crashes, SSD writes) in big readable type."
+  ],
+  "punch": [
+   1,
+   "Green/dark contrast is decent, but the layout is busier and quieter than the banger references: tiny face circle, small receipt box, and a product render instead of a scroll-stopping face/logo/real-screen scene."
+  ]
+ },
+ "score": 7.5,
+ "verdict": "maybe",
+ "one_line": "The driver PSA story is strong, but the unreadable receipt clip and generic hardware beauty shot make it scroll past instead of stopping the thumb.",
+ "fixes": [
+  "Make the Wccftech receipt a large, readable second clip with the driver version and “stable drivers” boxed, or show the black-screen/SSD write evidence itself.",
+  "Replace the generic RTX 5090 render with a real screenshot of the crash/black screen or a close-up driver-version readout that fills the frame.",
+  "Declutter the card: bigger headline contrast, remove competing corner boxes, and give the Zack take a cleaner spot."
+ ],
+ "closest_reference": "Most like our Discord RAM banger (giant brand mark + one boxed receipt + admission headline), but weaker because our receipt is tiny and the subject is a beauty shot rather than a big logo/receipt scene.",
+ "refs": 7,
+ "secs": 218.8
+}
