@@ -1,0 +1,40 @@
+{
+ "id": "1204-1924-e7dc",
+ "card": "2026-12-04-banks-ssn-reddit-x-fb.png",
+ "round": 1,
+ "mode": "enforce",
+ "at": "2026-12-04T19:25:38+00:00",
+ "checks": {
+  "story": [
+   1,
+   "Your SSN and bank data are direct stakes, but it is faceless banking/industry news with no gaming tribal villain and no clear winning kind, so it lands in the loser category."
+  ],
+  "subject": [
+   1,
+   "A real bank-form screenshot plus Reddit/X logos, but the SSN is blurred and no face or hardware fills the frame; the logos are too small to read at a glance."
+  ],
+  "receipt": [
+   1,
+   "One readable quote (the bank's denial) but no readable proof that trackers actually sent the SSN—red arrows are not a receipt."
+  ],
+  "headline": [
+   1,
+   "Big and readable with the villain (banks) and stakes (SSN), but it does not open with a famous name or quote."
+  ],
+  "punch": [
+   1,
+   "Dark field and yellow type help, but the arrows, small form, two logos and quote box make it busier and quieter than the full-bleed logo/face bangers."
+  ]
+ },
+ "score": 4.2,
+ "verdict": "miss",
+ "one_line": "It is banking industry news with no face, no readable tracker receipt, and a non-quote headline, so it will not stop the scroll like the logo/face bangers.",
+ "fixes": [
+  "pick a stronger story",
+  "replace the blurred form + arrow clutter with one big readable tracker/network receipt clip",
+  "lead the headline with a quote or known name and put a famous face or real bank app in the photo area"
+ ],
+ "closest_reference": "Most like the Discord logo + single-receipt bangers (images 2 and 5), but weaker: no face, cluttered arrows, and the receipt is a denial rather than proof.",
+ "refs": 7,
+ "secs": 196.0
+}
