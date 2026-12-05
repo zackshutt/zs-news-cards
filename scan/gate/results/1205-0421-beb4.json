@@ -1,0 +1,39 @@
+{
+ "id": "1205-0421-beb4",
+ "card": "2026-12-05-rtx-int8-dlss-fb.png",
+ "round": 1,
+ "mode": "enforce",
+ "at": "2026-12-05T04:22:04+00:00",
+ "checks": {
+  "story": [
+   4,
+   "Gamers vs Nvidia (tribal), hits the viewer's own RTX 20/30 PC and FPS (direct stakes), a gamer-win/company-vs-gamers winning kind, and none of the loser categories."
+  ],
+  "subject": [
+   2,
+   "RTX 3090 Ti hardware photo fills the top and is instantly readable as the relevant card, leaving the lower half for receipts."
+  ],
+  "receipt": [
+   1,
+   "There is a small GitHub/DLSS text overlay, but at phone size it is too small and cluttered to read as proof; the claimed 15% is not shown in a readable receipt clip."
+  ],
+  "headline": [
+   2,
+   "Leads with NVIDIA and RTX 20/30 owners, names the villain/stakes, and is big and readable at phone size."
+  ],
+  "punch": [
+   2,
+   "High-contrast black with yellow highlights matches the banger style; not quieter, busier, or more homemade than the references."
+  ]
+ },
+ "score": 9.2,
+ "verdict": "banger",
+ "one_line": "Strong gamer-vs-Nvidia story and readable headline, but the proof is trapped in an unreadable small text box at phone size.",
+ "fixes": [
+  "Enlarge the receipt clip and box the 15% / INT8 DLSS line so it is legible at phone size; add a second clip showing an FPS counter or GitHub diff if needed.",
+  "Tighten the headline to put Nvidia as the villain first (e.g., \"NVIDIA locked DLSS to new cards—modders just gave RTX 20/30 up to 15% more FPS\")."
+ ],
+ "closest_reference": "Most like the GTA Online modders banger (reference 3); weaker because its receipt/scene is clearer and more scroll-stopping, while this draft's proof text is too small to read.",
+ "refs": 7,
+ "secs": 41.1
+}
