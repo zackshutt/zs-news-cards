@@ -1,0 +1,40 @@
+{
+ "id": "1205-0425-9c64",
+ "card": "2026-12-05-layton-no-hints-fb.png",
+ "round": 1,
+ "mode": "enforce",
+ "at": "2026-12-05T04:25:37+00:00",
+ "checks": {
+  "story": [
+   4,
+   "Tribal (gamers vs Level-5), direct stakes for puzzle/walkthrough users, company-vs-gamers winning kind, not a loser category"
+  ],
+  "subject": [
+   0,
+   "Full-frame Professor Layton key art fills the photo area; rule explicitly scores game key art/meme filling the frame as 0, leaving no room for receipts"
+  ],
+  "receipt": [
+   2,
+   "One readable highlighted Level-5 guidelines quote clip proves the ban"
+  ],
+  "headline": [
+   2,
+   "Villain name LEVEL-5 leads, stakes clear, big and readable at phone size"
+  ],
+  "punch": [
+   2,
+   "High-contrast black/yellow with highlighted quote reads as scroll-stopping next to references"
+  ]
+ },
+ "score": 8.3,
+ "verdict": "maybe",
+ "one_line": "The full-frame Layton key art burns the subject check (0) and lacks a real-person/real-screenshot focal point, so it looks like generic game art rather than proof.",
+ "fixes": [
+  "Replace full-frame key art with a real screenshot of the Level-5 guidelines or a GameFAQs page so the subject and receipts share the frame",
+  "Add a second readable receipt clip showing the Chapter-1 video ban",
+  "Keep the Level-5-first headline and yellow highlight; consider a known-face or hardware subject instead of key art"
+ ],
+ "closest_reference": "Most like the Discord RAM banger (image 2) in layout—brand mark/art plus one receipt plus bold headline—but weaker because its subject is a giant logo on brand color while this uses full-frame key art (subject 0).",
+ "refs": 7,
+ "secs": 126.9
+}
