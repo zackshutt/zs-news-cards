@@ -1,0 +1,40 @@
+{
+ "id": "1205-1618-e2db",
+ "card": "2026-12-05-5090-wwyd-fb.png",
+ "round": 1,
+ "mode": "enforce",
+ "at": "2026-12-05T16:19:15+00:00",
+ "checks": {
+  "story": [
+   3,
+   "Gamers debating sell-vs-play on a won RTX 5090 has tribal and money stakes, but it's framed as a generic 'what would you do' question rather than a villain quote, PSA/fix, company-vs-gamers, gamer win, leak, or running-saga story, so it misses a winning-kind point."
+  ],
+  "subject": [
+   2,
+   "Zack's known face plus the real Hogwarts 5090 hardware fills the frame and reads instantly at phone size, leaving room for the Reddit receipt."
+  ],
+  "receipt": [
+   1,
+   "The Reddit post is the proof clip and is present, but at phone size the small body text is hard to read and there's no second clip (e.g. resale price/listing) to seal the stakes."
+  ],
+  "headline": [
+   0,
+   "'WHAT WOULD YOU DO?' opens with no famous name, quote, villain, or stake; it's a safe hedge, exactly the take Zack rejects."
+  ],
+  "punch": [
+   1,
+   "Dark blue field with yellow 'YOU DO' has decent contrast, but the Reddit overlay makes it busier and more homemade than the clean giant-logo/famous-face references."
+  ]
+ },
+ "score": 5.5,
+ "verdict": "maybe",
+ "one_line": "The face-plus-5090 subject stops the scroll, but the generic question headline and weak receipt make it feel like engagement bait rather than a banger story.",
+ "fixes": [
+  "pick a stronger story with a villain or clear stakes instead of an open question",
+  "put the Reddit post's key line in a large, readable receipt clip and add a second clip showing resale value",
+  "lead the headline with a name/quote/stake, e.g. 'NVIDIA's Hogwarts 5090 winner: sell it or game on it?'"
+ ],
+ "closest_reference": "Reference 4 (Sam Altman famous face + recreated post, said-vs-said villain headline) — weaker, because it swaps a villain headline for a generic question and the receipt is harder to read.",
+ "refs": 7,
+ "secs": 50.3
+}
