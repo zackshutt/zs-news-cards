@@ -1,0 +1,391 @@
+{
+ "date": "2026-12-04",
+ "base": {
+  "pulled_at": "2026-12-05T05:08Z",
+  "fb_eng_med14": 575.5,
+  "fb_views_med14": 122151.5,
+  "fb_n14": 38,
+  "x_likes_med7": 55,
+  "x_n7": 15,
+  "errors": 0
+ },
+ "summary": {
+  "headline": "Receipt clips and known faces win; nostalgia and key art miss",
+  "lessons": [
+   {
+    "text": "A boxed receipt clip with a known face or brand carried amd-cto-ram to a 4.26x FB hit with 1957 reactions and 74 shares, matching the logo-plus-receipt banger pattern even though it posted at 9pm.",
+    "cards": [
+     "amd-cto-ram"
+    ],
+    "n": 1,
+    "lead": true
+   },
+   {
+    "text": "Nostalgia, leak, and key-art subjects miss the story-demand rules: Shrek 5 fans say Dragon's hand turns int scored 0.16x, Alleged Half-Life 3 maps from around 201 scored 0.05x, and shrek5-ai scored 0.56x, all at or below the 0.4x miss floor.",
+    "cards": [
+     "Shrek 5 fans say Dragon's hand turns int",
+     "Alleged Half-Life 3 maps from around 201",
+     "shrek5-ai"
+    ],
+    "n": 3,
+    "lead": false
+   },
+   {
+    "text": "A face or hardware photo without a readable receipt and a direct stake stays flat or below: mindseye-sues-youtuber was 0.78x flat, sony-ragequit FB was 1.03x flat, and Modders got GTA 6 booting on a 10-year-o was 0.5x below.",
+    "cards": [
+     "mindseye-sues-youtuber",
+     "sony-ragequit",
+     "Modders got GTA 6 booting on a 10-year-o"
+    ],
+    "n": 3,
+    "lead": false
+   }
+  ],
+  "photo_sources": "face-req is not in the graded table yet (n=0); face-lib FB n=1 median 3.06 outranks logo FB n=1 median 1.02 and X n=2 median 0.55.",
+  "watch_next": "Check if adding a boxed receipt moves flat face and hardware cards past the 1.3x hit band and if face-req close-ups repeat the amd-cto-ram hit."
+ },
+ "table": [
+  {
+   "platform": "fb",
+   "photo_source": "face-lib",
+   "n": 1,
+   "median_ratio": 3.06,
+   "best": 3.06,
+   "worst": 3.06
+  },
+  {
+   "platform": "fb",
+   "photo_source": "hardware",
+   "n": 3,
+   "median_ratio": 1.16,
+   "best": 1.29,
+   "worst": 0.12
+  },
+  {
+   "platform": "fb",
+   "photo_source": "infographic",
+   "n": 1,
+   "median_ratio": 0.61,
+   "best": 0.61,
+   "worst": 0.61
+  },
+  {
+   "platform": "fb",
+   "photo_source": "key-art",
+   "n": 1,
+   "median_ratio": 1.05,
+   "best": 1.05,
+   "worst": 1.05
+  },
+  {
+   "platform": "fb",
+   "photo_source": "logo",
+   "n": 1,
+   "median_ratio": 1.02,
+   "best": 1.02,
+   "worst": 1.02
+  },
+  {
+   "platform": "fb",
+   "photo_source": "meme",
+   "n": 1,
+   "median_ratio": 5.91,
+   "best": 5.91,
+   "worst": 5.91
+  },
+  {
+   "platform": "fb",
+   "photo_source": "scene",
+   "n": 1,
+   "median_ratio": 0.24,
+   "best": 0.24,
+   "worst": 0.24
+  },
+  {
+   "platform": "fb",
+   "photo_source": "text",
+   "n": 1,
+   "median_ratio": 0.7,
+   "best": 0.7,
+   "worst": 0.7
+  },
+  {
+   "platform": "fb",
+   "photo_source": "unknown",
+   "n": 1,
+   "median_ratio": 0.22,
+   "best": 0.22,
+   "worst": 0.22
+  },
+  {
+   "platform": "x",
+   "photo_source": "hardware",
+   "n": 5,
+   "median_ratio": 1.45,
+   "best": 6.25,
+   "worst": 0.2
+  },
+  {
+   "platform": "x",
+   "photo_source": "key-art",
+   "n": 1,
+   "median_ratio": 0.56,
+   "best": 0.56,
+   "worst": 0.56
+  },
+  {
+   "platform": "x",
+   "photo_source": "logo",
+   "n": 2,
+   "median_ratio": 0.55,
+   "best": 0.75,
+   "worst": 0.34
+  },
+  {
+   "platform": "x",
+   "photo_source": "scene",
+   "n": 2,
+   "median_ratio": 0.48,
+   "best": 0.56,
+   "worst": 0.4
+  },
+  {
+   "platform": "x",
+   "photo_source": "text",
+   "n": 1,
+   "median_ratio": 0.18,
+   "best": 0.18,
+   "worst": 0.18
+  },
+  {
+   "platform": "x",
+   "photo_source": "unknown",
+   "n": 5,
+   "median_ratio": 0.95,
+   "best": 2.09,
+   "worst": 0.31
+  }
+ ],
+ "cards": {
+  "fb:656551117547269_122208919862913141": {
+   "subject": "logo",
+   "face_person": null,
+   "subject_fill": "45%",
+   "what_it_shows": "A large white AMD logo on a red background with a Mark Papermaster quote receipt below it and a bold headline about more RAM for servers.",
+   "verdict": "hit",
+   "why": "It earned 1957 reactions and 74 shares (2449 engagement, 4.26x median) because the giant AMD logo provides instant brand recognition and the receipt clip boxes the damaging quote, matching the logo-plus-receipt banger pattern. It lacks a famous face like the Altman card, but the tribal jab take and strong contrast carried it despite posting at 9pm outside the recommended morning window.",
+   "design_points": [
+    "The AMD logo fills the top half of the frame on high-contrast red for immediate scroll-stopping recognition.",
+    "The receipt clip boxes \"free up more memory for server\" to make the quote scannable in one second.",
+    "The Zack Shutt face is small in the bottom-left corner and does not compete with the brand mark.",
+    "Yellow accent on \"MORE RAM FOR SERVERS\" draws the eye to the stake in the headline."
+   ],
+   "one_change": null,
+   "had_image": true,
+   "judged": "2026-12-04",
+   "ratio_at_judge": 4.26
+  },
+  "x:2128698608904003660": {
+   "subject": "key-art",
+   "face_person": null,
+   "subject_fill": "unknown - no image available",
+   "what_it_shows": "no image available; from the caption a scroller would see a Shrek 5 teaser frame about Dragon's hand turning into a foot",
+   "verdict": "below",
+   "why": "X is judged on likes and this card got 31 likes, which is 0.56x the 7-day median of 55, landing in the below band of 0.4 to 0.7x. The story is nostalgia-based animation-error teaser content with no famous face, no branded logo, no receipt clip, and no direct stakes, so it lacks the stopping power of the bangers.",
+   "design_points": [
+    "No image available to judge; verdict is based on caption and logged vars only.",
+    "Likely Shrek 5 teaser key-art or frame rather than a face, logo, hardware, or absurd scene that fills the frame like the bangers.",
+    "Caption leads with a fan-reported error and trails off with \"an,\" giving no clear take or hook in the first second.",
+    "No boxed receipt or before/after clip to prove the Dragon hand-to-foot error, so the claim has no visual evidence.",
+    "Nostalgia and animation-error news are low story demand under the binding FB rules and weak on X too.",
+    "Low impressions at 1883 for 25.3h suggest weak reach consistent with low engagement.",
+    "Only 5 reposts and 3 replies show little conversation or amplification.",
+    "Bookmarks at 5 are low, indicating weak save intent.",
+    "Age 25.3h means the card has had time to settle, so 31 likes is a real signal not early noise.",
+    "The scheduled post time is not visible in logged vars, so timing cannot be confirmed as a factor."
+   ],
+   "one_change": "Replace the teaser key-art with a boxed side-by-side receipt of Dragon's hand versus foot and a direct admission-style headline instead of the fan-says lead.",
+   "had_image": false,
+   "judged": "2026-12-04",
+   "ratio_at_judge": 0.56
+  },
+  "fb:656551117547269_122208749726913141": {
+   "subject": "key-art",
+   "face_person": null,
+   "subject_fill": "unknown",
+   "what_it_shows": "a Shrek 5 teaser moment about Dragon's hand turning into a foot, with a trailing caption",
+   "verdict": "miss",
+   "why": "It scored 94 engagement, 0.16x the FB median of 575.5 and 0.17x median views, which is below the 0.4x miss threshold. The subject is nostalgia (Shrek 5), which the binding story demand checklist excludes, and the caption trails off with \"and\" instead of a direct stake, so it gave scrollers nothing to react to.",
+   "design_points": [
+    "No image was available, so this is judged from the caption and logged vars only.",
+    "Nostalgia subject fails the story demand checklist that the bangers avoid.",
+    "Caption ends mid-sentence with \"and\", leaving no clear hook or question for comments.",
+    "No famous face, receipt clip, or readable number is present to drive reactions or shares."
+   ],
+   "one_change": "Do not post this nostalgia card; swap in a current face story with a readable receipt and a direct-stakes headline per the binding checklist, or hold it until a qualifying subject is available.",
+   "had_image": false,
+   "judged": "2026-12-04",
+   "ratio_at_judge": 0.16
+  },
+  "x:2128670894679605472": {
+   "subject": "hardware",
+   "face_person": null,
+   "subject_fill": "unknown (no image)",
+   "what_it_shows": "GTA 6 running on a 10-year-old GTX 1060, with modders credited for getting it working",
+   "verdict": "above",
+   "why": "It earned 80 likes against a 55-like X median, a 1.45x multiple that lands in the above band, driven by the strong GTA 6 plus old-hardware miracle story. It did not reach hit tier because no face, logo, or receipt clip was logged, so it lacked the scroll-stopping visual that the top X cards use.",
+   "design_points": [
+    "GTA 6 on decade-old hardware is high story demand for PC gaming audiences",
+    "No logged photo source means the card likely had no strong image 1 to stop the scroll",
+    "The caption is truncated mid-sentence, weakening the hook",
+    "A hardware-only subject trails the face- and logo-led X bangers"
+   ],
+   "one_change": "Add a clear GTX 1060 or GTA 6 scene as image 1 with a receipt-style proof clip and finish the caption hook",
+   "had_image": false,
+   "judged": "2026-12-04",
+   "ratio_at_judge": 1.45
+  },
+  "fb:656551117547269_122208749756913141": {
+   "subject": "hardware",
+   "face_person": null,
+   "subject_fill": "unknown",
+   "what_it_shows": "No image is available, so this is inferred only from the caption: a claim that modders got GTA 6 booting on a 10-year-old GTX 1060 through an unofficial method.",
+   "verdict": "below",
+   "why": "It scored 286 engagement against a 575.5 FB median, or 0.5x, with 256 reactions and 6 shares, which is below the 0.7x floor and well short of the 1K-reaction or 100-share hit threshold. The story is a niche old-GPU mod story with no famous face, no readable receipt, and no giant logo, so it misses the FB banger pattern and likely trips the Dec 4 story rules against business/price-data/nostalgia content.",
+   "design_points": [
+    "No image is available to judge subject fill, contrast, or any receipt clip.",
+    "The caption centers a decade-old GTX 1060 and an unofficial mod, a niche hardware story with weak tribal or direct stakes.",
+    "Logged vars show no face source, logo, or receipt, so nothing in the card matches the current FB banger formula.",
+    "The posted time is not confirmed to be inside the recommended 5:45 to 8:50am strong-card window."
+   ],
+   "one_change": "Rebuild the card around a recognizable face or a boxed FPS/driver receipt on the GTX 1060 with a direct-stakes headline, and post it in the 5:45 to 8:50am window.",
+   "had_image": false,
+   "judged": "2026-12-04",
+   "ratio_at_judge": 0.5
+  },
+  "x:2128653280993595419": {
+   "subject": "scene",
+   "face_person": null,
+   "subject_fill": "unknown (no image)",
+   "what_it_shows": "A Half-Life 3 leaked-maps story; the actual photo area is not visible to me.",
+   "verdict": "below",
+   "why": "It earned 31 likes, which is 0.56x the X 7-day median of 55 likes, placing it in the below band (0.4 to 0.7x). Without the image I cannot confirm a face, logo, hardware, or receipt, and the caption alone offers no proven scroll-stopping subject like the top X cards that lead with a giant logo, face, or hardware full-bleed.",
+   "design_points": [
+    "No image was provided so subject, fill, contrast, and receipt clip cannot be verified.",
+    "Caption leads with an alleged leak rather than a confirmed face, logo, or hardware shot that the top X cards use as image 1.",
+    "X cards are judged on likes and this card is at 0.56x median, so the visual likely failed to stop the scroll.",
+    "No logged photo source or vars means the design decision trail is missing."
+   ],
+   "one_change": "Lead the card with a recognizable Half-Life or Valve visual such as a Gabe Newell face, a leaked map screenshot, or the Valve logo filling most of the frame, matching the X bangers image-1 subject rule.",
+   "had_image": false,
+   "judged": "2026-12-04",
+   "ratio_at_judge": 0.56
+  },
+  "fb:656551117547269_122208749582913141": {
+   "subject": "key-art",
+   "face_person": null,
+   "subject_fill": "unknown",
+   "what_it_shows": "caption text about alleged Half-Life 3 maps leaked from a Valve cut; no image available to inspect",
+   "verdict": "miss",
+   "why": "It earned 28 engagement (26 reactions, 2 comments, 0 shares) on 5,179 views, about 0.05x the 14-day FB median of 575.5 engagement, so it is a miss. The story is a leak/nostalgia play with no famous face, no receipt clip, and no direct stakes, which misses the banger pattern of face-plus-receipt or absurd-scene cards.",
+   "design_points": [
+    "No image was available, so no visual subject, fill, contrast, or receipt clip can be verified.",
+    "The caption is a plain leak announcement with no question, which follows the no-question rule but offers no visual hook.",
+    "Half-Life 3 nostalgia/leak content conflicts with the story-demand rule that flags nostalgia as weak.",
+    "No recognizable face or boxed number appears in the logged vars, both of which appear in the top FB bangers."
+   ],
+   "one_change": "Replace the leak-only card with a Gabe Newell face at about half the frame plus a receipt-style leak clip and a direct-stakes headline, or skip the nostalgia/leak story entirely per the binding rules.",
+   "had_image": false,
+   "judged": "2026-12-04",
+   "ratio_at_judge": 0.05
+  },
+  "x:2128637086840377353": {
+   "subject": "text",
+   "face_person": null,
+   "subject_fill": "unknown (no image available)",
+   "what_it_shows": "A caption-only X card about MindsEye's studio suing a YouTuber for about $200 million, with no visible face, logo, hardware, scene, or receipt in the logged data.",
+   "verdict": "miss",
+   "why": "It earned 10 likes against the X 7-day median of 55, or 0.18x, which is below the 0.4x miss threshold. The story is a business/legal price claim with no tribal stake, no saga chapter, no famous face, and no boxed receipt, so it fails the story-demand checklist and gives a scroller nothing to stop on.",
+   "design_points": [
+    "No image was logged, so the photo area, subject fill, contrast, and any receipt clip cannot be verified.",
+    "The caption is a statement rather than a question, which follows the no-question FB rule, but X cards are judged on likes and the bangers all use a face or logo as image 1.",
+    "A $200 million lawsuit reads as business/price data rather than direct stakes or a villain moment, matching none of the current X bangers.",
+    "There is no recreated legal document or $200M receipt clip to box and anchor the take visually."
+   ],
+   "one_change": "Replace the text-only card with a recognizable face or studio logo as image 1 plus a recreated court-filing receipt with the $200 million boxed, framed as direct stakes or a villain take.",
+   "had_image": false,
+   "judged": "2026-12-04",
+   "ratio_at_judge": 0.18
+  },
+  "fb:656551117547269_122208749606913141": {
+   "subject": "face",
+   "face_person": null,
+   "subject_fill": "45%",
+   "what_it_shows": "a close-up of a man's face with eyes closed above a yellow DRAMA badge and a long all-caps headline about a $200 million lawsuit, with a Zack Shutt quote card and clown emoji at the bottom",
+   "verdict": "flat",
+   "why": "It landed at 0.78x the 14-day median engagement (448 vs 575.5) because it uses the banger face-close-up format but pairs a game-character face rather than a famous face with no readable receipt clip, so the $200 million stake is only text and the story lacks the visual proof that drives the top cards.",
+   "design_points": [
+    "The face fills the top half of the frame in a close-up, matching the banger face pattern, but it is a game character not a recognizable celebrity.",
+    "The $200 MILLION figure is highlighted in yellow, giving direct stakes, yet there is no lawsuit receipt or document image to make it feel real.",
+    "The long all-caps headline is heavy to read at phone size, and the Zack quote plus clown emoji at the bottom reads like a meme caption rather than card evidence."
+   ],
+   "one_change": "Add one readable receipt clip of the lawsuit or $200 million claim, or swap the game-character face for a recognizable photo of CyberBoi, to match the receipt-plus-known-face banger pattern.",
+   "had_image": true,
+   "judged": "2026-12-04",
+   "ratio_at_judge": 0.78
+  },
+  "x:2128596703691305417": {
+   "subject": "scene",
+   "face_person": null,
+   "subject_fill": "unknown",
+   "what_it_shows": "A Sony patent headline about detecting when a player is about to rage-quit; no image is available so the actual visual cannot be confirmed.",
+   "verdict": "below",
+   "why": "The card earned 22 likes, which is 0.4x the X 7-day median of 55 likes, placing it in the below band. The abstract patent framing lacks the face, real scene, or numbered receipt that the top X cards use to stop a scroll and drive likes.",
+   "design_points": [
+    "No image was provided, so subject, fill, contrast, and any receipt clip cannot be verified from the card itself.",
+    "The caption leads with a business patent filing rather than a direct stake, character, or saga moment.",
+    "Logged vars show no face source and no receipt clip, both of which appear in the higher-performing X bangers."
+   ],
+   "one_change": "Swap the abstract patent lead for a concrete PS5 or rage-quit visual with a single numbered receipt and a known-face or player-reaction hook.",
+   "had_image": false,
+   "judged": "2026-12-04",
+   "ratio_at_judge": 0.4
+  },
+  "fb:656551117547269_122208749558913141": {
+   "subject": "hardware",
+   "face_person": null,
+   "subject_fill": "65%",
+   "what_it_shows": "a PlayStation DualSense controller filling most of the frame with a PATENT pill, a yellow rage-quit headline, and a small Zack Shutt avatar with a quote at the bottom",
+   "verdict": "flat",
+   "why": "It scored 591 engagement at 1.03x the 14-day FB median, which is flat, and it is not a hit because it has under 1K reactions and under 100 shares. The full-frame controller render lacks a famous face, a boxed receipt number, or an absurd scene like the bangers, and the Zack avatar is too small to carry the take.",
+   "design_points": [
+    "The controller fills about two-thirds of the photo area but is a generic product render with no human hook.",
+    "The yellow PATENT pill and high-contrast headline are readable at phone size.",
+    "The Zack Shutt face is a tiny circular avatar rather than a known face at half the frame.",
+    "There is no receipt clip with a boxed number to anchor the patent claim."
+   ],
+   "one_change": "Add one readable receipt clip with the key patent number boxed and reduce the controller so a face or the receipt can anchor the card.",
+   "had_image": true,
+   "judged": "2026-12-04",
+   "ratio_at_judge": 1.03
+  },
+  "x:2128582874190246307": {
+   "subject": "hardware",
+   "face_person": null,
+   "subject_fill": "unknown (no image)",
+   "what_it_shows": "A caption about Xerox changing UK printer support stickers after a QR issue; no visual confirmed.",
+   "verdict": "miss",
+   "why": "It earned 11 likes against a 55-like X median, or 0.2x, which is below the 0.4x miss line. The caption is dry printer-support news with no face, logo, receipt, or tribal stake visible, so it gave a scroller nothing to stop on.",
+   "design_points": [
+    "No image was available to judge, so all visual claims come from the caption and empty logged vars.",
+    "Logged vars are empty and photo_source_logged is unknown, meaning no face, logo, or hardware asset was recorded.",
+    "Xerox QR support-sticker swap is low story demand: not tribal, no direct stakes, not a saga chapter.",
+    "No readable receipt or known face appears in the logged data, both of which the bangers rely on."
+   ],
+   "one_change": "Build the card around a clear Xerox printer or sticker photo with a strong receipt or quote and a stake-driven headline, or hold it until a face or hardware asset fits the take.",
+   "had_image": false,
+   "judged": "2026-12-04",
+   "ratio_at_judge": 0.2
+  }
+ }
+}
