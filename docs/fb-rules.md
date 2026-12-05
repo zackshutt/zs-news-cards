@@ -37,6 +37,7 @@ Before writing the take and caption, read the most-upvoted reactions on the stor
 - Slots (Phoenix, from Dec 5): 5:30, 6:25, 8:05, 8:50, 9:55am, 1:10, 2:30, 5:10, 6:40pm, plus the 8:58pm lab; 45+ min from video slots. Built the night before at 9:17pm in one batch; the breaking scan fills empty slots or swaps in true breaking news.
 - Daily dials: the 3:17am review writes what won and lost to the private Voyager repo (perf/next-day.md). Prep, scan and lab read it every run.
 - 5 to 8am is the strongest window; 11am to 2pm the weakest (put the weakest card there or skip it).
+- 5:00 to 8:50pm non-lab cards underperform (Dec 5 review: n=6 over 4 days, every one under half the page's card median: HL3 leak, GTA 6 on GTX 1060, Shrek 5, AMD old-card driver fix, GSync tweaks, GTA 6 streams). Put the batch's weakest card at 5:10/6:40pm or leave the slot empty; never spend a strong story there. The 8:58pm lab is the exception.
 - 10 cards a day target. Per-card results held steady up to 7 a day; watch the weekly median as volume rises.
 
 ## Skip
