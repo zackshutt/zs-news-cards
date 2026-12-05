@@ -30,8 +30,12 @@ The brain's blind "how far will it spread" gut score did NOT predict results. Us
 ## Caption
 One news sentence, famous name first. NO question in the caption (it roughly halves results, even on tribal stories). Blank line, Read more link. Ask questions in the comments instead.
 
+## Crowd side + comment lift (Zack, Dec 4, 2026)
+Before writing the take and caption, read the most-upvoted reactions on the story (top Reddit comments, the biggest X replies and quote posts, competitor FB comments). Find the most popular public sentiment and ALWAYS side with it. Lift the top comment's angle or punchline into the take (a short echoed phrase is fine on FB). Log it as vars.crowd. A take that argues against the crowd, or a neutral summary, fails.
+
 ## Timing and volume
-- Slots (Phoenix): 5:45, 6:40, 8:50, 10:05, 11:30am, 1:10, 2:30, 5:10, 7:00, 8:58pm; 45+ min from video slots.
+- Slots (Phoenix, from Dec 5): 5:30, 6:25, 8:05, 8:50, 9:55am, 1:10, 2:30, 5:10, 6:40pm, plus the 8:58pm lab; 45+ min from video slots. Built the night before at 9:17pm in one batch; the breaking scan fills empty slots or swaps in true breaking news.
+- Daily dials: the 3:17am review writes what won and lost to the private Voyager repo (perf/next-day.md). Prep, scan and lab read it every run.
 - 5 to 8am is the strongest window; 11am to 2pm the weakest (put the weakest card there or skip it).
 - 10 cards a day target. Per-card results held steady up to 7 a day; watch the weekly median as volume rises.
 
