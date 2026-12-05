@@ -1,0 +1,40 @@
+{
+ "id": "1204-2047-867d",
+ "card": "2026-12-05-rtx-int8-dlss-fb.png",
+ "round": 1,
+ "mode": "enforce",
+ "at": "2026-12-05T03:48:24+00:00",
+ "checks": {
+  "story": [
+   4,
+   "Gamer win vs Nvidia: modders give RTX 20/30 owners free FPS, direct stakes to the viewer's own GPU, tribal company-vs-gamers angle, not a loser category"
+  ],
+  "subject": [
+   2,
+   "RTX 3090 Ti hardware fills the top half, readable at phone size, and leaves the lower half for the GitHub receipt clip"
+  ],
+  "receipt": [
+   1,
+   "One small GitHub clip proves the mod exists, but at phone size the header text is tiny and there's no boxed FPS/15% proof clip"
+  ],
+  "headline": [
+   2,
+   "NVIDIA leads with the known name and the 15% FPS stake, big and readable at phone size"
+  ],
+  "punch": [
+   1,
+   "Press-og hardware on a dark green field is quieter and less scroll-stopping than the giant logo/face/full-bleed references"
+  ]
+ },
+ "score": 8.0,
+ "verdict": "maybe",
+ "one_line": "Strong gamer-win story and headline, but the tiny GitHub receipt and generic press-og card lack the boxed-number proof and scroll-stopping face/logo of the bangers.",
+ "fixes": [
+  "Add a second, big readable receipt clip with the 15% FPS number boxed (GameGPU/Wccftech chart or before/after FPS) next to the GitHub clip",
+  "Swap the press-og card for a real mod screenshot/GameGPU comparison or an Nvidia-vs-modder jab image to raise punch and contrast",
+  "Keep the headline but visually box \"15%\" and \"RTX 20/30\" so the number reads instantly at phone size"
+ ],
+ "closest_reference": "Most like our Discord RAM banger (giant brand mark + one UI receipt with the number boxed); weaker because it uses a small press-og hardware render and an unboxed, tiny GitHub receipt instead of a giant logo and a highlighted number.",
+ "refs": 7,
+ "secs": 58.2
+}
