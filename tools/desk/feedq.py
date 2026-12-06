@@ -13,7 +13,7 @@ feed = json.load(open('/desk/fbfeed.json'))
 for p in feed['posts']:
     p['author'] = (p.get('author') or '').split('\n')[0].strip()
 # no post link = almost always a Sponsored ad; skip those and Zack's own posts
-posts = [p for p in feed['posts'] if p.get('url') and 'zack shutt' not in p['author'].lower()]
+posts = [p for p in feed['posts'] if p.get('url') and not any(o in p['author'].lower() for o in ('zack shutt', 'meta pcs'))]
 med = max(statistics.median([p['eng'] for p in posts]) if posts else 1, 1)
 bar = max(1000, 4 * med)
 wins = [p for p in posts if p['eng'] >= bar and p.get('has_image') and os.path.exists(f"/desk/fbimg/{p['id']}.jpg")][:10]
