@@ -1,0 +1,40 @@
+{
+ "id": "1206-1913-c0d8",
+ "card": "2026-12-06-dmz-pve-v2-fb.png",
+ "round": 1,
+ "mode": "enforce",
+ "at": "2026-12-06T19:14:07+00:00",
+ "checks": {
+  "story": [
+   3,
+   "Direct stakes (DMZ/Tarkov/Arc Raiders affect the viewer's own games) and it's a gamer-win lane, not a loser category, but tribal is weak—there's no clear company/person villain gamers love or hate, just a feature addition framed as 'dads won.'"
+  ],
+  "subject": [
+   0,
+   "The frame is filled by dark Tarkov operator key art—a game character, not a known real face, readable screenshot, or hardware; per the rule, game key art filling the whole frame scores 0, and at phone size the figure is too small to identify anyway."
+  ],
+  "receipt": [
+   1,
+   "The big '60%' box is readable and states the Tarkov stat, but it's a designed callout rather than a real UI receipt clip, and the second Arc Raiders box adds clutter instead of a clean proof image."
+  ],
+  "headline": [
+   2,
+   "Opens with the famous name 'CALL OF DUTY DMZ' and includes the stake (PvE-only lobbies / Tarkov 60%), and the white/yellow text is readable at phone size."
+  ],
+  "punch": [
+   1,
+   "The yellow 60% box pops, but the dark misty operator background is quieter and busier than the clean giant-logo/face references, so it doesn't match their scroll-stop at small size."
+  ]
+ },
+ "score": 5.8,
+ "verdict": "maybe",
+ "one_line": "The full-frame dark Tarkov art is unreadable at phone size and there's no real face or clean UI receipt, so it scrolls past like generic game art instead of stopping the thumb.",
+ "fixes": [
+  "Swap the background for a known gamer/streamer face or a large readable real screenshot, leaving about half the photo area for receipts.",
+  "Make the Tarkov 60% a single boxed real UI receipt clip (not a graphic callout) and drop the second Arc Raiders box so the proof isn't cluttered.",
+  "Tighten the headline to lead with the villain/stake or a quote and ensure the number says exactly what it is at a glance."
+ ],
+ "closest_reference": "Most like the Discord RAM banger (giant boxed number + UI receipt on brand color), but weaker because it uses dark game key art instead of a logo/face and lacks one clean, readable receipt clip.",
+ "refs": 7,
+ "secs": 240.1
+}
