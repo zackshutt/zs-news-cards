@@ -1,0 +1,40 @@
+{
+ "id": "1206-1534-59e1",
+ "card": "2026-12-06-ps2-apple-tv-v2-fb.png",
+ "round": 1,
+ "mode": "enforce",
+ "at": "2026-12-06T15:34:42+00:00",
+ "checks": {
+  "story": [
+   4,
+   "Gamer-win stakes: a device the viewer already owns (Apple TV 4K) now runs PS2 games; tribal vs Apple's closed ecosystem, winning kind, none of the loser categories."
+  ],
+  "subject": [
+   2,
+   "Real dev-video screenshot with the FPS counter and model name readable at a glance, plus recognizable controller/Apple TV hardware; not key art filling the frame."
+  ],
+  "receipt": [
+   2,
+   "The 21-34 FPS overlay and 'on a 2021 Apple TV 4K' line inside the frame are readable proof of the claim."
+  ],
+  "headline": [
+   2,
+   "Leads with direct stakes ('YOUR APPLE TV 4K') and famous names (PS2, 2021 model); readable at phone size."
+  ],
+  "punch": [
+   1,
+   "High-contrast green FPS text helps, but the composite (frame + controller + Apple TV box + quote bubble) is busier and more homemade than the clean giant-logo/famous-face bangers."
+  ]
+ },
+ "score": 9.0,
+ "verdict": "maybe",
+ "one_line": "Strong gamer-win stakes and a readable FPS receipt, but the busy composite lacks the single famous-face/logo scroll-stop of the top bangers.",
+ "fixes": [
+  "Tighten the photo to the real dev frame so the FPS/model reads instantly and follows Zack's face/real-image sourcing order",
+  "Add a second readable receipt clip (TestFlight beta date or PSP/Dreamcast tags) to prove the story",
+  "Reframe the headline to lead with the villain/stakes (Apple's walled garden) and the Battlefront II quote"
+ ],
+ "closest_reference": "Most like the GTA 6 modders split-screen banger (real gameplay with FPS drawn on); weaker because it has no famous face and is a busier composite.",
+ "refs": 7,
+ "secs": 210.8
+}
