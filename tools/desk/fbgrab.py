@@ -44,6 +44,9 @@ async def one(ctx, it):
         await page.wait_for_timeout(5000)
         if '/login' in page.url or 'checkpoint' in page.url:
             return it['id'], 'login wall'
+        if '#img-' in it['url'] and await page.evaluate("() => !!document.querySelector('a[href*=\"/login\"]')"):
+            open(os.path.join(OUT, 'no_login.txt'), 'a').write(it['id'] + '\n')  # fbgrab.sh doesn't count this try
+            return it['id'], 'needs FB sign-in in webdesk (post has no permalink)'
         if '#img-' in it['url']:  # no permalink: find the post on the page by its text
             needle = (it.get('text') or '').split('\n')[0].replace('… See more', '').strip()[:40]
             if len(needle) < 12:

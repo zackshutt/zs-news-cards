@@ -31,5 +31,14 @@ PY
 )
 [ "$n" = "0" ] && exit 0
 sg docker -c "docker exec -i webdesk python3 -" < "$HOME/webdesk-src/fbgrab.py" >> "$W/fbgrab.log" 2>&1
+python3 - "$W" <<'PY'
+import json, os, sys
+w = sys.argv[1]; f = w + '/no_login.txt'
+if os.path.exists(f):
+    t = json.load(open(w + '/tries.json'))
+    for i in set(open(f).read().split()):
+        t[i] = max(0, t.get(i, 1) - 1)
+    json.dump(t, open(w + '/tries.json', 'w')); os.remove(f)
+PY
 for f in "$W"/*.jpg; do [ -e "$f" ] && mv "$f" "$D/"; done
 exit 0
