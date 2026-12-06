@@ -1,0 +1,40 @@
+{
+ "id": "1206-0128-135d",
+ "card": "2026-12-05-lab-msft-datacenter-noise-fb.png",
+ "round": 1,
+ "mode": "enforce",
+ "at": "2026-12-06T01:28:21+00:00",
+ "checks": {
+  "story": [
+   1,
+   "Microsoft is a tribal villain for gamers, but the story is a local NJ data-center noise lawsuit with no direct stakes to the viewer's PC/games/data/money and no clear winning kind; it reads like industry/business news, a loser category."
+  ],
+  "subject": [
+   1,
+   "Satya Nadella is a known face and fills the frame, but the Microsoft logo and overlaid article card make it busy rather than a clean half-frame face with room for receipts."
+  ],
+  "receipt": [
+   1,
+   "One article-style clip with the 'pervasive and inescapable' quote and defendant list, but at phone size the small text won't read and it competes with the logo/face."
+  ],
+  "headline": [
+   2,
+   "MICROSOFT leads with the famous name/villain and the stakes (won't let them sleep), big yellow-on-black text that reads at phone size."
+  ],
+  "punch": [
+   2,
+   "High-contrast yellow/black, big face, bright NEWS tag; matches the reference saturation and scroll-stop rather than looking quieter or homemade."
+  ]
+ },
+ "score": 5.8,
+ "verdict": "maybe",
+ "one_line": "The Nadella/Microsoft subject and punch are strong, but the NJ data-center noise story lacks gamer stakes and tribal pull, so it won't travel like the RAM/Discord bangers.",
+ "fixes": [
+  "pick a stronger story",
+  "make the receipt clip larger and legible at phone size, or replace it with a clear noise/complaint screenshot",
+  "drop the Microsoft logo so Nadella's face and the receipt dominate the frame"
+ ],
+ "closest_reference": "image 4 (Sam Altman RAM banger): famous face + recreated post + said-vs-said villain headline; this draft is weaker because the story lacks the RAM-saga stakes and the receipt is cluttered.",
+ "refs": 7,
+ "secs": 190.9
+}
