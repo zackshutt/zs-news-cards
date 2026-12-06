@@ -1,0 +1,40 @@
+{
+ "id": "1206-1913-8e42",
+ "card": "2026-12-06-gamestop-ebay-vault-v2-fb.png",
+ "round": 1,
+ "mode": "enforce",
+ "at": "2026-12-06T19:14:07+00:00",
+ "checks": {
+  "story": [
+   2,
+   "Tribal company-vs-gamers and a villain, but it is business/industry news (a loser kind) with weak direct stakes for the viewer's own PC/games/money"
+  ],
+  "subject": [
+   0,
+   "A GameStop logo on a recreated statement card, not a known face, real screenshot, or hardware big enough to read in half a second"
+  ],
+  "receipt": [
+   1,
+   "The recreated statement and $100M banner hint at proof but are not a readable real screenshot/receipt clip that proves the story at phone size"
+  ],
+  "headline": [
+   1,
+   "Names GameStop and eBay first, but it is a dry business-style line with no quote or visceral stake in the opening words"
+  ],
+  "punch": [
+   1,
+   "High-contrast red/yellow, but it reads quieter and more homemade than the reference bangers that use faces, real UI, or full-bleed scenes"
+  ]
+ },
+ "score": 4.2,
+ "verdict": "miss",
+ "one_line": "It leads with a GameStop logo and a recreated corporate statement instead of a face or real screenshot, so it scrolls past like a press release.",
+ "fixes": [
+  "pick a stronger story",
+  "swap the logo card for a known face or real screenshot filling the photo area",
+  "add one or two readable receipt clips (e.g., the actual rejection letter or eBay pull notice) next to the subject"
+ ],
+ "closest_reference": "our Discord logo bangers, but weaker because it uses a logo instead of a face/real UI and the story is drier business news",
+ "refs": 7,
+ "secs": 289.9
+}
