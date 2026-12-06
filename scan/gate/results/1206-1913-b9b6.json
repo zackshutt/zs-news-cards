@@ -1,0 +1,40 @@
+{
+ "id": "1206-1913-b9b6",
+ "card": "2026-12-06-south-park-hbo-max-fb.png",
+ "round": 1,
+ "mode": "enforce",
+ "at": "2026-12-06T19:14:07+00:00",
+ "checks": {
+  "story": [
+   1,
+   "Tribal (South Park fans vs Paramount) but it is fundamentally industry/business news plus nostalgia—both are listed losers—and it does not hit the viewer’s own PC, console, games, data or money, so it scores only the tribal point."
+  ],
+  "subject": [
+   0,
+   "South Park cartoon key art fills the photo area; per the rules, game/key art or a meme filling the frame scores 0, and there is no known real face, real screenshot, or hardware."
+  ],
+  "receipt": [
+   0,
+   "The “$200M LAWSUIT DROPPED” stamp and platform logos are labels, not readable receipt clips proving the acquisition/lawsuit; nothing at phone size proves the story."
+  ],
+  "headline": [
+   2,
+   "South Park and Paramount are famous names in the first words, with the villain/stakes (“the company that sued it for $200 million”) and it is readable at phone size."
+  ],
+  "punch": [
+   1,
+   "Busy cartoon scene with trees and a warning sign is quieter and more homemade than the giant logos/faces in the references; only the red stamp adds contrast."
+  ]
+ },
+ "score": 3.3,
+ "verdict": "miss",
+ "one_line": "It is business/nostalgia news with cartoon key art filling the frame and no readable receipt, so it will not stop a half-second scroll.",
+ "fixes": [
+  "pick a stronger story",
+  "replace the key art with a real face, screenshot, or hardware receipt that reads at phone size",
+  "add one readable receipt clip (e.g., Deadline/AV Club headline or acquisition detail) proving the $200M suit was dropped"
+ ],
+ "closest_reference": "closest to the Kotaku Kirby card (image 8), but weaker: Kirby is an extreme close-up face that reads instantly, while the South Park art is small characters in a busy scene.",
+ "refs": 7,
+ "secs": 228.8
+}
