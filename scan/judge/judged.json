@@ -489,5 +489,220 @@
   "had_image": false,
   "judged": "2026-12-04",
   "ratio_at_judge": 0.2
+ },
+ "fb:656551117547269_122209061756913141": {
+  "subject": "text",
+  "face_person": null,
+  "subject_fill": "0%",
+  "what_it_shows": "No image available for this card; judge from the caption and logged vars only.",
+  "verdict": "miss",
+  "why": "The card scored 66 engagement against a 565 FB median, or 0.12x, which is a miss. It used a non-face, non-receipt, non-brand subject for a dry driver-fix story with no tribal stakes or saga hook, violating the binding story-demand and receipt rules.",
+  "design_points": [
+   "No recognizable face, logo, hardware, or scene subject to stop the scroll.",
+   "No readable receipt clip to anchor the driver-fix claim.",
+   "Caption starts with a dry functional fix rather than a villain or stakes headline.",
+   "Logged as other/other with no face source, so it missed the face-first sourcing order."
+  ],
+  "one_change": "Replace the background with a known AMD face or an RX card receipt showing the fixed bug count, and rewrite the caption as a direct-stakes headline with no question.",
+  "had_image": false,
+  "judged": "2026-12-05",
+  "ratio_at_judge": 0.12
+ },
+ "fb:656551117547269_122209061732913141": {
+  "subject": "face",
+  "face_person": "Satya Nadella",
+  "subject_fill": "60%",
+  "what_it_shows": "Satya Nadella close-up with the Microsoft logo, a highlighted quote receipt, and a headline that he vibe-coded a Windows app",
+  "verdict": "below",
+  "why": "The card uses a large recognizable face, which matches the face rule, but the story is low-stakes and not tribal, so it earned only 343 engagement at 0.61x the FB median. It lacks the boxed-number receipt, villain framing, or absurd scene that the bangers use to drive reactions and shares.",
+  "design_points": [
+   "Nadella's face is big and clean in the photo area, so it reads in one glance",
+   "The Microsoft logo is small in the corner and does not compete with the face",
+   "The quote receipt with 'infinite ability' highlighted gives a readable receipt clip",
+   "The long headline about vibe-coding a to-do app is weak stakes and does not stop a scroll"
+  ],
+  "one_change": "Replace the low-stakes to-do app take with a higher-stakes Microsoft or Windows angle and add a boxed-number receipt to match the banger format",
+  "had_image": true,
+  "judged": "2026-12-05",
+  "ratio_at_judge": 0.61
+ },
+ "fb:656551117547269_122209000184913141": {
+  "subject": "face",
+  "face_person": null,
+  "subject_fill": "unknown (no image available)",
+  "what_it_shows": "Take-Two DMCA wave against unofficial GTA 6 PC ports, a rights/legal story sourced from the face library",
+  "verdict": "miss",
+  "why": "It scored 130 engagement, 0.23x the FB median and 0.12x median views, so it is a miss. The rights/DMCA lane lacks tribal or direct-stakes story demand, and using a face from the library does not by itself make the take scroll-stopping without a matching emotion, a boxed receipt, or a villain/saga hook like the bangers.",
+  "design_points": [
+   "Face-library source is logged but there is no evidence the face reads the emotion or fits the headline at phone size.",
+   "Rights/DMCA is business-legal news, which the story-demand checklist flags as low-demand versus tribal, stakes, or saga chapters.",
+   "No boxed-number receipt clip is visible in the logged data, unlike the top FB bangers that center one number.",
+   "Caption is a dry statement rather than a scroll-stopping villain or admission framing."
+  ],
+  "one_change": "Reframe as a direct-stakes/saga chapter with a recognizable face filling about half the frame plus one boxed receipt (14k repos) and a villain/tribal headline, or replace the face with a GTA 6 scene and the 14k-repos number as the receipt.",
+  "had_image": false,
+  "judged": "2026-12-05",
+  "ratio_at_judge": 0.23
+ },
+ "fb:656551117547269_122209000214913141": {
+  "subject": "hardware",
+  "face_person": null,
+  "subject_fill": "60%",
+  "what_it_shows": "A Switch 2 console with a red game-key card near the slot on a red background, plus a receipt-style box label stating full-game download via internet is required.",
+  "verdict": "flat",
+  "why": "Engagement is 644, which is 1.14x the 14-day median of 565, landing in the flat band. The hardware is large and readable and the receipt clip gives a concrete proof point, but the story is a business/rights publisher-pressure take with no famous face or direct tribal stakes, so it does not break out like the bangers.",
+  "design_points": [
+   "The Switch 2 and game-key card fill most of the frame and read clearly at phone size.",
+   "The highlighted NINTENDO BOX LABEL receipt gives one readable proof point, which the rules say helps over none.",
+   "High-contrast red background with yellow NEWS badge and headline text creates strong scroll-stopping contrast.",
+   "Zack's avatar is a small corner element, so the card lacks the big famous face that anchors the top FB bangers."
+  ],
+  "one_change": "Reframe the take from publisher rights pressure to direct consumer stakes (paying full price for a download code) and add a recognizable face at about half the frame.",
+  "had_image": true,
+  "judged": "2026-12-05",
+  "ratio_at_judge": 1.14
+ },
+ "x:2128879902153719944": {
+  "subject": "logo",
+  "face_person": null,
+  "subject_fill": "35%",
+  "what_it_shows": "The NVIDIA green eye logo inside a white square, centered on a solid green gradient background.",
+  "verdict": "above",
+  "why": "It earned 399 likes, which is 7.53x the 7-day median X card of 53 likes, so it cleared the 1.3x above threshold easily. The high-contrast logo reads instantly at phone size, but the logged face-req for a Jensen shot did not appear in the final image, so it missed the famous-face pattern that drives the top X bangers.",
+  "design_points": [
+   "The logo is large, centered, and high contrast against the green background, so it registers in one second.",
+   "There is no face, receipt clip, or quote text on the card, unlike the top X cards that pair a person or hardware with a take.",
+   "The logged vars claim a face-req pick of Jensen holding a GPU, but the image is only the logo, so the requested face never made it into the frame."
+  ],
+  "one_change": "Replace the logo with the requested large Jensen face shot holding a GPU to match the face-plus-take format of the highest-liked X cards.",
+  "had_image": true,
+  "judged": "2026-12-05",
+  "ratio_at_judge": 7.53
+ },
+ "fb:656551117547269_122208999950913141": {
+  "subject": "face",
+  "face_person": "Jensen Huang",
+  "subject_fill": "35%",
+  "what_it_shows": "Jensen Huang on stage holding up an RTX GPU next to a fake receipt claiming 617.42 is the most stable driver, under a black-screen/crash headline.",
+  "verdict": "above",
+  "why": "It cleared the median with 2.33x engagement (1318 vs 565) and 7.6x views because the recognizable face plus boxed driver number gives scroll-stopping contrast, but it is not a hit since reactions (932) and shares (78) stayed under the 1K reactions / 100 shares thresholds. The villain framing and Zack quote drove 308 comments, yet splitting the frame between Jensen and the GPU diluted the face read that the bangers rely on.",
+  "design_points": [
+   "Jensen's face is large and recognizable enough to read in one glance, matching the face-known banger pattern",
+   "The GPU held beside his face adds hardware context but splits the photo area between person and product",
+   "The recreated receipt with 617.42 boxed supplies a concrete number hook like the top cards",
+   "High-contrast yellow/white headline on black with the NEWS pill and warning icon creates urgency"
+  ],
+  "one_change": "Drop the GPU and use a tight head-and-shoulders shot of Jensen so his face fills about half the frame and the emotion reads instantly.",
+  "had_image": true,
+  "judged": "2026-12-05",
+  "ratio_at_judge": 2.33
+ },
+ "fb:656551117547269_122209000166913141": {
+  "subject": "scene",
+  "face_person": null,
+  "subject_fill": "60%",
+  "what_it_shows": "A Windows Explorer error dialog warning that third-party software is interfering with Roblox, with the Roblox logo in the corner and an all-caps news headline below.",
+  "verdict": "miss",
+  "why": "The card got 68 engagement against a 565 FB median (0.12x) and 13510 views (0.11x), so it clearly missed. It leads with a dry system UI screenshot instead of a famous face, bold scene, or giant brand mark like the top FB bangers, and the story is technical privacy detail rather than tribal stakes with a boxed receipt number.",
+  "design_points": [
+   "The Windows Explorer dialog fills most of the frame but reads as generic error UI, not a scroll-stopping face or recognizable scene.",
+   "The Roblox logo is present but small and offset, unlike the giant brand-logo-on-brand-color layout of top FB cards.",
+   "Zack's face is only a tiny bottom-left circle, too small to carry emotion or recognition.",
+   "There is no receipt clip or boxed number to anchor the take, and the headline is plain news text rather than a villain or admission hook."
+  ],
+  "one_change": "Swap the error-dialog background for a recognizable face or a giant Roblox logo on red, and add one boxed receipt/number receipt to match the FB banger formula.",
+  "had_image": true,
+  "judged": "2026-12-05",
+  "ratio_at_judge": 0.12
+ },
+ "fb:656551117547269_122208749624913141": {
+  "subject": "hardware",
+  "face_person": null,
+  "subject_fill": "75%",
+  "what_it_shows": "A large Xerox office printer dominates the frame under a yellow NEWS tag, with a long headline about support QR codes leading to an adult site and Zack's quote bubble at the bottom.",
+  "verdict": "miss",
+  "why": "The card is a static hardware product shot with no face, no receipt clip, and a text-heavy headline, so it matches none of the banger patterns and scored 0.3x median engagement (170 vs 565). The adult-site QR story has direct stakes but the design buries the evidence behind a generic printer image, leaving scrollers nothing to react to.",
+  "design_points": [
+   "Printer hardware fills about 75% of the photo area but is a generic product render, not a recognizable moment",
+   "No recognizable face; only Zack's small circular avatar appears in the corner",
+   "No receipt clip showing the QR code or adult-site destination despite that being the core evidence",
+   "Long all-caps headline with yellow highlight sits on a dark band, lowering contrast and competing with the image"
+  ],
+  "one_change": "Replace the generic printer with a recreated receipt or QR-code clip showing the adult-site result, or add a known face, so the evidence and stakes read in one glance.",
+  "had_image": true,
+  "judged": "2026-12-05",
+  "ratio_at_judge": 0.3
+ },
+ "x:2128569029220516022": {
+  "subject": "logo",
+  "face_person": null,
+  "subject_fill": "65%",
+  "what_it_shows": "The white Blizzard Entertainment logo centered over blue-tinted game character art that fills the frame.",
+  "verdict": "flat",
+  "why": "It earned 53 likes, exactly the X 7-day median of 53, so it is 1.0x and flat. The logo-led key art has brand recognition but no famous face, quote, or receipt hook, and the legacy-classics story is nostalgia rather than tribal stakes, so it did not outperform the face-plus-quote bangers.",
+  "design_points": [
+   "The Blizzard logomark dominates the photo area in high-contrast white on blue.",
+   "The characters behind the logo are small and read as generic key art rather than a recognizable moment.",
+   "There is no receipt clip, quote, or face to give a scroller a specific stake to react to."
+  ],
+  "one_change": "Replace the logo-led key art with a recognizable face or real scene plus a quote/receipt hook, matching the X bangers that pair a face or product with a specific take.",
+  "had_image": true,
+  "judged": "2026-12-05",
+  "ratio_at_judge": 1.0
+ },
+ "fb:656551117547269_122208749456913141": {
+  "subject": "key-art",
+  "face_person": null,
+  "subject_fill": "85%",
+  "what_it_shows": "Diablo II Resurrected key art of the hooded skeleton with the flaming logo, a yellow NEWS badge, a large white and yellow headline about Blizzard giving its classics a dedicated team, and a Zack Shutt quote receipt at the bottom.",
+  "verdict": "hit",
+  "why": "It earned 5010 reactions, 268 comments, 155 shares and 9.62x median engagement because the Blizzard tribal story has direct stakes for classic-game fans, the high-contrast yellow headline reads instantly at phone size, and the Zack quote receipt adds a known personality hook. The iconic key art fills nearly the whole frame so the subject is unmistakable in one second, which carried it even though the design rules flag game key art as a weaker subject choice.",
+  "design_points": [
+   "The Diablo artwork fills about 85% of the photo area and reads clearly at small size due to strong red-on-dark contrast.",
+   "The yellow NEWS badge and yellow-highlighted words create high contrast against the dark background, aiding scroll-stopping power.",
+   "The Zack Shutt quote box at the bottom acts as a receipt-style hook and brings a face into the card, albeit small.",
+   "No separate data receipt or numbered box is present; the only numeric-ish element is the engagement-driven headline claim.",
+   "Using game key art as the main subject runs against the stated design preference for faces or hardware, yet the story strength overcame it."
+  ],
+  "one_change": null,
+  "had_image": true,
+  "judged": "2026-12-05",
+  "ratio_at_judge": 9.62
+ },
+ "x:2128528774174064701": {
+  "subject": "key-art",
+  "face_person": null,
+  "subject_fill": "60%",
+  "what_it_shows": "Apple Arcade landing page with the glowing Apple Arcade logo, a lineup of game characters, and the tagline No In-App Purchases. No Ads. Just Fun.",
+  "verdict": "miss",
+  "why": "The card scored 19 likes, 0.36x the X 7-day median of 53, so it is a miss. The image is generic Apple Arcade promo art that does not match the Mac-apps-on-Windows GitHub story, has no famous face, no receipt clip, and no visible stake, so a scroller cannot grasp the take in one second against bangers that use faces, receipts, or real absurd scenes.",
+  "design_points": [
+   "The photo is Apple Arcade key art, mismatched to the caption about Mac apps running on Windows via GitHub.",
+   "No recognizable famous face appears to anchor the story or trigger a reaction.",
+   "There is no receipt clip or boxed number to prove the claim.",
+   "Sidebar UI and small subscription text clutter the frame and dilute the news hook."
+  ],
+  "one_change": "Swap the Apple Arcade screenshot for a receipt-style clip or recognizable face showing Mac apps running on Windows, with the story hook readable at phone size.",
+  "had_image": true,
+  "judged": "2026-12-05",
+  "ratio_at_judge": 0.36
+ },
+ "fb:656551117547269_122208749384913141": {
+  "subject": "hardware",
+  "face_person": null,
+  "subject_fill": "unknown",
+  "what_it_shows": "A caption about a free GitHub project called WSM running Mac apps like Safari; no image is available to confirm the actual visual.",
+  "verdict": "hit",
+  "why": "The card is explicitly logged as hit=True with 126 shares (over the 100-share hit line) and 905 reactions near the 1K-reaction line, at 2.03x median engagement and 2.3x median views. Its numbers came from the utility/tribal story of a free project that runs Mac apps elsewhere, not from a stop-scroll visual, since it lacks the banger elements of a famous face, giant brand logo, or readable receipt clip.",
+  "design_points": [
+   "No recognizable famous face is present, while 4 of the 6 FB bangers use a face filling about half the frame.",
+   "No receipt clip is described, and the rules state 1 or 2 readable receipts beat none.",
+   "The story has direct stakes (free tool runs Mac apps like Safari), which explains the 126 shares and 116 comments.",
+   "The visual source is unknown/unlogged, so it likely did not use a full-bleed scene or large logo on brand color like the top cards."
+  ],
+  "one_change": null,
+  "had_image": false,
+  "judged": "2026-12-05",
+  "ratio_at_judge": 2.03
  }
 }
