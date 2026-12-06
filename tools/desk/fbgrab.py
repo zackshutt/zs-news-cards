@@ -2,7 +2,8 @@
 # The cloud competitor read can't copy Facebook image links (its browser tool hides the long numbers in them),
 # so it queues the post link only. This runs INSIDE the webdesk container (logged-in `web` Chrome, CDP :9221):
 #   docker exec -i webdesk python3 - < ~/webdesk-src/fbgrab.py
-# Reads /data/fbgrab/todo.json [{id,url}], opens each post read-only, saves the post's largest image to
+# Reads /data/fbgrab/todo.json [{id,url,text}], opens each post read-only, saves the post's largest image to
+# (posts with no permalink, url = page#img-..., are found by scrolling the page for the post's text)
 # /data/fbgrab/<id>.jpg. No clicks, no typing. Each visit is logged to /data/logs/actions.jsonl.
 import asyncio, datetime, json, os
 from playwright.async_api import async_playwright
@@ -21,6 +22,15 @@ BIGGEST = """() => {
 }"""
 
 
+IN_POST = """(needle) => {
+  const a = [...document.querySelectorAll('div[aria-posinset]')].find(x => x.innerText.includes(needle));
+  if (!a) return '';
+  const imgs = [...a.querySelectorAll('img')].filter(i => i.naturalWidth >= 400);
+  imgs.sort((x, y) => y.naturalWidth * y.naturalHeight - x.naturalWidth * x.naturalHeight);
+  return imgs.length ? (imgs[0].currentSrc || imgs[0].src) : '';
+}"""
+
+
 def log(**kw):
     with open(LOG, 'a') as f:
         f.write(json.dumps({'at': datetime.datetime.now(datetime.timezone.utc).isoformat(timespec='seconds'),
@@ -30,11 +40,23 @@ def log(**kw):
 async def one(ctx, it):
     page = await ctx.new_page()
     try:
-        await page.goto(it['url'], wait_until='domcontentloaded', timeout=45000)
+        await page.goto(it['url'].split('#')[0], wait_until='domcontentloaded', timeout=45000)
         await page.wait_for_timeout(5000)
         if '/login' in page.url or 'checkpoint' in page.url:
             return it['id'], 'login wall'
-        src = await page.evaluate(BIGGEST)
+        if '#img-' in it['url']:  # no permalink: find the post on the page by its text
+            needle = (it.get('text') or '').split('\n')[0].replace('… See more', '').strip()[:40]
+            if len(needle) < 12:
+                return it['id'], 'no permalink and too little text to find the post'
+            src = ''
+            for _ in range(20):
+                src = await page.evaluate(IN_POST, needle)
+                if src:
+                    break
+                await page.mouse.wheel(0, 1600)
+                await page.wait_for_timeout(1800)
+        else:
+            src = await page.evaluate(BIGGEST)
         if not src:
             return it['id'], 'no image on page'
         r = await page.request.get(src, timeout=30000)

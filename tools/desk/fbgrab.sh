@@ -19,9 +19,9 @@ def jl(p):
         return []
 done = {b.get('id') for b in jl(q + '/breakdowns.jsonl')}
 tries = json.load(open(w + '/tries.json')) if os.path.exists(w + '/tries.json') else {}
-todo = [{'id': r['id'], 'url': r['url']} for r in jl(q + '/queue.jsonl')
+todo = [{'id': r['id'], 'url': r['url'], 'text': (r.get('text') or '')[:200]} for r in jl(q + '/queue.jsonl')
         if not r.get('image_url') and 'facebook.com' in (r.get('url') or '') and r['id'] not in done
-        and not os.path.exists(f"{d}/{r['id']}.jpg") and tries.get(r['id'], 0) < 3][:12]
+        and not os.path.exists(f"{d}/{r['id']}.jpg") and tries.get(r['id'], 0) < 3][:8]
 for t in todo:
     tries[t['id']] = tries.get(t['id'], 0) + 1
 json.dump(tries, open(w + '/tries.json', 'w'))
