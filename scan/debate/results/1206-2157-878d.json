@@ -141,9 +141,38 @@
      "better_angle": ""
     }
    }
+  },
+  "2": {
+   "1": {
+    "brain": {
+     "verdict": "kill",
+     "survive": 4,
+     "why": "Claude softened the headline with a RUMOR tag but did not resolve that the Source 1 RCE warning is long-circulating and unverified, CS:GO is superseded by CS2, and the skeptical reception means an alarmist PSA still risks embarrassment.",
+     "case_against_one_line": "Unverified, likely stale Source 1 RCE warning; CS:GO is superseded by CS2."
+    },
+    "qwen": {
+     "verdict": "keep",
+     "survive": 8,
+     "why": "Claude successfully mitigates the 'niche' objection by highlighting massive concurrent player counts and library ownership, while the RUMOR tag fixes the verification risk.",
+     "case_against_one_line": "Unverified RCE claims still risk embarrassment if proven false or stale."
+    },
+    "survive_avg": 6.0,
+    "kills": 1
+   },
+   "2": {
+    "brain": null,
+    "qwen": {
+     "verdict": "keep",
+     "survive": 7,
+     "why": "Claude successfully neutralizes the 'misleading' objection by removing the retracted 34% claim from the headline and anchoring the pitch in verified, modest gains.",
+     "case_against_one_line": "Skeptics may still view the tool as unnecessary risk for marginal 1-8% gains."
+    },
+    "survive_avg": 7.0,
+    "kills": 0
+   }
   }
  },
- "round": 1,
- "at": "2026-12-06T22:01:33+00:00",
- "secs": 243.6
+ "round": 2,
+ "at": "2026-12-06T22:08:02+00:00",
+ "secs": 235.8
 }
