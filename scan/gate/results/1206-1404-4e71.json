@@ -1,0 +1,40 @@
+{
+ "id": "1206-1404-4e71",
+ "card": "2026-12-06-jensen-260-recall-fb.png",
+ "round": 1,
+ "mode": "enforce",
+ "at": "2026-12-06T14:05:34+00:00",
+ "checks": {
+  "story": [
+   2,
+   "Nvidia/Huang is tribal and he's a villain figure, but closed-door congressional testimony is business/politics news—a listed loser—and it doesn't directly hit the viewer's PC, games, or money."
+  ],
+  "subject": [
+   2,
+   "Jensen Huang is a known face filling the frame, instantly readable, with the receipt clips overlaid around him."
+  ],
+  "receipt": [
+   2,
+   "Two readable proof clips: the red 'x260 / 11 hours of testimony' box and the investigator quote with 'per the transcript (ABC News)' attribution."
+  ],
+  "headline": [
+   2,
+   "'JENSEN HUANG' leads with the famous name and the 'I DON'T RECALL' quote; large and readable at phone size."
+  ],
+  "punch": [
+   2,
+   "High-contrast red/yellow on a dark field; scroll-stopping and not quieter or busier than the reference bangers."
+  ]
+ },
+ "score": 7.3,
+ "verdict": "maybe",
+ "one_line": "The Huang face and 'x260' hook stop the scroll, but closed-door congressional testimony is dry business/politics news that lacks direct gamer stakes.",
+ "fixes": [
+  "pick a stronger story—tie it to something gamers feel (GPU pricing, VRAM, supply) rather than dry congressional testimony",
+  "make the transcript attribution and receipt text larger so it survives phone-size scrolling",
+  "sharpen the take into a specific jab at Nvidia instead of a generic 'memory crisis' joke"
+ ],
+ "closest_reference": "reference 4 (Sam Altman 'RAM Altman' face banger)—weaker; Altman was a running VRAM saga with direct PC stakes, while this is politics-flavored testimony.",
+ "refs": 7,
+ "secs": 201.5
+}
