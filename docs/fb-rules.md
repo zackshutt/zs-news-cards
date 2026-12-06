@@ -29,6 +29,7 @@ The brain's blind "how far will it spread" gut score did NOT predict results. Us
 - Receipts: 1 or 2 readable clips that prove it. Zero only when the scene itself is the proof.
 - Headline: name or quote first, then the villain or the stakes. Number-first headlines underperform.
 - Dark or mid backgrounds. No light/white cards.
+- Images (Dec 6, 2026): every `tools/assetreq.py ask` / `more` passes `--url <story link>`. The story's own outlet image is the best fallback when Brave is down (desk also tries webdesk browser, Steam, Wikimedia). No --url = weaker or empty results.
 
 ## Caption
 One news sentence, famous name first. NO question in the caption (it roughly halves results, even on tribal stories). Blank line, Read more link. Ask questions in the comments instead.
