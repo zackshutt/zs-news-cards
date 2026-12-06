@@ -1,0 +1,50 @@
+{
+ "id": "1206-1546-ff2c",
+ "rounds": {
+  "1": {
+   "1": {
+    "brain": {
+     "against": "The load-bearing claim—Microsoft telling Windows 10 holdovers to \"just buy a Copilot+ PC\" while RAM prices soar—isn't backed by the linked source; the Neowin URL is about Copilot coding in Windows 11, so the quote/stake looks single-sourced, stale, or mismatched and risks a correction/embarrassment.",
+     "other_risks": [
+      "Business/price framing with no verified villain quote can read as industry news rather than a gamer stakes story, lowering demand despite the claimed 7.",
+      "top_comments are a placeholder watch-desk note, not real crowd validation, and Windows 10/11 upgrade news is a broad PC topic, not a proven gamer-vs-company tribal trigger."
+     ],
+     "kill": 7,
+     "better_angle": "If building Microsoft, use a real screenshot/quote from an official support or requirements page and frame it as a PSA/fix for Windows 10 users facing forced hardware upgrades; otherwise lead with a verified driver/app SSD bug or hardware mod under the driver/app bug and gamer-win lanes."
+    },
+    "qwen": {
+     "against": "The headline falsely claims Microsoft advises Windows 10 users to buy Copilot+ PCs, but the source confirms the advice was directed at developers building for Windows 11 features, making the card a misleading bait-and-switch that will trigger immediate backlash and low retention.",
+     "other_risks": [
+      "The 'RAM prices soar' claim is unsubstantiated by the provided source and contradicts current market trends, risking credibility.",
+      "Windows 10 end-of-life is a stale narrative that lacks the 'new chapter' urgency required for a high-demand slot."
+     ],
+     "kill": 9,
+     "better_angle": "Focus on the actual driver/app bug story (Intel 'No Fix' HT bug) which is a verified, high-stakes hardware issue with a clear villain and immediate impact on current hardware, fitting the 'Driver/App Bug' lane perfectly."
+    }
+   },
+   "2": {
+    "brain": {
+     "against": "The core claim—Switch 2 game cards cost twice as much as digital keys—has no sources or readable receipt, so it is an unverified pricing accusation against Nintendo that could force a correction or embarrass Zack if it's false or already debunked.",
+     "other_risks": [
+      "It recirculates the Nintendo game-key card story already run on Dec 4 ($40.22/235K), so it risks being stale rather than a new chapter.",
+      "It is price/business news with no villain quote or proof, which the rules flag as a weak archetype despite the Nintendo tribal hook."
+     ],
+     "kill": 8,
+     "better_angle": "Lead with a real Nintendo screenshot/receipt: \"Nintendo's Switch 2 Game-Key Card Is Just a Digital Code in Plastic—Same Price, No Resale\" with the take aimed at Nintendo, not an invented double-price claim."
+    },
+    "qwen": {
+     "against": "The story is a generic industry margin complaint with zero specific 'receipt' evidence or named villain, failing the 'tribal' and 'direct stakes' checks by offering no actionable fix or specific game title to trigger immediate gamer outrage.",
+     "other_risks": [
+      "Fails the 'headline starts with name/quote' rule by leading with a generic subject (Nintendo Switch 2) rather than a specific game title or executive quote.",
+      "High risk of being flagged as 'business/price' content with no villain, which the checklist explicitly penalizes (-1) and has historically flopped."
+     ],
+     "kill": 8,
+     "better_angle": ""
+    }
+   }
+  }
+ },
+ "round": 1,
+ "at": "2026-12-06T15:49:11+00:00",
+ "secs": 139.2
+}
