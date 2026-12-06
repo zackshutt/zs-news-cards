@@ -1,0 +1,40 @@
+{
+ "id": "1206-0432-ed72",
+ "card": "2026-12-06-bestbuy-ssd-swap-v2-fb.png",
+ "round": 1,
+ "mode": "enforce",
+ "at": "2026-12-06T04:33:01+00:00",
+ "checks": {
+  "story": [
+   4,
+   "Gamers vs Best Buy/Geek Squad (tribal), hits the viewer's own PC/data/money (direct stakes), company-vs-gamers villain story (winning kind), and it's none of the loser categories."
+  ],
+  "subject": [
+   1,
+   "No face; the Geek Squad sticker logo dominates while the actual SSD is small in the frame, so the hardware/proof subject doesn't read at phone size and crowds out receipts."
+  ],
+  "receipt": [
+   2,
+   "Two readable proof clips are present: the Tom's Hardware pickup-sheet text and the 'Storage replaced: 1TB' box, with the 4TB vs 1TB contrast highlighted."
+  ],
+  "headline": [
+   2,
+   "Leads with the known villain 'BEST BUY' and states the stakes (4TB SSD swapped for 1TB) in large, phone-readable type."
+  ],
+  "punch": [
+   1,
+   "Dark field with yellow accents has some contrast, but the sticker-logo + small-parts layout looks busier and more homemade than the clean, full-bleed reference bangers."
+  ]
+ },
+ "score": 8.3,
+ "verdict": "maybe",
+ "one_line": "The story is strong, but the subject is a logo sticker with a tiny SSD instead of a scroll-stopping face or boxed proof, so it won't match the reference bangers.",
+ "fixes": [
+  "Make the pickup sheet / 4TB-vs-1TB comparison the dominant full-bleed photo with the numbers boxed, replacing the small SSD-in-tray and sticker logo.",
+  "Add one more readable receipt clip (police report or Samsung 4TB label) so the swap is undeniable at half a second.",
+  "Lead the headline with 'Geek Squad' or 'Best Buy' as the villain and keep the 4TB→1TB swap in the first line."
+ ],
+ "closest_reference": "Most like our Discord RAM banger (giant brand mark + one UI receipt with the number boxed); weaker because it uses a sticker logo and small hardware instead of a giant mark and a single boxed-number receipt.",
+ "refs": 7,
+ "secs": 387.6
+}
