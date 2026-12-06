@@ -2,7 +2,7 @@
 # like a person scrolling (Dec 6, 2026, Zack: "the default feed ... will show content relevant to what im posting").
 # READ-ONLY: no clicks, no typing, no likes/follows/comments. Runs INSIDE the webdesk container:
 #   docker exec -i webdesk python3 - < ~/webdesk-src/fbfeed.py
-# Writes /data/fbgrab/feed.json (every image post seen: author, url, text, counts) and saves the image of each
+# Writes /data/fbgrab/feed.json (every image or video post seen: author, url, text, counts) and saves the image of each
 # post with 300+ engagements to /data/fbgrab/feed/<id>.jpg (FB image links expire, so grab while the page is open).
 import asyncio, datetime, hashlib, json, os
 from playwright.async_api import async_playwright
@@ -10,7 +10,7 @@ from playwright.async_api import async_playwright
 CDP = 'http://127.0.0.1:9221'
 OUT = '/data/fbgrab'
 LOG = '/data/logs/actions.jsonl'
-SCROLLS = int(os.environ.get('FEED_SCROLLS', '40'))
+SCROLLS = int(os.environ.get('FEED_SCROLLS', '60'))
 MIN_SAVE = 300
 GRAB = r"""() => {
   const num = t => { const m = /^([\d.,]+)\s*([KM]?)$/i.exec((t || '').trim()); if (!m) return null;
@@ -19,7 +19,9 @@ GRAB = r"""() => {
   for (const a of document.querySelectorAll('div[aria-posinset]')) {
     const img = [...a.querySelectorAll('img')].filter(i => i.naturalWidth >= 400)
       .sort((x, y) => y.naturalWidth * y.naturalHeight - x.naturalWidth * x.naturalHeight)[0];
-    if (!img) continue;
+    const vid = a.querySelector('video');
+    const src = img ? (img.currentSrc || img.src) : ((vid && vid.poster) || '');
+    if (!src) continue;  // text-only posts are skipped; image and video posts (poster frame) are kept
     const labels = [...a.querySelectorAll('[aria-label]')].map(e => e.getAttribute('aria-label'));
     const lab = re => { for (const l of labels) { const m = re.exec(l); if (m) return num(m[1]); } return 0; };
     const counts = [...a.querySelectorAll('span')].map(s => s.innerText).map(num).filter(v => v !== null);
@@ -29,9 +31,9 @@ GRAB = r"""() => {
     let url = links.find(h => /\/posts\/|\/photos\/|photo\.php|\/photo\/\?fbid|story_fbid|pfbid/.test(h)) || '';
     if (url && !/fbid=/.test(url)) url = url.split('?')[0];
     else if (url) url = url.split('&__')[0];
-    const text = msg ? msg.innerText.slice(0, 400) : (img.alt || '');
+    const text = msg ? msg.innerText.slice(0, 400) : ((img && img.alt) || '');
     out.push({ url, author: nameEl ? nameEl.innerText.trim().slice(0, 80) : '', text,
-      image_src: img.currentSrc || img.src,
+      image_src: src, kind: img ? 'image' : 'video',
       reactions: counts.length ? counts[0] : 0,
       comments: lab(/post, ([\d.,]+[KM]?) comments?/i), shares: lab(/post, ([\d.,]+[KM]?) shares?/i) });
   }
@@ -54,6 +56,7 @@ async def main():
         try:
             await page.goto('https://www.facebook.com/', wait_until='domcontentloaded', timeout=45000)
             log(action='read', url='https://www.facebook.com/ (home feed)')
+            await page.bring_to_front()  # FB leaves posts empty in a background tab
             await page.wait_for_timeout(6000)
             if await page.evaluate("() => !!document.querySelector('a[href*=\"/login\"]')"):
                 print('LOGGED OUT'); return
@@ -72,8 +75,9 @@ async def main():
                             print('image fail', p['id'], repr(e)[:80])
                     if key not in got or p['eng'] > got[key]['eng']:
                         got[key] = p
-                await page.mouse.wheel(0, 1500)
-                await page.wait_for_timeout(2300)
+                await page.mouse.move(640, 500)
+                await page.mouse.wheel(0, 1000)
+                await page.wait_for_timeout(2000)
         finally:
             await page.close()
     rows = sorted(got.values(), key=lambda p: -p['eng'])
