@@ -1,0 +1,40 @@
+{
+ "id": "1206-2210-592f",
+ "card": "2026-12-07-zerohook-fb.png",
+ "round": 1,
+ "mode": "enforce",
+ "at": "2026-12-06T22:11:13+00:00",
+ "checks": {
+  "story": [
+   4,
+   "Gamers vs Steam/Discord/NVIDIA forcing overlays; direct stakes to the viewer's own PC/FPS; a gamer-win/fix story; none of the loser categories."
+  ],
+  "subject": [
+   1,
+   "ZeroHook UI screenshot is readable but it's not a known face or hardware; the top is just five crossed-out brand logos, so the photo area lacks a scroll-stopping face/hardware anchor."
+  ],
+  "receipt": [
+   1,
+   "The '46/46 BLOCKED' line is one readable proof clip, but the ~8% FPS / 1% lows claim isn't shown as a second readable receipt, so the story is under-proven."
+  ],
+  "headline": [
+   1,
+   "Names villains (Steam, Discord, NVIDIA) and stakes and is readable, but it opens with 'Free tool' instead of a famous name or quote leading with the villain."
+  ],
+  "punch": [
+   2,
+   "High-contrast dark field with neon green and yellow; scroll-stopping and comparable in vitality to the banger references."
+  ]
+ },
+ "score": 7.5,
+ "verdict": "maybe",
+ "one_line": "Strong gamer-win story but the design leans on logos and one receipt instead of a face/hardware anchor and a villain-first headline, so it won't match the bangers.",
+ "fixes": [
+  "Add a second readable receipt clip showing the ~8% avg FPS / better 1% lows gain",
+  "Rewrite the headline to lead with a villain name or quote (e.g., 'Steam, Discord and NVIDIA force overlays on you — this free tool blocks them')",
+  "Replace the row of crossed-out logos with a single large face or hardware/real screenshot that fills about half the photo area"
+ ],
+ "closest_reference": "Most like our Discord logo + UI receipt + Zack quote bangers (images 2 and 5), but weaker because it's cluttered with five logos, lacks a giant single brand mark, and the headline doesn't open with a name/quote.",
+ "refs": 7,
+ "secs": 307.5
+}
