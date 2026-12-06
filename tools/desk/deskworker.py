@@ -724,7 +724,25 @@ def pending():
               if r.get('status') == 'open' and rj(f"scan/asset-results/{r['id']}.json", {}).get('round', 0) < r.get('round', 1)]
     done = {b['id'] for b in jl('scan/inspo/breakdowns.jsonl')}
     inspo = [r for r in jl('scan/inspo/queue.jsonl') if r['id'] not in done]
+    inspo = [x for x in map(fb_image, inspo) if x]
     return gates, assets, inspo
+
+
+FBIMG = os.path.join(DESK, 'fbimg')  # Dec 6, 2026: Voyager's webdesk grabs FB post images here (~/webdesk-src/fbgrab.sh)
+
+
+def fb_image(r):
+    """FB posts queued without an image link: use the copy fbgrab saved, or wait for it (up to 6 h, then error as before)."""
+    if r.get('image_url') or 'facebook.com' not in (r.get('url') or ''):
+        return r
+    g = os.path.join(FBIMG, r['id'] + '.jpg')
+    if os.path.exists(g):
+        return {**r, 'image_url': 'file://' + g}
+    try:
+        age = time.time() - dt.datetime.fromisoformat(r.get('added') or '').timestamp()
+    except ValueError:
+        age = 1e9
+    return None if age < 6 * 3600 else r
 
 
 def pending_debates():

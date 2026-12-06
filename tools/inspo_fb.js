@@ -1,3 +1,5 @@
+// Dec 6, 2026: image_url is left empty on purpose. The browser tool hides the long numbers in every FB image link,
+// so the cloud queues the post link only and Voyager-1's webdesk (tools/desk/fbgrab.sh) saves the image from the post.
 // Competitor watch: read the posts a person sees on a Facebook page, in Zack's Chrome, on the page itself
 // (e.g. https://www.facebook.com/VideoCardz/). It scrolls like a reader for about 25 seconds and collects
 // each image post it sees, then returns {n, median, top_eng, posts}: only the posts at 2.5x+ the page's
@@ -22,7 +24,7 @@ window.__inspo = await (async () => {
       let url = [...a.querySelectorAll('a[href]')].map(x => x.href)
         .find(h => /\/posts\/|\/photos\/|photo\.php|story_fbid|pfbid/.test(h)) || '';
       url = url.split('?')[0] || (location.origin + location.pathname + '#img-' + img.src.split('/').pop().split('?')[0].slice(0, 40));
-      got.set(url, { url, image_url: img.src, text: msg ? msg.innerText.slice(0, 400) : (img.alt || ''),
+      got.set(url, { url, image_url: '', text: msg ? msg.innerText.slice(0, 400) : (img.alt || ''),
         reactions: counts.length ? counts[0] : 0,  // Facebook shows the reaction count first
         comments: lab(/post, ([\d.,]+[KM]?) comments?/i), shares: lab(/post, ([\d.,]+[KM]?) shares?/i) });
     }
