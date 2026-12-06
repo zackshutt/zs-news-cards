@@ -45,6 +45,161 @@
      "claude_case_for": "TEST RUN of the debate queue"
     }
    ]
+  },
+  {
+   "id": "1206-2157-878d",
+   "round": 1,
+   "status": "open",
+   "created": "2026-12-06T21:57:11+00:00",
+   "dials": "# Daily dials for Sun Dec 6, 2026 (from the 3:35am review)\n\nVoyager perfdesk scoreboard landed on time (first run with full history since Oct 14). Dec 5 cards are 6-21h old, so they're called early; Dec 4 is graded at 34-43h.\n\n## Yesterday in 3 lines\n- FB: 6 cards of 10 (PS5 refurb lab #21 6:18am, Discord 8:05, G.SKILL 8:50, RTX 20/30 INT8 mod 9:55, Hogwarts 5090 1:10pm, lab #22 Vineland data center 8:58pm) + 4 videos. Card $54.02 / 398K so far. RTX mod leads ($24.02 / 183K at 17h); Discord flopped ($1.08 / 10.8K at 19h).\n- Dec 4 graded at 36h+: Nvidia 621.47 driver $122.82 / 976K (about 10x the $12.59 card median), Nintendo game-key $40.22 / 235K. The other 4 prep cards (Roblox, Take-Two, Nadella, AMD old-card fix) all under $5.\n- X: 4 image posts of 3-4, 559K impressions, a record day. Hogwarts 5090 \"Reddit says flip it\" image hit 486K impr / 2.1K likes (about 10x our previous best X post). RTX mod 44.9K / 557 bookmarks.\n\n## Lean into (max 5, each with the evidence)\n1. Driver/app bugs on hardware people own NOW, 5:30-9:55am. Nvidia 621.40 $287 / 2.9M, Nvidia 621.47 $122.82 / 976K, Razer SSD $123.57, Nvidia hotfix $80 (n=4, all 6x+ median). psa-fix archetype median $48.48 (n=6) vs page $12.59. Today's Intel \"No Fix\" HT bug is this lane: give it the earliest open morning slot.\n2. Free tools/mods that give gamers something on hardware they own (gamer-win). RTX 20/30 INT8 mod $24.02 at 17h (already ~2x median) + 557 X bookmarks; gamer-win median $26.22 (n=6).\n3. The 5:30-6:25am",
+   "candidates": [
+    {
+     "n": 1,
+     "platform": "fb",
+     "slot": "5:30am",
+     "headline": "Valve's old games have a hole in them right now",
+     "story": "Players across Reddit, Steam forums and the Portal community are being warned not to play Source 1 multiplayer (TF2, CS:Source, CS:GO, Left 4 Dead 1/2, Portal 2 co-op) after reports of a remote code execution exploit that can run code on your PC through a server or P2P lobby. Valve has said nothing and there's no patch. Trending on X Dec 6. Reports are unverified so far.",
+     "take": "don't hop in a tf2 server tonight. valve hasn't said a word",
+     "crowd": "Gamers treat it as real and are telling each other to stay off Source 1 servers until Valve says something; anger at Valve for leaving 15-20 year old games unpatched",
+     "top_comments": [
+      "(415 likes, Pirat_Nation) A security vulnerability has been reported in games using Valve's Source 1 engine, including TF2, CS:Source and CS:GO",
+      "(r/Steam) Games to avoid for online gameplay for now: CSGO, L4D1 and 2, CS:Source, TF2, Portal 2 co-op. Until a word comes out from Valve play safe",
+      "(X) it is not justifiable to issue targeted emergency alerting at this time (skeptic)"
+     ],
+     "sources": [
+      "https://www.gamingbible.com/news/platform/steam/steam-exploit-vulnerable-pc-584250-20261206",
+      "https://www.gamebyte.com/portal-2-exploit-matchmaking-malware/",
+      "https://x.com/Pirat_Nation/status/2129533500583825703"
+     ],
+     "demand": 6,
+     "saga": "games/apps that can hurt your PC",
+     "claude_case_for": "PSA on games people own now with 'do this now' payoff (Lean 1, psa-fix median ~4x page). Valve is a tribal name. Morning slot before anyone patches."
+    },
+    {
+     "n": 2,
+     "platform": "fb",
+     "slot": "6:25am",
+     "headline": "ZeroHook: free tool that kills the overlays eating your FPS",
+     "story": "ZeroHook, a free open-source (GPL-3) Windows 10/11 tool, blocks overlay and capture DLLs (59 across 11 apps: Steam, Discord, NVIDIA, AMD, OBS, RTSS) and Game Bar from injecting into games. Fully reversible. Viral claim 'up to 34%' came from a user RDR2 test the dev later removed as not reproducible; the project's own verified benchmarks show ~1-8% average gains with bigger 1% low gains (AC Shadows 4K 4090 +8.3%). Pirat_Nation post 6.3K likes.",
+     "take": "your pc was fine. it was the overlays",
+     "crowd": "Gamers hate forced overlays and love free FPS; skeptics want clean-install benchmarks and note it's vibe-coded",
+     "top_comments": [
+      "(6.3K likes, Pirat_Nation) open-source ZeroHook claims up to 34% boost by blocking overlays",
+      "(X reply) I'd want to see that 33.7% on a clean Windows install before I trust it",
+      "(Pirat_Nation) Yeah its vibe-coded"
+     ],
+     "sources": [
+      "https://x.com/Pirat_Nation/status/2129380309913256199",
+      "https://pro-gamer.gg/zerohook-blocking-overlays-higher-gaming-fps-benchmarks-windows/",
+      "https://windowsforum.com/news/zerohook-blocks-gaming-overlays-on-windows-10-and-11-fps-benchmarks-and-risks.455529/"
+     ],
+     "demand": 6,
+     "saga": "free tools on hardware you own",
+     "claude_case_for": "Lean 2 gamer-win free tool, same lane as RTX INT8 mod ($24 at 17h, 557 X bookmarks). Plan to use honest numbers (up to 8% verified, better 1% lows) not the 34%."
+    },
+    {
+     "n": 3,
+     "platform": "fb",
+     "slot": "8:05am",
+     "headline": "Nintendo's physical Switch 2 games are turning into download codes",
+     "story": "Kirby and the World Beyond ($80, Nintendo's own game) ships as a Game-Key Card: the cart has no game on it, you download 9.7GB. Game File sources say a 64GB Switch 2 cart costs $17-20 to make vs ~$10-14 for a PS5 disc, and NAND shortages (AI demand) push more games to key cards. Nintendo: 'We determine the most suitable format for each game based on its content.'",
+     "take": "you paid $80 for a box with a download code in it",
+     "crowd": "Physical-media fans are furious; top line is 'its not physical if theres no game on it'",
+     "top_comments": [
+      "(Notebookcheck headline) Fans slam 9.7 GB Kirby and the World Beyond an $80 Switch 2 Game-Key Card",
+      "(r/NintendoSwitch) a game key card is just a $80 download code in a box",
+      "(Kotaku) Nintendo blames physical media costs"
+     ],
+     "sources": [
+      "https://kotaku.com/nintendo-kirby-world-beyond-game-key-card-physical-media-costs-2001002789",
+      "https://www.tweaktown.com/news/115078/switch-game-carts-cost-dollars20-to-produce-higher-costs-signal-bigger-shift-to-game-key-cards-and-digital/index.html",
+      "https://www.gamesradar.com/games/kirby/nintendo-responds-to-kirby-game-key-card-backlash-we-determine-the-most-suitable-format-for-each-game-based-on-its-content/"
+     ],
+     "demand": 5,
+     "saga": "Nintendo game-key cards",
+     "claude_case_for": "Alive saga: Nintendo game-key card card made $40 on Dec 4. Risk: our Kirby video did only $3.54 Dec 5, and story is ~5 days old."
+    },
+    {
+     "n": 4,
+     "platform": "fb",
+     "slot": "5:10pm",
+     "headline": "Someone is building their own NVIDIA driver for Windows",
+     "story": "nvdriver-windows, a clean-room open-source fork of a Rust NVIDIA driver, targets desktop and gaming (DX11/12, Vulkan, G-Sync, HDR) and aims to unlock features NVIDIA locks (NVENC limits, P2P). Linux version got a Tesla V100 +26% VRAM bandwidth. Repo is 2 days old, no releases, no arch has working status. Tom's Hardware Dec 6.",
+     "take": "nvidia locks it, the community unlocks it",
+     "crowd": "Excited about unlocking locked features but very skeptical it will work soon",
+     "top_comments": [
+      "(r/pcmasterrace 402) near ready? lol it was made 2 days ago",
+      "(watch desk) skeptical about stability and security"
+     ],
+     "sources": [
+      "https://www.tomshardware.com/pc-components/gpu-drivers/windows-is-getting-the-open-source-nvidia-gpu-driver-that-unlocks-huge-performance-gains-and-locked-features-in-linux-targets-desktop-and-gaming-use-while-unlocking-software-limitations",
+      "https://www.neowin.net/news/open-source-windows-nvidia-driver-near-ready--its-made-on-microsofts-favorite-language/"
+     ],
+     "demand": 5,
+     "saga": "drivers/apps",
+     "claude_case_for": "NVIDIA driver lane is the page's best earner; gamer-vs-NVIDIA framing. Honest risk: vaporware, nothing to install."
+    },
+    {
+     "n": 5,
+     "platform": "fb",
+     "slot": "6:40pm",
+     "headline": "Overclocker used Claude AI to find NVIDIA's hidden power cap on the RTX 3050",
+     "story": "SkatterBencher used Claude Code to find and bypass a hidden 37.5W power limit on an RTX 3050, ~18% higher FurMark score (Club386 says 23%). Wccftech, TweakTown Dec 3-4.",
+     "take": "nvidia put a leash on the 3050 and ai cut it",
+     "crowd": "Gamers side with the overclocker vs NVIDIA artificial limits",
+     "top_comments": [
+      "(150) NVIDIA really put a leash on the 3050 and SkatterBencher just cut it",
+      "(120) AI helping us beat the manufacturer is the plot twist we needed"
+     ],
+     "sources": [
+      "https://wccftech.com/overclocker-uses-claude-ai-to-unlock-hidden-nvidia-rtx-3050-power-limit-boosting-performance-by-nearly-18/",
+      "https://www.tweaktown.com/news/115071/overclocker-discovers-and-bypasses-hidden-rtx-3050-power-limit-using-claude-ai/index.html"
+     ],
+     "demand": 4,
+     "saga": "free unlocks",
+     "claude_case_for": "Wccftech FB 4.3x; gamer-win unlock. Weak: 3 days old, one specific modified card, not something viewers can do."
+    },
+    {
+     "n": 6,
+     "platform": "fb",
+     "slot": "5:10pm",
+     "headline": "EA is working on anti-cheat for SteamOS",
+     "story": "An EA Javelin anti-cheat job listing mentions SteamOS/Linux/Proton support, which could unblock Battlefield 6 and Skate on Steam Deck. Reddit r/SteamDeck and r/linux_gaming top posts Dec 5. Earlier listing in March 2026 also mentioned Linux/Proton.",
+     "take": "the last wall between steam deck and battlefield is coming down",
+     "crowd": "Steam Deck owners ecstatic, anti-cheat was the only blocker",
+     "top_comments": [
+      "(234) Finally. Its so absurd that you cant play Skate on a Steam Deck because of an anticheat",
+      "(90) A couple driver updates and some anticheat support and Linux might become the platform for gamers"
+     ],
+     "sources": [
+      "https://www.reddit.com/r/SteamDeck/comments/1yduiyq/ea_is_working_on_bringing_anticheat_support_to/",
+      "https://www.gamingonlinux.com/2026/03/ea-javelin-anticheat-job-listing-mentions-future-support-for-linux-and-proton/page=1"
+     ],
+     "demand": 5,
+     "saga": "SteamOS / Linux gaming",
+     "claude_case_for": "Gamer-win with a big brand. Risk: job listing only, partly recirc of March news, Steam Deck niche-ish."
+    },
+    {
+     "n": 7,
+     "platform": "fb",
+     "slot": "6:40pm",
+     "headline": "Geoff Keighley says The Game Awards will reveal tech that could 'change your future'",
+     "story": "TGA 2026 teased a mystery 'SOUL' technology reveal Keighley says could literally change your future; fans speculate AI or crypto, others think it's a Ken Levine Judas tease. Notebookcheck, MP1st.",
+     "take": "every time someone says 'change your future' its ai or nfts",
+     "crowd": "Skeptical and mocking: expects AI/crypto pitch or another overhyped trailer",
+     "top_comments": [
+      "(409) Watch them do all this and they don't even announce a release date",
+      "(60) he's setting himself up for another Highguard moment"
+     ],
+     "sources": [
+      "https://www.notebookcheck.net/Cryptic-Game-Awards-2026-teaser-sparks-AI-and-cryptocurrency-speculation.1468433.0.html",
+      "https://mp1st.com/?p=318857"
+     ],
+     "demand": 4,
+     "saga": "AI vs gamers",
+     "claude_case_for": "Keighley is a face gamers know, crowd is unified (mocking AI hype); TGA week traffic. Weak: speculation, no stakes."
+    }
+   ]
   }
  ]
 }
