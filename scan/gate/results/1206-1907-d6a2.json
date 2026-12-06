@@ -1,0 +1,39 @@
+{
+ "id": "1206-1907-d6a2",
+ "card": "2026-12-06-gamestop-ebay-vault-fb.png",
+ "round": 1,
+ "mode": "enforce",
+ "at": "2026-12-06T19:09:02+00:00",
+ "checks": {
+  "story": [
+   2,
+   "Tribal (gamers vs GameStop/eBay) and company-vs-gamers, but it's industry/business auction news with no direct stake to the viewer's own PC, console, games, data or money"
+  ],
+  "subject": [
+   0,
+   "GameStop logo and a recreated statement fill the photo area; no known face, real screenshot, or hardware big enough to read in half a second; Zack's face is a tiny thumbnail"
+  ],
+  "receipt": [
+   1,
+   "The mock rejection letter is the intended proof, but at phone size the text is too small and cluttered to read as a receipt"
+  ],
+  "headline": [
+   0,
+   "No famous name or quote in the first words; it's a long safe summary/hedge that won't read at phone size"
+  ],
+  "punch": [
+   1,
+   "Red/yellow contrast is loud but the layout is busier and more homemade than the clean giant-logo-plus-receipt references"
+  ]
+ },
+ "score": 3.3,
+ "verdict": "miss",
+ "one_line": "It reads like a dry business/industry memo with an unreadable statement and no face or hardware to stop the scroll.",
+ "fixes": [
+  "pick a stronger story",
+  "put Ryan Cohen or a GameStop face close-up in the photo area instead of the logo",
+  "make one readable receipt clip with the $100M boxed and lead the headline with the villain/quote"
+ ],
+ "refs": 7,
+ "secs": 223.7
+}
