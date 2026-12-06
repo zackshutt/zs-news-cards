@@ -833,10 +833,13 @@
    "tag": "deck-oled",
    "direction": "Steam Deck OLED console with a game on screen, dark moody background, the whole device in frame",
    "avoid": "hands covering screen, watermarks, renders with text",
-   "queries": [],
+   "queries": [
+    "Steam Deck OLED",
+    "Steam Deck OLED console photo"
+   ],
    "like": "",
-   "round": 1,
-   "feedback": "",
+   "round": 2,
+   "feedback": "round 1 searched 0 images, retry with these queries",
    "status": "open",
    "created": "2026-12-06T04:20:07+00:00"
   },
