@@ -1,0 +1,40 @@
+{
+ "id": "1206-0449-5efc",
+ "card": "2026-12-06-youtube-ai-music-v2-fb.png",
+ "round": 1,
+ "mode": "enforce",
+ "at": "2026-12-06T04:50:06+00:00",
+ "checks": {
+  "story": [
+   1,
+   "tribal gamers-vs-YouTube anger exists, but it is industry/business royalty news with no direct PC/gamer/console stakes and no clear winning kind"
+  ],
+  "subject": [
+   0,
+   "AI-generated robot hand and waveform on an ai-art background; Zack's face is only a tiny circle, no real screenshot, hardware, or famous face filling the frame"
+  ],
+  "receipt": [
+   1,
+   "one readable Kotaku quote box proves the royalty cut; no second readable proof clip"
+  ],
+  "headline": [
+   2,
+   "leads with YOUTUBE and the money/payout stakes, readable at phone size"
+  ],
+  "punch": [
+   1,
+   "high-contrast red/yellow but busy and homemade-looking next to the clean reference bangers"
+  ]
+ },
+ "score": 4.2,
+ "verdict": "miss",
+ "one_line": "The AI-art robot-hand subject and weak industry-news story cannot be saved by a readable headline.",
+ "fixes": [
+  "pick a stronger story",
+  "replace the AI robot-hand background with a real YouTube/creator screenshot or a famous face filling the frame",
+  "add a second readable receipt clip showing the voice-clone detection or royalty terms"
+ ],
+ "closest_reference": "our Discord RAM banger (image 2) — weaker",
+ "refs": 7,
+ "secs": 140.0
+}
