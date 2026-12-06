@@ -816,10 +816,13 @@
    "tag": "ytmusic",
    "direction": "YouTube Music red logo or the app open on a phone, dark background, crisp, logo readable",
    "avoid": "people's faces, watermarks, other brands",
-   "queries": [],
+   "queries": [
+    "YouTube Music logo",
+    "YouTube Music app phone"
+   ],
    "like": "",
-   "round": 1,
-   "feedback": "",
+   "round": 2,
+   "feedback": "round 1 searched 0 images, retry with these queries",
    "status": "open",
    "created": "2026-12-06T04:20:05+00:00"
   },
