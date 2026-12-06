@@ -1,0 +1,164 @@
+{
+ "id": "1206-0423-1eaf",
+ "subject": "a desktop CPU processor chip on a motherboard socket with a glowing red crack of light across it",
+ "rounds": [
+  {
+   "round": 1,
+   "model": "z-image-turbo",
+   "format": "fb",
+   "generated": 11,
+   "scored": 11,
+   "eligible": 11,
+   "best_score": 9.2,
+   "brain": "ok",
+   "advice": "Next round should use a bare-die CPU (no heatsink) with one unbroken red crack and minimal background detail so the headline stays dominant.",
+   "secs": 437.9,
+   "gen_secs": 280.9,
+   "direction": "dramatic dark close-up, blue and red rim light, glitch sparks, chip fills the frame, no text",
+   "concepts": [
+    "Literal Crack: A silver Intel processor chip rests in a dark motherboard socket. A jagged, glowing red crack splits the center of the silicon die. Blue rim light outlines the metallic edges. Glitch sparks fly from the fracture. The background is a deep, empty black void above the hardware. High contrast macro shot, cinematic photograph, shallow depth of field, dramatic lighting, high detail",
+    "Digital Decay: Close-up of a CPU socket with a damaged processor. Neon red light bleeds through a fracture in the metal casing. Cyan blue rim lighting highlights the gold pins. Digital artifacting and static sparks surround the broken area. The upper portion of the frame is a smooth, dark gradient. Minimalist tech aesthetic, cinematic photograph, shallow depth of field, dramatic lighting, high detail",
+    "Thermal Stress: A desktop CPU sits in a socket, emitting intense red heat distortion. A bright fissure runs diagonally across the integrated heat spreader. Cool blue ambient light reflects off the surrounding circuitry. Small electric arcs crackle near the damage. The top third is a shadowy, featureless dark space. Dramatic lighting, cinematic photograph, shallow depth of field, dramatic lighting, high detail",
+    "Broken Logic: Macro view of a processor chip with a glowing red fracture. Blue neon strips frame the sides. Sparks erupt from the crack like tiny lightning bolts. The background is a solid, dark matte black field above the object. Clean, sharp focus on the hardware, cinematic photograph, shallow depth of field, dramatic lighting, high detail",
+    "Silicon Shatter: A silver processor rests in a black socket. A vibrant red crack illuminates the interior silicon. Blue rim lights accentuate the geometric edges. Electrical glitches and sparks float in the air. The upper area is a calm, dark void. High contrast, photorealistic material details, cinematic photograph, shallow depth of field, dramatic lighting, high detail",
+    "System Failure: Extreme close-up of a CPU in a socket. A bright red fracture lines the chip surface. Blue backlighting creates a stark silhouette effect. Glitch sparks scatter around the damage. The top third is a deep, empty black background. Sharp focus on the metallic texture. Dramatic and ominous, cinematic photograph, shallow depth of field, dramatic lighting, high detail"
+   ],
+   "all": [
+    {
+     "n": 2,
+     "score": 6.8,
+     "concept": "Digital Decay",
+     "note": "Strong dramatic composition with excellent top space, but the AI-generated text artifacts on the chip surface and floating holographic UI elements slightly reduce the clean, realistic aesthetic.",
+     "face": false
+    },
+    {
+     "n": 3,
+     "score": 9.2,
+     "concept": "Thermal Stress",
+     "note": "Perfect subject match with dramatic lighting, but the bottom right corner has a slightly melted/spark artifact that looks like a minor AI glitch.",
+     "face": false
+    },
+    {
+     "n": 4,
+     "score": 8.3,
+     "concept": "Broken Logic",
+     "note": "Strong dramatic composition with perfect lighting, but the chip is floating in space rather than seated in a motherboard socket as requested.",
+     "face": false
+    },
+    {
+     "n": 5,
+     "score": 8.8,
+     "concept": "Silicon Shatter",
+     "note": "Strong dramatic close-up with glowing red crack and rim lighting, but the chip interior has slightly warped geometry and faint pattern artifacts that hint at AI generation.",
+     "face": false
+    },
+    {
+     "n": 6,
+     "score": 6.7,
+     "concept": "System Failure",
+     "note": "Strong dramatic CPU close-up with glowing red crack and sparks, but faint illegible text along the bottom edge and slightly warped pin rows suggest AI artifacts.",
+     "face": false
+    },
+    {
+     "n": 7,
+     "score": 6.8,
+     "concept": "Literal Crack",
+     "note": "Strong dramatic composition with perfect framing, but the illegible text on the chip and motherboard prevents a perfect clean score.",
+     "face": false
+    },
+    {
+     "n": 8,
+     "score": 6.8,
+     "concept": "Digital Decay",
+     "note": "Strong dramatic composition with glowing red crack, but includes unwanted digital glitch text on the right that violates the 'no text' direction.",
+     "face": false
+    },
+    {
+     "n": 9,
+     "score": 8.3,
+     "concept": "Thermal Stress",
+     "note": "Strong dramatic lighting and subject match, but the circuitry texture is slightly too smooth and uniform, giving it a synthetic AI look.",
+     "face": false
+    },
+    {
+     "n": 10,
+     "score": 6.8,
+     "concept": "Broken Logic",
+     "note": "Strong dramatic composition with clear subject, but small illegible text on the chip surface and minor AI artifacts reduce technical cleanliness.",
+     "face": false
+    },
+    {
+     "n": 11,
+     "score": 8.3,
+     "concept": "Silicon Shatter",
+     "note": "Strong dramatic composition with glowing red crack and rim light, but the chip is stylized and not clearly a recognizable CPU.",
+     "face": false
+    },
+    {
+     "n": 12,
+     "score": 6.8,
+     "concept": "System Failure",
+     "note": "Strong dramatic composition with excellent lighting, but the central pin array is rendered as a solid block rather than individual pins, and there is a small illegible text mark near the bottom left.",
+     "face": false
+    }
+   ],
+   "sheet": "assets/art/1206-0423-1eaf/r1-sheet.jpg",
+   "candidates": [
+    {
+     "file": "assets/art/1206-0423-1eaf/r1a.jpg",
+     "rank": 1,
+     "score": 8.3,
+     "match": 9,
+     "scroll_stop": 8,
+     "clean": 7,
+     "headline_room": 9,
+     "note": "Strong dramatic composition with perfect lighting, but the chip is floating in space rather than seated in a motherboard socket as requested.",
+     "brain_why": "Cleanest match to the brief: bare CPU die, bold red crack, blue rim light, sparks, fills the frame and reads instantly at phone size.",
+     "concept": "Broken Logic",
+     "prompt": "Macro view of a processor chip with a glowing red fracture. Blue neon strips frame the sides. Sparks erupt from the crack like tiny lightning bolts. The background is a solid, dark matte black field above the object. Clean, sharp focus on the hardware, cinematic photograph, shallow depth of field, dramatic lighting, high detail",
+     "seed": 2093090578,
+     "option": 4,
+     "source": "ai:z-image-turbo",
+     "size": "1088x1360"
+    },
+    {
+     "file": "assets/art/1206-0423-1eaf/r1b.jpg",
+     "rank": 2,
+     "score": 8.8,
+     "match": 9,
+     "scroll_stop": 9,
+     "clean": 8,
+     "headline_room": 9,
+     "note": "Strong dramatic close-up with glowing red crack and rim lighting, but the chip interior has slightly warped geometry and faint pattern artifacts that hint at AI generation.",
+     "brain_why": "Strong blue/red rim lighting with a clear internal crack and sparks; socketed look reads as CPU hardware without clutter.",
+     "concept": "Silicon Shatter",
+     "prompt": "A silver processor rests in a black socket. A vibrant red crack illuminates the interior silicon. Blue rim lights accentuate the geometric edges. Electrical glitches and sparks float in the air. The upper area is a calm, dark void. High contrast, photorealistic material details, cinematic photograph, shallow depth of field, dramatic lighting, high detail",
+     "seed": 2093090679,
+     "option": 5,
+     "source": "ai:z-image-turbo",
+     "size": "1088x1360"
+    },
+    {
+     "file": "assets/art/1206-0423-1eaf/r1c.jpg",
+     "rank": 3,
+     "score": 9.2,
+     "match": 10,
+     "scroll_stop": 9,
+     "clean": 8,
+     "headline_room": 9,
+     "note": "Perfect subject match with dramatic lighting, but the bottom right corner has a slightly melted/spark artifact that looks like a minor AI glitch.",
+     "brain_why": "Dramatic red crack across the processor on a dark board, though the heatsink fins add slight noise at small scale.",
+     "concept": "Thermal Stress",
+     "prompt": "A desktop CPU sits in a socket, emitting intense red heat distortion. A bright fissure runs diagonally across the integrated heat spreader. Cool blue ambient light reflects off the surrounding circuitry. Small electric arcs crackle near the damage. The top third is a shadowy, featureless dark space. Dramatic lighting, cinematic photograph, shallow depth of field, dramatic lighting, high detail",
+     "seed": 2093090477,
+     "option": 3,
+     "source": "ai:z-image-turbo",
+     "size": "1088x1360"
+    }
+   ]
+  }
+ ],
+ "round": 1,
+ "status": "answered",
+ "at": "2026-12-06T04:31:11+00:00"
+}
