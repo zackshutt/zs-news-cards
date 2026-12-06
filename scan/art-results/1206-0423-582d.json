@@ -1,0 +1,171 @@
+{
+ "id": "1206-0423-582d",
+ "subject": "a stack of small red video game cartridges next to a pile of glowing memory chips",
+ "rounds": [
+  {
+   "round": 1,
+   "model": "z-image-turbo",
+   "format": "fb",
+   "generated": 12,
+   "scored": 12,
+   "eligible": 8,
+   "best_score": 9.4,
+   "brain": "ok",
+   "advice": "Next round: one clean stack of cartridges beside a single neat pile of glowing chips, more empty top third for the headline, less floating/scatter.",
+   "secs": 308.7,
+   "gen_secs": 227.0,
+   "direction": "dark background, dramatic red light, close-up, product hero shot, no text, no logos",
+   "concepts": [
+    "Literal Stack: A towering stack of small red video game cartridges stands vertically on a matte black surface. Beside it, a scattered pile of glowing blue memory chips emits a soft neon light. Dark background with dramatic red rim lighting highlighting the edges of the plastic cases. Close-up product hero shot. The top third is calm, dark, and empty space. High contrast between the red plastic and the blue glow, cinematic photograph, shallow depth of field, dramatic lighting, high detail",
+    "Metallic Contrast: Shiny red game cartridges lean heavily against a mound of silver memory chips. The chips radiate intense white and blue light, casting long shadows. Deep crimson backlight illuminates the scene from behind. The setting is a dark, reflective studio floor. The composition places the objects in the lower two-thirds. The upper third remains a smooth, dark, uncluttered void. Sharp focus on the texture of the plastic and metal, cinematic photograph, shallow depth of field, dramatic lighting, high detail",
+    "Macro Details: Extreme close-up of red cartridge edges interlocking with golden memory chip pins. Glowing blue diodes on the chips create a starburst effect. Red ambient light washes over the scene. The background is a deep, void-like black. The subject occupies the bottom two-thirds of the frame. The top third is pure, dark negative space. Materials look tactile and expensive. Lighting emphasizes the physical weight and cost of the components, cinematic photograph, shallow depth of field, dramatic lighting, high detail",
+    "Floating Elements: Red game cartridges and memory chips float in mid-air against a black backdrop. Blue light glows from within the chip pile, illuminating the red plastic from below. Dramatic red spotlights from the side create sharp highlights. The arrangement forms a chaotic but balanced shape. The lower two-thirds contain the floating items. The top third is a calm, dark, empty void. High dynamic range lighting, cinematic photograph, shallow depth of field, dramatic lighting, high detail",
+    "Silhouette Drama: A dark silhouette of a hand reaches toward a pile of glowing memory chips. Next to the hand, red video game cartridges stand upright. The chips emit bright blue light, backlighting the hand. Red light accents the edges of the cartridges. The background is pitch black. The subject sits in the lower two-thirds. The top third is empty and dark. The image conveys tension and value through light and shadow, cinematic photograph, shallow depth of field, dramatic lighting, high detail",
+    "Abstract Metaphor: Red game cartridges are arranged like building blocks next to a glowing mound of memory chips. The chips pulse with electric blue energy. Red laser lines cut through the dark air, connecting the objects. The setting is a minimal dark studio. The composition anchors the items in the lower two-thirds. The top third is a smooth, dark, empty background. The lighting creates a sense of premium cost and technical scarcity. Sharp, clean lines and vibrant colors, cinematic photograph, shallow depth of field, dramatic lighting, high detail"
+   ],
+   "all": [
+    {
+     "n": 1,
+     "score": 9.1,
+     "concept": "Literal Stack",
+     "note": "Perfectly matches the prompt with a sharp red cartridge stack and glowing chips, but the background is slightly too busy in the top-left corner for optimal headline placement.",
+     "face": false
+    },
+    {
+     "n": 2,
+     "score": 9.4,
+     "concept": "Metallic Contrast",
+     "note": "Perfect product hero shot with clean lighting and ample top space, but the memory chips are slightly overexposed and lack fine detail.",
+     "face": false
+    },
+    {
+     "n": 3,
+     "score": 3.0,
+     "concept": "Macro Details",
+     "note": "Shows a red RAM stick with glowing lights, but completely misses the requested cartridges and pile of chips.",
+     "face": false
+    },
+    {
+     "n": 4,
+     "score": 8.5,
+     "concept": "Floating Elements",
+     "note": "Excellent dramatic lighting and composition, but the 'glowing memory chips' are actually just the connector pins of the cartridges, so the pile is entirely one object type rather than two distinct ones.",
+     "face": false
+    },
+    {
+     "n": 5,
+     "score": 6.6,
+     "concept": "Silhouette Drama",
+     "note": "The image captures the mood and subject well, but the hand anatomy is slightly distorted and the label text on the cartridge is garbled, which are clear AI artifacts.",
+     "face": false
+    },
+    {
+     "n": 6,
+     "score": 3.0,
+     "concept": "Abstract Metaphor",
+     "note": "Shows glowing chips and red blocks, but the blocks are clearly Lego bricks, not game cartridges.",
+     "face": false
+    },
+    {
+     "n": 7,
+     "score": 8.7,
+     "concept": "Literal Stack",
+     "note": "Excellent product shot with perfect lighting and composition, but the red stack appears to be solid rectangular blocks rather than distinct game cartridges with labels.",
+     "face": false
+    },
+    {
+     "n": 8,
+     "score": 7.7,
+     "concept": "Metallic Contrast",
+     "note": "Excellent product shot with perfect lighting and composition, but the faint embossed text on the cartridge label technically violates the 'no text' constraint.",
+     "face": false
+    },
+    {
+     "n": 9,
+     "score": 3.0,
+     "concept": "Macro Details",
+     "note": "The image is a high-quality macro shot of a red GPU, but it completely fails the prompt by showing a single object instead of a stack of cartridges and memory chips.",
+     "face": false
+    },
+    {
+     "n": 10,
+     "score": 8.3,
+     "concept": "Floating Elements",
+     "note": "Excellent composition and lighting, but the floating cartridge on the left is slightly warped and the central chip has minor geometric artifacts.",
+     "face": false
+    },
+    {
+     "n": 11,
+     "score": 7.2,
+     "concept": "Silhouette Drama",
+     "note": "Excellent moody composition with a hand and glowing chips, but the cartridges in the background have illegible text labels which technically violates the 'no text' direction.",
+     "face": false
+    },
+    {
+     "n": 12,
+     "score": 3.0,
+     "concept": "Abstract Metaphor",
+     "note": "Shows a glowing chip and red blocks, but fails the specific subject request for cartridges and a pile of chips.",
+     "face": false
+    }
+   ],
+   "sheet": "assets/art/1206-0423-582d/r1-sheet.jpg",
+   "candidates": [
+    {
+     "file": "assets/art/1206-0423-582d/r1a.jpg",
+     "rank": 1,
+     "score": 9.1,
+     "match": 10,
+     "scroll_stop": 8,
+     "clean": 9,
+     "headline_room": 9,
+     "note": "Perfectly matches the prompt with a sharp red cartridge stack and glowing chips, but the background is slightly too busy in the top-left corner for optimal headline placement.",
+     "brain_why": "Tall red cartridge stack is an instant hero subject with RAM chips at the base; clean, high-contrast read at phone size.",
+     "concept": "Literal Stack",
+     "prompt": "A towering stack of small red video game cartridges stands vertically on a matte black surface. Beside it, a scattered pile of glowing blue memory chips emits a soft neon light. Dark background with dramatic red rim lighting highlighting the edges of the plastic cases. Close-up product hero shot. The top third is calm, dark, and empty space. High contrast between the red plastic and the blue glow, cinematic photograph, shallow depth of field, dramatic lighting, high detail",
+     "seed": 313009384,
+     "option": 1,
+     "source": "ai:z-image-turbo",
+     "size": "1088x1360"
+    },
+    {
+     "file": "assets/art/1206-0423-582d/r1b.jpg",
+     "rank": 2,
+     "score": 9.4,
+     "match": 10,
+     "scroll_stop": 9,
+     "clean": 9,
+     "headline_room": 9,
+     "note": "Perfect product hero shot with clean lighting and ample top space, but the memory chips are slightly overexposed and lack fine detail.",
+     "brain_why": "Leaning cartridges beside memory modules give clear subject depth and dramatic red side-lighting without clutter.",
+     "concept": "Metallic Contrast",
+     "prompt": "Shiny red game cartridges lean heavily against a mound of silver memory chips. The chips radiate intense white and blue light, casting long shadows. Deep crimson backlight illuminates the scene from behind. The setting is a dark, reflective studio floor. The composition places the objects in the lower two-thirds. The upper third remains a smooth, dark, uncluttered void. Sharp focus on the texture of the plastic and metal, cinematic photograph, shallow depth of field, dramatic lighting, high detail",
+     "seed": 313009485,
+     "option": 2,
+     "source": "ai:z-image-turbo",
+     "size": "1088x1360"
+    },
+    {
+     "file": "assets/art/1206-0423-582d/r1c.jpg",
+     "rank": 3,
+     "score": 8.7,
+     "match": 9,
+     "scroll_stop": 8,
+     "clean": 9,
+     "headline_room": 9,
+     "note": "Excellent product shot with perfect lighting and composition, but the red stack appears to be solid rectangular blocks rather than distinct game cartridges with labels.",
+     "brain_why": "Neat cartridge column next to scattered glowing chips reads as a direct cost/supply comparison with strong silhouette.",
+     "concept": "Literal Stack",
+     "prompt": "A towering stack of small red video game cartridges stands vertically on a matte black surface. Beside it, a scattered pile of glowing blue memory chips emits a soft neon light. Dark background with dramatic red rim lighting highlighting the edges of the plastic cases. Close-up product hero shot. The top third is calm, dark, and empty space. High contrast between the red plastic and the blue glow, cinematic photograph, shallow depth of field, dramatic lighting, high detail",
+     "seed": 313017303,
+     "option": 7,
+     "source": "ai:z-image-turbo",
+     "size": "1088x1360"
+    }
+   ]
+  }
+ ],
+ "round": 1,
+ "status": "answered",
+ "at": "2026-12-06T04:50:56+00:00"
+}
