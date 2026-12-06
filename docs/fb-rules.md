@@ -2,7 +2,7 @@
 
 From a study of every Zack Shutt FB post since Oct 14, 2026 (Voyager tagged each image and story; tags compared with real results). BINDING for the scan, the card prep and the 9pm lab. Where an older doc disagrees (including the Dec 1 recalibration on receipts and subject size), this wins. Re-check monthly.
 
-## STORY DEMAND checklist (score before building; 0 to 7, minus 1 for a loser)
+## STORY DEMAND checklist (score before building; 0 to 7, minus 1 for each loser line)
 +1 tribal: gamers vs a company or person they love or hate
 +1 direct stakes: it hits the viewer's own PC, console, games, data or money
 +1 winning kind: villain quote, PSA/fix, company vs gamers, gamer win, leak/rumor, or a new chapter of a running saga
@@ -11,6 +11,7 @@ From a study of every Zack Shutt FB post since Oct 14, 2026 (Voyager tagged each
 +1 at least one readable receipt clip
 +1 headline starts with the name or a quote
 -1 industry/business, price or data with no villain, or nostalgia
+-1 niche audience: only one game's players, old or discontinued hardware, one region, or an exec gamers don't know (Dec 6 review: Roblox anti-cheat, AMD RX 400/500 fix, Twitch CEO, Xerox, HL3 maps all flopped at demand 6-7, n=5 over Dec 3-4)
 
 6 or 7 = best slots (5:45 to 8:50am). 5 = build. 4 = only if nothing better. 3 or less = don't build.
 The brain's blind "how far will it spread" gut score did NOT predict results. Use the checklist.
