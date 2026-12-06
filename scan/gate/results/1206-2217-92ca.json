@@ -1,0 +1,40 @@
+{
+ "id": "1206-2217-92ca",
+ "card": "2026-12-07-zerohook-v2-fb.png",
+ "round": 1,
+ "mode": "enforce",
+ "at": "2026-12-06T22:18:32+00:00",
+ "checks": {
+  "story": [
+   4,
+   "Gamer-win fix with direct stakes (FPS on the viewer's own PC), tribal gamers vs Steam/Discord/NVIDIA, and none of the loser story types."
+  ],
+  "subject": [
+   2,
+   "Real ZeroHook UI screenshot that is readable at phone size; not an emoji, clip art, or plain gradient."
+  ],
+  "receipt": [
+   2,
+   "Multiple readable proof clips (192/192 blocked, 46/46 DVR off, 96→104 FPS) that substantiate the claim."
+  ],
+  "headline": [
+   2,
+   "Famous villain names (Steam, Discord, NVIDIA) lead with the stakes and are large enough to read at phone size."
+  ],
+  "punch": [
+   1,
+   "High-contrast yellow on dark, but the layout is busy/cluttered with several highlight boxes plus a floating quote card, and Zack's face is a tiny circle rather than frame-filling, so it loses to the clean bangers at half a second."
+  ]
+ },
+ "score": 9.2,
+ "verdict": "maybe",
+ "one_line": "The story and receipts are genuinely strong, but the cluttered UI-plus-overlay-card design and tiny face cost the scroll-stopping punch of the top references.",
+ "fixes": [
+  "Make Zack's face (or a gamer reaction face) fill the photo area per the face-first sourcing order instead of a tiny bottom-left circle.",
+  "Collapse to one big, boxed receipt clip (96 → 104 FPS) and remove the extra highlighted UI blocks and floating quote card so it reads at a glance.",
+  "Raise contrast/saturation and simplify the composition to match the clean, giant-mark-plus-single-receipt banger format."
+ ],
+ "closest_reference": "Most like the Discord RAM banger (giant brand mark + one clean receipt + big headline), but weaker because it substitutes a cluttered software UI and tiny face for a frame-filling face/logo and a single readable receipt.",
+ "refs": 7,
+ "secs": 265.6
+}
