@@ -7,13 +7,23 @@ Cloud Claude directs and judges; Voyager does the downloading and the grinding. 
 | Queue (cloud writes) | Cloud tool | Voyager answers | What Voyager does |
 |---|---|---|---|
 | `scan/gate/requests.json` | `tools/gate.py` | `scan/gate/results/<id>.json` | Brain (Nemotron VL, Voyager-2) scores the draft card next to our FB bangers + the top recent competitor posts: five checks (story 0-4; subject, receipt, headline, punch 0-2; Dec 4 recalibration), score 0-10, verdict, up to 3 fixes. About 1 to 2 min. |
-| `scan/asset-requests.json` | `tools/assetreq.py` | `scan/asset-results/<id>.json` + `assets/req/<id>/r<round><a/b/c>.jpg` | Any non-face image: Brave image search, size/sharpness gate, near-duplicate check, local qwen vision scores match / scroll-stop / clean, top 3 filed. Each later round skips what it already showed. |
+| `scan/asset-requests.json` | `tools/assetreq.py` | `scan/asset-results/<id>.json` + `assets/req/<id>/r<round><a/b/c>.jpg` | Any non-face image: Brave image search plus the fallback chain below (all sources at once), size/sharpness gate, near-duplicate check, local qwen vision scores match / scroll-stop / clean, top 3 filed (each says `via` which source). Each later round skips what it already showed. |
 | `scan/debate/requests.json` | `tools/debate.py` | `scan/debate/results/<id>.json` | SLATE DEBATE (Dec 6, 2026). Round 1: brain + qwen each make the strongest honest case AGAINST every candidate story (kill 0-10, better angle), all candidates in parallel. Round 2: Claude rebuts, both vote keep/kill + survive 0-10 + one-line case against. About 2-5 min a round. |
 | `scan/inspo/queue.jsonl` | `tools/inspo.py` | `scan/inspo/breakdowns.jsonl` + `scan/inspo/img/<id>.jpg` | Downloads each competitor post image, keeps a 640px reference copy, brain says why it works and the one move to steal. Max 3 per pass, never while a gate is waiting. |
 
 **Dec 4, 2026:** every FB card follows `docs/fb-rules.md` (binding; score STORY DEMAND before building). The gate checks the story too.
 
 Faces stay on `tools/facereq.py` (facefinder container, unchanged).
+
+## Asset image sources (Dec 6, 2026)
+Brave went dark Dec 6 (HTTP 402 `CREDIT_EXHAUSTED`: the prepaid Brave Search credit ran out; the key is fine) and every asset request came back `searched 0`. Now `do_asset` asks every source at once in a thread pool, and every image still goes through the same size/sharpness gate and qwen vision score:
+1. **outlet**: the request's `source_url` (`assetreq.py ask --url ...`, pass the story link!). The desk fetches the page and takes `og:image` / `twitter:image` (size floor 600 px instead of 900, it's the story's own image).
+2. **browser**: if the outlet blocks the desk, has no og:image, or the link is a facebook.com post, the desk drops `~/newsdesk/desk/assetgrab/todo/<id>.json`; Voyager-1 cron (every minute) `~/webdesk-src/assetgrab.sh` runs `fbgrab.py` in the webdesk `web` Chrome (read-only visit, og:image first, else the biggest image) and leaves `assetgrab/out/<id>.jpg` or `<id>.fail`. The desk waits up to `ASSETGRAB_WAIT` (150 s). Log `~/webdesk/assetgrab/assetgrab.log`.
+3. **brave**: Brave image search for each query. On 401/402/403 it's skipped for `BRAVE_RETRY_SEC` (15 min) so a dead key doesn't slow anything. `BRAVE_OFF=1` turns it off (testing).
+4. **steam**: game-ish requests (kind game/screenshot, or game words in the subject): Steam store search -> up to 2 matching apps -> library hero + 1920x1080 screenshots.
+5. **commons**: Wikimedia Commons search (no key; long subjects are shortened to 4/3/2 words because Commons ANDs every word).
+Qwen scores up to `VISION_MAX` (20) images per round, picked round-robin across sources. The round in `scan/asset-results/<id>.json` has `sources` (count per source, plus `brave_down` with the reason when Brave is out).
+Brave out of credit: top up the prepaid balance at https://api-dashboard.search.brave.com (Billing). Same key keeps working, no restart. Facefinder uses the same key and has no fallback, so face requests stay dark until then.
 
 ## The loop, per card (hourly scan)
 1. Pick the story; check `python3 tools/inspo.py top --days 7` for what's winning right now.

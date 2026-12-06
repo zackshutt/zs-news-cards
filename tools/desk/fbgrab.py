@@ -9,7 +9,8 @@ import asyncio, datetime, json, os
 from playwright.async_api import async_playwright
 
 CDP = 'http://127.0.0.1:9221'
-OUT = '/data/fbgrab'
+OUT = os.environ.get('FBGRAB_OUT', '/data/fbgrab')  # assetgrab.sh (Dec 6) reuses this with /data/assetgrab
+PREFER_OG = os.environ.get('FBGRAB_PREFER_OG') == '1'  # news articles: the og:image is the hero, ads are bigger
 LOG = '/data/logs/actions.jsonl'
 PAR = 4
 BIGGEST = """() => {
@@ -59,7 +60,10 @@ async def one(ctx, it):
                 await page.mouse.wheel(0, 1600)
                 await page.wait_for_timeout(1800)
         else:
-            src = await page.evaluate(BIGGEST)
+            src = ''
+            if PREFER_OG:
+                src = await page.evaluate("() => { const m = document.querySelector('meta[property=\"og:image\"], meta[name=\"twitter:image\"]'); return m ? m.content : ''; }")
+            src = src or await page.evaluate(BIGGEST)
         if not src:
             return it['id'], 'no image on page'
         r = await page.request.get(src, timeout=30000)

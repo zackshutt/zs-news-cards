@@ -5,7 +5,8 @@ Answers three kinds of work the cloud card runs drop into zackshutt/zs-news-card
   1. GATE   scan/gate/requests.json     -> scan/gate/results/<id>.json
      The brain scores a draft card next to our FB bangers + the best recent competitor posts.
   2. ASSET  scan/asset-requests.json    -> scan/asset-results/<id>.json + assets/req/<id>/r<round><a|b|c>.jpg
-     Any non-face image (product, game moment, event/stage, scene). Brave image search, size/sharpness
+     Any non-face image (product, game moment, event/stage, scene). Brave image search plus fallbacks run at once
+     (story's outlet og:image / webdesk browser grab, Steam, Wikimedia Commons; Dec 6), size/sharpness
      gate, local vision model scores it against Claude's direction, top 3 filed.
   3. INSPO  scan/inspo/queue.jsonl      -> scan/inspo/breakdowns.jsonl + scan/inspo/img/<id>.jpg
      Downloads competitor post images and has the brain say why each one works.
@@ -17,12 +18,12 @@ Voyager never edits the request files; it only writes results, so cloud pushes r
 
 Source of truth is the Voyager-1 copy (~/newsdesk/desk/deskworker.py); the repo copy is a mirror.
 Env (from ~/newsdesk/config.env plus the run command):
-  GITHUB_TOKEN, BRAVE_API_KEY, MODEL (Ollama vision model, default qwen3.6:35b)
+  GITHUB_TOKEN, BRAVE_API_KEY (BRAVE_OFF=1 skips it), MODEL (Ollama vision model, default qwen3.6:35b)
   BRAIN_URL (default http://10.0.10.18:8000/v1), BRAIN_KEY_FILE (default /desk/brain_key)
   OLLAMA_URL (default http://127.0.0.1:11434), DESK_DIR (default /desk), DESK_POLL_SEC (60)
 Usage: deskworker.py loop | once | status      flags: --dry (no push), --fake (no network models/search; tests)
 """
-import base64, datetime as dt, hashlib, io, json, os, re, subprocess, sys, time, urllib.parse, urllib.request
+import base64, datetime as dt, hashlib, io, json, os, re, subprocess, sys, time, urllib.error, urllib.parse, urllib.request
 import threading
 from concurrent.futures import ThreadPoolExecutor
 
@@ -45,6 +46,10 @@ ASSET_MIN_SCORE = float(os.environ.get('ASSET_MIN_SCORE', '4.5'))
 DESK_PAR = int(os.environ.get('DESK_PAR', '6'))      # gate/asset jobs at once
 VISION_PAR = int(os.environ.get('VISION_PAR', '4'))  # qwen scoring calls at once (match OLLAMA_NUM_PARALLEL)
 FETCH_PAR = int(os.environ.get('FETCH_PAR', '12'))   # image downloads at once
+BRAVE_OFF = os.environ.get('BRAVE_OFF', '') == '1'   # test the fallback chain with Brave forced off
+BRAVE_RETRY_SEC = int(os.environ.get('BRAVE_RETRY_SEC', '900'))  # after a 401/402/403, skip Brave this long
+ASSETGRAB_WAIT = int(os.environ.get('ASSETGRAB_WAIT', '150'))   # secs to wait for the webdesk browser grab
+VISION_MAX = int(os.environ.get('VISION_MAX', '20'))  # images qwen scores per round, spread across sources
 GIT_LOCK = threading.RLock()
 STATE_LOCK = threading.Lock()
 REMOTE = 'github.com/zackshutt/zs-news-cards.git'
@@ -330,11 +335,18 @@ def vision(prompt, b64, fake=None):
         return None
 
 
+_BRAVE_DOWN = {'until': 0.0, 'why': ''}  # Dec 6: a dead key (402 credit exhausted etc.) skips Brave for a while
+
+
 def brave_images(q, count=24):
     if FAKE:
         d = os.environ.get('FAKE_IMG_DIR', '')
-        return [{'img': 'file://' + os.path.join(d, f), 'page': 'fake://' + f, 'title': f}
+        return [{'img': 'file://' + os.path.join(d, f), 'page': 'fake://' + f, 'title': f, 'src': 'brave'}
                 for f in sorted(os.listdir(d))] if d else []
+    if BRAVE_OFF:
+        return []
+    if time.time() < _BRAVE_DOWN['until']:
+        return []
     key = os.environ.get('BRAVE_API_KEY', '').strip()
     if not key:
         log('no BRAVE_API_KEY')
@@ -343,6 +355,16 @@ def brave_images(q, count=24):
         {'q': q, 'count': count, 'safesearch': 'strict', 'spellcheck': 0})
     try:
         r = json.loads(fetch(url, headers={'Accept': 'application/json', 'X-Subscription-Token': key}))
+    except urllib.error.HTTPError as e:
+        code = ''
+        try:
+            code = (json.loads(e.read()).get('error') or {}).get('code') or ''
+        except Exception:
+            pass
+        if e.code in (401, 402, 403):  # bad key / no credit: stop hammering it, the fallbacks carry the request
+            _BRAVE_DOWN.update(until=time.time() + BRAVE_RETRY_SEC, why=f'{e.code} {code}')
+        log(f'brave search failed for {q!r}: HTTP {e.code} {code}'.rstrip())
+        return []
     except Exception as e:
         log(f'brave search failed for {q!r}: {e}')
         return []
@@ -350,7 +372,192 @@ def brave_images(q, count=24):
     for x in r.get('results', []):
         img = (x.get('properties') or {}).get('url') or (x.get('thumbnail') or {}).get('src')
         if img:
-            out.append({'img': img, 'page': x.get('url') or x.get('source') or '', 'title': x.get('title', '')})
+            out.append({'img': img, 'page': x.get('url') or x.get('source') or '', 'title': x.get('title', ''),
+                        'src': 'brave'})
+    return out
+
+
+# ---------------------------------------------------------------- fallback image sources (Dec 6, 2026)
+# Brave died with 402 CREDIT_EXHAUSTED on Dec 6 and every asset request came back "searched 0".
+# Now every request also asks these, all at once; every image still goes through the same gate + qwen vision.
+#   commons: Wikimedia Commons search (no key)        steam: Steam store screenshots / hero art (game-ish kinds)
+#   outlet:  the story's own article og:image / twitter:image (request field source_url)
+#   browser: same page through the logged-in webdesk Chrome when the outlet blocks us, and any facebook.com
+#            post (fbgrab.py, run by ~/webdesk-src/assetgrab.sh from cron each minute)
+WIKI_UA = 'VoyagerNewsDesk/1.0 (news card image search; https://www.mediawiki.org/wiki/API:Etiquette)'
+
+
+def _short(s, words=6):
+    s = re.sub(r'\([^)]*\)', ' ', s or '')
+    return ' '.join(re.sub(r'[^\w\s:&.\'-]', ' ', s).split()[:words])
+
+
+def _commons_terms(terms):
+    """Commons search ANDs every word, so long subjects find nothing: also try the first 4, 3 and 2 words."""
+    out = []
+    for t in terms:
+        w = t.split()
+        for n in (len(w), 4, 3, 2):
+            s = ' '.join(w[:n])
+            if n <= len(w) and len(s) > 3 and s not in out:
+                out.append(s)
+    return out
+
+
+def commons_images(terms, per=20, want=24):
+    out, seen = [], set()
+    for q in _commons_terms(terms):
+        if len(out) >= want:
+            break
+        url = 'https://commons.wikimedia.org/w/api.php?' + urllib.parse.urlencode({
+            'action': 'query', 'format': 'json', 'generator': 'search', 'gsrsearch': f'{q} filetype:bitmap',
+            'gsrnamespace': 6, 'gsrlimit': per, 'prop': 'imageinfo', 'iiprop': 'url|size|mime', 'iiurlwidth': 1920})
+        try:
+            r = json.loads(fetch(url, 20, headers={'User-Agent': WIKI_UA}))
+        except Exception as e:
+            log(f'commons search failed for {q!r}: {e}')
+            continue
+        pages = sorted((r.get('query') or {}).get('pages', {}).values(), key=lambda p: p.get('index', 99))
+        for p in pages:
+            ii = (p.get('imageinfo') or [{}])[0]
+            if ii.get('mime') not in ('image/jpeg', 'image/png', 'image/webp') or min(ii.get('width', 0), ii.get('height', 0)) < 700:
+                continue
+            if p.get('title') in seen:
+                continue
+            seen.add(p.get('title'))
+            out.append({'img': ii.get('thumburl') or ii.get('url'), 'page': ii.get('descriptionurl', ''),
+                        'title': p.get('title', ''), 'src': 'commons'})
+    return out
+
+
+def steam_images(terms, apps_max=2):
+    apps, out = [], []
+    for t in terms:
+        try:
+            r = json.loads(fetch('https://store.steampowered.com/api/storesearch/?' + urllib.parse.urlencode(
+                {'term': t, 'l': 'english', 'cc': 'US'}), 20))
+        except Exception as e:
+            log(f'steam search failed for {t!r}: {e}')
+            continue
+        tw = set(re.findall(r'[a-z0-9]+', t.lower()))
+        for it in r.get('items', [])[:3]:
+            nw = set(re.findall(r'[a-z0-9]+', it.get('name', '').lower())) - {'the', 'of', 'and', 'edition'}
+            if nw and len(nw & tw) / len(nw) >= 0.5 and it['id'] not in [a[0] for a in apps]:
+                apps.append((it['id'], it.get('name', '')))
+    for aid, name in apps[:apps_max]:
+        try:
+            d = json.loads(fetch(f'https://store.steampowered.com/api/appdetails?appids={aid}&cc=us&l=english', 20))
+            d = (d.get(str(aid)) or {}).get('data') or {}
+        except Exception as e:
+            log(f'steam appdetails failed for {aid}: {e}')
+            continue
+        page = f'https://store.steampowered.com/app/{aid}/'
+        out.append({'img': f'https://shared.steamstatic.com/store_item_assets/steam/apps/{aid}/library_hero.jpg',
+                    'page': page, 'title': f'{name} hero art', 'src': 'steam'})
+        for s in (d.get('screenshots') or [])[:10]:
+            if s.get('path_full'):
+                out.append({'img': s['path_full'].split('?')[0], 'page': page, 'title': f'{name} screenshot', 'src': 'steam'})
+    return out
+
+
+_META_IMG = re.compile(r'<meta\b[^>]*>', re.I)
+
+
+def page_meta_images(html, base):
+    found = []
+    for tag in _META_IMG.findall(html):
+        k = re.search(r'(?:property|name)\s*=\s*["\']([^"\']+)["\']', tag, re.I)
+        v = re.search(r'content\s*=\s*["\']([^"\']+)["\']', tag, re.I)
+        if k and v and k.group(1).lower() in ('og:image', 'og:image:url', 'og:image:secure_url', 'twitter:image', 'twitter:image:src'):
+            u = urllib.parse.urljoin(base, v.group(1).replace('&amp;', '&').strip())
+            if u.startswith('http') and u not in found:
+                found.append(u)
+    return found
+
+
+def browser_grab(url):
+    """Hand the page to the logged-in webdesk Chrome (fbgrab.py via ~/webdesk-src/assetgrab.sh, cron each minute).
+    Waits up to ASSETGRAB_WAIT seconds for <desk>/assetgrab/out/<key>.jpg."""
+    key = 'ar-' + hashlib.sha1(url.encode()).hexdigest()[:12]
+    todo, out = os.path.join(DESK, 'assetgrab', 'todo'), os.path.join(DESK, 'assetgrab', 'out')
+    os.makedirs(todo, exist_ok=True)
+    os.makedirs(out, exist_ok=True)
+    jpg, fail = os.path.join(out, key + '.jpg'), os.path.join(out, key + '.fail')
+    if not os.path.exists(jpg):
+        if os.path.exists(fail):
+            os.remove(fail)
+        json.dump({'id': key, 'url': url, 'text': ''}, open(os.path.join(todo, key + '.json'), 'w'))
+        t_end = time.time() + ASSETGRAB_WAIT
+        while time.time() < t_end and not os.path.exists(jpg) and not os.path.exists(fail):
+            time.sleep(3)
+    if os.path.exists(jpg):
+        return [{'img': 'file://' + jpg, 'page': url, 'title': 'webdesk grab', 'src': 'browser'}]
+    why = open(fail).read().strip()[:120] if os.path.exists(fail) else f'no answer in {ASSETGRAB_WAIT}s'
+    log(f'browser grab got nothing for {url[:90]}: {why}')
+    return []
+
+
+def outlet_images(url):
+    if not url or not url.startswith('http'):
+        return []
+    if 'facebook.com' in url or 'fb.watch' in url:
+        return browser_grab(url)  # FB pages need the logged-in browser (fbgrab path)
+    try:
+        html = fetch(url, 25, headers={'Accept': 'text/html,application/xhtml+xml', 'Accept-Language': 'en-US,en;q=0.9'})
+        imgs = page_meta_images(html[:600000].decode('utf-8', 'replace'), url)
+    except Exception as e:
+        log(f'outlet fetch failed for {url[:90]}: {e}; asking webdesk')
+        return browser_grab(url)
+    if not imgs:
+        return browser_grab(url)
+    return [{'img': u, 'page': url, 'title': 'outlet ' + ('og:image' if i == 0 else 'meta image'), 'src': 'outlet'}
+            for i, u in enumerate(imgs[:3])]
+
+
+def gather_images(req, queries):
+    """All image sources at once (thread pool). Returns (results in source order, {source: count})."""
+    if FAKE and not os.environ.get('FAKE_SOURCES'):
+        res = [x for q in queries for x in brave_images(q)]
+        return res, {'brave': len(res)}
+    subj = _short(req.get('subject', ''))
+    terms = list(dict.fromkeys([subj] + [_short(q) for q in queries if q]))[:3]
+    url = req.get('source_url') or req.get('story_url') or req.get('url') or ''
+    jobs = [('outlet', lambda: outlet_images(url))] if url else []
+    jobs += [('brave', (lambda q=q: brave_images(q))) for q in queries]
+    gamey = req.get('kind') in ('game', 'screenshot') or req.get('steam') or re.search(
+        r'\b(game|gameplay|steam|dlc|season|trailer)\b', f"{req.get('subject', '')} {req.get('direction', '')}", re.I)
+    if gamey:
+        jobs.append(('steam', lambda: steam_images([subj] + [_short(q, 5) for q in queries][:2])))
+    jobs.append(('commons', lambda: commons_images(terms)))
+    with ThreadPoolExecutor(max_workers=len(jobs)) as ex:
+        futs = [(name, ex.submit(fn)) for name, fn in jobs]
+        got = {}
+        for name, f in futs:
+            try:
+                got.setdefault(name, []).extend(f.result() or [])
+            except Exception as e:
+                log(f'{name} source failed: {e!r}')
+    order = ['outlet', 'browser', 'brave', 'steam', 'commons']
+    flat = [x for name in ('outlet', 'brave', 'steam', 'commons') for x in got.get(name, [])]
+    flat.sort(key=lambda x: order.index(x.get('src', 'brave')))
+    counts = {}
+    for x in flat:
+        counts[x['src']] = counts.get(x['src'], 0) + 1
+    if _BRAVE_DOWN['why'] and time.time() < _BRAVE_DOWN['until']:
+        counts['brave_down'] = _BRAVE_DOWN['why']
+    return flat, counts
+
+
+def spread(items, n):
+    """Round-robin across sources so one source can't take every vision slot."""
+    by = {}
+    for g in items:
+        by.setdefault(g.get('src', '?'), []).append(g)
+    out, lists = [], list(by.values())
+    while len(out) < n and any(lists):
+        for l in lists:
+            if l and len(out) < n:
+                out.append(l.pop(0))
     return out
 
 
@@ -475,11 +682,12 @@ def do_asset(req, st):
     shown = st['shown'].setdefault(rid, {'urls': [], 'hashes': []})
     res = rj(f'scan/asset-results/{rid}.json', {'id': rid, 'subject': req['subject'], 'rounds': []})
     results, seen = [], set(shown['urls'])
-    for q in queries_for(req):
-        for x in brave_images(q):
-            if x['img'] not in seen:
-                seen.add(x['img'])
-                results.append(x)
+    found, counts = gather_images(req, queries_for(req))
+    for x in found:
+        if x['img'] not in seen:
+            seen.add(x['img'])
+            results.append(x)
+    results = spread(results, 60)
     os.makedirs(WORK, exist_ok=True)
     gated = []
     def _load(x):
@@ -489,12 +697,13 @@ def do_asset(req, st):
         except Exception:
             return None
     with ThreadPoolExecutor(max_workers=max(1, FETCH_PAR)) as _ex:
-        _ims = list(_ex.map(_load, results[:40]))
-    for x, im in zip(results[:40], _ims):
+        _ims = list(_ex.map(_load, results))
+    for x, im in zip(results, _ims):
         if im is None:
             continue
         h, w = im.shape[:2]
-        if min(h, w) < (700 if req.get('kind') == 'screenshot' else 900) or sharpness(im) < 60:
+        floor = 600 if x.get('src') in ('outlet', 'browser') else (700 if req.get('kind') == 'screenshot' else 900)
+        if min(h, w) < floor or sharpness(im) < 60:  # the story's own outlet image gets a lower size bar
             continue
         hsh = ahash(im)
         if near_dup(hsh, shown['hashes'] + [g['hash'] for g in gated]):
@@ -507,7 +716,7 @@ def do_asset(req, st):
     prompt = ASSET_PROMPT.format(kind=req.get('kind'), subject=req['subject'], direction=req['direction'] + like,
                                  avoid=req.get('avoid') or 'watermarks, text overlays, collages', feedback=fb)
     scored = []
-    _vin = gated[:16]
+    _vin = spread(gated, VISION_MAX)
     _vfake = {'match': 7, 'scroll_stop': 6, 'clean': 8, 'has_people': False, 'note': 'fake'}
     with ThreadPoolExecutor(max_workers=max(1, VISION_PAR)) as _ex:
         _vs = list(_ex.map(lambda g: vision(prompt, base64.b64encode(jpeg(g['im'], 1024)).decode(), fake=_vfake), _vin))
@@ -530,13 +739,13 @@ def do_asset(req, st):
         files.append(rel)
         cands.append({'file': rel, 'score': sc, 'match': v.get('match'), 'scroll_stop': v.get('scroll_stop'),
                       'clean': v.get('clean'), 'has_people': v.get('has_people'), 'note': v.get('note'),
-                      'source': g['page'], 'url': g['img'], 'size': f"{g['w']}x{g['h']}"})
+                      'source': g['page'], 'url': g['img'], 'via': g.get('src', 'brave'), 'size': f"{g['w']}x{g['h']}"})
     for g in gated:
         shown['urls'].append(g['img'])
     shown['hashes'] += [g['hash'] for _, _, g in scored[:3]]
     shown['urls'] = shown['urls'][-400:]
     res['rounds'] = [r for r in res['rounds'] if r.get('round') != rnd] + [{
-        'round': rnd, 'searched': len(results), 'passed_gate': len(gated), 'scored': len(scored),
+        'round': rnd, 'searched': len(results), 'sources': counts, 'passed_gate': len(gated), 'scored': len(scored),
         'best_score': scored[0][0] if scored else None, 'secs': round(time.time() - t0, 1),
         'direction': req['direction'], 'candidates': cands}]
     res.update(round=rnd, status='answered' if cands else 'nothing-good', at=now())
@@ -544,7 +753,8 @@ def do_asset(req, st):
     ok = publish(f"asset request {rid} r{rnd}: {len(cands)} candidates", [f'scan/asset-results/{rid}.json', *files])
     if ok:
         save_state(st)
-    log(f"ASSET {rid} r{rnd} {req['subject']!r}: searched {len(results)}, gate {len(gated)}, scored {len(scored)}, filed {len(cands)}")
+    log(f"ASSET {rid} r{rnd} {req['subject']!r}: searched {len(results)} {counts}, gate {len(gated)}, scored {len(scored)}, "
+        f"filed {len(cands)} via {[c['via'] for c in cands]}")
     return ok
 
 
