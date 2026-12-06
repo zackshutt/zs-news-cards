@@ -1,0 +1,50 @@
+{
+ "requests": [
+  {
+   "id": "1206-1546-ff2c",
+   "round": 1,
+   "status": "open",
+   "created": "2026-12-06T15:46:07+00:00",
+   "dials": "# Daily dials for Sun Dec 6, 2026 (from the 3:35am review)\n\nVoyager perfdesk scoreboard landed on time (first run with full history since Oct 14). Dec 5 cards are 6-21h old, so they're called early; Dec 4 is graded at 34-43h.\n\n## Yesterday in 3 lines\n- FB: 6 cards of 10 (PS5 refurb lab #21 6:18am, Discord 8:05, G.SKILL 8:50, RTX 20/30 INT8 mod 9:55, Hogwarts 5090 1:10pm, lab #22 Vineland data center 8:58pm) + 4 videos. Card $54.02 / 398K so far. RTX mod leads ($24.02 / 183K at 17h); Discord flopped ($1.08 / 10.8K at 19h).\n- Dec 4 graded at 36h+: Nvidia 621.47 driver $122.82 / 976K (about 10x the $12.59 card median), Nintendo game-key $40.22 / 235K. The other 4 prep cards (Roblox, Take-Two, Nadella, AMD old-card fix) all under $5.\n- X: 4 image posts of 3-4, 559K impressions, a record day. Hogwarts 5090 \"Reddit says flip it\" image hit 486K impr / 2.1K likes (about 10x our previous best X post). RTX mod 44.9K / 557 bookmarks.\n\n## Lean into (max 5, each with the evidence)\n1. Driver/app bugs on hardware people own NOW, 5:30-9:55am. Nvidia 621.40 $287 / 2.9M, Nvidia 621.47 $122.82 / 976K, Razer SSD $123.57, Nvidia hotfix $80 (n=4, all 6x+ median). psa-fix archetype median $48.48 (n=6) vs page $12.59. Today's Intel \"No Fix\" HT bug is this lane: give it the earliest open morning slot.\n2. Free tools/mods that give gamers something on hardware they own (gamer-win). RTX 20/30 INT8 mod $24.02 at 17h (already ~2x median) + 557 X bookmarks; gamer-win median $26.22 (n=6).\n3. The 5:30-6:25am",
+   "candidates": [
+    {
+     "n": 1,
+     "platform": "fb",
+     "slot": "test",
+     "headline": "Microsoft: 'Just Buy a Copilot+ PC' as RAM Prices Soar",
+     "story": "Microsoft is advising Windows 10 users who refuse to upgrade to Windows 11 to simply purchase new Copilot+ PCs, a move that critics say punishes loyal users while the company pushes cheap 8GB laptops despite rising RAM costs.",
+     "take": "Microsoft is telling loyal users to just buy new hardware while pushing low-spec laptops despite rising RAM costs.",
+     "crowd": "Users are mocking Microsoft for telling loyal Windows 10 owners to just buy new hardware while simultaneously pushing low-spec 8GB laptops, highlighting the contradiction and financial burden on average consumers.",
+     "top_comments": [
+      "(watch desk) Users mocking Microsoft's contradictory messaging on hardware requirements."
+     ],
+     "sources": [
+      "",
+      "",
+      "https://www.neowin.net/news/microsoft-wants-everyone-to-build-apps-directly-in-windows-11-using-copilot-code/?utm_source=rss"
+     ],
+     "demand": 7,
+     "claude_case_for": "TEST RUN of the debate queue"
+    },
+    {
+     "n": 2,
+     "platform": "fb",
+     "slot": "test",
+     "headline": "Nintendo Switch 2 Game Cards Cost Twice as Much as Digital Keys",
+     "story": "Nintendo Switch 2 physical game cards are priced at double the cost of their digital counterparts, sparking immediate backlash from gamers over the steep premium for physical copies.",
+     "take": "Nintendo is punishing physical buyers by pricing cards at double the digital cost, proving they care more about margins than their community.",
+     "crowd": "Gamers are furious that Nintendo is charging a massive premium for physical cards, viewing it as a greedy move that punishes collectors and local buyers.",
+     "top_comments": [
+      "(0) Why would anyone buy physical at this price? Just buy digital.",
+      "(0) Nintendo is trying to squeeze every last cent out of Switch 2 owners."
+     ],
+     "sources": [
+      ""
+     ],
+     "demand": 7,
+     "claude_case_for": "TEST RUN of the debate queue"
+    }
+   ]
+  }
+ ]
+}
