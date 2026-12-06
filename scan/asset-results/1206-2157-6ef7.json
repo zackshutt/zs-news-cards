@@ -1,0 +1,38 @@
+{
+ "id": "1206-2157-6ef7",
+ "subject": "ZeroHook open-source overlay blocker app window",
+ "rounds": [
+  {
+   "round": 1,
+   "searched": 22,
+   "sources": {
+    "outlet": 1,
+    "commons": 21,
+    "brave_down": "402 CREDIT_EXHAUSTED"
+   },
+   "passed_gate": 2,
+   "scored": 2,
+   "best_score": 8.7,
+   "secs": 6.9,
+   "direction": "the ZeroHook app UI or its GitHub README screenshot showing the blocked overlays list, readable",
+   "candidates": [
+    {
+     "file": "assets/req/1206-2157-6ef7/r1a.jpg",
+     "score": 8.7,
+     "match": 10,
+     "scroll_stop": 7,
+     "clean": 8,
+     "has_people": false,
+     "note": "Clear screenshot of ZeroHook’s UI showing blocked overlays and system stats, but low contrast and dark theme reduce visual punch at mobile size.",
+     "source": "https://pro-gamer.gg/zerohook-blocking-overlays-higher-gaming-fps-benchmarks-windows/",
+     "url": "https://pro-gamer.gg/wp-content/uploads/2026/12/zerohook-interface-windows-pc.webp",
+     "via": "outlet",
+     "size": "1200x675"
+    }
+   ]
+  }
+ ],
+ "round": 1,
+ "status": "answered",
+ "at": "2026-12-06T22:01:49+00:00"
+}
