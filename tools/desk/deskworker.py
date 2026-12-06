@@ -9,6 +9,9 @@ Answers three kinds of work the cloud card runs drop into zackshutt/zs-news-card
      gate, local vision model scores it against Claude's direction, top 3 filed.
   3. INSPO  scan/inspo/queue.jsonl      -> scan/inspo/breakdowns.jsonl + scan/inspo/img/<id>.jpg
      Downloads competitor post images and has the brain say why each one works.
+  4. DEBATE scan/debate/requests.json   -> scan/debate/results/<id>.json   (Dec 6, 2026)
+     Slate debate: the brain AND qwen each argue AGAINST every candidate story (round 1), then judge
+     Claude's rebuttals and vote keep/kill (round 2). Zack: picks must be "argued between the sparks and claude".
 Priority: gate, then asset, then at most INSPO_PER_PASS inspo posts, so a card run never waits on homework.
 Voyager never edits the request files; it only writes results, so cloud pushes rebase cleanly.
 
@@ -33,6 +36,8 @@ BRAIN_URL = os.environ.get('BRAIN_URL', 'http://10.0.10.18:8000/v1').rstrip('/')
 BRAIN_KEY_FILE = os.environ.get('BRAIN_KEY_FILE', os.path.join(DESK, 'brain_key'))
 OLLAMA = os.environ.get('OLLAMA_URL', 'http://127.0.0.1:11434').rstrip('/')
 VMODEL = os.environ.get('MODEL', 'qwen3.6:35b')
+QWEN_URL = os.environ.get('QWEN_URL', 'http://127.0.0.1:8001/v1').rstrip('/')
+DEBATE_PAR = int(os.environ.get('DEBATE_PAR', '8'))  # stories debated at once (2 model calls each)
 POLL = int(os.environ.get('DESK_POLL_SEC', '60'))
 INSPO_PER_PASS = int(os.environ.get('INSPO_PER_PASS', '3'))
 ASSET_MIN_SCORE = float(os.environ.get('ASSET_MIN_SCORE', '4.5'))
@@ -595,6 +600,122 @@ def do_inspo(row, st):
     return ok
 
 
+# ---------------------------------------------------------------- 4. debate (Dec 6, 2026)
+DEBATE_R1 = """You are the {who} on the Zack Shutt news desk (Facebook page + X for gamers and PC builders; Facebook pays per engagement, so a dud card costs real money and a slot).
+Claude wants to put this story on tomorrow's slate. Your job is to ARGUE AGAINST IT as hard as honesty allows. Find the strongest real reason it will flop, mislead, or embarrass Zack. Don't invent problems: if the case against is weak, say so and give a low kill score.
+
+What wins (binding rules, short): {rules}
+Today's dials from the daily review: {dials}
+
+Candidate #{n}:
+{story}
+
+Attack it on: is the load-bearing fact solid (sources, single-source, stale recirc, already old)? Will a gamer scrolling stop and react, or is it niche / business news / a one-off? Is the take on the crowd's side (check the top comments)? Has it been done to death in the last days? Is the slot right? Any legal, politics or mean-to-a-private-person risk? Is there a stronger angle Claude missed?
+
+Reply with ONLY JSON:
+{{"against": "the single strongest case against, one sentence, concrete",
+ "other_risks": ["up to 2 more, short"],
+ "kill": 0-10 (10 = definitely drop it, 0 = no real case against),
+ "better_angle": "a stronger headline/take angle if you see one, else empty"}}"""
+
+DEBATE_R2 = """You are the {who} on the Zack Shutt news desk. Last round you and another model argued against this candidate. Claude has answered. Judge Claude's rebuttal honestly: did it actually answer the strongest objection, or dodge it? Vote.
+
+Candidate #{n}:
+{story}
+
+Objections raised:
+{objections}
+
+Claude's rebuttal:
+{rebuttal}
+
+Reply with ONLY JSON:
+{{"verdict": "keep" | "kill",
+ "survive": 0-10 (10 = objection fully answered and this is a strong pick),
+ "why": "one sentence",
+ "case_against_one_line": "the best remaining case against, max 15 words"}}"""
+
+
+def qwen_text(prompt, fake=None, max_tokens=900):
+    """Local qwen (vLLM :8001, OpenAI API, 16 seqs). Falls back to the Ollama shim. Returns parsed JSON or None."""
+    if FAKE:
+        return fake
+    body = {'model': 'qwen', 'messages': [{'role': 'user', 'content': prompt}], 'max_tokens': max_tokens,
+            'temperature': 0.3, 'chat_template_kwargs': {'enable_thinking': False}}
+    try:
+        req = urllib.request.Request(QWEN_URL + '/chat/completions', data=json.dumps(body).encode(),
+                                     headers={'Content-Type': 'application/json'})
+        r = json.loads(urllib.request.urlopen(req, timeout=300).read())
+        out = parse_json((r['choices'][0]['message'].get('content') or '').strip())
+        if out:
+            return out
+    except Exception as e:
+        log(f'qwen call failed: {e}')
+    try:
+        b2 = {'model': VMODEL, 'stream': False, 'format': 'json', 'think': False,
+              'options': {'temperature': 0.3, 'num_ctx': 8192}, 'messages': [{'role': 'user', 'content': prompt}]}
+        req = urllib.request.Request(OLLAMA + '/api/chat', data=json.dumps(b2).encode(), headers={'Content-Type': 'application/json'})
+        r = json.loads(urllib.request.urlopen(req, timeout=300).read())
+        return parse_json(r.get('message', {}).get('content', ''))
+    except Exception as e:
+        log(f'qwen shim call failed: {e}')
+        return None
+
+
+def rules_brief(limit=2200):
+    p = os.path.join(REPO, 'docs', 'fb-rules.md')
+    return open(p, encoding='utf-8').read()[:limit] if os.path.exists(p) else '(none)'
+
+
+def story_text(c):
+    keys = ('platform', 'slot', 'headline', 'story', 'take', 'crowd', 'top_comments', 'sources', 'demand',
+            'saga', 'claude_case_for', 'notes')
+    return '\n'.join(f"{k}: {json.dumps(c[k], ensure_ascii=False) if isinstance(c[k], (list, dict)) else c[k]}"
+                     for k in keys if c.get(k) not in (None, '', []))
+
+
+def debate_one(c, rnd, rules, dials, prev):
+    n, st = c.get('n'), story_text(c)
+    if rnd == 1:
+        fake = {'against': 'fake', 'other_risks': [], 'kill': 3, 'better_angle': ''}
+        pb = DEBATE_R1.format(who='prosecutor (senior editor, brain)', rules=rules, dials=dials, n=n, story=st)
+        pq = DEBATE_R1.format(who='second prosecutor (fast desk reader, qwen)', rules=rules, dials=dials, n=n, story=st)
+    else:
+        p1 = prev.get(str(n), {})
+        obj = '\n'.join(f"- {w}: {(p1.get(w) or {}).get('against', '')} (kill {(p1.get(w) or {}).get('kill')})" for w in ('brain', 'qwen'))
+        fake = {'verdict': 'keep', 'survive': 7, 'why': 'fake', 'case_against_one_line': 'fake'}
+        pb = DEBATE_R2.format(who='senior editor (brain)', n=n, story=st, objections=obj, rebuttal=c.get('rebuttal', '(none)'))
+        pq = DEBATE_R2.format(who='fast desk reader (qwen)', n=n, story=st, objections=obj, rebuttal=c.get('rebuttal', '(none)'))
+    with ThreadPoolExecutor(max_workers=2) as ex:
+        fb = ex.submit(brain, [{'type': 'text', 'text': pb}], 3000, fake)
+        fq = ex.submit(qwen_text, pq, fake)
+        return str(n), {'brain': fb.result(), 'qwen': fq.result()}
+
+
+def do_debate(req, st):
+    t0, rnd = time.time(), req.get('round', 1)
+    path = f"scan/debate/results/{req['id']}.json"
+    res = rj(path, {'id': req['id'], 'rounds': {}})
+    prev = res.get('rounds', {}).get('1', {})
+    rules, dials = rules_brief(), (req.get('dials') or '(none)')[:1500]
+    out = {}
+    with ThreadPoolExecutor(max_workers=max(1, DEBATE_PAR)) as ex:
+        for k, v in ex.map(lambda c: debate_one(c, rnd, rules, dials, prev), req.get('candidates', [])):
+            out[k] = v
+    if rnd >= 2:  # tally: survives only if neither Spark votes kill with conviction
+        for k, v in out.items():
+            votes = [x for x in (v.get('brain'), v.get('qwen')) if x]
+            sc = [float(x.get('survive', 0)) for x in votes if str(x.get('survive', '')).replace('.', '', 1).isdigit()]
+            v['survive_avg'] = round(sum(sc) / len(sc), 1) if sc else None
+            v['kills'] = sum(1 for x in votes if x.get('verdict') == 'kill')
+    res['rounds'][str(rnd)] = out
+    res.update(round=rnd, at=now(), secs=round(time.time() - t0, 1))
+    wj(path, res)
+    ok = publish(f"debate {req['id']} r{rnd}: {len(out)} candidates", [path])
+    log(f"DEBATE {req['id']} r{rnd}: {len(out)} candidates ({res['secs']}s)")
+    return ok
+
+
 # ---------------------------------------------------------------- loop
 def pending():
     gates = [r for r in rj('scan/gate/requests.json', {'requests': []}).get('requests', [])
@@ -606,6 +727,11 @@ def pending():
     return gates, assets, inspo
 
 
+def pending_debates():
+    return [r for r in rj('scan/debate/requests.json', {'requests': []}).get('requests', [])
+            if r.get('status') == 'open' and rj(f"scan/debate/results/{r['id']}.json", {}).get('round', 0) < r.get('round', 1)]
+
+
 def once():
     sync_repo()
     st = state()
@@ -613,7 +739,8 @@ def once():
     busy = judge_window() and not FAKE
     if gates and busy:
         log('gate waiting: nightly judge has the brain')
-    jobs = ([] if busy else [(do_gate, r) for r in gates]) + [(do_asset, r) for r in assets]
+    debates = pending_debates()
+    jobs = ([] if busy else [(do_gate, r) for r in gates] + [(do_debate, r) for r in debates]) + [(do_asset, r) for r in assets]
     if jobs:
         with ThreadPoolExecutor(max_workers=max(1, DESK_PAR)) as ex:
             futs = [ex.submit(fn, r, st) for fn, r in jobs]  # gates submitted first
@@ -628,13 +755,13 @@ def once():
             if pending()[0]:  # a gate came in meanwhile: it goes first
                 break
             do_inspo(r, st)
-    return len(gates) + len(assets) + len(inspo)
+    return len(gates) + len(assets) + len(inspo) + len(debates)
 
 
 def status():
     sync_repo()
     g, a, i = pending()
-    print(f'open gates {len(g)}, open asset rounds {len(a)}, inspo posts waiting {len(i)}')
+    print(f'open gates {len(g)}, open asset rounds {len(a)}, inspo posts waiting {len(i)}, open debates {len(pending_debates())}')
     if os.path.exists(LOG):
         print(''.join(open(LOG).readlines()[-10:]))
 
