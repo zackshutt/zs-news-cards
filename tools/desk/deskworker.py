@@ -475,6 +475,36 @@ def page_meta_images(html, base):
     return found
 
 
+_JUNK_IMG = re.compile(r'logo|avatar|icon|sprite|author|headshot|profile|badge|placeholder|pixel|ads?[/_.-]|\.svg|\.gif', re.I)
+
+
+def page_body_images(html, base, n=8):
+    """The article's own in-body images (outlets often run several screenshots): largest srcset entry, else src."""
+    out = []
+    for tag in re.findall(r'<img\b[^>]*>', html, re.I):
+        best, bw = '', 0
+        ss = re.search(r'\bsrcset\s*=\s*["\']([^"\']+)["\']', tag, re.I)
+        if ss:
+            for part in ss.group(1).split(','):
+                p = part.strip().split()
+                if len(p) == 2 and p[1].endswith('w') and p[1][:-1].isdigit() and int(p[1][:-1]) > bw:
+                    best, bw = p[0], int(p[1][:-1])
+        if not best:
+            m = re.search(r'\b(?:data-src|src)\s*=\s*["\']([^"\']+)["\']', tag, re.I)
+            wm = re.search(r'\bwidth\s*=\s*["\']?(\d+)', tag, re.I)
+            if not m or (wm and int(wm.group(1)) < 600):
+                continue
+            best = m.group(1)
+        elif bw < 800:
+            continue
+        u = urllib.parse.urljoin(base, best.replace('&amp;', '&'))
+        if u.startswith('http') and not _JUNK_IMG.search(u) and u not in out:
+            out.append(u)
+        if len(out) >= n:
+            break
+    return out
+
+
 def browser_grab(url):
     """Hand the page to the logged-in webdesk Chrome (fbgrab.py via ~/webdesk-src/assetgrab.sh, cron each minute).
     Waits up to ASSETGRAB_WAIT seconds for <desk>/assetgrab/out/<key>.jpg."""
@@ -504,14 +534,16 @@ def outlet_images(url):
         return browser_grab(url)  # FB pages need the logged-in browser (fbgrab path)
     try:
         html = fetch(url, 25, headers={'Accept': 'text/html,application/xhtml+xml', 'Accept-Language': 'en-US,en;q=0.9'})
-        imgs = page_meta_images(html[:600000].decode('utf-8', 'replace'), url)
+        text = html[:1500000].decode('utf-8', 'replace')
+        meta = page_meta_images(text, url)[:3]
+        body = [u for u in page_body_images(text, url) if u not in meta]
     except Exception as e:
         log(f'outlet fetch failed for {url[:90]}: {e}; asking webdesk')
         return browser_grab(url)
-    if not imgs:
+    if not meta and not body:
         return browser_grab(url)
-    return [{'img': u, 'page': url, 'title': 'outlet ' + ('og:image' if i == 0 else 'meta image'), 'src': 'outlet'}
-            for i, u in enumerate(imgs[:3])]
+    return ([{'img': u, 'page': url, 'title': 'outlet og:image', 'src': 'outlet'} for u in meta] +
+            [{'img': u, 'page': url, 'title': 'outlet article image', 'src': 'outlet'} for u in body])
 
 
 def gather_images(req, queries):
