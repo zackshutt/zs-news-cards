@@ -1,0 +1,40 @@
+{
+ "id": "1206-1404-9e45",
+ "card": "2026-12-06-win10-copilot-shop-fb.png",
+ "round": 1,
+ "mode": "enforce",
+ "at": "2026-12-06T14:05:34+00:00",
+ "checks": {
+  "story": [
+   4,
+   "Gamers vs Microsoft villain, direct stakes (their own PC/money), company-vs-gamers lane, none of the loser categories"
+  ],
+  "subject": [
+   1,
+   "Real Windows popup screenshot but cluttered and too small to read at phone size; not a face or hardware, and it crowds out the receipt area"
+  ],
+  "receipt": [
+   1,
+   "One readable receipt clip (the yellow 'Shop now' callout); the underlying popup text is illegible at scroll size"
+  ],
+  "headline": [
+   2,
+   "Starts with Microsoft, names the villain and the stakes (buy a new PC), big and readable"
+  ],
+  "punch": [
+   1,
+   "High-contrast yellow/black helps, but the busy UI screenshot is quieter and more homemade than the face/logo bangers"
+  ]
+ },
+ "score": 7.5,
+ "verdict": "maybe",
+ "one_line": "Strong story and headline, but the subject is a cluttered unreadable UI screenshot instead of a face or hardware, so it won't stop the scroll like the bangers.",
+ "fixes": [
+  "Replace the popup subject with a known face (Zack large) or a clean hardware/Windows logo filling the frame",
+  "Make the 'Shop now' Copilot+ PC receipt a second large, readable clip boxed in yellow",
+  "Keep the headline but lead with 'Microsoft' and 'buy a new PC' in the first words"
+ ],
+ "closest_reference": "Most like the Discord RAM banger (giant brand mark + one boxed UI receipt), but weaker because it uses a small cluttered Windows popup instead of a giant readable logo/face.",
+ "refs": 7,
+ "secs": 233.8
+}
