@@ -1,0 +1,149 @@
+{
+ "id": "1206-2157-878d",
+ "rounds": {
+  "1": {
+   "1": {
+    "brain": {
+     "against": "The core claim is unverified and likely stale recirculation—Source 1 RCE warnings have circulated for years (especially TF2), CS:GO is already superseded by CS2, and the skeptical top comment shows the crowd isn't bought in, so an alarmist \"don't play\" PSA risks misleading readers and embarrassing Zack if it's a false alarm or old news.",
+     "other_risks": [
+      "Old/discontinued titles (CS:Source, CS:GO, L4D1) make the audience niche rather than the broad hardware-owner lane that wins mornings;",
+      "No readable receipt clip—just gaming press and one X post, with Valve silent, so there's nothing to screenshot and prove."
+     ],
+     "kill": 7,
+     "better_angle": "Wait for a confirmed receipt (CVE/researcher PoC/official advisory) and frame it as \"Valve silent on Source 1 RCE reports\" with a screenshot, or drop it for a confirmed driver/hardware bug in the 5:30–6:25am slot."
+    },
+    "qwen": {
+     "against": "The story targets Source 1 games (TF2, CS:Source, L4D) which are functionally dead or niche legacy titles, failing the 'direct stakes' rule because the vast majority of Zack's audience does not play these games, making it a niche audience flop rather than a tribal PSA.",
+     "other_risks": [
+      "The exploit is unverified and Valve has said nothing, creating high risk of embarrassment if it turns out to be a hoax or minor bug, violating the 'known face/real screenshot' reliability heuristic.",
+      "The 'PSA-fix' median performance relies on active, popular titles (like recent Nvidia drivers); legacy engine exploits have historically low engagement because the 'pain' is not shared by the core demographic."
+     ],
+     "kill": 8,
+     "better_angle": ""
+    }
+   },
+   "2": {
+    "brain": {
+     "against": "The headline promises overlays are \"eating your FPS,\" but the project's own verified benchmarks are only ~1–8% and the viral 34% claim was already retracted as unreproducible, while top comments call it \"vibe-coded\" and demand clean-install proof—so Zack would be amplifying an unproven tool his audience is primed to debunk.",
+     "other_risks": [
+      "Receipts are a single-source chain (Pirat_Nation → pro-gamer.gg/windowsforum), not a primary dev benchmark or screenshot, so the load-bearing number is thin.",
+      "No known face, real screenshot, or owned hardware in the subject, making it a weak thumb-stop for the 6:25am slot despite the free-tool saga fit."
+     ],
+     "kill": 3,
+     "better_angle": "Flip it into a trust/PSA card: \"ZeroHook claims 34% FPS—we checked, it's closer to 1–8%. Here's what actually moves the needle.\""
+    },
+    "qwen": {
+     "against": "The headline promises a 'free tool that kills overlays' but the core viral claim (34% boost) is explicitly retracted by the developer as unreproducible, making the card misleading and inviting immediate 'vibe-coded' backlash from the comment section.",
+     "other_risks": [
+      "The 'up to 8%' verified gain is negligible for most users, failing the 'direct stakes' test for high-end PC builders who won't care about 1-2 FPS.",
+      "ZeroHook is a niche utility for power users, lacking the broad tribal appeal or known face required to compete with the driver/hardware bug lane dominating the morning slot."
+     ],
+     "kill": 7,
+     "better_angle": ""
+    }
+   },
+   "3": {
+    "brain": {
+     "against": "It’s a five-day-old Nintendo game-key recirc that Zack’s own Kirby video already tested at $3.54 and the Dec 4 saga card only made about $40, so scrolling gamers have seen it and the niche physical-media/business angle won’t drive the 8:05am engagement slot.",
+     "other_risks": [
+      "The $17–20 cart-cost vs NAND-shortage claim rests on a single Game File/TweakTown chain, not a Nintendo receipt, so the “empty cart” take can be fact-checked down.",
+      "Calling an $80 Game-Key Card “a download code in a box” overstates it—it’s still a physical activation card—and invites corrective comments that kill credibility."
+     ],
+     "kill": 7,
+     "better_angle": "Skip the recirc; if covering Nintendo, make it a live buyer PSA with a readable photo of Game-Key Card packaging and a “check before you buy” list of affected Switch 2 games, not a five-day-old cost story."
+    },
+    "qwen": {
+     "against": "The story is stale recirculation of a Dec 4 flop ($40.22) that failed to convert, and the specific 'Kirby' angle is niche to one game's fans rather than a broad tribal win for PC/console gamers.",
+     "other_risks": [
+      "The 'Game-Key Card' narrative is already burnt out; viewers have seen this complaint repeatedly since the Switch 2 launch, leading to fatigue rather than engagement.",
+      "The take is purely negative/complaint-based without a 'gamer-win' or actionable fix, which underperforms the PSA-fix archetype that drove yesterday's top cards."
+     ],
+     "kill": 8,
+     "better_angle": ""
+    }
+   },
+   "4": {
+    "brain": {
+     "against": "It is a two-day-old repo with no working release and nothing a gamer can install, dropped at 5:10pm instead of the 5:30–9:55am driver lane, against a openly skeptical crowd, with no receipt clip and a headline that does not start with a name or quote.",
+     "other_risks": [
+      "The top comments mock it as vaporware, so the “community unlocks it” take is off-side and invites a ratio; single-source Tom’s Hardware/Neowin recirc with no independent verification risks looking stale or overblown by tomorrow."
+     ],
+     "kill": 7,
+     "better_angle": ""
+    },
+    "qwen": {
+     "against": "The story is effectively vaporware (repo is 2 days old, no releases, no working status), making it a 'business/industry' update with no direct stake or playable proof for the viewer, which violates the 'no niche/business without villain' penalty and risks embarrassing the desk for promoting unverified hype.",
+     "other_risks": [
+      "High risk of being flagged as clickbait/misleading since the Linux gains cited do not apply to the Windows target, creating a false equivalence for the audience.",
+      "The 'driver bug' lane is currently the top performer; this speculative fork competes for attention but lacks the immediate 'fix' utility that drives the $48+ median engagement for that slot."
+     ],
+     "kill": 7,
+     "better_angle": ""
+    }
+   },
+   "5": {
+    "brain": {
+     "against": "It is a three-day-old, single-overclocker RTX 3050 mod that viewers cannot replicate on their own hardware, so it has no direct stakes or readable receipt for the average scroller and burns an evening slot on niche/older hardware that the checklist already scores at only 4.",
+     "other_risks": [
+      "The load-bearing 37.5W hidden cap comes from one source with conflicting results (FurMark ~18% vs Club386 23%), making the core fact thin and easily corrected.",
+      "Framing it as bypassing Nvidia's power limit risks warranty/bricking blowback and reads as tinkering with a budget card rather than a clear villain-versus-gamer win."
+     ],
+     "kill": 7,
+     "better_angle": "Reframe as Nvidia quietly power-capping budget GPUs with a villain quote and no question, but only if nothing better is available; otherwise drop."
+    },
+    "qwen": {
+     "against": "The story is stale (3 days old) and features a niche enthusiast (SkatterBencher) rather than a known face or direct hardware impact, failing the 'known face' and 'direct stakes' checklist items.",
+     "other_risks": [
+      "NVIDIA has already been the villain in multiple recent slots (621.47 driver, hotfixes), causing audience fatigue for the 'Nvidia vs. Gamers' saga.",
+      "The 'AI did it' angle is weak because Claude is the creator of the story, creating a self-serving narrative that may feel inauthentic to the audience."
+     ],
+     "kill": 7,
+     "better_angle": ""
+    }
+   },
+   "6": {
+    "brain": {
+     "against": "It's a stale, single-source job-listing recirc (March 2026 already listed Linux/Proton) aimed at a niche Steam Deck audience with no villain, no receipt clip, and no direct stakes—real demand is ≤3, so a paid FB card at 5:10pm is a near-certain dud.",
+     "other_risks": [
+      "Niche Steam Deck/Linux audience won't travel beyond core gamers; broad FB scrollers will skip it",
+      "Running it as 'news' when March already reported it makes Zack look late and derivative"
+     ],
+     "kill": 8,
+     "better_angle": ""
+    },
+    "qwen": {
+     "against": "The story is a stale job listing recirculation that fails the 'direct stakes' check because anti-cheat implementation is a backend engineering hurdle, not a consumer-ready feature, making it feel like corporate PR rather than a tangible gamer win.",
+     "other_risks": [
+      "Violates the 'no question' caption rule if the draft implies uncertainty about release dates, and risks 'niche audience' penalty as it primarily excites a small subset of Linux/Deck users rather than the broader PC gaming tribe.",
+      "The 'SteamOS / Linux gaming' saga is currently low-velocity compared to the high-engagement 'Driver bugs' lane, meaning this card will likely underperform the median $12.59 benchmark despite the EA name drop."
+     ],
+     "kill": 7,
+     "better_angle": ""
+    }
+   },
+   "7": {
+    "brain": {
+     "against": "It is a speculative awards-show teaser with no confirmed tech, no direct PC/gamer stakes, no readable receipt clip, and a weak 6:40pm slot outside the proven morning window, so it will likely scroll past or mock Zack as another overhyped \"Highguard\" tease.",
+     "other_risks": [
+      "Single-source/secondary teaser likely already recirculated and stale by posting time",
+      "Crowd top comments show the audience expects AI/crypto bait and will dismiss it, risking brand embarrassment if TGA reveals nothing concrete"
+     ],
+     "kill": 7,
+     "better_angle": "Skip until TGA actually reveals a specific product/screenshot; then lead with the confirmed reveal, receipts, and what it means for the viewer’s PC, ideally in a 5:45–8:50am slot."
+    },
+    "qwen": {
+     "against": "The story is a pure speculation piece with zero direct stakes for the viewer's PC or wallet, violating the 'direct stakes' and 'winning kind' rules by offering only vague hype rather than a concrete fix, villain, or leak.",
+     "other_risks": [
+      "The 'AI/crypto' skepticism angle is stale and overused; the top comments show fatigue ('Highguard moment') rather than engagement, indicating low viral potential.",
+      "It competes with higher-demand 'driver bug' and 'hardware mod' stories that offer immediate utility, making this low-value filler for a paid slot."
+     ],
+     "kill": 8,
+     "better_angle": ""
+    }
+   }
+  }
+ },
+ "round": 1,
+ "at": "2026-12-06T22:01:33+00:00",
+ "secs": 243.6
+}
