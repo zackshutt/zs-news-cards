@@ -1,0 +1,154 @@
+{
+ "id": "1206-0423-5981",
+ "subject": "an open gaming laptop on a repair shop counter with its bottom panel off and an empty M.2 SSD slot, a small screwdriver next to it",
+ "rounds": [
+  {
+   "round": 1,
+   "model": "z-image-turbo",
+   "format": "fb",
+   "generated": 12,
+   "scored": 12,
+   "eligible": 2,
+   "best_score": 6.8,
+   "brain": "ok",
+   "advice": "Next round: use a real gaming laptop (not MacBook), remove the floating SSD, dark repair bench with orange work light, clearly visible empty M.2 slot and screwdriver, tight crop for phone readability",
+   "secs": 477.2,
+   "gen_secs": 225.6,
+   "direction": "dark repair bench, orange work light, close and sharp, suspicious mood, no people, no text",
+   "concepts": [
+    "Literal Empty Slot: Close-up of an open gaming laptop on a dark repair bench. The bottom panel lies aside. An empty M.2 SSD slot gleams under harsh orange work light. A small silver screwdriver rests nearby. The background is shadowy and calm. High contrast lighting emphasizes the missing hardware component. Sharp focus on the motherboard area. Clean composition, cinematic photograph, shallow depth of field, dramatic lighting, high detail",
+    "Shadowy Handover: A dark silhouette of a hand holding a tiny SSD above an open laptop. The laptop sits on a gritty industrial table. Orange light casts long dramatic shadows. The M.2 slot is visible below. The hand remains anonymous. The top third of the frame is deep black void. High tension atmosphere. Focus on the contrast between the held drive and the empty port, cinematic photograph, shallow depth of field, dramatic lighting, high detail",
+    "Macro Intrusion: Extreme macro view of an M.2 slot on a green circuit board. Dust particles float in the air. A single orange beam illuminates the gold contacts. A tiny screwdriver tip enters from the side. The background fades into murky darkness. The subject dominates the lower two-thirds. Sharp details of the metal connector. Cold metallic texture, cinematic photograph, shallow depth of field, dramatic lighting, high detail",
+    "Suspended Evidence: An M.2 SSD hovers in mid-air above the open laptop chassis. The laptop rests on a worn wooden desk. Warm orange spotlight creates a suspicious mood. The empty slot is clearly visible below. A screwdriver lies in the foreground. The upper background is smooth and dark. The floating drive suggests substitution. High contrast and dramatic lighting, cinematic photograph, shallow depth of field, dramatic lighting, high detail",
+    "Cold Blue Contrast: Top-down view of a disassembled laptop on a black slate surface. The M.2 slot is empty. An orange work lamp casts a warm glow on the left side. The right side is in cool blue shadow. A precision screwdriver lies parallel to the device. The top third is featureless dark gray. Sharp focus on the motherboard components. Clean, clinical, and tense atmosphere, cinematic photograph, shallow depth of field, dramatic lighting, high detail",
+    "Abstract Shadow Play: The shadow of a hand holding a drive falls onto the open laptop. The laptop sits on a dark textured table. Orange light creates sharp, elongated shadows. The M.2 slot is obscured by shadow but implied. A screwdriver rests in the light. The background is completely black. The composition relies on silhouette and contrast. Mysterious and accusatory tone, cinematic photograph, shallow depth of field, dramatic lighting, high detail"
+   ],
+   "all": [
+    {
+     "n": 1,
+     "score": 1.5,
+     "concept": "Literal Empty Slot",
+     "note": "Shows an M.2 SSD and screwdriver but misses the required open laptop with empty slot and orange work light.",
+     "face": false
+    },
+    {
+     "n": 2,
+     "score": 3.0,
+     "concept": "Shadowy Handover",
+     "note": "Shows a hand holding an SSD over a laptop, but the prompt explicitly required 'no people' and a screwdriver, which are missing.",
+     "face": false
+    },
+    {
+     "n": 3,
+     "score": 3.0,
+     "concept": "Macro Intrusion",
+     "note": "Shows a close-up of a circuit board and soldering iron instead of the requested laptop with an empty M.2 slot; the subject is wrong.",
+     "face": false
+    },
+    {
+     "n": 4,
+     "score": 6.8,
+     "concept": "Suspended Evidence",
+     "note": "Strong mood and composition, but the SSD is floating unnaturally and the keyboard area is slightly melted/warped, which are AI artifacts.",
+     "face": false
+    },
+    {
+     "n": 5,
+     "score": 3.1,
+     "concept": "Cold Blue Contrast",
+     "note": "Shows a standalone motherboard and screwdriver under a lamp, but completely misses the required open laptop chassis and empty M.2 slot, plus the board has warped, illegible AI text.",
+     "face": false
+    },
+    {
+     "n": 6,
+     "score": 3.0,
+     "concept": "Abstract Shadow Play",
+     "note": "Shows a hand holding an SSD over a closed laptop, but the prompt explicitly required no people and an open laptop with the bottom panel off.",
+     "face": false
+    },
+    {
+     "n": 7,
+     "score": 1.5,
+     "concept": "Literal Empty Slot",
+     "note": "Shows a loose SSD and screwdriver but fails the prompt by omitting the required open laptop with empty slot and instead placing a closed laptop in the background.",
+     "face": false
+    },
+    {
+     "n": 8,
+     "score": 1.1,
+     "concept": "Shadowy Handover",
+     "note": "Shows a hand holding an SSD over a laptop, but the prompt explicitly forbade people and wanted an open laptop with an empty slot and screwdriver.",
+     "face": false
+    },
+    {
+     "n": 9,
+     "score": 3.0,
+     "concept": "Macro Intrusion",
+     "note": "Shows a close-up of a circuit board and soldering, but completely misses the required subject of an open laptop with an empty M.2 slot.",
+     "face": false
+    },
+    {
+     "n": 10,
+     "score": 1.5,
+     "concept": "Suspended Evidence",
+     "note": "Shows floating SSDs over a closed laptop instead of an open repair scene with an empty slot, and the floating hardware looks physically impossible.",
+     "face": false
+    },
+    {
+     "n": 11,
+     "score": 6.8,
+     "concept": "Cold Blue Contrast",
+     "note": "Excellent mood and composition, but the circuit board is a generic motherboard rather than a laptop interior, and the text on the board is AI gibberish.",
+     "face": false
+    },
+    {
+     "n": 12,
+     "score": 3.0,
+     "concept": "Abstract Shadow Play",
+     "note": "Shows a hand holding a USB stick over a laptop, but completely misses the required bottom panel removal and M.2 slot subject.",
+     "face": false
+    }
+   ],
+   "sheet": "assets/art/1206-0423-5981/r1-sheet.jpg",
+   "candidates": [
+    {
+     "file": "assets/art/1206-0423-5981/r1a.jpg",
+     "rank": 1,
+     "score": 6.8,
+     "match": 9,
+     "scroll_stop": 8,
+     "clean": 7,
+     "headline_room": 9,
+     "note": "Strong mood and composition, but the SSD is floating unnaturally and the keyboard area is slightly melted/warped, which are AI artifacts.",
+     "brain_why": "Only option depicting the laptop with exposed internals, empty slot area, and screwdriver—the actual swap scene",
+     "concept": "Suspended Evidence",
+     "prompt": "An M.2 SSD hovers in mid-air above the open laptop chassis. The laptop rests on a worn wooden desk. Warm orange spotlight creates a suspicious mood. The empty slot is clearly visible below. A screwdriver lies in the foreground. The upper background is smooth and dark. The floating drive suggests substitution. High contrast and dramatic lighting, cinematic photograph, shallow depth of field, dramatic lighting, high detail",
+     "seed": 1202877901,
+     "option": 4,
+     "source": "ai:z-image-turbo",
+     "size": "1088x1360"
+    },
+    {
+     "file": "assets/art/1206-0423-5981/r1b.jpg",
+     "rank": 2,
+     "score": 6.8,
+     "match": 9,
+     "scroll_stop": 8,
+     "clean": 7,
+     "headline_room": 9,
+     "note": "Excellent mood and composition, but the circuit board is a generic motherboard rather than a laptop interior, and the text on the board is AI gibberish.",
+     "brain_why": "Shows a motherboard on slate, missing the laptop/SSD narrative entirely",
+     "concept": "Cold Blue Contrast",
+     "prompt": "Top-down view of a disassembled laptop on a black slate surface. The M.2 slot is empty. An orange work lamp casts a warm glow on the left side. The right side is in cool blue shadow. A precision screwdriver lies parallel to the device. The top third is featureless dark gray. Sharp focus on the motherboard components. Clean, clinical, and tense atmosphere, cinematic photograph, shallow depth of field, dramatic lighting, high detail",
+     "seed": 1202885921,
+     "option": 11,
+     "source": "ai:z-image-turbo",
+     "size": "1088x1360"
+    }
+   ]
+  }
+ ],
+ "round": 1,
+ "status": "answered",
+ "at": "2026-12-06T04:39:13+00:00"
+}
