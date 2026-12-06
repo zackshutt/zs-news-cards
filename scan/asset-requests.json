@@ -765,10 +765,13 @@
    "tag": "intel-chip",
    "direction": "the CPU chip itself, close-up, 3/4 angle, dramatic dark background, Intel Core i9 branding readable, fills the frame",
    "avoid": "box art only, renders with spec text, watermarks, hands",
-   "queries": [],
+   "queries": [
+    "Intel Core i9-14900K CPU",
+    "Intel 14th gen processor chip close up"
+   ],
    "like": "",
-   "round": 1,
-   "feedback": "",
+   "round": 2,
+   "feedback": "round 1 searched 0 images, retry with these queries",
    "status": "open",
    "created": "2026-12-06T04:19:57+00:00"
   },
