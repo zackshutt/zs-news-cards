@@ -1,5 +1,7 @@
 # How we post on X (playbook, Dec 3, 2026)
 
+**Read first (Dec 6, 2026):** zackshutt/voyager `library/INPUTS.md` section 4 (X): the writing pack and `library/comments/latest.md` X rows (which of Zack's takes drew replies and what the replies argued). Run `python3 library/search.py <topic> --comments` before writing a take.
+
 This playbook is based on Zack's last 32 X posts, about 230 recent posts from Pirat_Nation, Dexerto, videocardz, Wario64, NikTek and unusual_whales, media sizes for 100 image posts, and current web reporting on X's ranking. Voyager's two models ran it through 5 rounds: both derived rules, critiqued each other, drafted captions, judged the drafts, and picked formats.
 
 Zack's numbers come from public metrics as of Dec 3. Competitor numbers cover Nov 30 to Dec 3. The samples are small, so treat these rules as strong defaults rather than laws, and re-check them monthly with `gate.py calib` and the judge stats.

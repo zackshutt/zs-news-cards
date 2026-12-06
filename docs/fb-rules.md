@@ -1,5 +1,7 @@
 # Facebook card rules (Dec 4, 2026)
 
+**Read first (Dec 6, 2026):** zackshutt/voyager `library/INPUTS.md` section 3 (cards): the writing pack, the crowd side and lines on Zack's own recent posts (`library/comments/latest.md`), and `python3 library/search.py <topic> --comments` before writing a take or caption. The Sparks mine these every 2 hours.
+
 From a study of every Zack Shutt FB post since Oct 14, 2026 (Voyager tagged each image and story; tags compared with real results). BINDING for the scan, the card prep and the 9pm lab. Where an older doc disagrees (including the Dec 1 recalibration on receipts and subject size), this wins. Re-check monthly.
 
 ## STORY DEMAND checklist (score before building; 0 to 7, minus 1 for each loser line)
@@ -38,7 +40,7 @@ Before writing the take and caption, read the most-upvoted reactions on the stor
 - Slots (Phoenix, from Dec 5): 5:30, 6:25, 8:05, 8:50, 9:55am, 1:10, 2:30, 5:10, 6:40pm, plus the 8:58pm lab; 45+ min from video slots. Built the afternoon before (2:53pm, Dec 6 on): ~10 candidates, the Sparks (brain + qwen) argue against each via tools/debate.py, Claude rebuts, survivors get built and gated, and the best 5-6 are pitched by 5:30pm for one tap. The fast lane fills empty slots and handles late breaking news the next morning.
 - Daily dials: the 3:17am review writes what won and lost to the private Voyager repo (perf/next-day.md). Prep, scan and lab read it every run.
 - 5 to 8am is the strongest window; 11am to 2pm the weakest (put the weakest card there or skip it).
-- 5:00 to 8:50pm non-lab cards underperform (Dec 5 review: n=6 over 4 days, every one under half the page's card median: HL3 leak, GTA 6 on GTX 1060, Shrek 5, AMD old-card driver fix, GSync tweaks, GTA 6 streams). Put the batch's weakest card at 5:10/6:40pm or leave the slot empty; never spend a strong story there. The 8:58pm lab is the exception.
+- EVENING GATE, HARD RULE (Zack OK'd Dec 6, 2026): any non-lab card from 5:00 to 7:30pm (the 5:10 and 6:40pm slots) needs pre-post gate 9.0+ AND story demand 6+ AND a cited crowd side. Otherwise leave the slot empty; an empty evening slot is fine. Never put the batch's strongest card there. Why: Dec 2-5, all 6 evening cards ran under half the page's card median (HL3 leak, GTA 6 on GTX 1060, Shrek 5, AMD old-card driver fix, GSync tweaks, GTA 6 streams). The 8:58pm lab is the exception.
 - 10 cards a day target. Per-card results held steady up to 7 a day; watch the weekly median as volume rises.
 
 ## Skip
