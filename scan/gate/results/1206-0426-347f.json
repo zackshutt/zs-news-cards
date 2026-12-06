@@ -1,0 +1,40 @@
+{
+ "id": "1206-0426-347f",
+ "card": "2026-12-06-intel-ht-nofix-fb.png",
+ "round": 1,
+ "mode": "enforce",
+ "at": "2026-12-06T04:27:04+00:00",
+ "checks": {
+  "story": [
+   4,
+   "Tribal (gamers vs Intel), direct stakes (viewer's own 12th-14th Gen PC), company-vs-gamers/PSA winning kind, and not a loser category"
+  ],
+  "subject": [
+   2,
+   "Real CPU hardware (i5-14600K) centered and readable, fills about half the frame, not a full-frame game key art"
+  ],
+  "receipt": [
+   2,
+   "The top spec-update strip with \"No Fix\" highlighted is readable proof of the erratum status"
+  ],
+  "headline": [
+   2,
+   "Opens with INTEL, names the villain and the 12th/13th/14th Gen stakes, bold and readable at phone size"
+  ],
+  "punch": [
+   1,
+   "High-contrast yellow helps, but it's busier than the winning references (small top strip, logo, CPU, NEWS pill, headline, quote all compete at half a second)"
+  ]
+ },
+ "score": 9.2,
+ "verdict": "maybe",
+ "one_line": "The story is a strong Intel-vs-gamers own-PC bug, but the card is too cluttered at phone size to hit banger level.",
+ "fixes": [
+  "Cut or shrink the small top spec strip so the CPU and headline dominate at phone size",
+  "Add a second readable receipt clip (erratum line / BIOS mitigate note) to prove the no-fix claim",
+  "Tighten Zack's take into a sharper jab rather than a resigned summary"
+ ],
+ "closest_reference": "Our Discord RAM banger (giant brand mark + one boxed receipt + number); this draft is weaker because it's busier and the proof is a small top line instead of a big boxed receipt.",
+ "refs": 7,
+ "secs": 210.5
+}
