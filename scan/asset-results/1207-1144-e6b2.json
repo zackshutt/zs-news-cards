@@ -1,0 +1,24 @@
+{
+ "id": "1207-1144-e6b2",
+ "subject": "Windows 11 File Explorer 'folder in use' dialog that names the app blocking it (Insider build 26340.10147)",
+ "rounds": [
+  {
+   "round": 1,
+   "searched": 21,
+   "sources": {
+    "outlet": 1,
+    "commons": 20,
+    "brave_down": "402 CREDIT_EXHAUSTED"
+   },
+   "passed_gate": 13,
+   "scored": 13,
+   "best_score": 3.0,
+   "secs": 15.3,
+   "direction": "the real new Windows 11 dialog/screenshot from Microsoft's Insider blog or the Wccftech story showing the folder-in-use error naming the app, crisp, full resolution; fallback: the classic 'File In Use / open in another program' Windows dialog",
+   "candidates": []
+  }
+ ],
+ "round": 1,
+ "status": "nothing-good",
+ "at": "2026-12-07T11:45:29+00:00"
+}
