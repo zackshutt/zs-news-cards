@@ -1,0 +1,40 @@
+{
+ "id": "1207-1324-7f10",
+ "card": "2026-12-07-meta-irl-v3-fb.png",
+ "round": 1,
+ "mode": "enforce",
+ "at": "2026-12-07T13:25:39+00:00",
+ "checks": {
+  "story": [
+   4,
+   "Meta is a hated villain; location data and third-party ads are direct viewer stakes; it's a company-vs-users/PSA villain story, not dry business news"
+  ],
+  "subject": [
+   2,
+   "Zuckerberg known face plus the real App Store privacy-label screenshot, split so both read at phone size with room for the receipt"
+  ],
+  "receipt": [
+   2,
+   "Readable privacy-label clip showing Precise Location, Search + Browsing History, Name/Email/Phone/Address, and Data Linked to You"
+  ],
+  "headline": [
+   2,
+   "Leads with META as the villain and states the stakes (precise location for third-party ads); big and readable"
+  ],
+  "punch": [
+   2,
+   "High contrast, yellow highlights, saturated face+phone composition matches the bangers and scroll-stops"
+  ]
+ },
+ "score": 10.0,
+ "verdict": "banger",
+ "one_line": "The Zuckerberg face plus a readable App Store privacy receipt makes Meta the villain with clear personal stakes at phone size.",
+ "fixes": [
+  "Keep the privacy-label receipt as the dominant proof clip and don't let Zuckerberg's face overlap it",
+  "Consider sharpening the take into a harder jab rather than the softer 'Touch grass' line",
+  "None needed structurally; it already matches the top reference format"
+ ],
+ "closest_reference": "image 4 (Sam Altman RAM banger): same famous-face + recreated-post-receipt + villain-headline structure; about equal strength, slightly weaker only because Meta privacy is less of an established running saga than Altman/RAM",
+ "refs": 7,
+ "secs": 195.8
+}
