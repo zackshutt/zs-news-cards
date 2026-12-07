@@ -103,7 +103,7 @@
   },
   {
    "id": "1207-2156-0bd0",
-   "round": 1,
+   "round": 2,
    "status": "open",
    "created": "2026-12-07T21:56:04+00:00",
    "dials": "# Daily dials for Mon Dec 7, 2026 (from the 3:32am review)\n\nVoyager perfdesk scoreboard landed on time (pulled 10:19Z, scoreboard 10:19Z). Dec 6 cards are 6-21h old, so they're called early; Dec 5 is graded at 30-45h. Page card median (28d, n=105): $11.43.\n\n## Yesterday in 3 lines\n- FB: 11 cards of 10 (+2 videos = 13 posts). Card $207.40 / 1.92M views so far, the best card day since Dec 3. Intel HT \"No Fix\" (fast lane 8:50am) $101.83 / 1.18M at 18h and Best Buy Geek Squad SSD swap (11:30am) $71.34 / 459K = 84% of the day. The four niche afternoon cards (CK3, GTA bunker, Persona 4, PS2 emulator) made $2.92 combined.\n- Dec 5 graded at 30-45h: RTX 20/30 INT8 mod $45.36 / 353K (4x median), PS5 refurb lab $16.85, lab #22 Vineland data center $11.46 / 84K with 588 shares (~1x median), Hogwarts std card $10.12, G.SKILL $7.37, Discord $1.48.\n- X: 6 posts (cap 6), 3 images, all weak: ZeroHook 4.2K / 40 bm, RTX 5090 prices 3.6K, Best Buy 1.9K. Nvidia App SSD video 38.7K / 256 bm carried the day. Intel HT, the page's biggest card of the week, never went to X.\n\n## Lean into (max 5, each with the evidence)\n1. Bugs on CPUs/GPUs people own NOW, morning: Intel HT $101.83 / 1.18M at 18h (9x median). Lane is now n=6 at 6x+ (Nvidia 621.40 $287, 621.47 $130, Razer $124, Nvidia hotfix $80, Intel HT). psa-fix median $16.91 vs page $11.43. Any new Intel 13th/14th Gen or Nvidia driver chapter gets the earliest open morning slot.\n2. A big brand screwing one real customer, told as a viral human story:",
@@ -127,7 +127,8 @@
      ],
      "demand": 6,
      "saga": "drivers/apps breaking your PC",
-     "claude_case_for": "Dial Lean #1: bugs on PCs people own now, morning. Same lane as Intel HT (1.18M) and Nvidia driver cards; confirmed by Microsoft with a concrete check the viewer can do."
+     "claude_case_for": "Dial Lean #1: bugs on PCs people own now, morning. Same lane as Intel HT (1.18M) and Nvidia driver cards; confirmed by Microsoft with a concrete check the viewer can do.",
+     "rebuttal": "Agree on the framing, changing it. New headline: 'Microsoft confirms Windows 11 updates are sending some PCs into boot loops, and the cause is an old CD-burning driver you might not know you have'. Take becomes the PSA: search for PxHlpa64.sys before the next update. On 'niche': PxHlpa64.sys is the Roxio/Sonic driver that came preinstalled on years of Dell/HP/OEM PCs and with burning software, so most owners don't know it's there; that hidden-on-your-PC angle is exactly why the Intel HT 'No Fix' card (also an edge-case erratum) did 1.18M. It is a Microsoft-confirmed known issue (BleepingComputer, Guru3D, TechSpot, Notebookcheck all report Microsoft's release health note), so the receipt is Microsoft's own statement recreated big, plus a Windows boot-repair screen. Morning slot stays because the dial's #1 lean is bugs on PCs people own now."
     },
     {
      "n": 2,
@@ -148,7 +149,8 @@
      ],
      "demand": 6,
      "saga": "brand vs its customer",
-     "claude_case_for": "Dial Lean #2 (brand screwing its customers, Best Buy $71) plus direct stakes on everyone's SSN; r/technology 2.5K with a loud one-sided crowd."
+     "claude_case_for": "Dial Lean #2 (brand screwing its customers, Best Buy $71) plus direct stakes on everyone's SSN; r/technology 2.5K with a loud one-sided crowd.",
+     "rebuttal": "Partly agree. Fixing the wording: 'sent' not 'sold', and say hashed SSNs and form data went to Reddit and X ad pixels before submit (TechSpot, NewsNation, TechCrunch). On 'no gamer hook': the page's best non-driver earners aren't gaming either: Best Buy Geek Squad $71 / 459K (a brand screwing customers), the Vineland data-center lab card 588 shares, Airbnb chores 59K. The dial's Lean #2 is a big brand screwing real customers with a loud one-sided crowd, and the crowd here is loud and one-sided (692 'selling personal data needs to be banned'). Reddit and X are names this audience uses daily. Moving it from 8:50 to 6:25am so the HT-style 8:50 slot goes to the best PSA."
     },
     {
      "n": 3,
@@ -169,7 +171,8 @@
      ],
      "demand": 5,
      "saga": "AI slop vs gamers",
-     "claude_case_for": "Steam is mass, AI-vs-gamers is a loud tribal crowd (1.2K top comments both anti-AI), Valve name first."
+     "claude_case_for": "Steam is mass, AI-vs-gamers is a loud tribal crowd (1.2K top comments both anti-AI), Valve name first.",
+     "rebuttal": "qwen's 'fabricated' is wrong: I checked. Game Developer ('Valve cancels February 2027 Steam Next Fest to make improvements'), Windows Central, TechRadar and Digital Trends all report Valve cancelled the February 2027 Next Fest after a big surge in submissions. Brain's causation point is fair: Valve said improvements and a surge in games, outlets tie it to AI slop. New headline: 'Valve just cancelled February's Steam Next Fest after a flood of new games hit Steam, and players are blaming AI slop'. Crowd is clearly anti-AI-slop (1,281 and 1,243 top comments). Steam is the #2 heat name for this audience. Moving it out of the morning to the 1:10pm afternoon slot (T2 mass-tech arm), not a prime slot."
     },
     {
      "n": 4,
@@ -190,103 +193,8 @@
      ],
      "demand": 6,
      "saga": "company vs users (privacy)",
-     "claude_case_for": "Company vs its own users with direct stakes (your account, your ID), same privacy lane as Hisense/Meta IRL today; mass audience."
-    },
-    {
-     "n": 5,
-     "platform": "fb",
-     "slot": "9:55am",
-     "headline": "Nvidia hacked again: ransomware gang INC Ransom says it stole 650GB including Vera Rubin chip designs",
-     "story": "INC Ransom claims it stole 650GB of confidential Nvidia engineering data including next-gen Vera Rubin blueprints and gave Nvidia 21 days; Nvidia hasn't confirmed. Reported by Cybernews, TechRadar, The Register.",
-     "take": "the 4 trillion dollar company can't keep its own blueprints safe but wants you to trust its drivers",
-     "crowd": "skeptical, waiting for confirmation, dunking on Nvidia security",
-     "top_comments": [
-      "(1186 X) Skepticism regarding the claim's validity and calls for official confirmation."
-     ],
-     "sources": [
-      "https://cybernews.com/security/nvidia-confidential-data-stolen-inc-ransom/",
-      "https://techradar.com/pro/security/nvidia-reportedly-hit-by-another-data-breach-but-its-bosses-apparently-arent-that-bothered",
-      "https://www.reddit.com/r/nvidia/comments/1yexfl6/"
-     ],
-     "demand": 5,
-     "saga": "Nvidia",
-     "claude_case_for": "Nvidia name is the page's strongest tribe; breach stories with a big brand did OK (G.SKILL 51K)."
-    },
-    {
-     "n": 6,
-     "platform": "fb",
-     "slot": "6:25am",
-     "headline": "Bethesda flew a terminally ill Skyrim fan to its studio so he could play The Elder Scrolls 6 early",
-     "story": "A 25-year-old fan with Ewing sarcoma feared he wouldn't live to see The Elder Scrolls 6: Sentinel; Bethesda flew him to the studio to meet the team and play an early build. Proposed as a T1 'Reddit reacts' layout card.",
-     "take": "this is the most wholesome thing bethesda has done in years, respect",
-     "crowd": "overwhelmingly positive, respect to Bethesda",
-     "top_comments": [
-      "(19650 X Dexerto) Bethesda flew a terminally ill fan to its studio to play The Elder Scrolls 6 early",
-      "(1742) A terminally ill Skyrim fan was worried they wouldnt make it to the launch, so Bethesda flew them out"
-     ],
-     "sources": [
-      "https://x.com/Dexerto/status/2129682299331793143",
-      "https://x.com/IGN/status/2129704956739424637"
-     ],
-     "demand": 5,
-     "saga": null,
-     "claude_case_for": "T1 test arm (Reddit-reacts layout on a viral human story, Hogwarts 85.7K vs 81.5K); Dexerto X 19.6K likes = huge crowd; ES6 is mass."
-    },
-    {
-     "n": 7,
-     "platform": "fb",
-     "slot": "2:30pm",
-     "headline": "A Steam event for 'Games Without AI' got caught using AI to make its own marketing",
-     "story": "Kotaku: co-organizers of a third-party Steam event celebrating human-made games used generative AI (Canva AI) for promo material/newsletters; devs called out the hypocrisy.",
-     "take": "using AI to promote no AI is peak 2026",
-     "crowd": "mocking the hypocrisy",
-     "top_comments": [
-      "(1230) The irony is thick enough to cut with a knife.",
-      "(34) Using AI to promote 'no AI' is the ultimate scam."
-     ],
-     "sources": [
-      "https://kotaku.com/games-without-ai-co-organizers-steam-event-pirate-pr-canva-2001005493",
-      "https://www.reddit.com/r/pcgaming/comments/1yf2n1l/"
-     ],
-     "demand": 5,
-     "saga": "AI slop vs gamers",
-     "claude_case_for": "Loud irony crowd (1.2K top comment) and the AI saga; weak afternoon slot fits a weaker card."
-    },
-    {
-     "n": 8,
-     "platform": "fb",
-     "slot": "1:10pm",
-     "headline": "Intel's next 'new' CPUs are Raptor Lake again: Core 7 2700 and Core 5 2650K leak with DDR4 support",
-     "story": "Leaks (VideoCardz, Tom's Hardware, TechSpot) show Intel 'Raptor Lake Next' desktop Core 7 2700 / Core 5 2650K, essentially refreshed 13th/14th Gen silicon on LGA1700 with DDR4 support, positioned as budget chips alongside Nova Lake.",
-     "take": "intel rebranding 14th gen again but DDR4 support with these ram prices is lowkey the play",
-     "crowd": "skeptical of another rebrand but interested in a cheap DDR4 upgrade with RAM prices this high",
-     "top_comments": [
-      "(416 X VideoCardz) Intel Core 7 2700 and Core 5 2650K lead new Raptor Lake Next desktop lineup with DDR4 support"
-     ],
-     "sources": [
-      "https://www.tomshardware.com/pc-components/cpus/intel-core-2000-raptor-lake-next-desktop-and-mobile-sku-leak-reveals-alm",
-      "https://www.techspot.com/news/114840-intel-may-launch-nova-lake-s-raptor-lake.html"
-     ],
-     "demand": 5,
-     "saga": "Intel 13th/14th Gen trouble + RAM prices",
-     "claude_case_for": "Intel 13th/14th Gen saga is alive (HT No Fix $101) and RAM prices saga; T2 afternoon mass-tech arm."
-    },
-    {
-     "n": 9,
-     "platform": "fb",
-     "slot": "1:10pm",
-     "headline": "TeamViewer warns of a CVSS 10 flaw that lets hackers take over your PC over the internet",
-     "story": "Neowin reports TeamViewer security bulletin with a critical CVSS 10 remote code execution flaw affecting Windows, Mac, Linux; update now.",
-     "take": "if you have teamviewer on grandma's pc, update it today",
-     "crowd": "alarmed, rushing to update",
-     "top_comments": [],
-     "sources": [
-      "https://www.neowin.net/news/cve-2026-125690tv-2026-1017-teamviewer-warns-deadly-cvss-10-flaw-allows-hack-over-internet/",
-      "https://www.teamviewer.com/en/resources/trust-center/security-bulletins/"
-     ],
-     "demand": 5,
-     "saga": null,
-     "claude_case_for": "Mass-tech PSA for the T2 afternoon arm; everybody installed TeamViewer for family tech support."
+     "claude_case_for": "Company vs its own users with direct stakes (your account, your ID), same privacy lane as Hisense/Meta IRL today; mass audience.",
+     "rebuttal": "Confirmed new by The Verge and Dexerto today: Reddit's global age prediction reads your posts/comments and auto-applies teen restrictions if it guesses under 18; adults have to verify to undo it. Gamers are among Reddit's biggest users (r/pcmasterrace, r/gaming, r/pcgaming), so the stake is their own account and being asked for ID. Same 'company vs its own users' lane as Discord changes and privacy PSAs. Headline starts with Reddit, take sides with the 549 top comment's anger. Moving it to 8:05am. If you still see it as weaker than the other three, I accept it as the 4th card only."
     }
    ]
   }
