@@ -1,0 +1,50 @@
+{
+ "id": "1207-2211-f71f",
+ "rounds": {
+  "1": {
+   "1": {
+    "brain": {
+     "against": "It's a single-source recirc: Sweeney is only reaffirming an AI stance he's already held 'many times,' Epic hasn't confirmed any AI assets, and there's no new fix, leak, or individual victim—so there's nothing fresh for hardware gamers to react to and it will read as stale industry business news.",
+     "other_risks": [
+      "Dexerto-only sourcing with no confirmed AI asset means a wrong or overstated claim could embarrass the page",
+      "Fortnite cosmetics are low direct stakes for a PC-builder/hardware audience, and the X comment counts signal a peaked, small crowd rather than a spreading story"
+     ],
+     "kill": 4,
+     "better_angle": "Find a confirmed Fortnite AI asset (datamined skin/map side-by-side) or a player refund/quit story, and lead with the receipt instead of the CEO quote."
+    },
+    "qwen": {
+     "against": "Tim Sweeney is a known entity but not a 'villain' to the mass gamer audience in the same visceral way as Intel or Nvidia; this reads as corporate PR rather than a tribal conflict, and the 'AI backlash' narrative is stale, having been exhausted in previous weeks without driving the high-engagement 'us vs them' energy required for a 6+ score.",
+     "other_risks": [
+      "The source is Dexerto, a secondary outlet, and the 'backlash' is largely confined to niche X communities (Pirat_Nation) rather than broad Reddit/Facebook consensus, risking a 'niche audience' penalty.",
+      "The take 'he said no' is weak and lacks a concrete 'winning kind' element (like a fix, a refund, or a specific hardware failure), making it low-stakes for the viewer's own PC or wallet."
+     ],
+     "kill": 7,
+     "better_angle": ""
+    }
+   },
+   "2": {
+    "brain": {
+     "against": "It's a general consumer food-delivery breach with no gaming/PC hardware, screenshot, or receipt clip, so a gamer/PC-builder audience won't stop for it and it burns a prime morning slot and real FB dollars on off-brand content.",
+     "other_risks": [
+      "The \"AI tools\" claim is already being mocked in top comments, undercutting credibility.",
+      "No readable receipt clip or hardware visual per the card rules, capping engagement."
+     ],
+     "kill": 5,
+     "better_angle": "Drop it for a same-day Intel 13th/14th-gen or Nvidia driver bug chapter; if running a privacy PSA, reframe it around gamer accounts (Steam/Epic/Origin 2FA, unique passwords) with a screenshot of HIBP rather than a DoorDash brand card."
+    },
+    "qwen": {
+     "against": "The story lacks a 'tribal' hook for the core gamer/PC builder audience, resulting in a low demand score (5) that violates the binding rule that niche or non-gaming stories cap at 4 and should never take a morning slot.",
+     "other_risks": [
+      "The 'AI tools' angle is a weak differentiator for a general data breach and risks appearing clickbaity without a specific gaming context.",
+      "The slot (6:25am) is reserved for high-performing hardware/bug stories (like the Intel HT card), making this a poor use of the most valuable real estate."
+     ],
+     "kill": 8,
+     "better_angle": ""
+    }
+   }
+  }
+ },
+ "round": 1,
+ "at": "2026-12-07T22:16:11+00:00",
+ "secs": 234.3
+}
