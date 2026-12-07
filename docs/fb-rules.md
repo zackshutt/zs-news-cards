@@ -14,6 +14,7 @@ From a study of every Zack Shutt FB post since Oct 14, 2026 (Voyager tagged each
 +1 headline starts with the name or a quote
 -1 industry/business, price or data with no villain, or nostalgia
 -1 niche audience: only one game's players, old or discontinued hardware, one region, or an exec gamers don't know (Dec 6 review: Roblox anti-cheat, AMD RX 400/500 fix, Twitch CEO, Xerox, HL3 maps all flopped at demand 6-7, n=5 over Dec 3-4)
+   NICHE CAP (Dec 7 review, n=9 over Dec 3, 4 and 6): a niche-audience story scores 4 at most, whatever else it ticks, so it never takes a morning slot or fills an afternoon slot. Dec 6 afternoon: CK3 AI writing, GTA 6 bunker codes (gate 10), Persona 4 on Switch 2, a PS2/PSP emulator beta all landed under a tenth of the page median. Quick tell: if the top Reddit comment has under ~100 upvotes, the crowd is too small. A free tool counts as mass only when the hardware is mass (RTX 20/30 owners yes, retro emulator no).
 
 6 or 7 = best slots (5:45 to 8:50am). 5 = build. 4 = only if nothing better. 3 or less = don't build.
 The brain's blind "how far will it spread" gut score did NOT predict results. Use the checklist.
