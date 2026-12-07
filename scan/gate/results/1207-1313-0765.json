@@ -1,0 +1,40 @@
+{
+ "id": "1207-1313-0765",
+ "card": "2026-12-07-meta-irl-fb.png",
+ "round": 1,
+ "mode": "enforce",
+ "at": "2026-12-07T13:14:02+00:00",
+ "checks": {
+  "story": [
+   1,
+   "Industry/business news about Meta launching another app; Meta-as-villain tribal jab is thin and it has no direct stakes for PC/gamer viewers (not their PC, console, games, data, or money), so it lands as a loser corporate-news story."
+  ],
+  "subject": [
+   1,
+   "It is a real App Store screenshot/UI mockup, but it is a phone interface, not a known face or hardware, and it competes with the gradient rather than filling the frame like the winning references."
+  ],
+  "receipt": [
+   1,
+   "The #12 badge and store listing act as proof, but they are small app-UI text rather than a readable receipt clip that proves the claim at a glance."
+  ],
+  "headline": [
+   2,
+   "Meta is named first with the villain/stakes framing (hooked on your phone vs app to get you off it) and is large and readable at phone size."
+  ],
+  "punch": [
+   1,
+   "Gradient background plus an app-store mockup reads quieter and more homemade than the giant logos, famous faces, and full-bleed scenes in the references."
+  ]
+ },
+ "score": 5.0,
+ "verdict": "miss",
+ "one_line": "It is a corporate app-launch story with no direct gamer stakes and a small UI subject, so it will scroll past without the tribal punch of the bangers.",
+ "fixes": [
+  "pick a stronger story",
+  "replace the app-store mockup with a known face or hardware subject filling the frame",
+  "add one readable receipt clip proving the claim (e.g., the actual pre-order/date or app count)"
+ ],
+ "closest_reference": "most like the Discord company/logo bangers, but weaker because it lacks a dominant brand mark, a face, and a direct stake for the viewer",
+ "refs": 7,
+ "secs": 128.0
+}
