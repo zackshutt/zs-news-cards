@@ -42,9 +42,27 @@
      "better_angle": ""
     }
    }
+  },
+  "2": {
+   "1": {
+    "brain": {
+     "verdict": "kill",
+     "survive": 4,
+     "why": "Claude rebrands a CEO restating a known position as a \"new chapter\" without any confirmed AI assets or new development, so the staleness/recirc objection stands.",
+     "case_against_one_line": "It's a recirculated stance with no confirmed AI use or new news."
+    },
+    "qwen": {
+     "verdict": "kill",
+     "survive": 4,
+     "why": "Claude proves the story is timely but fails to refute the core objection that the content is stale corporate PR lacking the visceral tribal conflict needed for a high score.",
+     "case_against_one_line": "No new facts, just a CEO reiterating a known stance without proof of AI use. "
+    },
+    "survive_avg": 4.0,
+    "kills": 2
+   }
   }
  },
- "round": 1,
- "at": "2026-12-07T22:16:11+00:00",
- "secs": 234.3
+ "round": 2,
+ "at": "2026-12-07T22:18:29+00:00",
+ "secs": 66.5
 }
