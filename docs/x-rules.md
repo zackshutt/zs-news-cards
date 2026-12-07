@@ -203,3 +203,10 @@ Don't mirror every FB card to X. The Dec 3 batch (10 news cards, 2-image format)
 ## Crowd side + cadence (Dec 4, 2026 night)
 - Every take sides with the most popular public sentiment in the top replies/comments (Zack's rule). Lift the angle, never 5+ words in a row from another account.
 - Cadence: the 9:17pm night batch marks its 3-4 best X fits "FB + X"; Zack's number reply posts both at the same slot. The breaking scan may add one more when it auto-posts. Takes desk text posts/QRTs are on top of that.
+
+## Video schedule (standing, Zack Dec 7 2026: "build those into posting plans")
+Pulled from perf/posts.jsonl, Nov 23-Dec 6 weekdays (Tue Dec 1: 7:17, 11:13, 3:45; Wed Dec 2: 7:17, 11:22, 3:42). Same video goes to FB and X within ~2 min.
+- 3 videos a day, Phoenix: **7:17am**, **midday ~10:42am** (drifts 10:40-12:40; plan for 10:42 and leave 11:00-12:45 light), **3:42pm**. Some days add a 7:30pm or 10pm one.
+- FB: no card within 45 min of a video. So 6:32-8:02am, 9:57-11:27am and 2:57-4:27pm are blocked for cards. Current slots 6:25, 8:05, 9:55 already fit.
+- X: no post within 45 min of a video, AND the 3 X videos count toward the X cap of 6/day. That leaves 3 non-video X posts a day (image posts + takes + QRTs + promotions combined).
+- If videos aren't scheduled through the page API, assume these times anyway.

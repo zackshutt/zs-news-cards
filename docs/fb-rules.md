@@ -52,3 +52,10 @@ Industry and business news (IPOs, earnings, AI-industry), price/data with no vil
 The pre-post gate (tools/gate.py) now scores story 0-4 + subject, receipt, headline, punch 0-2 each (max 12, scaled to 10). Bar 8, enforce. A weak story can't pass on looks.
 Grade and calibrate only on FB numbers 36h+ old. Cards bloom late: Blizzard classics team was 22K views at 10h and 576K / $77.55 at 28h; Sony rage-quit 76K at 8h, 132K at 27h. The Dec 4 recalibration used Blizzard as a flop (new rubric 4.2); it was the #2 earner of Dec 3, so recheck that test case before trusting the new rubric's low scores.
 Unknown exec face = no lift: Twitch CEO card (big Dan Clancy face, gate 10) made $2.56. The face rule means faces gamers already know (Gabe, Jensen, Altman, Nadella-level).
+
+## Video schedule (standing, Zack Dec 7 2026: "build those into posting plans")
+Pulled from perf/posts.jsonl, Nov 23-Dec 6 weekdays (Tue Dec 1: 7:17, 11:13, 3:45; Wed Dec 2: 7:17, 11:22, 3:42). Same video goes to FB and X within ~2 min.
+- 3 videos a day, Phoenix: **7:17am**, **midday ~10:42am** (drifts 10:40-12:40; plan for 10:42 and leave 11:00-12:45 light), **3:42pm**. Some days add a 7:30pm or 10pm one.
+- FB: no card within 45 min of a video. So 6:32-8:02am, 9:57-11:27am and 2:57-4:27pm are blocked for cards. Current slots 6:25, 8:05, 9:55 already fit.
+- X: no post within 45 min of a video, AND the 3 X videos count toward the X cap of 6/day. That leaves 3 non-video X posts a day (image posts + takes + QRTs + promotions combined).
+- If videos aren't scheduled through the page API, assume these times anyway.
