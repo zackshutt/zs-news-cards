@@ -1,0 +1,40 @@
+{
+ "id": "1207-1154-3786",
+ "card": "2026-12-07-win11-folder-inuse-v2-fb.png",
+ "round": 1,
+ "mode": "enforce",
+ "at": "2026-12-07T11:55:00+00:00",
+ "checks": {
+  "story": [
+   4,
+   "Gamers vs Microsoft, direct PC stakes, a PSA/fix winner, and none of the loser categories"
+  ],
+  "subject": [
+   1,
+   "Real Windows dialog screenshot, but the app name text is too small to read at phone size and the before/after plus Reddit insert makes the photo area busy"
+  ],
+  "receipt": [
+   1,
+   "One r/pcmasterrace comment receipt is present but tiny and cluttered next to the dialog, so it does not prove the story at a glance"
+  ],
+  "headline": [
+   2,
+   "Leads with Windows 11, names the villain (the blocking app) and the stakes (deleting a folder), and is big and readable"
+  ],
+  "punch": [
+   1,
+   "Dark/yellow contrast is okay, but it is busier and less scroll-stopping than the clean giant-logo/face references"
+  ]
+ },
+ "score": 7.5,
+ "verdict": "maybe",
+ "one_line": "A strong Windows-versus-gamers story, but the small before/after dialog is too cluttered to stop a half-second scroll.",
+ "fixes": [
+  "Drop the before/after clutter and make the named app huge with a boxed receipt like the Discord RAM banger",
+  "Enlarge the r/pcmasterrace top comment into a second readable receipt clip",
+  "Swap the UI-only subject for a famous face or big hardware image per the face-sourcing order"
+ ],
+ "closest_reference": "Most like the Discord RAM banger (image 2) — known brand/subject with one boxed UI receipt — but weaker because it uses a small before/after dialog instead of a giant logo/face and the receipt is cluttered.",
+ "refs": 7,
+ "secs": 356.2
+}
