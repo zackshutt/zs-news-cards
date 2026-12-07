@@ -1574,6 +1574,21 @@
    "status": "open",
    "mode": "enforce",
    "created": "2026-12-06T22:17:32+00:00"
+  },
+  {
+   "id": "1207-0128-5030",
+   "platform": "fb",
+   "card": "2026-12-06-lab-nvdriver-windows-fb.png",
+   "slug": "lab-nvdriver-windows",
+   "headline": "NVIDIA's locks just got broken by one dev's free driver. Windows is next",
+   "take": "Jensen locks. GitHub unlocks.",
+   "story": "New chapter of the Nvidia-locks-your-GPU saga: a free open-source driver (nvdriver, built by one dev with AI-assisted reverse engineering) unlocks what Nvidia paywalls on Linux (vGPU without a license, unlimited NVENC sessions, full compute on mining cards), and a Windows port aimed at desktop and gaming was just announced (Tom's Hardware, VideoCardz, Notebookcheck; r/pcmasterrace 400+). Gamers vs Nvidia, hits every GeForce owner.",
+   "bg_source": "face-lib",
+   "lane": "gpu-drivers",
+   "round": 1,
+   "status": "open",
+   "mode": "enforce",
+   "created": "2026-12-07T01:28:00+00:00"
   }
  ]
 }
