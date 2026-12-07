@@ -704,5 +704,221 @@
   "had_image": false,
   "judged": "2026-12-05",
   "ratio_at_judge": 2.03
+ },
+ "fb:656551117547269_122209311302913141": {
+  "subject": "face",
+  "face_person": "Satya Nadella",
+  "subject_fill": "45%",
+  "what_it_shows": "Satya Nadella on the right next to a federal class-action receipt quoting neighbors about Microsoft's AI data center noise, with a Zack Shutt quote card at the bottom.",
+  "verdict": "hit",
+  "why": "It follows the banger formula of a famous face plus a readable receipt with direct stakes, earning 1961 reactions and 511 shares for 4.34x median engagement. Views were only 0.48x median, so the card converted the audience that saw it very well but did not reach as broadly as the top bangers.",
+  "design_points": [
+   "Nadella fills roughly half the photo area, matching the known-face rule that beats full-frame subjects.",
+   "The receipt uses yellow highlighting and a boxed quote so the claim reads in one glance.",
+   "The Microsoft logo is small and secondary, keeping the face and story dominant.",
+   "The Zack quote at the bottom adds a personality hook without crowding the main image."
+  ],
+  "one_change": null,
+  "had_image": true,
+  "judged": "2026-12-06",
+  "ratio_at_judge": 4.34
+ },
+ "fb:656551117547269_122209253306913141": {
+  "subject": "hardware",
+  "face_person": null,
+  "subject_fill": "unknown (no image available)",
+  "what_it_shows": "a custom NVIDIA Hogwarts Legacy RTX 5090 giveaway card with Reddit reaction, per the caption",
+  "verdict": "below",
+  "why": "It earned 269 engagement, 0.45x the 14-day FB median of 599.5, with only 4 shares and 155 reactions, so it lands in the below band and is not a hit. The design lacks the banger pattern of a famous face at about half the frame or a readable receipt clip, and the hardware giveaway story has no tribal stakes, direct stakes, or saga chapter to drive comments.",
+  "design_points": [
+   "Subject is a custom GPU rather than a known face, which the bangers show underperforms on FB.",
+   "No receipt clip is logged, so there is no boxed number or proof to anchor the take.",
+   "The caption opens softly and is truncated, giving scrollers no strong one-second hook.",
+   "No face fills roughly half the photo area, breaking the face-story pattern of the top cards."
+  ],
+  "one_change": "Replace the hardware/key-art subject with a known face such as Jensen at about half the frame and add one readable receipt clip with a direct-stakes headline.",
+  "had_image": false,
+  "judged": "2026-12-06",
+  "ratio_at_judge": 0.45
+ },
+ "fb:656551117547269_122209220732913141": {
+  "subject": "hardware",
+  "face_person": null,
+  "subject_fill": "85%",
+  "what_it_shows": "An RTX 3090 Ti graphics card fills the top of the frame above a GitHub receipt clip and a big yellow headline promising up to 15% more FPS from a community mod.",
+  "verdict": "flat",
+  "why": "The card uses a receipt clip and highlighted number like the bangers, but a full-frame GPU is not a face or scene and the niche INT8 DLSS mod story lacks tribal stakes, so it only reached 739 engagement, 1.23x the 599.5 median, with 654 reactions and 48 shares, both under the hit thresholds of 1K reactions or 100 shares.",
+  "design_points": [
+   "The GPU fills nearly the whole photo area so the subject reads instantly.",
+   "The GitHub receipt with boxed GPU names gives proof but is small relative to the headline.",
+   "Yellow highlighting on UP TO 15% MORE FPS creates contrast and draws the eye.",
+   "No recognizable face means it misses the face-story boost seen in the top FB bangers."
+  ],
+  "one_change": "Replace the full-frame GPU with a recognizable face such as Jensen or a scene showing the mod in action, and add a second readable receipt showing before and after FPS.",
+  "had_image": true,
+  "judged": "2026-12-06",
+  "ratio_at_judge": 1.23
+ },
+ "x:2129258491814596910": {
+  "subject": "hardware",
+  "face_person": null,
+  "subject_fill": "75%",
+  "what_it_shows": "an RTX graphics card full-bleed with a GitHub DLSS mod text box and a big up-to-15%-more-FPS headline",
+  "verdict": "hit",
+  "why": "It got 1189 likes, 18.29x the X 7-day median of 65, because it used the proven X banger formula of hardware full-bleed as image 1 plus a direct-stakes free-performance take and a Zack jab quote. The old-owner upgrade angle and mod-versus-Nvidia framing drove reposts and bookmarks, matching cards like amd-dc-first and ram-hawks.",
+  "design_points": [
+   "GPU fills most of the photo area like the top X cards",
+   "Yellow highlight on INT8, RTX 30, and RTX 20 makes the tech readable at phone size",
+   "Zack avatar and quote at the bottom add personality and villain framing",
+   "GitHub receipt box gives the free-mod claim a source"
+  ],
+  "one_change": null,
+  "had_image": true,
+  "judged": "2026-12-06",
+  "ratio_at_judge": 18.29
+ },
+ "x:2129247431682412861": {
+  "subject": "hardware",
+  "face_person": null,
+  "subject_fill": "65%",
+  "what_it_shows": "a Hogwarts-themed RTX 5090 FE graphics card filling the top image above a Reddit post from r/pcmasterrace about winning the card in an NVIDIA giveaway",
+  "verdict": "hit",
+  "why": "It scored 34.69x the X median likes because the hardware is full-bleed and instantly recognizable, matching the X banger pattern of image-1 hardware cards like the Radeon and Corsair RAM hits. The Reddit receipt below adds direct stakes and social proof with 3.3K upvotes and 2.4K comments, giving scrollers a conflict to engage with.",
+  "design_points": [
+   "Hardware full-bleed as image 1 follows the winning X format seen in the AMD and Corsair bangers",
+   "The Hogwarts branding on the GPU is distinctive and readable even at phone size",
+   "The Reddit post receipt supplies the story and engagement numbers that drive replies and reposts",
+   "No face, logo, or key art keeps the focus on the physical card and the giveaway dilemma"
+  ],
+  "one_change": null,
+  "had_image": true,
+  "judged": "2026-12-06",
+  "ratio_at_judge": 34.69
+ },
+ "x:2129242196687691956": {
+  "subject": "hardware",
+  "face_person": null,
+  "subject_fill": "85%",
+  "what_it_shows": "A G.SKILL Trident Z5 RGB RAM stick fills the frame with a BleepingComputer receipt overlay about gskill.cfd serving a Windows backdoor, plus a NEWS tag, a large hacked-to-push-malware headline, and a Zack Shutt quote bubble.",
+  "verdict": "flat",
+  "why": "It sits exactly at 1.0x the X 7-day median likes (65), so it neither beat nor lost to baseline. The hardware full-bleed matches the X banger template, but the breach story lacks a famous face or strong villain visual, so the receipt and quote only carried it to median engagement.",
+  "design_points": [
+   "Hardware as image 1 full-bleed follows the proven X banger layout.",
+   "The receipt clip with highlighted domain and backdoor gives concrete evidence for the hack take.",
+   "Zack's quote bubble personalizes the angle but the face circle is too small to drive engagement.",
+   "No recognizable face or larger malware/skull visual to create scroll-stopping tribal stakes."
+  ],
+  "one_change": "Replace or supplement the generic RAM shot with a recognizable face or a larger villain/malware visual to lift the card above the 1.0x median baseline.",
+  "had_image": true,
+  "judged": "2026-12-06",
+  "ratio_at_judge": 1.0
+ },
+ "fb:656551117547269_122209220810913141": {
+  "subject": "hardware",
+  "face_person": null,
+  "subject_fill": "75%",
+  "what_it_shows": "Two G.SKILL Trident Z5 RGB RAM sticks fill the top of the frame, with a BleepingComputer receipt clip about the gskill.cfd backdoor, a NEWS badge, a bold hacked/malware headline, and a small Zack Shutt quote circle.",
+  "verdict": "below",
+  "why": "It is a full-frame hardware card with one receipt clip, so it follows the receipt rule but lacks the face, giant logo, or absurd scene that drives the bangers. The breach story is business-flavored rather than tribal or saga, so it scored 0.43x median engagement (259 vs 599.5) and missed the hit bar.",
+  "design_points": [
+   "Hardware fills most of the photo area with no recognizable face, which the binding rules say underperforms versus a known face at about half the frame.",
+   "One receipt clip is present with gskill.cfd and Windows backdoor highlighted, matching the banger pattern of a readable receipt.",
+   "The Zack quote badge adds a personality hook but is small and does not carry the card.",
+   "Yellow highlight on HACKED, MALWARE, and RGB SOFTWARE gives contrast, but the subject is still just RAM sticks."
+  ],
+  "one_change": "Replace the full-frame RAM hero with a recognizable face at about half the photo area or a giant brand logo on brand color, keeping one highlighted receipt, per the binding face/logo rule.",
+  "had_image": true,
+  "judged": "2026-12-06",
+  "ratio_at_judge": 0.43
+ },
+ "x:2129230821655552138": {
+  "subject": "logo",
+  "face_person": null,
+  "subject_fill": "45%",
+  "what_it_shows": "A large white Discord logo on a purple-blue gradient with a settings receipt showing the web-pages toggle turned on, plus a bold headline that public server messages will appear on Google this month and a Zack Shutt quote box.",
+  "verdict": "above",
+  "why": "The card earned 121 likes, 1.86 times the 65-like X median, because the logo and toggle receipt make the privacy story readable in one second while the quote adds a personality hook. It stays above rather than hit because X is judged on likes and the recognizable face is only a small circle instead of a large main subject like the top X bangers.",
+  "design_points": [
+   "Large Discord logo on brand purple gives instant platform recognition",
+   "Settings receipt with toggle on shows the opt-out default visually",
+   "Zack Shutt quote box with warning triangle adds a personal stake",
+   "Headline uses yellow highlight on PUBLIC SERVER MESSAGES and GOOGLE for contrast"
+  ],
+  "one_change": "Make Zack Shutt's face a large main subject instead of a small circle, matching the face-led X bangers, to push likes higher.",
+  "had_image": true,
+  "judged": "2026-12-06",
+  "ratio_at_judge": 1.86
+ },
+ "fb:656551117547269_122209220768913141": {
+  "subject": "logo",
+  "face_person": null,
+  "subject_fill": "45%",
+  "what_it_shows": "A large white Discord logo on blue sits above a small settings-toggle receipt and a long yellow-highlighted headline about public server messages going to Google, with a tiny Zack Shutt circle in the corner.",
+  "verdict": "miss",
+  "why": "It follows the giant-logo-on-brand-color pattern but pairs it with a weak settings-toggle receipt instead of a boxed number and a long, low-stakes headline, so it scored only 67 engagement at 0.11x the median versus the Discord bangers that used a clear receipt and a strong hook. The privacy-default lane lacks tribal or direct-stakes punch and the Zack face is too small to carry the card like the known-face bangers.",
+  "design_points": [
+   "Giant Discord mark on brand blue fills the top half, matching the logo banger layout",
+   "The settings receipt is small and unboxed, so the key evidence does not pop like the number-boxed receipts in top cards",
+   "The long two-line headline with yellow highlights is hard to scan at phone size",
+   "Zack's face circle is a small corner element rather than a half-frame known face"
+  ],
+  "one_change": "Replace the settings toggle with a boxed-number receipt and shorten the headline into a direct-stakes hook so the take reads in one glance.",
+  "had_image": true,
+  "judged": "2026-12-06",
+  "ratio_at_judge": 0.11
+ },
+ "fb:656551117547269_122209212554913141": {
+  "subject": "hardware",
+  "face_person": null,
+  "subject_fill": "unverifiable (no image available); face-receipt layout suggests a moderate subject plus receipt",
+  "what_it_shows": "Sony PS5 refurb / pre-owned pre-order story with a receipt-style clip under an anti-consumer headline",
+  "verdict": "flat",
+  "why": "Engagement of 601 is exactly 1.0x the 14-day FB median of 599.5 and views are 0.86x median, so it sits flat rather than hitting. It lacks the banger pattern: no famous face filling the frame, no giant brand logo on brand color, and no clear single boxed receipt number, while the caption truncates mid-sentence and reads like a question, which the binding FB rules discourage.",
+  "design_points": [
+   "face-receipt layout but background came from asset-req/other, not a proven face-library shot",
+   "caption opens with a truncated statement (\"taking pre-o\") instead of a direct stakes headline",
+   "no boxed number receipt logged, weakening the one-receipt rule that drove the top cards",
+   "PS5 hardware subject does not match the full-bleed scene or half-frame face fill of the bangers"
+  ],
+  "one_change": "Replace the weak asset-req photo with a recognizable face at about half the frame or a giant PlayStation logo on brand color, add one boxed receipt number, and rewrite the caption as a direct non-question stake.",
+  "had_image": false,
+  "judged": "2026-12-06",
+  "ratio_at_judge": 1.0
+ },
+ "x:2128512489528631416": {
+  "subject": "logo",
+  "face_person": null,
+  "subject_fill": "45%",
+  "what_it_shows": "a giant white Twitch speech-bubble logo centered on a purple gradient background with no text, face, or receipt on the card",
+  "verdict": "flat",
+  "why": "The card is 0.95x the 7-day median X likes (62 vs 65), which lands in the flat band. It relies on a bare brand logo for a CEO-departure story, missing the face-plus-quote or receipt pattern that drives the X bangers, so the image gives a scroller nothing to react to beyond the caption.",
+  "design_points": [
+   "High-contrast white logo on brand purple is readable at phone size and fills nearly half the frame",
+   "No recognizable face appears even though the story is about a specific person stepping down",
+   "No receipt clip, quote, or highlighted detail gives the card a scroll-stopping hook",
+   "The entire narrative load is carried by the caption rather than the visual"
+  ],
+  "one_change": "Replace or pair the logo with a Dan Clancy face shot plus a short quote or receipt about the departure to give the story a human anchor",
+  "had_image": true,
+  "judged": "2026-12-06",
+  "ratio_at_judge": 0.95
+ },
+ "fb:656551117547269_122208749408913141": {
+  "subject": "face",
+  "face_person": "Dan Clancy",
+  "subject_fill": "about 75%",
+  "what_it_shows": "Dan Clancy close-up with the Twitch logo in the corner and a bold headline about him stepping down",
+  "verdict": "miss",
+  "why": "The large recognizable face matches the banger pattern and should stop a scroll, but the story is an executive departure with no receipt clip and no tribal or direct-stakes hook, so it scored only 87 engagement versus a 599.5 median, or 0.15x.",
+  "design_points": [
+   "Dan Clancy's face fills roughly three quarters of the photo area, which fits the known-face rule",
+   "The Twitch logo is visible in the top right for instant brand ID",
+   "There is no receipt clip or boxed number to give scrollers a concrete fact",
+   "A CEO step-down is a business story rather than tribal stakes or a saga chapter"
+  ],
+  "one_change": "Add a receipt-style clip or reframe the take around direct stakes for streamers and viewers instead of a plain executive departure",
+  "had_image": true,
+  "judged": "2026-12-06",
+  "ratio_at_judge": 0.15
  }
 }
