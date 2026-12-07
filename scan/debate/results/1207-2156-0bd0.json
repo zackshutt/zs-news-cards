@@ -1,0 +1,190 @@
+{
+ "id": "1207-2156-0bd0",
+ "rounds": {
+  "1": {
+   "1": {
+    "brain": {
+     "against": "The load-bearing “your PC” stakes are illusory for Zack’s audience: the bug only triggers if a specific legacy Roxio/Sonic optical-disc driver (PxHlpa64.sys) is installed, which most gamers and PC builders won’t have, so a mass “Windows 11 boot loop” frame will scroll-past a niche edge case and waste a morning slot and FB dollars.",
+     "other_risks": [
+      "No proprietary receipt clip/screenshot—just republished BleepingComputer/Guru3D/TechSpot articles, so low uniqueness and nothing new for readers who already saw the driver saga.",
+      "Already-covered recirc risk: Windows-update boot-loop stories are a repeating commodity; without a fresh Microsoft statement or a new affected driver, engagement will front-load and die fast."
+     ],
+     "kill": 5,
+     "better_angle": "Drop the mass boot-loop framing; if building, lead with a screenshot of Device Manager showing PxHlpa64.sys and a “delete this old burning driver before Patch Tuesday” PSA, or skip it and run the next proven Intel/Nvidia driver chapter instead."
+    },
+    "qwen": {
+     "against": "The story targets a legacy optical driver (PxHlpa64.sys) on Windows 11, which violates the 'niche audience' rule by focusing on obsolete hardware and a specific OEM edge case rather than the mass-market GPU/CPU bugs that drive the page's current 6x+ median performance.",
+     "other_risks": [
+      "The 'villain' is abstract (Microsoft's update process) rather than a specific executive or company action that gamers actively hate, reducing tribal engagement.",
+      "The workaround is a technical file deletion that may not resonate with the casual gamer demographic, leading to low shareability compared to hardware swaps or refunds."
+     ],
+     "kill": 7,
+     "better_angle": ""
+    }
+   },
+   "2": {
+    "brain": {
+     "against": "It is off-desk general consumer-finance/business news with no PC, gaming, or hardware hook, so Zack’s gamer/builder audience is unlikely to stop, share, or engage, burning a prime 8:50am Facebook slot and real money on a low-demand card.",
+     "other_risks": [
+      "Calling it banks \"selling\" SSNs overstates hashed ad-pixel data and risks a correction or legal pushback; top comments already challenge the word \"sold.\"",
+      "No named bank, real screenshot, receipt clip, or gamer-specific subject, so it fails multiple demand-checklist elements despite Claude’s demand 6."
+     ],
+     "kill": 7,
+     "better_angle": "If run, reframe as checkout/form leakage while buying PC parts or games, name one bank with a screenshot, and give an actionable block-pixels fix instead of a broad \"banks sold you out\" claim."
+    },
+    "qwen": {
+     "against": "The story is pure business/privacy news with zero direct hardware or gaming stakes, violating the 'niche audience' rule for non-gamer topics and failing the 'tribal' check since gamers do not identify with or defend US banks.",
+     "other_risks": [
+      "The 'brand vs customer' dial is reserved for consumer-facing tech failures (like Best Buy or Nvidia); applying it to financial institutions misaligns with the page's core 'PC builder/gamer' identity.",
+      "The topic is stale and over-covered in general news, meaning the 'new chapter' or 'villain quote' requirement is weak compared to fresh, specific hardware bugs."
+     ],
+     "kill": 8,
+     "better_angle": ""
+    }
+   },
+   "3": {
+    "brain": {
+     "against": "It’s a demand-5 industry/event story with no direct viewer PC/money stake, no readable receipt clip, and an unconfirmed “because AI slop” causation being placed in a prime 8:05am morning slot reserved for 6–7 CPU/GPU bug chapters, so it will likely scroll past and waste paid reach.",
+     "other_risks": [
+      "Headline asserts AI slop caused the cancellation while sources cite “improvements,” risking a misleading correction if Valve clarifies",
+      "Average gamer has no direct stake in Next Fest scheduling; anti-AI tribal comments won’t convert to shares/views without a real customer victim or screenshot"
+     ],
+     "kill": 6,
+     "better_angle": "Skip the 8:05am slot; if used, reframe as one indie dev’s launch delayed by the Steam Next Fest cancellation with their Steam page screenshot and a Valve/indie quote, otherwise run an Intel 13th/14th or Nvidia driver bug chapter instead."
+    },
+    "qwen": {
+     "against": "The core premise is factually false—Valve has not cancelled February 2027 Steam Next Fest, making this a fabricated story that risks immediate credibility loss and potential legal action for defamation or misinformation.",
+     "other_risks": [
+      "Sources cited (GameDeveloper, WindowsCentral) do not contain this announcement; likely hallucinated or misattributed from unrelated AI moderation policy changes.",
+      "Top comments are generic anti-AI sentiment, not specific to this non-event, meaning the engagement is misaligned with the headline's claim."
+     ],
+     "kill": 10,
+     "better_angle": "Valve Announces New AI Detection Tools for Steam Next Fest Submissions (if true, focus on the tool, not the cancellation)"
+    }
+   },
+   "4": {
+    "brain": {
+     "against": "It’s off-platform platform/policy news with no PC/gamer stake and no readable receipt screenshot, so it reads as stale recirculated Reddit coverage that a paid FB gaming-card audience will scroll past.",
+     "other_risks": [
+      "Age-verification/teen-safety framing invites political and child-safety blowback rather than gamer engagement",
+      "Top Reddit signal is r/technology, not Zack’s PC-builder crowd, and the 6:25am slot competes with proven Intel/Nvidia bug lanes"
+     ],
+     "kill": 6,
+     "better_angle": "Only if confirmed new: lead with a screenshot of an actual teen-mode lockout/ID prompt in a gaming subreddit and a “how to appeal/fix” take, headline starting with Reddit or a user quote."
+    },
+    "qwen": {
+     "against": "The story is a privacy/identity issue with zero direct hardware or gaming performance stakes, making it a 'business' card that fails the tribal gamer test and triggers the niche penalty.",
+     "other_risks": [
+      "Reddit is not a 'villain' in the same visceral way as Intel or Nvidia; gamers do not have tribal loyalty to Reddit's platform mechanics.",
+      "The 'teen mode' angle is already old news in tech circles and likely to be dismissed as 'boomer complaining' rather than a urgent PC-building alert."
+     ],
+     "kill": 7,
+     "better_angle": ""
+    }
+   },
+   "5": {
+    "brain": {
+     "against": "The card states \"Nvidia hacked again\" as fact when the only source is a single unconfirmed ransomware-gang claim that Nvidia itself hasn't verified, so if Nvidia denies it Zack looks wrong, and the story has no direct stake to a viewer's own PC, no readable receipt clip, and a top crowd comment that is skeptical and waiting for confirmation rather than dunking on Nvidia.",
+     "other_risks": [
+      "Demand 5 means it's only a build, not a best-slot morning card, yet it's slotted at 9:55am outside the 5:45-8:50am window;",
+      "Legal/embarrassment risk from asserting a breach as confirmed when it's merely an allegation from cybercriminals."
+     ],
+     "kill": 6,
+     "better_angle": "Wait for Nvidia confirmation and run \"Nvidia confirms breach\" as a verified PSA, or pivot to a confirmed Nvidia driver/RTX bug affecting cards people own now with a readable screenshot for the earliest morning lane."
+    },
+    "qwen": {
+     "against": "The story relies on an unconfirmed ransomware claim with no official Nvidia acknowledgment, making it speculative business news that lacks the 'direct stake' or 'villain quote' required for high engagement, likely resulting in low click-through from a skeptical audience.",
+     "other_risks": [
+      "The niche cap applies: this is cybersecurity/enterprise news, not a hardware bug or driver issue affecting daily gaming performance.",
+      "The top comment indicates skepticism, meaning the 'dunk on Nvidia' angle is already exhausted and unlikely to drive new engagement."
+     ],
+     "kill": 7,
+     "better_angle": ""
+    }
+   },
+   "6": {
+    "brain": {
+     "against": "It's a single-source, feel-good corporate PR recirc about one private fan with no villain, no receipt clip, and no stake in the viewer's own PC or game—\"respect\" comments don't convert to card engagement, and Dexerto's 19.6K X likes don't clear the ~100-upvote top-comment crowd test, so a 6:25am morning slot wastes a prime lane on a sub-median story.",
+     "other_risks": [
+      "Privacy/legal risk: featuring a terminally ill private individual from one outlet could backfire if details are wrong or the family objects.",
+      "Stale recirc: Dexerto and IGN already broke it, so there's no new chapter, leak, or exclusive for Zack's crowd to react to."
+     ],
+     "kill": 7,
+     "better_angle": ""
+    },
+    "qwen": {
+     "against": "The story is a 'wholesome' corporate PR stunt with zero tribal conflict or direct stakes for the viewer, violating the core 'villain/PSA' demand rule and falling squarely into the 'nostalgia/one-off' category that consistently flops.",
+     "other_risks": [
+      "It lacks a 'winning kind' element (no leak, fix, or company screw-up); it is purely positive brand sentiment, which generates low engagement on a page built on conflict and utility.",
+      "The 'terminally ill' angle risks appearing exploitative if the community perceives it as a cynical marketing ploy rather than genuine charity, potentially triggering negative sentiment rather than 'respect'."
+     ],
+     "kill": 8,
+     "better_angle": ""
+    }
+   },
+   "7": {
+    "brain": {
+     "against": "It is a niche, single-source story about an unknown third-party Steam event with no known face, no receipt clip, and no direct stake to the viewer's own PC, games, data, or money, so the niche cap holds it to 4 at most and it has no business in the 2:30pm afternoon slot where the last four niche cards earned $2.92 combined.",
+     "other_risks": [
+      "Kotaku-only source with no readable in-feed receipt clip makes the hypocrisy claim hard to prove visually as people scroll",
+      "The co-organizers may be private individuals, so amplifying unproven claims carries mean-to-a-private-person / reputational risk"
+     ],
+     "kill": 7,
+     "better_angle": "Make it about Steam/Valve's responsibility for hosting an AI-made \"no AI\" event, lead with a developer quote or screenshot of the Canva AI promo as the receipt, and move it to a morning PSA/bug slot."
+    },
+    "qwen": {
+     "against": "The story is a meta-irony piece about a niche third-party Steam event organizer, which violates the 'niche audience' cap (max score 4) because it lacks direct hardware stakes or a recognizable villain, making it a low-engagement business gossip item rather than a tribal gamer win.",
+     "other_risks": [
+      "The 'AI slop' saga is fatigued; gamers are tired of moralizing about AI usage unless it directly breaks their game or wallet, and this is just marketing hypocrisy.",
+      "The slot (2:30pm) is weak for a story that doesn't have a 'fix' or 'villain quote' strong enough to pull afternoon traffic, and the top Reddit comment is only 1.2K, signaling limited organic spread potential."
+     ],
+     "kill": 7,
+     "better_angle": ""
+    }
+   },
+   "8": {
+    "brain": {
+     "against": "It’s a speculative budget-CPU leak with no price, release date, or fix for the viewer’s current rig, so a scrolling gamer has no villain to hate, no direct stake, and no reason to stop—exactly the low-stakes industry/rumor card that dies in an afternoon slot.",
+     "other_risks": [
+      "Corroborated leaks are already on Tom’s Hardware, TechSpot, and VideoCardz, so Zack adds nothing exclusive and can look like a recirc if details change.",
+      "DDR4/Raptor Lake refresh skews to budget builders, not the page’s mass RTX 20/30 or Intel 13th/14th Gen bug audience, and the top comments are skeptical rather than viral."
+     ],
+     "kill": 5,
+     "better_angle": "Pivot to the live Intel 13th/14th Gen instability chapter: “Intel still has no fix for HT degradation—here’s how to check if your 13th/14th Gen CPU is affected,” with a readable receipt/screenshot and a morning slot."
+    },
+    "qwen": {
+     "against": "The story is a stale recirculation of the 'Raptor Lake Refresh' rumor that has been debunked or heavily criticized by the same audience that engaged with the successful Intel HT card, turning the 'DDR4 support' angle into a negative 'Intel is stuck' narrative rather than a 'gamer win' fix.",
+     "other_risks": [
+      "Demand score of 5 is misleading because the 'niche cap' logic applies to the specific hardware audience (LGA1700 DDR4 users) which is a shrinking subset, not the mass market.",
+      "The headline starts with 'Intel' but lacks a specific villain quote or actionable PSA, making it read like generic industry news which the Dec 6 review shows flops."
+     ],
+     "kill": 7,
+     "better_angle": ""
+    }
+   },
+   "9": {
+    "brain": {
+     "against": "It's a single-sourced, generic remote-desktop security PSA for a non-gaming audience with no hardware receipt, unlikely to stop Zack's PC-builder/gamer scroll and weak enough to waste a 1:10pm afternoon slot.",
+     "other_risks": [
+      "Neowin-only sourcing and an oddly formatted CVE need verification before publishing; could be stale recirc or misinformation.",
+      "Framing it as \"grandma's PC\" is not on the core gamer/PC-builder crowd's side and reads like business/tech-support news rather than a tribal stake."
+     ],
+     "kill": 6,
+     "better_angle": "Only if independently confirmed as actively exploited: \"TeamViewer bulletin: critical remote-code flaw—patch your rig now\" with a readable bulletin screenshot and direct update link, moved to a morning bug/PSA slot; otherwise drop."
+    },
+    "qwen": {
+     "against": "The demand score of 5 is misleading because TeamViewer is a niche utility for IT pros and remote support, not a mass-market gaming tool, meaning the 'alarmed' crowd is tiny compared to the general gamer audience.",
+     "other_risks": [
+      "CVSS 10 headlines are overused and often ignored as clickbait unless there is an active, widespread exploit in the wild, which is not indicated here.",
+      "The take 'update it today' is a PSA, not a tribal win, failing the 'villain/hero' dynamic required for high engagement on Zack's page."
+     ],
+     "kill": 7,
+     "better_angle": ""
+    }
+   }
+  }
+ },
+ "round": 1,
+ "at": "2026-12-07T22:06:25+00:00",
+ "secs": 572.3
+}
