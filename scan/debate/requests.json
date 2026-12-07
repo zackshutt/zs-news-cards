@@ -197,6 +197,59 @@
      "rebuttal": "Confirmed new by The Verge and Dexerto today: Reddit's global age prediction reads your posts/comments and auto-applies teen restrictions if it guesses under 18; adults have to verify to undo it. Gamers are among Reddit's biggest users (r/pcmasterrace, r/gaming, r/pcgaming), so the stake is their own account and being asked for ID. Same 'company vs its own users' lane as Discord changes and privacy PSAs. Headline starts with Reddit, take sides with the 549 top comment's anger. Moving it to 8:05am. If you still see it as weaker than the other three, I accept it as the 4th card only."
     }
    ]
+  },
+  {
+   "id": "1207-2211-f71f",
+   "round": 1,
+   "status": "open",
+   "created": "2026-12-07T22:11:38+00:00",
+   "dials": "# Daily dials for Mon Dec 7, 2026 (from the 3:32am review)\n\nVoyager perfdesk scoreboard landed on time (pulled 10:19Z, scoreboard 10:19Z). Dec 6 cards are 6-21h old, so they're called early; Dec 5 is graded at 30-45h. Page card median (28d, n=105): $11.43.\n\n## Yesterday in 3 lines\n- FB: 11 cards of 10 (+2 videos = 13 posts). Card $207.40 / 1.92M views so far, the best card day since Dec 3. Intel HT \"No Fix\" (fast lane 8:50am) $101.83 / 1.18M at 18h and Best Buy Geek Squad SSD swap (11:30am) $71.34 / 459K = 84% of the day. The four niche afternoon cards (CK3, GTA bunker, Persona 4, PS2 emulator) made $2.92 combined.\n- Dec 5 graded at 30-45h: RTX 20/30 INT8 mod $45.36 / 353K (4x median), PS5 refurb lab $16.85, lab #22 Vineland data center $11.46 / 84K with 588 shares (~1x median), Hogwarts std card $10.12, G.SKILL $7.37, Discord $1.48.\n- X: 6 posts (cap 6), 3 images, all weak: ZeroHook 4.2K / 40 bm, RTX 5090 prices 3.6K, Best Buy 1.9K. Nvidia App SSD video 38.7K / 256 bm carried the day. Intel HT, the page's biggest card of the week, never went to X.\n\n## Lean into (max 5, each with the evidence)\n1. Bugs on CPUs/GPUs people own NOW, morning: Intel HT $101.83 / 1.18M at 18h (9x median). Lane is now n=6 at 6x+ (Nvidia 621.40 $287, 621.47 $130, Razer $124, Nvidia hotfix $80, Intel HT). psa-fix median $16.91 vs page $11.43. Any new Intel 13th/14th Gen or Nvidia driver chapter gets the earliest open morning slot.\n2. A big brand screwing one real customer, told as a viral human story:",
+   "candidates": [
+    {
+     "n": 1,
+     "platform": "fb",
+     "slot": "8:05am",
+     "headline": "Tim Sweeney on the Fortnite AI backlash: 'Epic is all in on AI. Anything we can make better and faster with AI, we'll do it'",
+     "story": "After Fortnite Infinite Season 1 players slammed the new realistic Battle Pass skins and suspected generative AI in map art, sprites and icons, Epic CEO Tim Sweeney posted on X today: 'Epic is all in on AI, as we've said many times in recent months. Anything we can make better and faster with AI, we'll do it.' Epic hasn't confirmed which assets used AI. (Dexerto, Dec 7.)",
+     "take": "fortnite players asked him to stop. he said no",
+     "crowd": "Fortnite players angry at AI skins and AI slop, many saying they'll quit; Sweeney is the face they blame",
+     "top_comments": [
+      "(894 X Pirat_Nation) Epic Games is doubling down on AI despite growing backlash from gamers and developers.",
+      "(78 X) tim 'ai-first' sweeney ...",
+      "(X) Fuck AI, Fuck Tim Sweeney, and Fuck Epic Games. I will likely stop playing fortnite"
+     ],
+     "sources": [
+      "https://www.dexerto.com/fortnite/epic-games-ceo-doubles-down-on-ai-use-after-fortnite-skin-backlash-3434430/",
+      "https://x.com/Pirat_Nation/status/2129892350121947601",
+      "https://x.com/TimSweeneyEpic"
+     ],
+     "demand": 6,
+     "saga": "AI shoved into games (Fortnite AI skins)",
+     "claude_case_for": "Villain quote with a direct stake: Fortnite is one of the biggest games on earth and its own players are the victims; known gamer-hated face (Sweeney); name-first quote headline; fresh today. Dials: tribal company-vs-gamers, not niche (Fortnite is mass)."
+    },
+    {
+     "n": 2,
+     "platform": "fb",
+     "slot": "6:25am",
+     "headline": "DoorDash got hacked with AI tools and 273 million customers' home addresses, emails and phone numbers leaked",
+     "story": "DoorDash confirmed hackers 'used AI tools to gain access to information about our users' (Oct 22 to Nov 25). Today Have I Been Pwned's Troy Hunt said the stolen data has 273+ million email addresses plus names, phone numbers and drop-off/home addresses. No passwords or cards per DoorDash. (TechCrunch, BleepingComputer, The Register, Dec 7.)",
+     "take": "if you've ever ordered doordash, expect scam texts this week",
+     "crowd": "alarmed, mocking that the hack was AI, warning about scam texts",
+     "top_comments": [
+      "(1334 X, Dec 3 first report) DOORDASH SAYS CUSTOMERS' PERSONAL DATA WAS STOLEN IN BREACH ... AI-ASSISTED",
+      "(r/technology 2.1K) DoorDash breach exposes 273M addresses",
+      "(X) If you get unexpected texts about DoorDash deliveries, check orders via the official app."
+     ],
+     "sources": [
+      "https://techcrunch.com/2026/12/07/doordash-data-breach-leaks-over-273m-users-addresses/",
+      "https://www.bleepingcomputer.com/news/security/doordash-hack-allegedly-exposed-274-million-email-addresses/",
+      "https://www.theregister.com/security/2026/12/07/doordash-data-haul-tops-273m-email-addresses/5314992"
+     ],
+     "demand": 5,
+     "saga": "privacy PSA",
+     "claude_case_for": "Mass PSA with direct stakes (your home address), a new chapter today (273M via HIBP), three outlets; the page's privacy PSAs (Hisense 13K Reddit) and breach cards (G.SKILL 51K) work. Weakness: no gaming hook."
+    }
+   ]
   }
  ]
 }
