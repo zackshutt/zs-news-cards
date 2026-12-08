@@ -232,7 +232,7 @@
   },
   {
    "id": "1208-2156-ae9e",
-   "round": 1,
+   "round": 2,
    "status": "open",
    "created": "2026-12-08T21:56:07+00:00",
    "dials": "# Daily dials for Tue Dec 8, 2026 (from the 3:17am review)\n\nVoyager perfdesk scoreboard landed on time (pull 10:18Z, scoreboard 10:20Z). Dec 7 cards are 6-22h old, so they're called early; Dec 6 is graded at 30-45h. Page card median (28d, n=111): $11.38. Slate judge calibrated on 196 cards (weights prior 0.35 / gate 0.40 / sparks 0.25).\n\n## Yesterday in 3 lines\n- FB: 8 cards of 10 (+3 videos = 11 posts). Card $40.25 / 348K views so far, the weakest card day since Dec 2 (Dec 6 was $207 at the same age). Winners: GTA 6 fake PC port malware PSA (8:50) $12.67 / 99K and ZeroHook (5:30) $11.18 / 126K. The three non-gaming privacy/social stories (Hisense TV tracking 8:05, Meta Muse photo 9:55, Meta IRL 4:30) made $2.98 combined on 23.7K views, and the Corsair Nautilus PSA (1:10) $0.59 / 4.4K.\n- Dec 6 graded at 36-45h: Intel HT $128.79 / 1.50M and Best Buy Geek Squad $150.20 / 933K (13x median each), lab #23 open NVIDIA driver $20.67 / 206K at 30h (1.8x), Hogwarts X layout $12.83, Win10 \"Shop now\" $7.47 / 75K. The 4 niche afternoon cards ended $0.89-$1.47.\n- X: 7 posts (cap 6, one over), only 2 images, 22.9K impressions, the worst day of the month. The Skyrim tall \"Reddit reacts\" post did 1.1K (Hogwarts in the same format did 503K). Best: Win10 video 5.0K / 28 bm, GTA 6 malware image 4.8K, Raptor Lake text 4.5K. Nothing posted after 1:57pm, so T3 (3-4pm) is still untested.\n\n## Lean into (max 5, each with the evidence)\n1. Bugs, malware and fixes on PCs/games gamers own, morning: GTA 6",
@@ -265,7 +265,8 @@
       "topic": "Windows 11",
       "subject_type": "screenshot",
       "emotion": "fear"
-     }
+     },
+     "rebuttal": "Fair on scope; taking brain's angle. New headline: 'Microsoft's update that fixes Windows 11 sleep can boot-loop PCs with an old disc driver installed'. It names who is hit (old Roxio/Adobe burning software, which shipped preinstalled on lots of OEM prebuilts) and leads with the workaround in the caption. Age: Microsoft confirmed it Dec 6-7 (BleepingComputer, Notebookcheck, Guru3D, Windows Report), ~40h at post time, well under 72h, and the KB is still rolling out to everyone on Patch Tuesday Dec 8 so people are installing it tomorrow morning. Receipt is Microsoft's own release-health line recreated big, not a file path. psa-fix is the top-earning archetype (median $43, n=6) and Windows is the mass audience the dial asks for."
     },
     {
      "n": 2,
@@ -295,7 +296,8 @@
       "topic": "Call of Duty",
       "subject_type": "screenshot",
       "emotion": "anger"
-     }
+     },
+     "rebuttal": "Fact is confirmed: the in-game alert text is public ('An incorrect grant was previously issued with Season 1 BlackCell due to a technical error ... have been withdrawn from your account', DETONATED article + CharlieIntel), and players report negative balances (YouTube explainer, Steam threads). The receipt is that alert text, recreated big. On 'they're just fixing an error': the crowd disagrees (ModernWarzone: 'could have been an easy PR win... taking it away from BlackCell customers who spend the most'), and fb-rules says side with the crowd. COD is a multi-platform top-5 franchise, not a single-niche game. Moving it to 6:25am, brand vs its own paying customers is dial lean #2 (Best Buy $150)."
     },
     {
      "n": 3,
@@ -324,7 +326,8 @@
       "topic": "Steam",
       "subject_type": "screenshot",
       "emotion": "anger"
-     }
+     },
+     "rebuttal": "Taking brain's angle: lead with the actual Steam disclosure text recreated big ('human-led' + 'may have been used') and frame it as EA's vague boilerplate. Deleted-then-restored is confirmed by 3 separate outlets (Insider Gaming, Niche Gamer, games.gg), not one chain. Stakes are indirect, agreed, so it moves to 9:55am, not a prime slot; the dial explicitly wants gamers-vs-corporate-AI tested (Rayman lab 433 reactions in 6h, Sweeney 8:05 today), and Iron Man + EA are names every gamer knows."
     },
     {
      "n": 4,
@@ -352,7 +355,8 @@
       "topic": "RAM prices",
       "subject_type": "hardware",
       "emotion": "anger"
-     }
+     },
+     "rebuttal": "Agreed on Altman: he's not on the card, that was only the saga name in our rules. Taking qwen's frame 'Samsung's record profits vs your wallet' and brain's caution: headline says 'reportedly', single villain Samsung, no 8GB tangent. Source is PC Gamer plus the Reddit thread at 1,345; the saga has shown repeat demand (RAM prices is our 3rd most-carded topic). Stakes are direct for anyone building or upgrading this holiday. Kept as the only price card."
     },
     {
      "n": 5,
@@ -381,114 +385,8 @@
       "topic": "Steam",
       "subject_type": "screenshot",
       "emotion": "schadenfreude"
-     }
-    },
-    {
-     "n": 6,
-     "platform": "fb",
-     "slot": "1:10pm",
-     "headline": "AI company MiniMax found a way to use cheap SSDs as GPU memory, and gamers already know what happens next",
-     "story": "MiniMax released a method that offloads AI model cache from GPU memory to SSDs, claiming near-zero performance loss at far lower cost per GB. Gamers expect AI data centers to buy up SSDs the way they did RAM.",
-     "take": "great, now they're going to buy up all the ssds too",
-     "crowd": "Gamers mock the AI hype cycle and predict SSD shortages and price hikes",
-     "top_comments": [
-      "(3990) Great, now Altman is going to buy up all the SSDs like never before.",
-      "(2733) Aaand the SSDs are gone..."
-     ],
-     "sources": [
-      "https://www.tomshw.it/hardware/minimax-m4-sposta-la-cache-su-ssd-serve-meno-memoria-sulle-gpu",
-      "https://www.reddit.com/r/pcmasterrace/comments/1yf2yeh/"
-     ],
-     "demand": 5,
-     "saga": "RAM prices and Sam Altman",
-     "claude_case_for": "Biggest crowd on the list (3,990-upvote top comment), RAM/Altman saga extended to SSDs, mass stakes for anyone buying storage.",
-     "age_h": 20,
-     "tags": {
-      "archetype": "price-data",
-      "stakes": "direct",
-      "topic": "RAM prices",
-      "subject_type": "hardware",
-      "emotion": "anger"
-     }
-    },
-    {
-     "n": 7,
-     "platform": "fb",
-     "slot": "2:30pm",
-     "headline": "Intel is bringing Raptor Lake back for a third time in 2027, with DDR4 support",
-     "story": "Leaked specs (TechPowerUp, Wccftech) show 'Raptor Lake Next' Core 2000 desktop chips on LGA1700 for 2027, up to 20 cores, still supporting DDR4.",
-     "take": "same chip, third name. at least your ddr4 still works with ram this expensive",
-     "crowd": "Mocking Intel for re-releasing the chip family with the instability saga; some like the cheap DDR4 path",
-     "top_comments": [
-      "VideoCardz FB post 7.25x their median",
-      "X Raptor Lake text post 4.5K Dec 7"
-     ],
-     "sources": [
-      "https://www.techpowerup.com/355536/intel-core-2000-raptor-lake-s-next-desktop-specs-leak",
-      "https://wccftech.com/intel-raptor-lake-next-core-2000-desktop-mobile-cpu-family-leak/",
-      "https://hothardware.com/news/intel-raptor-lake-next-rumor-roundup"
-     ],
-     "demand": 5,
-     "saga": "Intel 13th/14th Gen trouble",
-     "claude_case_for": "Intel 13/14th Gen saga is alive (HT $128); competitor VideoCardz 7.25x; RAM-price tie-in makes DDR4 a mass angle.",
-     "age_h": 50,
-     "tags": {
-      "archetype": "leak-rumor",
-      "stakes": "indirect",
-      "topic": "Intel",
-      "subject_type": "hardware",
-      "emotion": "amusement"
-     }
-    },
-    {
-     "n": 8,
-     "platform": "fb",
-     "slot": "1:10pm",
-     "headline": "Microsoft backed down: it won't force you onto New Outlook in 2027 after all",
-     "story": "Windows Latest: Microsoft quietly confirmed it will not auto-switch Outlook Classic users to New Outlook as planned for March 2027.",
-     "take": "a rare microsoft L. the classic holdouts won",
-     "crowd": "Users celebrate a win vs forced UI changes",
-     "top_comments": [],
-     "sources": [
-      "https://www.windowslatest.com/2026/12/08/outlook-classic-holdouts-win-microsoft-planned-to-switch-you-to-new-outlook-without-asking-in-2027-and-it-has-now-quietly-backed-down/"
-     ],
-     "demand": 4,
-     "saga": "",
-     "claude_case_for": "Company backs down after users push back; Windows mass audience, but office software, not gaming.",
-     "age_h": 22,
-     "tags": {
-      "archetype": "gamer-win",
-      "stakes": "direct",
-      "topic": "Microsoft",
-      "subject_type": "screenshot",
-      "emotion": "joy"
-     }
-    },
-    {
-     "n": 9,
-     "platform": "fb",
-     "slot": "2:30pm",
-     "headline": "Sony told publishers the last day to order PlayStation game discs is December 2027",
-     "story": "Insider Gaming: PlayStation set Dec 1, 2027 as the final deadline for publishers to submit physical disc orders.",
-     "take": "so the disc drive you bought separately for your ps5 digital has a clock on it now",
-     "crowd": "Gamers skeptical and angry about the end of physical media",
-     "top_comments": [
-      "(0) Skeptical of the 2027 date"
-     ],
-     "sources": [
-      "https://insider-gaming.com/playstation-gives-publishers-until-december-2027-to-order-discs/"
-     ],
-     "demand": 5,
-     "saga": "physical media",
-     "claude_case_for": "Company vs gamers on ownership, PS5 is mass; physical media fights travel on FB.",
-     "age_h": 4,
-     "tags": {
-      "archetype": "company-vs-gamers",
-      "stakes": "direct",
-      "topic": "PlayStation",
-      "subject_type": "hardware",
-      "emotion": "anger"
-     }
+     },
+     "rebuttal": "SynthID claim is Kotaku's reporting (plus Pro-Gamer, 217gs, TLDR Daily), and the card keeps 'accused' wording with Kotaku labeled as the source, so no correction risk. Taking brain's grift angle: 'This no-AI Steam showcase charged indie devs, then got caught using AI for its own ads'. Moves to 1:10pm (afternoon slot), not morning. It's the gamers-vs-AI frame with a pure hypocrisy punchline; the 1,100-upvote top comment is the take."
     }
    ]
   }
