@@ -1,0 +1,40 @@
+{
+ "id": "1208-2212-0aaf",
+ "card": "2026-12-09-samsung-dram-20-fb.png",
+ "round": 1,
+ "mode": "enforce",
+ "at": "2026-12-08T22:12:17+00:00",
+ "checks": {
+  "story": [
+   4,
+   "Samsung vs PC builders/gamers is tribal; RAM prices directly hit the viewer's wallet and build budget; it's a company-vs-gamers price-hike saga, not a loser industry/nostalgia card"
+  ],
+  "subject": [
+   1,
+   "The Samsung wordmark is big and readable, but it's a brand logo, not a known face, real screenshot, or hardware; Zack's face is a tiny circle, so there's no scroll-stopping human or product subject"
+  ],
+  "receipt": [
+   1,
+   "One readable receipt: the PC Gamer quote box. The +20% badge is a graphic, not proof, and there's no second readable clip (profit figure, DRAM chart) to clinch the story"
+  ],
+  "headline": [
+   2,
+   "Samsung leads the first words with the villain and the stakes (another 20% for RAM, record profits), set in big bold yellow/white that reads at phone size"
+  ],
+  "punch": [
+   1,
+   "High-contrast red badge and yellow highlights help, but the top quote box, giant logo, badge, and headline compete for attention, making it busier and less clean than the reference bangers"
+  ]
+ },
+ "score": 7.5,
+ "verdict": "maybe",
+ "one_line": "The Samsung-vs-gamers story and headline are strong, but a logo subject with only one thin receipt won't stop scrolls like the face/logo bangers.",
+ "fixes": [
+  "Swap the Samsung logo for a real RAM stick/PC-build photo or a Samsung executive face filling about half the frame",
+  "Add a second readable receipt clip (Samsung's record profit number or a DRAM price chart) next to the PC Gamer quote",
+  "Shrink or remove the top quote box so the subject and headline have room to breathe at phone size"
+ ],
+ "closest_reference": "Our Discord logo banger (image 2) — weaker, because it relies on a logo subject with thinner receipts and no face.",
+ "refs": 7,
+ "secs": 161.2
+}
