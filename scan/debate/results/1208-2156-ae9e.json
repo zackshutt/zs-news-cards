@@ -181,9 +181,91 @@
      "better_angle": ""
     }
    }
+  },
+  "2": {
+   "1": {
+    "brain": {
+     "verdict": "kill",
+     "survive": 3,
+     "why": "Claude narrowed the headline but still frames a legacy optical-driver niche as a mass Windows issue and treats already-reported Dec 6-7 confirmation as fresh morning news.",
+     "case_against_one_line": "Niche driver bug already widely covered; not mass-audience or fresh."
+    },
+    "qwen": {
+     "verdict": "kill",
+     "survive": 3,
+     "why": "Claude successfully addresses the scope objection by narrowing the headline, but fails to counter the stale news and low demand arguments that originally killed the pick.",
+     "case_against_one_line": "Story is stale (40h old) and targets a niche legacy driver audience."
+    },
+    "survive_avg": 3.0,
+    "kills": 2
+   },
+   "2": {
+    "brain": {
+     "verdict": "kill",
+     "survive": 3,
+     "why": "Claude restated leak-account confirmation rather than producing Activision’s primary source or a readable receipt, leaving the core verification objection unanswered.",
+     "case_against_one_line": "No Activision confirmation or screenshot; still relies on leak tweets."
+    },
+    "qwen": {
+     "verdict": "keep",
+     "survive": 8,
+     "why": "Claude successfully refutes the verification objection by identifying the in-game alert as the primary source, though the 'business correction' framing remains a minor engagement risk.",
+     "case_against_one_line": "Story frames a neutral error fix as villainy, lacking active exploitation for maximum engagement."
+    },
+    "survive_avg": 5.5,
+    "kills": 1
+   },
+   "3": {
+    "brain": {
+     "verdict": "kill",
+     "survive": 3,
+     "why": "Claude concedes the stakes are indirect and merely moves the slot, while misstating the source chain, so it does not resolve the core niche/unreleased no-direct-impact objection.",
+     "case_against_one_line": "Unreleased-game Steam AI boilerplate with no viewer stake remains niche inside-baseball."
+    },
+    "qwen": {
+     "verdict": "kill",
+     "survive": 3,
+     "why": "Conceding the slot to 9:55am admits the morning slot objection is valid and the story lacks the required mass-audience urgency.",
+     "case_against_one_line": "No direct player impact; niche corporate compliance footnote. "
+    },
+    "survive_avg": 3.0,
+    "kills": 2
+   },
+   "4": {
+    "brain": {
+     "verdict": "kill",
+     "survive": 3,
+     "why": "Claude dodged the core scroll-past objection by asserting direct stakes without addressing that B2B contract prices are invisible to most readers, and it wrongly claimed Altman isn't on the card and that there's no 8GB tangent when both appear in the candidate.",
+     "case_against_one_line": "Abstract B2B contract hike readers can't see or act on at 8:50am."
+    },
+    "qwen": {
+     "verdict": "kill",
+     "survive": 3,
+     "why": "Claude fails to address the core 'abstract B2B' objection, merely restating the premise without proving retail relevance.",
+     "case_against_one_line": "B2B contract news lacks immediate retail actionability for scrolling gamers. "
+    },
+    "survive_avg": 3.0,
+    "kills": 2
+   },
+   "5": {
+    "brain": {
+     "verdict": "kill",
+     "survive": 3,
+     "why": "Claude defends sourcing wording and moves the slot but never answers the core objection: an obscure indie showcase with no viewer PC, money, or data stakes is niche gossip, not a mass story.",
+     "case_against_one_line": "Obscure indie hypocrisy with no PC, money, or data stakes for viewers."
+    },
+    "qwen": {
+     "verdict": "kill",
+     "survive": 3,
+     "why": "Moving the slot to 1:10pm does not answer the core objection that the story lacks the visceral stakes required for a strong news desk pick.",
+     "case_against_one_line": "Niche business gossip lacks mass-market visceral stakes for any slot. "
+    },
+    "survive_avg": 3.0,
+    "kills": 2
+   }
   }
  },
- "round": 1,
- "at": "2026-12-08T22:05:56+00:00",
- "secs": 536.1
+ "round": 2,
+ "at": "2026-12-08T22:09:52+00:00",
+ "secs": 165.4
 }
