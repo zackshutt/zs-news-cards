@@ -18,8 +18,13 @@ sparks and claude". So the afternoon slate runs two rounds through Voyager's des
   python3 tools/debate.py wait ID                          -> round-2 votes + SURVIVES / DIES per candidate
   python3 tools/debate.py show ID                          -> both rounds, compact
 
-SURVIVES = no Spark votes kill AND survive_avg >= 6, or one kill vote but survive_avg >= 7.5 and Claude
-can say in one line why the kill vote is wrong (put that line in the pitch). Everything else dies.
+WHO GETS PITCHED (v2, Dec 8 2026, after the Dec 8 slate died 11/11): NOT the Sparks' vote alone. Run
+  python3 tools/slatejudge.py verdict ID --cands cands.json --gates gates.json
+It blends what this kind of card has really earned (perf history prior), the gate score and the Sparks'
+survive scores; a kill only removes a card with a concrete reason (fact claim that survives a 2-outlet
+source check, story > 72h old, legal/politics, slot/cap clash); taste kills just lower the score; at least
+5 cards are pitched when 5 aren't hard-killed; max 1 "major disagreement" a day goes to Zack inside the
+pitch. Use the Sparks' Against lines as the Against line in the pitch. See slatejudge.py docstring.
 If Voyager doesn't answer (timeout), don't block the slate: Claude argues both sides itself and the pitch
 says "Sparks offline, Claude-only debate".
 """
@@ -58,14 +63,12 @@ def rebut(a):
 
 
 def survives(v):
+    """Info only since Dec 8 2026: the decision is slatejudge.py verdict (earnings prior + gate + Sparks,
+    concrete-reason kills, pitch floor). Never drop a card on this line alone."""
     kills, avg = v.get("kills", 0), v.get("survive_avg")
     if avg is None:
-        return "NO VOTE (Spark error): Claude decides alone, say so"
-    if kills == 0 and avg >= 6:
-        return "SURVIVES"
-    if kills == 1 and avg >= 7.5:
-        return "SURVIVES ONLY IF you can say in one line why the kill vote is wrong"
-    return "DIES"
+        return "NO VOTE (Spark error)"
+    return f"Sparks lean {'keep' if kills == 0 and avg >= 6 else 'against'}: run slatejudge.py verdict for the decision"
 
 
 def show_round(res, rnd):
