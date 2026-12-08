@@ -1,0 +1,40 @@
+{
+ "id": "1208-2212-cd07",
+ "card": "2026-12-09-ironman-ai-disclosure-fb.png",
+ "round": 1,
+ "mode": "enforce",
+ "at": "2026-12-08T22:12:17+00:00",
+ "checks": {
+  "story": [
+   4,
+   "Gamers vs EA over AI in a game they might buy; company vs gamers is a winning kind and it is not a loser category"
+  ],
+  "subject": [
+   0,
+   "Full-frame Marvel/Iron Man game key art fills the photo area, which the rules score as 0; it leaves no room for receipts"
+  ],
+  "receipt": [
+   1,
+   "Two small text-box receipts are present but cluttered and not clearly readable at phone size; they are not actual Steam-page screenshots"
+  ],
+  "headline": [
+   2,
+   "EA and Iron Man lead with the villain and stakes, readable at phone size"
+  ],
+  "punch": [
+   1,
+   "Dark/yellow contrast is in range but the composition is busier and more homemade than the clean logo/receipt bangers"
+  ]
+ },
+ "score": 6.7,
+ "verdict": "maybe",
+ "one_line": "Strong EA-vs-gamers AI story, but full-frame Iron Man key art leaves no room for readable receipts, so it will not scroll-stop like the face/logo bangers.",
+ "fixes": [
+  "replace the full-frame key art with a clean close-up of the Steam AI-disclosure receipt (number/boxed text) so it reads in half a second",
+  "add a second readable receipt clip showing the disclosure removed then restored",
+  "keep EA/Iron Man first in the headline and make the take a direct jab rather than a question"
+ ],
+ "closest_reference": "most like the Discord RAM banger (giant mark + one boxed UI receipt), but weaker because it uses full-frame game art instead of a clean logo/receipt layout",
+ "refs": 7,
+ "secs": 269.0
+}
