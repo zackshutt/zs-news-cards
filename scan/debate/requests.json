@@ -229,6 +229,268 @@
      "rebuttal": "Fresh, not recirc: the post is from today (Dexerto, Dec 7 12:33) and it answers this week's Fortnite Infinite Season 1 skin backlash directly, so it is a new chapter of a live fight, not an old stance. Primary source is Sweeney's own X post (@TimSweeneyEpic), quoted verbatim on the card as a recreated receipt; the card never claims Epic confirmed AI assets, it only quotes him. On stakes: Fortnite is one of the 3 biggest games on earth and its own players are the ones being overruled; that's company-vs-gamers with the CEO as villain, the same shape as the Jensen-face and Nadella cards, and Sweeney is a face this audience knows and already dunks on ('tim ai-first sweeney'). Headline is name-first, the take sides with the angry players. Slot: 8:05am, not the HT-type 8:50 slot."
     }
    ]
+  },
+  {
+   "id": "1208-2156-ae9e",
+   "round": 1,
+   "status": "open",
+   "created": "2026-12-08T21:56:07+00:00",
+   "dials": "# Daily dials for Tue Dec 8, 2026 (from the 3:17am review)\n\nVoyager perfdesk scoreboard landed on time (pull 10:18Z, scoreboard 10:20Z). Dec 7 cards are 6-22h old, so they're called early; Dec 6 is graded at 30-45h. Page card median (28d, n=111): $11.38. Slate judge calibrated on 196 cards (weights prior 0.35 / gate 0.40 / sparks 0.25).\n\n## Yesterday in 3 lines\n- FB: 8 cards of 10 (+3 videos = 11 posts). Card $40.25 / 348K views so far, the weakest card day since Dec 2 (Dec 6 was $207 at the same age). Winners: GTA 6 fake PC port malware PSA (8:50) $12.67 / 99K and ZeroHook (5:30) $11.18 / 126K. The three non-gaming privacy/social stories (Hisense TV tracking 8:05, Meta Muse photo 9:55, Meta IRL 4:30) made $2.98 combined on 23.7K views, and the Corsair Nautilus PSA (1:10) $0.59 / 4.4K.\n- Dec 6 graded at 36-45h: Intel HT $128.79 / 1.50M and Best Buy Geek Squad $150.20 / 933K (13x median each), lab #23 open NVIDIA driver $20.67 / 206K at 30h (1.8x), Hogwarts X layout $12.83, Win10 \"Shop now\" $7.47 / 75K. The 4 niche afternoon cards ended $0.89-$1.47.\n- X: 7 posts (cap 6, one over), only 2 images, 22.9K impressions, the worst day of the month. The Skyrim tall \"Reddit reacts\" post did 1.1K (Hogwarts in the same format did 503K). Best: Win10 video 5.0K / 28 bm, GTA 6 malware image 4.8K, Raptor Lake text 4.5K. Nothing posted after 1:57pm, so T3 (3-4pm) is still untested.\n\n## Lean into (max 5, each with the evidence)\n1. Bugs, malware and fixes on PCs/games gamers own, morning: GTA 6",
+   "candidates": [
+    {
+     "n": 1,
+     "platform": "fb",
+     "slot": "5:30am",
+     "headline": "Microsoft's update that finally fixes Windows 11 sleep is putting some PCs in a boot loop",
+     "story": "KB5127936 fixes Modern Standby battery drain with adaptive hibernation, but Microsoft confirmed it also sends PCs with an old PxHlpa64.sys optical-disc driver (Adobe/Roxio software) into boot loops; workaround is removing the old driver.",
+     "take": "they fixed sleep by making some PCs never wake up at all. check if you ever had roxio or old adobe burning software installed before you update",
+     "crowd": "Windows users are fed up that every Patch Tuesday breaks something new; side with users vs Microsoft QA",
+     "top_comments": [
+      "(watch desk) Users relieved a basic function finally works",
+      "r/pcmasterrace: update fatigue, 'Patch Tuesday meets Groundhog Day'"
+     ],
+     "sources": [
+      "https://www.bleepingcomputer.com/news/microsoft/microsoft-recent-windows-updates-cause-boot-issues-on-some-pcs/",
+      "https://notebookcheck.net/Microsoft-confirms-Windows-11-updates-trigger-PC-boot-loops.1466720.0.html",
+      "https://windowsreport.com/windows-11-kb5127936-fixes-modern-standby-battery-drain-with-smarter-hibernation/",
+      "https://www.guru3d.com/story/windows-11-updates-cause-boot-loops-due-to-legacy-optical-disc-driver-microsoft-confirms/"
+     ],
+     "demand": 7,
+     "saga": "Drivers/apps breaking your PC",
+     "claude_case_for": "Dial lean #1 psa-fix on Windows (mass) in the earliest morning slot; Intel HT $128 and Win11 folder-in-use $8.50 are the template. The fix-and-break twist is the hook.",
+     "age_h": 40,
+     "tags": {
+      "archetype": "psa-fix",
+      "stakes": "direct",
+      "topic": "Windows 11",
+      "subject_type": "screenshot",
+      "emotion": "fear"
+     }
+    },
+    {
+     "n": 2,
+     "platform": "fb",
+     "slot": "6:25am",
+     "headline": "Activision took back 1,000 COD Points from BlackCell buyers after its own glitch gave them out",
+     "story": "A glitch in Modern Warfare 4 Season 1 gave BlackCell owners an extra 1,000 COD Points; Activision sent an alert that it removed them from accounts. Players say the company's own error is being charged to its highest-spending customers.",
+     "take": "when we make a mistake we pay for it. when activision makes a mistake, we also pay for it",
+     "crowd": "Players angry Activision clawed back currency from its biggest spenders over its own error",
+     "top_comments": [
+      "(1302) Angry at devs for taking free currency, defending players' rights",
+      "X @KooterBomb: When the players make a mistake, we pay for it. When Activision makes one, we pay for it too",
+      "X @ModernWarzone: This could've been an easy PR win... was 1000 COD points really so important"
+     ],
+     "sources": [
+      "https://x.com/charlieINTEL/status/2130106565151576094",
+      "https://x.com/ModernWarzone/status/2130304988668739781",
+      "https://www.reddit.com/r/gaming/comments/1yg0e40/"
+     ],
+     "demand": 6,
+     "saga": "",
+     "claude_case_for": "Company vs its own paying customers, the Best Buy $150 archetype; COD is a mass audience, not single-niche, and the crowd line writes itself.",
+     "age_h": 10,
+     "tags": {
+      "archetype": "company-vs-gamers",
+      "stakes": "direct",
+      "topic": "Call of Duty",
+      "subject_type": "screenshot",
+      "emotion": "anger"
+     }
+    },
+    {
+     "n": 3,
+     "platform": "fb",
+     "slot": "8:05am",
+     "headline": "EA put a generative AI disclosure on Marvel's Iron Man's Steam page, deleted it, then it came back",
+     "story": "Marvel's Iron Man Steam listing said gen AI may have been used in visuals and audio but the work was 'human-led'; EA removed the text, then the disclosure returned after backlash.",
+     "take": "'we may have used AI' covers about 99% of the game. just tell us",
+     "crowd": "Gamers think 'human-led' is a cover for heavy AI use; mock the vague wording",
+     "top_comments": [
+      "(355) why da fuck are they pretending 'we may have used AI'",
+      "(340) Tf? Doesn't that cover like 99% of the game?"
+     ],
+     "sources": [
+      "https://insider-gaming.com/ea-deletes-ai-iron-man-info/",
+      "https://nichegamer.com/marvels-iron-man-ai-disclosure-returns-to-steam-after-brief-removal/",
+      "https://www.gamewatcher.com/marvel-s-iron-man-steam-page-carries-vague-generative-ai-disclosure"
+     ],
+     "demand": 6,
+     "saga": "Gamers vs corporate AI",
+     "claude_case_for": "Dial lean #4 gamers vs corporate AI (Rayman lab 433 reactions, Sweeney today); Iron Man + EA is a famous brand pair; competitor Meme Extreme 5.19x on it.",
+     "age_h": 30,
+     "tags": {
+      "archetype": "company-vs-gamers",
+      "stakes": "indirect",
+      "topic": "Steam",
+      "subject_type": "screenshot",
+      "emotion": "anger"
+     }
+    },
+    {
+     "n": 4,
+     "platform": "fb",
+     "slot": "8:50am",
+     "headline": "Samsung is pushing another 20% RAM price hike while sitting on record profits",
+     "story": "Samsung is reportedly seeking another ~20% DRAM contract price increase while posting record memory profits; PC Gamer: 'Things not expensive enough for you yet?'",
+     "take": "they're pumping the price to squeeze out everything before the crash. and new laptops ship with 8gb",
+     "crowd": "Gamers furious at Samsung price-gouging on record profits",
+     "top_comments": [
+      "(898) they are pumping the price to extract as much as possible before inevitable crash",
+      "(165) its the damn data centers. win11 optimizing for 8GB ram now"
+     ],
+     "sources": [
+      "https://www.pcgamer.com/hardware/memory/things-not-expensive-enough-for-you-yet-samsung-has-just-the-thing-with-a-reported-20-percent-hike-in-dram-prices-happy-holidays-everyone/",
+      "https://www.reddit.com/r/pcmasterrace/comments/1yf5a46/samsung_pushes_for_another_20_dram_price_hike_in/"
+     ],
+     "demand": 6,
+     "saga": "RAM prices and Sam Altman",
+     "claude_case_for": "RAM prices is a running saga in fb-rules with 18 cards on the topic; villain (Samsung) + direct stakes for anyone building or upgrading.",
+     "age_h": 8,
+     "tags": {
+      "archetype": "price-data",
+      "stakes": "direct",
+      "topic": "RAM prices",
+      "subject_type": "hardware",
+      "emotion": "anger"
+     }
+    },
+    {
+     "n": 5,
+     "platform": "fb",
+     "slot": "9:55am",
+     "headline": "A Steam event called 'Games Without AI' got caught using AI to make its own ads",
+     "story": "Kotaku: the 'Games Without AI' Steam showcase, which charged indie devs for paid promotion and demanded proof of no gen AI, was accused of using AI-generated marketing art (Canva, SynthID marker found).",
+     "take": "'accused' is doing a lot of work. it literally has a synthid marker",
+     "crowd": "Crowd sides with indie devs and mocks the hypocrisy as a grift",
+     "top_comments": [
+      "(1100) some marketing company was basically looking to grift a bunch of indie developers with a 'games without AI' steam event",
+      "(522) 'Accused' it literally has a synthid marker"
+     ],
+     "sources": [
+      "https://kotaku.com/games-without-ai-co-organizers-steam-event-pirate-pr-canva-2001005493",
+      "https://insider-gaming.com/games-without-ai-showcase-96-games-steam/",
+      "https://www.reddit.com/r/pcgaming/comments/1yf2n1l/"
+     ],
+     "demand": 5,
+     "saga": "Gamers vs corporate AI",
+     "claude_case_for": "Gamers vs AI frame plus pure hypocrisy; Steam is mass; the top comment is the punchline.",
+     "age_h": 30,
+     "tags": {
+      "archetype": "absurd-funny",
+      "stakes": "indirect",
+      "topic": "Steam",
+      "subject_type": "screenshot",
+      "emotion": "schadenfreude"
+     }
+    },
+    {
+     "n": 6,
+     "platform": "fb",
+     "slot": "1:10pm",
+     "headline": "AI company MiniMax found a way to use cheap SSDs as GPU memory, and gamers already know what happens next",
+     "story": "MiniMax released a method that offloads AI model cache from GPU memory to SSDs, claiming near-zero performance loss at far lower cost per GB. Gamers expect AI data centers to buy up SSDs the way they did RAM.",
+     "take": "great, now they're going to buy up all the ssds too",
+     "crowd": "Gamers mock the AI hype cycle and predict SSD shortages and price hikes",
+     "top_comments": [
+      "(3990) Great, now Altman is going to buy up all the SSDs like never before.",
+      "(2733) Aaand the SSDs are gone..."
+     ],
+     "sources": [
+      "https://www.tomshw.it/hardware/minimax-m4-sposta-la-cache-su-ssd-serve-meno-memoria-sulle-gpu",
+      "https://www.reddit.com/r/pcmasterrace/comments/1yf2yeh/"
+     ],
+     "demand": 5,
+     "saga": "RAM prices and Sam Altman",
+     "claude_case_for": "Biggest crowd on the list (3,990-upvote top comment), RAM/Altman saga extended to SSDs, mass stakes for anyone buying storage.",
+     "age_h": 20,
+     "tags": {
+      "archetype": "price-data",
+      "stakes": "direct",
+      "topic": "RAM prices",
+      "subject_type": "hardware",
+      "emotion": "anger"
+     }
+    },
+    {
+     "n": 7,
+     "platform": "fb",
+     "slot": "2:30pm",
+     "headline": "Intel is bringing Raptor Lake back for a third time in 2027, with DDR4 support",
+     "story": "Leaked specs (TechPowerUp, Wccftech) show 'Raptor Lake Next' Core 2000 desktop chips on LGA1700 for 2027, up to 20 cores, still supporting DDR4.",
+     "take": "same chip, third name. at least your ddr4 still works with ram this expensive",
+     "crowd": "Mocking Intel for re-releasing the chip family with the instability saga; some like the cheap DDR4 path",
+     "top_comments": [
+      "VideoCardz FB post 7.25x their median",
+      "X Raptor Lake text post 4.5K Dec 7"
+     ],
+     "sources": [
+      "https://www.techpowerup.com/355536/intel-core-2000-raptor-lake-s-next-desktop-specs-leak",
+      "https://wccftech.com/intel-raptor-lake-next-core-2000-desktop-mobile-cpu-family-leak/",
+      "https://hothardware.com/news/intel-raptor-lake-next-rumor-roundup"
+     ],
+     "demand": 5,
+     "saga": "Intel 13th/14th Gen trouble",
+     "claude_case_for": "Intel 13/14th Gen saga is alive (HT $128); competitor VideoCardz 7.25x; RAM-price tie-in makes DDR4 a mass angle.",
+     "age_h": 50,
+     "tags": {
+      "archetype": "leak-rumor",
+      "stakes": "indirect",
+      "topic": "Intel",
+      "subject_type": "hardware",
+      "emotion": "amusement"
+     }
+    },
+    {
+     "n": 8,
+     "platform": "fb",
+     "slot": "1:10pm",
+     "headline": "Microsoft backed down: it won't force you onto New Outlook in 2027 after all",
+     "story": "Windows Latest: Microsoft quietly confirmed it will not auto-switch Outlook Classic users to New Outlook as planned for March 2027.",
+     "take": "a rare microsoft L. the classic holdouts won",
+     "crowd": "Users celebrate a win vs forced UI changes",
+     "top_comments": [],
+     "sources": [
+      "https://www.windowslatest.com/2026/12/08/outlook-classic-holdouts-win-microsoft-planned-to-switch-you-to-new-outlook-without-asking-in-2027-and-it-has-now-quietly-backed-down/"
+     ],
+     "demand": 4,
+     "saga": "",
+     "claude_case_for": "Company backs down after users push back; Windows mass audience, but office software, not gaming.",
+     "age_h": 22,
+     "tags": {
+      "archetype": "gamer-win",
+      "stakes": "direct",
+      "topic": "Microsoft",
+      "subject_type": "screenshot",
+      "emotion": "joy"
+     }
+    },
+    {
+     "n": 9,
+     "platform": "fb",
+     "slot": "2:30pm",
+     "headline": "Sony told publishers the last day to order PlayStation game discs is December 2027",
+     "story": "Insider Gaming: PlayStation set Dec 1, 2027 as the final deadline for publishers to submit physical disc orders.",
+     "take": "so the disc drive you bought separately for your ps5 digital has a clock on it now",
+     "crowd": "Gamers skeptical and angry about the end of physical media",
+     "top_comments": [
+      "(0) Skeptical of the 2027 date"
+     ],
+     "sources": [
+      "https://insider-gaming.com/playstation-gives-publishers-until-december-2027-to-order-discs/"
+     ],
+     "demand": 5,
+     "saga": "physical media",
+     "claude_case_for": "Company vs gamers on ownership, PS5 is mass; physical media fights travel on FB.",
+     "age_h": 4,
+     "tags": {
+      "archetype": "company-vs-gamers",
+      "stakes": "direct",
+      "topic": "PlayStation",
+      "subject_type": "hardware",
+      "emotion": "anger"
+     }
+    }
+   ]
   }
  ]
 }
