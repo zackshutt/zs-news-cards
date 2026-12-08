@@ -1,0 +1,171 @@
+{
+ "id": "1208-1301-1699",
+ "subject": "an old home desktop PC in a dark living room, the monitor glowing with an ominous red light, the mouse cursor moving by itself, nobody in the room",
+ "rounds": [
+  {
+   "round": 1,
+   "model": "z-image-turbo",
+   "format": "fb",
+   "generated": 12,
+   "scored": 12,
+   "eligible": 4,
+   "best_score": 9.4,
+   "brain": "ok",
+   "advice": "Next round: keep the subject left/center, use an arrow cursor not a hand, add blue ambient fill, and leave the top third dark for the headline.",
+   "secs": 396.0,
+   "gen_secs": 323.8,
+   "direction": "creepy remote takeover vibe, red and blue light, cinematic, lots of empty dark space in the top third",
+   "concepts": [
+    "Classic Horror: Old beige desktop tower sits on a wooden desk in a shadowy living room. The CRT monitor glows with intense ominous red light. A white mouse cursor floats in mid-air, moving independently. Dark blue ambient shadows fill the corners. The upper third of the scene remains vast, empty, and calm black space. Cinematic lighting highlights dust particles in the air, cinematic photograph, shallow depth of field, dramatic lighting, high detail",
+    "Macro Detail: Extreme close-up of a black optical mouse. The green LED eye is replaced by a glowing red laser dot. The mouse hovers slightly above a worn fabric desk mat. Deep blue rim light outlines the device. Background is blurred darkness. Top third is pure empty black void. High contrast, sharp focus on the mechanical switch area, eerie atmosphere, cinematic photograph, shallow depth of field, dramatic lighting, high detail",
+    "Silhouette Warning: Backlit silhouette of a person sitting in an armchair, facing a large monitor. The screen emits a harsh red glare that washes out the figure. The room is dark with subtle blue accent lights on the walls. Empty dark space dominates the top half. The scene feels isolated and tense, cinematic photograph, shallow depth of field, dramatic lighting, high detail",
+    "Abstract Corruption: A shattered glass effect overlays a dark room. Red light fractures through the cracks, casting sharp geometric shadows on the floor. Blue ambient light reflects off the broken pieces. The upper portion is smooth, featureless darkness. The composition is low-angle, emphasizing the destruction. The vibe is digital intrusion made physical through broken glass and light, cinematic photograph, shallow depth of field, dramatic lighting, high detail",
+    "The Empty Chair: A single empty office chair sits in the center of a dim room. The monitor behind it pulses with a steady red light. A mouse cursor hovers near the chair back. Deep blue shadows pool on the carpet. The top third is expansive, calm, dark negative space. Cinematic depth of field blurs the background slightly. The scene is still, quiet, and unsettling, cinematic photograph, shallow depth of field, dramatic lighting, high detail",
+    "Digital Veil: A translucent red digital veil hangs over a dark living room. The veil ripples like liquid. Beneath it, a faint outline of a computer desk is visible. Blue light shines from behind the veil, creating a halo effect. The top section is completely empty and black. The image conveys a sense of invisible presence and remote connection, cinematic photograph, shallow depth of field, dramatic lighting, high detail"
+   ],
+   "all": [
+    {
+     "n": 1,
+     "score": 9.2,
+     "concept": "Classic Horror",
+     "note": "Strong mood and composition, but the floating cursor is slightly disconnected from the screen and the keyboard keys are slightly indistinct.",
+     "face": false
+    },
+    {
+     "n": 2,
+     "score": 3.0,
+     "concept": "Macro Detail",
+     "note": "Shows a gaming mouse on a pad, but completely misses the required PC, monitor, and creepy remote takeover scene.",
+     "face": false
+    },
+    {
+     "n": 3,
+     "score": 3.0,
+     "concept": "Silhouette Warning",
+     "note": "The image features a person sitting at the desk, but the prompt explicitly requested 'nobody in the room'.",
+     "face": false
+    },
+    {
+     "n": 4,
+     "score": 3.0,
+     "concept": "Abstract Corruption",
+     "note": "Shows shattered glass with neon lighting instead of the requested PC setup.",
+     "face": false
+    },
+    {
+     "n": 5,
+     "score": 9.1,
+     "concept": "The Empty Chair",
+     "note": "Perfectly captures the creepy remote takeover vibe with the glowing red screen and lone cursor, but the chair is slightly too centered and large, leaving less negative space at the very top for a headline.",
+     "face": false
+    },
+    {
+     "n": 6,
+     "score": 3.0,
+     "concept": "Digital Veil",
+     "note": "Shows a red-veiled chair back instead of the requested glowing PC monitor and cursor, but has strong mood and clean negative space.",
+     "face": false
+    },
+    {
+     "n": 7,
+     "score": 9.4,
+     "concept": "Classic Horror",
+     "note": "Perfectly hits the creepy remote takeover vibe with the floating cursor and red glow, but the monitor is a solid color with no screen content, which slightly reduces the 'tech' feel.",
+     "face": false
+    },
+    {
+     "n": 8,
+     "score": 3.0,
+     "concept": "Macro Detail",
+     "note": "Shows a gaming mouse on a pad, but completely misses the required subject (PC, monitor, cursor) and creepy narrative.",
+     "face": false
+    },
+    {
+     "n": 9,
+     "score": 3.0,
+     "concept": "Silhouette Warning",
+     "note": "Shows a person sitting at the desk, but the prompt explicitly requested nobody in the room.",
+     "face": false
+    },
+    {
+     "n": 10,
+     "score": 3.0,
+     "concept": "Abstract Corruption",
+     "note": "Shows a shattered glass effect with neon lights instead of the requested PC, monitor, and cursor.",
+     "face": false
+    },
+    {
+     "n": 11,
+     "score": 3.0,
+     "concept": "The Empty Chair",
+     "note": "Correct mood and lighting, but the subject is an office workstation instead of the requested old home desktop PC.",
+     "face": false
+    },
+    {
+     "n": 12,
+     "score": 5.2,
+     "concept": "Digital Veil",
+     "note": "Shows a red curtain with a blue monitor behind it, but misses the required creepy red monitor glow, mouse cursor, and old PC subject.",
+     "face": false
+    }
+   ],
+   "sheet": "assets/art/1208-1301-1699/r1-sheet.jpg",
+   "candidates": [
+    {
+     "file": "assets/art/1208-1301-1699/r1a.jpg",
+     "rank": 1,
+     "score": 9.4,
+     "match": 10,
+     "scroll_stop": 9,
+     "clean": 9,
+     "headline_room": 9,
+     "note": "Perfectly hits the creepy remote takeover vibe with the floating cursor and red glow, but the monitor is a solid color with no screen content, which slightly reduces the 'tech' feel.",
+     "brain_why": "Old CRT with red glow, lone arrow cursor, dark home desk, and empty top third match the remote-takeover read instantly.",
+     "concept": "Classic Horror",
+     "prompt": "Old beige desktop tower sits on a wooden desk in a shadowy living room. The CRT monitor glows with intense ominous red light. A white mouse cursor floats in mid-air, moving independently. Dark blue ambient shadows fill the corners. The upper third of the scene remains vast, empty, and calm black space. Cinematic lighting highlights dust particles in the air, cinematic photograph, shallow depth of field, dramatic lighting, high detail",
+     "seed": 405784794,
+     "option": 7,
+     "source": "ai:z-image-turbo",
+     "size": "1088x1360"
+    },
+    {
+     "file": "assets/art/1208-1301-1699/r1b.jpg",
+     "rank": 2,
+     "score": 9.2,
+     "match": 10,
+     "scroll_stop": 9,
+     "clean": 8,
+     "headline_room": 9,
+     "note": "Strong mood and composition, but the floating cursor is slightly disconnected from the screen and the keyboard keys are slightly indistinct.",
+     "brain_why": "Same strong red-screen/old-PC composition, but the hand cursor implies clicking rather than autonomous movement.",
+     "concept": "Classic Horror",
+     "prompt": "Old beige desktop tower sits on a wooden desk in a shadowy living room. The CRT monitor glows with intense ominous red light. A white mouse cursor floats in mid-air, moving independently. Dark blue ambient shadows fill the corners. The upper third of the scene remains vast, empty, and calm black space. Cinematic lighting highlights dust particles in the air, cinematic photograph, shallow depth of field, dramatic lighting, high detail",
+     "seed": 405776875,
+     "option": 1,
+     "source": "ai:z-image-turbo",
+     "size": "1088x1360"
+    },
+    {
+     "file": "assets/art/1208-1301-1699/r1c.jpg",
+     "rank": 3,
+     "score": 9.1,
+     "match": 10,
+     "scroll_stop": 8,
+     "clean": 9,
+     "headline_room": 9,
+     "note": "Perfectly captures the creepy remote takeover vibe with the glowing red screen and lone cursor, but the chair is slightly too centered and large, leaving less negative space at the very top for a headline.",
+     "brain_why": "Red screen and empty chair create unease, but the office setting and door feel less like a dark home living room.",
+     "concept": "The Empty Chair",
+     "prompt": "A single empty office chair sits in the center of a dim room. The monitor behind it pulses with a steady red light. A mouse cursor hovers near the chair back. Deep blue shadows pool on the carpet. The top third is expansive, calm, dark negative space. Cinematic depth of field blurs the background slightly. The scene is still, quiet, and unsettling, cinematic photograph, shallow depth of field, dramatic lighting, high detail",
+     "seed": 405777279,
+     "option": 5,
+     "source": "ai:z-image-turbo",
+     "size": "1088x1360"
+    }
+   ]
+  }
+ ],
+ "round": 1,
+ "status": "answered",
+ "at": "2026-12-08T13:07:48+00:00"
+}
