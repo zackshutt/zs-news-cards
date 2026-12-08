@@ -389,6 +389,72 @@
      "rebuttal": "SynthID claim is Kotaku's reporting (plus Pro-Gamer, 217gs, TLDR Daily), and the card keeps 'accused' wording with Kotaku labeled as the source, so no correction risk. Taking brain's grift angle: 'This no-AI Steam showcase charged indie devs, then got caught using AI for its own ads'. Moves to 1:10pm (afternoon slot), not morning. It's the gamers-vs-AI frame with a pure hypocrisy punchline; the 1,100-upvote top comment is the take."
     }
    ]
+  },
+  {
+   "id": "1208-2233-c1b1",
+   "round": 1,
+   "status": "open",
+   "created": "2026-12-08T22:33:42+00:00",
+   "dials": "# Daily dials for Tue Dec 8, 2026 (from the 3:17am review)\n\nVoyager perfdesk scoreboard landed on time (pull 10:18Z, scoreboard 10:20Z). Dec 7 cards are 6-22h old, so they're called early; Dec 6 is graded at 30-45h. Page card median (28d, n=111): $11.38. Slate judge calibrated on 196 cards (weights prior 0.35 / gate 0.40 / sparks 0.25).\n\n## Yesterday in 3 lines\n- FB: 8 cards of 10 (+3 videos = 11 posts). Card $40.25 / 348K views so far, the weakest card day since Dec 2 (Dec 6 was $207 at the same age). Winners: GTA 6 fake PC port malware PSA (8:50) $12.67 / 99K and ZeroHook (5:30) $11.18 / 126K. The three non-gaming privacy/social stories (Hisense TV tracking 8:05, Meta Muse photo 9:55, Meta IRL 4:30) made $2.98 combined on 23.7K views, and the Corsair Nautilus PSA (1:10) $0.59 / 4.4K.\n- Dec 6 graded at 36-45h: Intel HT $128.79 / 1.50M and Best Buy Geek Squad $150.20 / 933K (13x median each), lab #23 open NVIDIA driver $20.67 / 206K at 30h (1.8x), Hogwarts X layout $12.83, Win10 \"Shop now\" $7.47 / 75K. The 4 niche afternoon cards ended $0.89-$1.47.\n- X: 7 posts (cap 6, one over), only 2 images, 22.9K impressions, the worst day of the month. The Skyrim tall \"Reddit reacts\" post did 1.1K (Hogwarts in the same format did 503K). Best: Win10 video 5.0K / 28 bm, GTA 6 malware image 4.8K, Raptor Lake text 4.5K. Nothing posted after 1:57pm, so T3 (3-4pm) is still untested.\n\n## Lean into (max 5, each with the evidence)\n1. Bugs, malware and fixes on PCs/games gamers own, morning: GTA 6",
+   "candidates": [
+    {
+     "n": 1,
+     "platform": "fb",
+     "slot": "9:55am",
+     "headline": "One modder's free Oblivion Remastered fix boosts the worst stutters by 147%, something Bethesda never shipped",
+     "story": "Oblivion Remastered Performance Fix 2.0.0 left beta Dec 7-8: a free mod built with help from an AI coding assistant, 40+ bug fixes; Wccftech's own test shows 0.1% lows up 147%, OC3D reports up to 151%. DSOGaming: 'a modder has embarrassed the entire gaming industry'.",
+     "take": "one guy fixed in his spare time what a whole studio wouldn't",
+     "crowd": "Gamers side with the modder and mock the studio for not fixing its own game",
+     "top_comments": [
+      "(1639) AI again fixing things that devs refuse to do. (Pirat_Nation)",
+      "DSOGaming: A modder has embarrassed the entire gaming industry"
+     ],
+     "sources": [
+      "https://wccftech.com/oblivion-remastereds-claude-ai-powered-performance-fix-is-out-of-beta-boosting-0-1-lows-by-147-in-our-testing/",
+      "https://overclock3d.net/news/software/oblivion-remastered-mod-claims-151-low-fps-boost-with-ai-code/",
+      "https://www.dsogaming.com/mods/a-modder-with-his-ai-skills-has-embarassed-the-entire-gaming-industry/"
+     ],
+     "demand": 5,
+     "saga": "Free tools/mods",
+     "claude_case_for": "Dial lean #3 free tools/mods (ZeroHook $11, open driver $20.67, gamer-win median $26); modder vs studio is tribal; Bethesda is a famous name; 3 outlets, one with its own benchmark.",
+     "age_h": 30,
+     "tags": {
+      "archetype": "gamer-win",
+      "stakes": "direct",
+      "topic": "Bethesda",
+      "subject_type": "screenshot",
+      "emotion": "joy"
+     }
+    },
+    {
+     "n": 2,
+     "platform": "fb",
+     "slot": "1:10pm",
+     "headline": "The 'Games Without AI' Steam event's organizer admits she used Canva for its covers",
+     "story": "Kotaku Dec 7: the Games Without AI Steam festival (Nov 25-Dec 6, ~100 games) was accused of AI-made promo art; organizer Gajda Andreea Cristina said 'I used Canva to get the covers and later I replaced them'; optional paid promo tiers reportedly $100-$500+; co-organizers distanced themselves.",
+     "take": "the no ai event couldn't go one week without ai",
+     "crowd": "Mock the hypocrisy, side with indie devs who paid for promo",
+     "top_comments": [
+      "(1100) some marketing company was basically looking to grift a bunch of indie developers",
+      "(522) 'Accused' it literally has a synthid marker"
+     ],
+     "sources": [
+      "https://kotaku.com/games-without-ai-co-organizers-steam-event-pirate-pr-canva-2001005493",
+      "https://pro-gamer.gg/steam-games-without-ai-event-accused-using-ai-marketing-canva/"
+     ],
+     "demand": 5,
+     "saga": "Gamers vs corporate AI",
+     "claude_case_for": "Gamers-vs-AI frame (dial lean #4) with an admitted receipt; afternoon slot only.",
+     "age_h": 31,
+     "tags": {
+      "archetype": "absurd-funny",
+      "stakes": "indirect",
+      "topic": "Steam",
+      "subject_type": "screenshot",
+      "emotion": "schadenfreude"
+     }
+    }
+   ]
   }
  ]
 }
