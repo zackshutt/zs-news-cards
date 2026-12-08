@@ -1,0 +1,40 @@
+{
+ "id": "1208-2212-75a4",
+ "card": "2026-12-09-raptor-lake-third-fb.png",
+ "round": 1,
+ "mode": "enforce",
+ "at": "2026-12-08T22:12:17+00:00",
+ "checks": {
+  "story": [
+   4,
+   "Tribal (gamers vs Intel rebranding), direct stakes (LGA1700/DDR4 affects the viewer's own PC upgrade path), winning kind (leak + company-vs-gamers villain angle), and none of the loser categories."
+  ],
+  "subject": [
+   2,
+   "Real hardware (three desktop CPUs) fills the frame and is recognizable at phone size, leaving the top box for receipts."
+  ],
+  "receipt": [
+   1,
+   "One readable leak-specs box (LGA1700, 20 cores, DDR4, via TechPowerUp) proves the story, but there's no second clip showing it's literally the same silicon as Raptor Lake."
+  ],
+  "headline": [
+   2,
+   "Intel and Raptor Lake lead with the villain/stakes ('bringing back for a third time') and stays readable at phone size."
+  ],
+  "punch": [
+   2,
+   "High-contrast yellow/black with a LEAK badge and highlighted DDR4 matches the reference energy and scroll-stops."
+  ]
+ },
+ "score": 9.2,
+ "verdict": "banger",
+ "one_line": "A strong Intel villain leak with direct DDR4 stakes, held back only by a single receipt clip.",
+ "fixes": [
+  "add a second readable receipt clip showing the same silicon (e.g., i7-14700K vs Core 2000 comparison or the TechPowerUp/Wccftech source mark)",
+  "make the IHS model text larger or add a zoomed receipt so the 'same chip' claim is provable at phone size",
+  "tighten the take to name the exact rebrand (Raptor Lake → Core 2000) in the first words"
+ ],
+ "closest_reference": "most like our Discord logo-plus-receipt banger (image 2), but weaker because it has only one receipt and the CPU text is too small to read at a glance.",
+ "refs": 7,
+ "secs": 144.3
+}
