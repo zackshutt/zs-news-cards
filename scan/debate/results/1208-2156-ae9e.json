@@ -1,0 +1,189 @@
+{
+ "id": "1208-2156-ae9e",
+ "rounds": {
+  "1": {
+   "1": {
+    "brain": {
+     "against": "The real bug is limited to PCs with an old optical-disc driver (Roxio/Adobe PxHlpa64.sys), so a mass-audience “Windows 11 update is boot-looping PCs” headline overstates the affected crowd and risks backlash when most readers are unaffected.",
+     "other_risks": [
+      "Sources are same-day tech-press recircs with no exclusive receipt, making tomorrow’s card feel stale rather than breaking",
+      "Legacy burning-software audience is small and declining, undercutting the mass Windows-user demand despite the Patch Tuesday anger hook"
+     ],
+     "kill": 3,
+     "better_angle": "Lead with the specific workaround: “If you still use Roxio or old Adobe burning software, remove PxHlpa64.sys before installing KB5127936 or your PC can boot-loop.”"
+    },
+    "qwen": {
+     "against": "The story is already stale news (confirmed by multiple sources on Dec 6-7) and targets a legacy niche (optical drive users) rather than the mass audience, making it a low-demand 'fix' story that will underperform against fresh malware or hardware news.",
+     "other_risks": [
+      "The 'boot loop' angle is a known issue from previous Patch Tuesdays, risking 'update fatigue' backlash rather than engagement.",
+      "The required screenshot (PxHlpa64.sys) is a tiny, unreadable file path that fails the 'readable receipt' rule, reducing visual impact."
+     ],
+     "kill": 7,
+     "better_angle": "None; the story is too old and niche for the prime morning slot. Use this slot for a fresh, mass-audience bug or malware PSA instead."
+    }
+   },
+   "2": {
+    "brain": {
+     "against": "The clawback claim rests on leak-account tweets (charlieINTEL/ModernWarzone) and a Reddit thread with no Activision confirmation and no readable receipt screenshot of the alert, so the load-bearing fact is unverified and Zack risks a correction if it is stale or wrong.",
+     "other_risks": [
+      "1,000 COD Points is about $10 of virtual currency—low direct stakes that won’t move non-COD viewers, making it effectively one-game niche despite the mass franchise",
+      "The take repeats the @KooterBomb line already circulating, adding little beyond a retweet"
+     ],
+     "kill": 5,
+     "better_angle": "Build only if you can post the actual Activision alert/email screenshot and frame it as Activision charging its biggest spenders for its own glitch; without that receipt, drop it."
+    },
+    "qwen": {
+     "against": "The story is a 'business' correction rather than a 'villain' win, failing the +1 winning kind rule because Activision is merely fixing its own error (a neutral/positive act for the player) rather than committing a new wrong, making the 'we pay for it' take feel weak and unengaging compared to active exploitation.",
+     "other_risks": [
+      "The 'glitch' narrative is stale; gamers have seen this 'free currency then clawback' loop repeatedly, reducing the 'tribal' anger to mild annoyance.",
+      "The top comment sentiment is defensive of player rights but lacks the visceral rage needed for high engagement, likely resulting in low click-through on the card."
+     ],
+     "kill": 7,
+     "better_angle": ""
+    }
+   },
+   "3": {
+    "brain": {
+     "against": "It’s a niche, unreleased-game Steam disclosure with no direct stake to viewers’ PCs, games, data, or money, and the “deleted then returned” fact rests on the same outlet chain rather than a readable receipt, so it hits the niche cap and looks like stale inside-baseball rather than a morning gamer win.",
+     "other_risks": [
+      "EA may have simply restored standard AI boilerplate, making the deletion/return narrative overstated and easy to correct in comments.",
+      "Meme Extreme already got 5.19x on this, so a late recirc risks looking derivative and embarrassing if the story dies quickly."
+     ],
+     "kill": 6,
+     "better_angle": "Lead with a screenshot of the actual Steam disclosure and frame it as EA using vague “human-led” AI boilerplate on a major unreleased game, tying it to games players already own rather than treating the Steam-page edit as the story."
+    },
+    "qwen": {
+     "against": "The story is a stale corporate compliance footnote with no direct impact on player experience or wallet, failing the 'direct stakes' requirement for a mass-audience morning slot.",
+     "other_risks": [
+      "The 'human-led' phrasing is already widely mocked and understood by the core audience, making the news cycle exhausted rather than fresh.",
+      "EA is a known entity but not a 'villain' in the same visceral way as a malware distributor or a specific exec; this reads as industry noise."
+     ],
+     "kill": 7,
+     "better_angle": ""
+    }
+   },
+   "4": {
+    "brain": {
+     "against": "It's abstract B2B contract-price business news (\"Samsung is seeking a hike\") most scrolling gamers can't see at retail or act on, so despite the Samsung villain it reads as industry/price news with a diluted \"8GB laptops\" tack-on and will scroll-past at a prime 8:50am slot.",
+     "other_risks": [
+      "Single-source PC Gamer report using \"seeking\" (not a confirmed done deal) risks a stale/recirc saga after 18 prior RAM cards",
+      "The 8GB-laptop gripe dilutes the Samsung villain and splits the crowd's anger"
+     ],
+     "kill": 3,
+     "better_angle": "Lead with the retail gamer cost: a readable screenshot of actual RAM kit prices before/after, headline like \"Samsung's 20% DRAM hike just made your next build $X more expensive,\" and keep the 8GB-laptop ripoff as a separate PSA card."
+    },
+    "qwen": {
+     "against": "The 'Sam Altman' saga tag is a hallucination that misleads the audience and breaks trust, as Altman has zero connection to Samsung DRAM pricing, making the story appear incompetent or clickbaity.",
+     "other_risks": [
+      "The headline and take are redundant; 'pumping price' and 'squeezing out everything' say the same thing, wasting the limited character count on a story that is essentially just a price hike announcement.",
+      "The '8GB laptop' angle is a tired, low-energy complaint that fails to provide a 'winning kind' (fix/PSA) and risks alienating users who can't afford upgrades, rather than uniting them against a specific villain."
+     ],
+     "kill": 7,
+     "better_angle": "Drop the Altman reference entirely; reframe as 'Samsung's Record Profits vs. Your Wallet' with a direct comparison graphic of Samsung's Q3 profit vs. the 20% RAM hike to visualize the 'greed' without the fake conspiracy."
+    }
+   },
+   "5": {
+    "brain": {
+     "against": "The card hinges on an unconfirmed, technically dubious \"SynthID marker\" claim from a single Kotaku report about an obscure one-off Steam indie showcase, with no direct stakes to the viewer's own PC, so it reads as niche business gossip unlikely to spread beyond a tiny indie-dev circle.",
+     "other_risks": [
+      "If the SynthID-on-Canva claim is wrong or unverified, the \"accused\" framing exposes Zack to a correction/defamation-style embarrassment; 9:55am also misses the prime 5:45–8:50am morning window."
+     ],
+     "kill": 6,
+     "better_angle": "Lead with the verified receipt and grift angle—\"This \"no AI\" Steam showcase charged indies while using AI art\"—or drop it for a story with direct PC stakes."
+    },
+    "qwen": {
+     "against": "The story is a stale, low-impact hypocrisy grift that lacks the visceral 'stakes' (money lost, PC broken, data stolen) required for a morning slot, making it a niche business drama that will flop against mass-market hardware or malware news.",
+     "other_risks": [
+      "The 'indie dev' angle is a niche audience (under the Dec 7 cap), as the majority of the gamer crowd does not pay Steam promotion fees.",
+      "The SynthID marker is a weak 'receipt' for a general audience who may not recognize the watermark, reducing the 'winning kind' factor to mere mockery rather than a PSA or fix."
+     ],
+     "kill": 7,
+     "better_angle": ""
+    }
+   },
+   "6": {
+    "brain": {
+     "against": "It is an indirect enterprise-AI/SSD supply story with no gamer receipt clip, placed at 1:10pm—the same proven-bad hardware-PSA slot where Corsair Nautilus made $0.59/4.4K—so it will likely repeat that flop instead of earning morning engagement.",
+     "other_risks": [
+      "Single Italian/Reddit recirc with no readable receipt clip; top comments are joke memes that satisfy engagement without clicks",
+      "Demand 5 keeps it out of the 5:45–8:50am best slots, and indirect business/price stories without a clear villain have recently flopped"
+     ],
+     "kill": 7,
+     "better_angle": "Morning consumer PSA with a readable SSD price-tracker/retail screenshot: headline \"SSD buyers: AI firms are coming for drives—current prices and stock,\" take \"buy before the hype cycle, not after.\""
+    },
+    "qwen": {
+     "against": "The story is a niche hardware engineering update (AI cache offloading) that lacks a direct, immediate financial threat to the average gamer's PC, making it read like dry industry news rather than a tribal 'us vs. them' battle.",
+     "other_risks": [
+      "The 'Sam Altman/SSD shortage' angle is speculative and feels like recycled hype from the RAM crisis, risking audience fatigue for a 'dud card' that costs real money.",
+      "The source is an Italian tech site (Tom's Hardware Italy) and a Reddit thread with moderate engagement, lacking the 'real screenshot' or 'known face' binding requirement for high-demand slots."
+     ],
+     "kill": 7,
+     "better_angle": ""
+    }
+   },
+   "7": {
+    "brain": {
+     "against": "It's a 2027 rumor leak with no receipts and no direct stakes for anyone's PC today, so the DDR4/\"RAM is expensive\" take won't stop scrolls and the afternoon slot is a graveyard for CPU-industry news.",
+     "other_risks": [
+      "Single-source recirculated leak (TechPowerUp/Wccftech/Hothardware all echoing the same rumor) with no confirmed receipt clip to prove the claim.",
+      "Intel 13th/14th-gen saga fatigue — the instability story already ran (HT $128), and a future rebrand isn't a new chapter gamers can act on."
+     ],
+     "kill": 6,
+     "better_angle": "Pivot to a current buyer's warning/PSA: don't buy 13th/14th-gen Raptor Lake now, with the instability settlement/receipt as the hook, morning slot."
+    },
+    "qwen": {
+     "against": "The story is a stale recirculation of the 'Raptor Lake Refresh' rumor that has already been exhausted in the 13th/14th Gen instability saga, offering no new villain or direct stake for the average gamer who already owns or has abandoned that platform.",
+     "other_risks": [
+      "DDR4 support is a niche concern for budget builders, not the mass audience driving the page's median engagement.",
+      "The 'third time' angle feels like repetitive industry news rather than a consumer win or PSA, risking the 'business/data with no villain' penalty."
+     ],
+     "kill": 7,
+     "better_angle": ""
+    }
+   },
+   "8": {
+    "brain": {
+     "against": "It's an Outlook/enterprise software story with no gaming or PC-hardware hook, a single Windows Latest source, no readable receipt clip, and a 1:10pm afternoon slot—the same off-brand, low-demand profile that recently earned $2.98 combined for three non-gaming cards.",
+     "other_risks": [
+      "Single-source \"quietly backed down\" claim could be stale or unconfirmed, risking a correction or embarrassment",
+      "The crowd is Office/Outlook users, not Zack's gamer and PC-builder audience, so paid engagement is unlikely to justify the slot"
+     ],
+     "kill": 7,
+     "better_angle": ""
+    },
+    "qwen": {
+     "against": "This is a corporate policy reversal with zero gaming hardware or software impact, making it a 'business/industry' story that the checklist explicitly penalizes and which historically flops with this audience.",
+     "other_risks": [
+      "The 'win' is passive (Microsoft backing down) rather than an active gamer victory, lacking the tribal 'us vs them' energy needed for high engagement.",
+      "Outlook is a productivity tool; forcing a UI change on office workers does not hit the 'direct stakes' of PC gamers' performance, data, or money."
+     ],
+     "kill": 9,
+     "better_angle": ""
+    }
+   },
+   "9": {
+    "brain": {
+     "against": "Single-source Insider Gaming business recirc with a 2027 deadline (years away, no immediate stake), weak 2:30pm afternoon slot, and a skeptical 0-upvote top comment — scrollers won't stop or react, so it reads like industry news, not a gamer PSA/win.",
+     "other_risks": [
+      "Take overstates urgency: Dec 2027 is years out, so \"has a clock on it now\" is speculative and can age badly if the date slips",
+      "Physical-media saga may be recirc fatigue; no readable receipt clip or screenshot to anchor the card"
+     ],
+     "kill": 5,
+     "better_angle": "Lead with a PS5 Disc Drive screenshot/receipt and frame it as Sony confirming the end of discs for Digital owners now, not a 2027 publisher deadline — or drop for a morning bug/malware PSA."
+    },
+    "qwen": {
+     "against": "The story is a stale industry deadline (Dec 2027) that lacks immediate stakes for the current PS5 owner, failing the 'direct stakes' check because it doesn't affect existing hardware or data.",
+     "other_risks": [
+      "It is a business-to-business announcement (publisher deadlines) rather than a consumer-facing policy change, making it read like dry trade news.",
+      "The 'physical media' saga has been exhausted recently; without a new villain or specific game title affected, engagement will be low."
+     ],
+     "kill": 7,
+     "better_angle": ""
+    }
+   }
+  }
+ },
+ "round": 1,
+ "at": "2026-12-08T22:05:56+00:00",
+ "secs": 536.1
+}
