@@ -643,6 +643,46 @@
      }
     }
    ]
+  },
+  {
+   "id": "1209-2203-7150",
+   "round": 1,
+   "status": "open",
+   "created": "2026-12-09T22:03:57+00:00",
+   "dials": "# Daily dials for Wed Dec 9, 2026 (from the 3:17am review)\n\nVoyager scoreboard late, judged from the cloud pull (FB pull 10:18Z worked; the perfdesk inbox could not be written this morning, so scoreboard.md and trends.json are from Dec 8). X metrics MISSING: the X API returned \"monthly spend cap reached\" on both search endpoints, so no X numbers today. Page card median (cards 36h+, last 10 days, n=46): $10.09 (28d perfdesk median $11.38). Dec 8 cards are 6-20h old, so called early; Dec 7 graded at 30-46h.\n\n## Yesterday in 3 lines\n- FB: 9 cards of 10 (2 rebuild, 6 extras, lab) + 4 videos = 13 posts, one over the 12 cap. Cards $30.55 / 226K views at 6-20h, the weakest card day of the month (Dec 7 was $40 at the same age, Dec 6 $207). Only winner: used GTX 970 for $30 mod (11:30) $12.17 / 100K at 16h. Videos carried the day: GTA 6 runs on PC video $20.93 and \"Your PC isn't yours\" long-form $21.19 at 10h ($43.74 videos vs $30.55 cards).\n- Dec 7 graded at 30-46h: Rayman anti-AI lab $25.61 / 168K at 30h (2.5x, best card), GTA 6 malware PSA $13.60 / 108K, ZeroHook $13.39 / 155K, Win11 folder lock $11.04 / 84K. The privacy three stayed dead: Hisense $1.29, Meta Muse $0.96, Meta IRL $1.94. Corsair $1.58. PS4-plays-PS1 video $25.29.\n- X: no data (API spend cap). The pending log shows 1 X promotion (GTX 970 image, 12:48pm, auto). Count unknown otherwise.\n\n## Lean into (max 5, each with the evidence)\n1. Hands-on PC wins a regular person pulled off: GTX 970 $30 used GPU mod $12.17 / 100K ",
+   "candidates": [
+    {
+     "n": 7,
+     "platform": "fb",
+     "slot": "8:50am",
+     "slug": "drunken-goddess-1m",
+     "story_id": "s102776e8",
+     "headline": "This dev cancelled their Steam demo so AI couldn't clone it. The game just sold 1 million copies in a day",
+     "story": "Gematsu, Notebookcheck, Inven Global, Niche Gamer (Dec 9): Drunken Goddess Reflux (aka PUKEY GODDESS SHOT TRICK), a $4.99 horror drinking game, passed 1 million copies about a day after launch and hit No. 1 on Steam's global top sellers. Before launch the developer cancelled the public demo over fears AI vibe coders would clone it (PC Gamer covered the cancellation).",
+     "take": "no demo, no ai clones, a million sales. respect",
+     "crowd": "Gamers cheering the small dev; anti-AI-clone sentiment",
+     "top_comments": [
+      "(1747 reddit) Drunken Goddess Reflux sells 1M copies",
+      "(PC Gamer) 'we sincerely apologise for the short notice' demo cancellation over AI cloning fears"
+     ],
+     "sources": [
+      "https://www.gematsu.com/2026/12/drunken-goddess-reflux-sales-top-one-million",
+      "https://www.notebookcheck.net/Why-this-wacky-drinking-game-is-taking-Steam-by-storm.1473057.0.html",
+      "https://www.pcgamer.com/gaming-industry/game-development/developer-cancels-public-demo-of-its-upcoming-horror-drinking-game-fearing-it-will-be-instantly-cloned-by-ai-vibe-coders-we-sincerely-apologise-for-the-short-notice/"
+     ],
+     "demand": 6,
+     "saga": "gamers vs corporate AI",
+     "age_h": 20,
+     "claude_case_for": "Dial lean #3: gamers vs AI as a story with a hero (Rayman anti-AI cheat code lab 2.5x, $25.61). Also lean #1 shape: small guy wins. 1747 reddit upvotes, Steam #1 global.",
+     "tags": {
+      "archetype": "gamer-win",
+      "stakes": "indirect",
+      "topic": "Steam",
+      "subject_type": "key-art",
+      "emotion": "joy"
+     }
+    }
+   ]
   }
  ]
 }
