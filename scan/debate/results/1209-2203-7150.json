@@ -22,9 +22,27 @@
      "better_angle": "Drop the AI angle entirely; focus on the 'chaos' factor: 'This $5 drinking game broke Steam's charts by being too chaotic to ignore' (focus on the viral/chaos aspect, not the dev's fear)."
     }
    }
+  },
+  "2": {
+   "7": {
+    "brain": {
+     "verdict": "kill",
+     "survive": 4,
+     "why": "Claude reframed the story as anti-AI mass appeal but never answered the headline/take weakness or why a niche horror drinking-game demo cancellation fits Zack's 8:50am PC/gamer paid slot.",
+     "case_against_one_line": "Still a niche indie hook with weak headline/take for morning paid slot."
+    },
+    "qwen": {
+     "verdict": "keep",
+     "survive": 7,
+     "why": "Claude successfully reframes the niche genre as a mass-market 'David vs Goliath' narrative, directly countering the audience fit objection.",
+     "case_against_one_line": "Genre mismatch remains a risk despite the strong anti-AI narrative framing."
+    },
+    "survive_avg": 5.5,
+    "kills": 1
+   }
   }
  },
- "round": 1,
- "at": "2026-12-09T22:07:18+00:00",
- "secs": 157.6
+ "round": 2,
+ "at": "2026-12-09T22:09:32+00:00",
+ "secs": 62.2
 }
