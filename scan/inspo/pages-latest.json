@@ -1,6 +1,6 @@
 {
- "at": "2026-12-09T16:22:10+00:00",
- "at_phoenix": "2026-12-09 09:22 MST",
+ "at": "2026-12-09T20:22:13+00:00",
+ "at_phoenix": "2026-12-09 13:22 MST",
  "by": "Voyager-1 webdesk (~/webdesk-src/fbpages.sh)",
  "note": "card_worthy is null: tools/inspo_fb.js has no card-worthy flag of its own; qwen_card_worthy is V1 qwen's call.",
  "pages": [
@@ -8,24 +8,24 @@
    "name": "RammCodes",
    "url": "https://www.facebook.com/rammcodes",
    "posts_read": 22,
-   "median_eng": 196.5,
+   "median_eng": 147,
    "login_wall": false,
    "error": null,
    "standouts": [
     {
      "url": "https://www.facebook.com/rammcodes/posts/pfbid02VEcfjDadFPbjwQpkmWghs3hqxK2nGhNCS7hs1kkxMvipAgyu46VebN71duKtZ1rXl",
      "text_head": "That's staggering... you can now run Android 17 entirely inside your browser without installing an emulator. \n… See more",
-     "eng": 1810,
-     "multiple_vs_median": 9.21,
+     "eng": 1815,
+     "multiple_vs_median": 12.35,
      "card_worthy": null,
      "qwen_card_worthy": true,
-     "qwen_reason": "WebAssembly Android runs in browser, not emulator.",
+     "qwen_reason": "WebAssembly Android runs on PC hardware, sparking debate.",
      "tags": [
       "WebAssembly",
-      "Android 17",
-      "Browser"
+      "Android",
+      "PC Hardware"
      ],
-     "story": "Android 17 runs natively in browser via WebAssembly kernel.",
+     "story": "Android 17 runs natively in browser via WebAssembly, no emulator needed.",
      "queued": false,
      "image_url_local_if_any": "file:///desk/fbimg/8800770a8e.jpg"
     },
@@ -33,96 +33,100 @@
      "url": "https://www.facebook.com/rammcodes#img-936170479_1181256107632233_8036886033269",
      "text_head": "This made me jump outta my bed... \n… See more",
      "eng": 1361,
-     "multiple_vs_median": 6.93,
+     "multiple_vs_median": 9.26,
      "card_worthy": null,
-     "qwen_card_worthy": false,
-     "qwen_reason": "Niche software project, not major tech news or hardware.",
+     "qwen_card_worthy": true,
+     "qwen_reason": "AI app debate fits lane and sparks comments.",
      "tags": [
       "AI",
-      "Software",
-      "Claude"
+      "Claude",
+      "Winamp",
+      "Spotify"
      ],
      "story": "User recreates Winamp UI using Claude AI to stream music.",
      "queued": false,
      "image_url_local_if_any": "file:///desk/fbimg/a487f29a5e.jpg"
     },
     {
-     "url": "https://www.facebook.com/rammcodes/posts/pfbid0qkgP49Tzxmc5dHgjPZEZTdUVBCbDs8TKp86FKGk9u5ZZ5VTrYeBGtsQF71G8rXhTl",
-     "text_head": "And not just that... It's way less competitive, less stressful, and comes with a better work-life balance... That's a bo",
-     "eng": 1182,
-     "multiple_vs_median": 6.02,
+     "url": "https://www.facebook.com/rammcodes/posts/pfbid02sTQQCuCzwEWjQEfojJMWLS4ZE6pUMPsJt4x6Xv1d1gYbNWSuf358zM86rZa5hUKpl",
+     "text_head": "Oops... they really made it easier to run uncensored AI models locally. \n… See more",
+     "eng": 1140,
+     "multiple_vs_median": 7.76,
      "card_worthy": null,
-     "qwen_card_worthy": false,
-     "qwen_reason": "Career advice, not PC hardware or gaming news.",
+     "qwen_card_worthy": true,
+     "qwen_reason": "Local AI tools spark debate on censorship and hardware demands.",
      "tags": [
-      "career",
-      "layoffs"
+      "AI",
+      "Local AI",
+      "Open Source",
+      "PC Hardware"
      ],
-     "story": "Advice on software engineer job security in non-tech companies.",
-     "queued": false,
-     "image_url_local_if_any": "file:///desk/fbimg/c7c1c65452.jpg"
+     "story": "New open-source desktop app makes running uncensored local AI models easier.",
+     "queued": true,
+     "image_url_local_if_any": "file:///desk/fbimg/0915d129f1.jpg"
     }
    ]
   },
   {
    "name": "TweakTown",
    "url": "https://www.facebook.com/TweakTown",
-   "posts_read": 27,
-   "median_eng": 10,
+   "posts_read": 26,
+   "median_eng": 11.5,
    "login_wall": false,
    "error": null,
    "standouts": [
     {
-     "url": "https://www.facebook.com/TweakTown#img-932120402_1752186630286165_8870004419623",
-     "text_head": "Cyberpunk 2077's latest patch adds more than 70 community-made mods to the in-game menu. It also slows dual-wield fire r",
-     "eng": 379,
-     "multiple_vs_median": 37.9,
-     "card_worthy": null,
-     "qwen_card_worthy": true,
-     "qwen_reason": "Dual-wield nerf sparks immediate player debate.",
-     "tags": [
-      "Cyberpunk 2077",
-      "Patch 2.51",
-      "Game Balance",
-      "Modding"
-     ],
-     "story": "Cyberpunk 2077 Patch 2.51 nerfs dual-wield fire rates and adds mods, angering players.",
-     "queued": false,
-     "image_url_local_if_any": "file:///desk/fbimg/1d15569f4a.jpg"
-    },
-    {
      "url": "https://www.facebook.com/TweakTown#img-935472170_1752252223612939_2782084198948",
      "text_head": "GTA 6 can stream to Samsung TVs through Xbox Cloud Gaming, with Xbox Series S-level graphics and performance. You still ",
-     "eng": 313,
-     "multiple_vs_median": 31.3,
+     "eng": 334,
+     "multiple_vs_median": 29.04,
      "card_worthy": null,
      "qwen_card_worthy": false,
      "qwen_reason": "GTA 6 is not released yet, making this false news.",
      "tags": [
       "GTA 6",
-      "Xbox Cloud Gaming",
-      "Samsung"
+      "Xbox Cloud",
+      "Samsung TV"
      ],
-     "story": "False claim that GTA 6 streams to Samsung TVs via Xbox Cloud Gaming.",
-     "queued": true,
+     "story": "False claim that GTA 6 can stream to Samsung TVs via Xbox Cloud Gaming.",
+     "queued": false,
      "image_url_local_if_any": "file:///desk/fbimg/d1bd8ccc70.jpg"
     },
     {
      "url": "https://www.facebook.com/TweakTown#img-935413437_1752410413597120_6493541049996",
      "text_head": "GPU sellers say China's black-market RTX 5090 prices rose 150% from their level five months earlier. \nR… See more",
-     "eng": 260,
-     "multiple_vs_median": 26.0,
+     "eng": 268,
+     "multiple_vs_median": 23.3,
      "card_worthy": null,
      "qwen_card_worthy": true,
-     "qwen_reason": "Smugglers and price gouging spark immediate debate.",
+     "qwen_reason": "Nvidia, price gouging, and black market gaming hardware.",
      "tags": [
       "Nvidia",
+      "RTX 5090",
       "GPU Prices",
       "Black Market"
      ],
      "story": "Chinese GPU smugglers pivot to Europe as black-market RTX 5090 prices surge 150%.",
-     "queued": true,
+     "queued": false,
      "image_url_local_if_any": "file:///desk/fbimg/f3707a5081.jpg"
+    },
+    {
+     "url": "https://www.facebook.com/TweakTown#img-932011252_1752685813569580_6654253361561",
+     "text_head": "The surprising part of NVIDIA's 2020 China deal: CBS News reports it let firms pair weaker chips with Mellanox networkin",
+     "eng": 169,
+     "multiple_vs_median": 14.7,
+     "card_worthy": null,
+     "qwen_card_worthy": true,
+     "qwen_reason": "Nvidia China deal fuels AI rival DeepSeek.",
+     "tags": [
+      "Nvidia",
+      "China",
+      "DeepSeek",
+      "AI"
+     ],
+     "story": "Nvidia's 2020 China deal allowed pairing weaker chips with Mellanox tech, potentially fueling AI rival DeepSeek.",
+     "queued": true,
+     "image_url_local_if_any": "file:///desk/fbimg/a1cb519cf8.jpg"
     }
    ]
   },
@@ -130,26 +134,43 @@
    "name": "VideoCardz",
    "url": "https://www.facebook.com/VideoCardz/",
    "posts_read": 30,
-   "median_eng": 15,
+   "median_eng": 13.5,
    "login_wall": false,
    "error": null,
    "standouts": [
     {
      "url": "https://www.facebook.com/VideoCardz/posts/pfbid0223jMQtxnXAShU7ARap7q7VUEWJWZbx3mjd7gebEodGuz24d2GYBAQ1SQkzYWeZB9l",
      "text_head": "Back 4 Blood 2 Closed Beta Test appears on SteamDB ahead of The Game Awards \nhttps://videocardz.com/.../back-4-blood-2-c",
-     "eng": 1108,
-     "multiple_vs_median": 73.87,
+     "eng": 1117,
+     "multiple_vs_median": 82.74,
      "card_worthy": null,
      "qwen_card_worthy": false,
-     "qwen_reason": "Trailer drop and beta announcement, not a debate.",
+     "qwen_reason": "Pure game news, no hardware or tech company angle.",
      "tags": [
       "Back 4 Blood 2",
       "SteamDB",
-      "Game Awards"
+      "Game News"
      ],
-     "story": "Back 4 Blood 2 closed beta appears on SteamDB ahead of The Game Awards.",
+     "story": "Back 4 Blood 2 closed beta listing appears on SteamDB ahead of The Game Awards.",
      "queued": false,
      "image_url_local_if_any": "file:///desk/fbimg/bcf3123e86.jpg"
+    },
+    {
+     "url": "https://www.facebook.com/VideoCardz/posts/pfbid02njWHZqyLRcYWBPjRLzv8hX7uwCjaArMXNfVH3RUQUSUYNyXCRoJyGS88z4zRbmxbl",
+     "text_head": "Radeon RX 9070 catches up with RTX 5070 in ray tracing after 21 months \nhttps://videocardz.com/.../radeon-rx-9070-catche",
+     "eng": 193,
+     "multiple_vs_median": 14.3,
+     "card_worthy": null,
+     "qwen_card_worthy": false,
+     "qwen_reason": "RX 9070 does not exist; this is fake news.",
+     "tags": [
+      "AMD",
+      "GPU",
+      "fake"
+     ],
+     "story": "The Radeon RX 9070 is a fictional product that does not exist.",
+     "queued": true,
+     "image_url_local_if_any": "file:///desk/fbimg/6107b86fea.jpg"
     }
    ]
   },
@@ -157,7 +178,7 @@
    "name": "UFD Tech",
    "url": "https://www.facebook.com/UFDTech",
    "posts_read": 18,
-   "median_eng": 7.5,
+   "median_eng": 9.5,
    "login_wall": false,
    "error": null,
    "standouts": []
@@ -173,49 +194,50 @@
     {
      "url": "https://www.facebook.com/memeextremeofficial/posts/pfbid0Yhzy6ADCbTF5PF4dZtNA38XB6SB6JBvphr4x5WZtPjsJ2JyvsN8pjuEevq71bEBZl",
      "text_head": "According to some GTA 6 players, Rockstar has created another iconic character in Raul Bautista, who they consider the b",
-     "eng": 1825,
-     "multiple_vs_median": 15.67,
+     "eng": 1934,
+     "multiple_vs_median": 16.6,
      "card_worthy": null,
      "qwen_card_worthy": false,
-     "qwen_reason": "Purely subjective fan opinion, not verifiable news or event.",
+     "qwen_reason": "Premature opinion on unreleased game, not real news.",
      "tags": [
       "gta 6",
-      "raul bautista",
-      "rockstar"
+      "rockstar",
+      "raul bautista"
      ],
-     "story": "Fans claim GTA 6 character Raul Bautista is an iconic game character.",
+     "story": "Players claim GTA 6 character Raul Bautista is an iconic best character.",
      "queued": false,
      "image_url_local_if_any": "file:///desk/fbimg/3c57c9427a.jpg"
     },
     {
      "url": "https://www.facebook.com/memeextremeofficial/posts/pfbid0265SWcc6VELif4vBsUjgtPNYNv2ctJREyCdw6GdPowztEo4XrUrxeL5bXdcgr8Nycl",
      "text_head": "One GTA 6 player reached the end of the main story after 45 hours with his recorded kill count still sitting at zero \n… ",
-     "eng": 1730,
-     "multiple_vs_median": 14.85,
+     "eng": 1735,
+     "multiple_vs_median": 14.89,
      "card_worthy": null,
-     "qwen_card_worthy": false,
-     "qwen_reason": "GTA 6 is not yet released, making this fake news.",
+     "qwen_card_worthy": true,
+     "qwen_reason": "Gaming challenge sparks debate on pacifist playstyles.",
      "tags": [
       "GTA 6",
-      "Fake News"
+      "Gaming",
+      "Challenge"
      ],
-     "story": "False claim about a GTA 6 pacifist run.",
+     "story": "Player completes GTA 6 main story with zero kills.",
      "queued": false,
      "image_url_local_if_any": "file:///desk/fbimg/58dfe06eb3.jpg"
     },
     {
      "url": "https://www.facebook.com/memeextremeofficial/posts/pfbid02YpmenjkAZRJN2wwB8QYoodHFcKfb6ZEtjoLFwaJQrNwfdbJQvSQao9gh8E3YKFbxl",
      "text_head": "Owning a private jet in GTA 6 is completely free thanks to a hidden unlock discovered by players \n… See more",
-     "eng": 1318,
-     "multiple_vs_median": 11.31,
+     "eng": 1547,
+     "multiple_vs_median": 13.28,
      "card_worthy": null,
      "qwen_card_worthy": false,
-     "qwen_reason": "Pure game news, no hardware or tech company angle.",
+     "qwen_reason": "Gameplay tip, not hardware news or industry controversy.",
      "tags": [
-      "gaming",
-      "gta6"
+      "GTA 6",
+      "Gaming"
      ],
-     "story": "GTA 6 players found a free private jet unlock.",
+     "story": "Players found a free private jet unlock in GTA 6.",
      "queued": false,
      "image_url_local_if_any": "file:///desk/fbimg/140567ffbc.jpg"
     }
@@ -224,8 +246,8 @@
   {
    "name": "eTeknix.com",
    "url": "https://www.facebook.com/eTeknix",
-   "posts_read": 24,
-   "median_eng": 6.5,
+   "posts_read": 23,
+   "median_eng": 5,
    "login_wall": false,
    "error": null,
    "standouts": []
@@ -234,7 +256,7 @@
    "name": "It's FOSS",
    "url": "https://www.facebook.com/itsfoss",
    "posts_read": 22,
-   "median_eng": 474,
+   "median_eng": 432,
    "login_wall": false,
    "error": null,
    "standouts": [
@@ -242,7 +264,7 @@
      "url": "https://www.facebook.com/itsfoss/posts/pfbid023TrfHJXJenAFbJVzGxpgivKXMrHZSR2sarFhBiZWjJSLPSgRQ928mWXKD5vennnHl",
      "text_head": "Lenovo has developed a new open-source Linux kernel driver for its upcoming 2027 ThinkPad, ThinkStation, and ThinkCenter",
      "eng": 7007,
-     "multiple_vs_median": 14.78,
+     "multiple_vs_median": 16.22,
      "card_worthy": null,
      "qwen_card_worthy": true,
      "qwen_reason": "Lenovo's Linux driver move sparks Windows vs Linux debate.",
@@ -252,25 +274,25 @@
       "ThinkPad",
       "Drivers"
      ],
-     "story": "Lenovo developing native Linux kernel drivers for 2027 hardware.",
+     "story": "Lenovo developing native Linux drivers for 2027 hardware.",
      "queued": false,
      "image_url_local_if_any": "file:///desk/fbimg/8c79704cce.jpg"
     },
     {
      "url": "https://www.facebook.com/itsfoss/posts/pfbid02yBWfKDMe7GUkAbzdJCwBFZc8BfkEJpzAx8DbEUt6QVMF62HRBHg8Jofeb2kNENy6l",
      "text_head": "LibreOffice is gaining serious momentum as Europe looks to reduce its dependence on US tech giants. \n… See more",
-     "eng": 3094,
-     "multiple_vs_median": 6.53,
+     "eng": 4006,
+     "multiple_vs_median": 9.27,
      "card_worthy": null,
      "qwen_card_worthy": true,
-     "qwen_reason": "EU tech sovereignty debate directly impacts PC hardware and software.",
+     "qwen_reason": "LibreOffice surge, EU vs US tech, and open source adoption.",
      "tags": [
       "LibreOffice",
       "EU Tech",
       "Open Source",
-      "Big Tech"
+      "Microsoft"
      ],
-     "story": "LibreOffice sees massive adoption as Europe shifts away from US tech giants.",
+     "story": "LibreOffice downloads and donations surge as Europe shifts away from US tech.",
      "queued": false,
      "image_url_local_if_any": "file:///desk/fbimg/f3f3ca2b31.jpg"
     },
@@ -278,7 +300,7 @@
      "url": "https://www.facebook.com/itsfoss#img-933306885_1831804984694289_9023275963468",
      "text_head": "A solo developer built Vino, an open source DisplayLink driver for Linux in Rust. Synaptics sent a cease and desist thre",
      "eng": 2035,
-     "multiple_vs_median": 4.29,
+     "multiple_vs_median": 4.71,
      "card_worthy": null,
      "qwen_card_worthy": true,
      "qwen_reason": "Open source vs big tech patent bullying sparks debate.",
@@ -296,59 +318,58 @@
   {
    "name": "Dexerto",
    "url": "https://www.facebook.com/Dexerto",
-   "posts_read": 30,
-   "median_eng": 246.5,
+   "posts_read": 28,
+   "median_eng": 208.5,
    "login_wall": false,
    "error": null,
    "standouts": [
     {
-     "url": "https://www.facebook.com/Dexerto/posts/pfbid02JjfGeNpQVou5LgwrLyeNHS1DSXntiHRaUQdDLdWHXZ19cPZX1ce5SqeByi3h5Koql",
-     "text_head": "The creator of Clannad and Angel Beats, Jun Maeda, has died from throat cancer at the age of 51… See more",
-     "eng": 8340,
-     "multiple_vs_median": 33.83,
-     "card_worthy": null,
-     "qwen_card_worthy": false,
-     "qwen_reason": "Anime news, not PC hardware or tech industry.",
-     "tags": [
-      "anime",
-      "news"
-     ],
-     "story": "Visual novel creator Jun Maeda has died from throat cancer.",
-     "queued": false,
-     "image_url_local_if_any": "file:///desk/fbimg/a4ef5a6d43.jpg"
-    },
-    {
-     "url": "https://www.facebook.com/Dexerto#img-934180138_1360158316162608_5458738803934",
-     "text_head": "A woman created a GTA 6-inspired app to send her boyfriend on real-life side quests… See more",
-     "eng": 3698,
-     "multiple_vs_median": 15.0,
-     "card_worthy": null,
-     "qwen_card_worthy": false,
-     "qwen_reason": "Not real news, not in lane, no argument.",
-     "tags": [
-      "gaming",
-      "social"
-     ],
-     "story": "Woman made GTA 6 app for real-life side quests.",
-     "queued": false,
-     "image_url_local_if_any": "file:///desk/fbimg/6780b1dd0d.jpg"
-    },
-    {
      "url": "https://www.facebook.com/Dexerto#img-936088311_1189147683479198_7362437552622",
      "text_head": "An indie game that cancelled its Steam demo over fears it could be cloned using AI has finally launched… See more",
-     "eng": 3617,
-     "multiple_vs_median": 14.67,
+     "eng": 3724,
+     "multiple_vs_median": 17.86,
      "card_worthy": null,
      "qwen_card_worthy": true,
-     "qwen_reason": "AI cloning fears spark debate on game development ethics.",
+     "qwen_reason": "AI cloning fears spark debate on PC gaming ethics.",
      "tags": [
       "AI",
-      "gaming",
-      "indie games"
+      "PC Gaming",
+      "Indie Games"
      ],
-     "story": "Indie game cancels Steam demo fearing AI cloning before launch.",
+     "story": "Indie game cancels Steam demo fearing AI cloning.",
      "queued": false,
      "image_url_local_if_any": "file:///desk/fbimg/46e6774a3c.jpg"
+    },
+    {
+     "url": "https://www.facebook.com/Dexerto#img-934669828_1503191721693961_1030708133134",
+     "text_head": "Kick has banned XenaTheWitch after she chased fellow streamer Moxie through traffic… See more",
+     "eng": 3556,
+     "multiple_vs_median": 17.06,
+     "card_worthy": null,
+     "qwen_card_worthy": false,
+     "qwen_reason": "Not in lane. Celebrity gossip, not PC hardware or gaming news.",
+     "tags": [
+      "streamer drama"
+     ],
+     "story": "Kick bans streamer XenaTheWitch for chasing another streamer through traffic.",
+     "queued": false,
+     "image_url_local_if_any": "file:///desk/fbimg/9b98e60a05.jpg"
+    },
+    {
+     "url": "https://www.facebook.com/Dexerto/posts/pfbid02aazT6SBDWg881CPi7eTH5AXbUpUbJ7YvD48a3cJddZsTcQcv8SL6F6osjPEqBGeAl",
+     "text_head": "Legendary comic book writer Frank Miller has died age 69… See more",
+     "eng": 2044,
+     "multiple_vs_median": 9.8,
+     "card_worthy": null,
+     "qwen_card_worthy": false,
+     "qwen_reason": "Comics news, not PC hardware or tech industry.",
+     "tags": [
+      "comics",
+      "obituary"
+     ],
+     "story": "Legendary comic book writer Frank Miller has died age 69.",
+     "queued": false,
+     "image_url_local_if_any": "file:///desk/fbimg/8de8cbc380.jpg"
     }
    ]
   },
@@ -356,117 +377,118 @@
    "name": "IGN",
    "url": "https://www.facebook.com/ign",
    "posts_read": 24,
-   "median_eng": 254,
+   "median_eng": 374.5,
    "login_wall": false,
    "error": null,
    "standouts": [
     {
      "url": "https://www.facebook.com/ign#img-935565816_2336321170493219_5608870731600",
      "text_head": "The Witcher and Cyberpunk developer CD Projekt Red has revealed it is interested in acquiring existing intellectual prop",
-     "eng": 1601,
-     "multiple_vs_median": 6.3,
+     "eng": 3764,
+     "multiple_vs_median": 10.05,
      "card_worthy": null,
      "qwen_card_worthy": false,
-     "qwen_reason": "Pure gaming news, no hardware or tech angle.",
+     "qwen_reason": "Gaming news, not hardware or tech industry news.",
      "tags": [
       "gaming",
       "cd projekt red"
      ],
-     "story": "CD Projekt Red is looking to acquire new intellectual property.",
-     "queued": true,
+     "story": "CD Projekt Red is looking to acquire existing intellectual property.",
+     "queued": false,
      "image_url_local_if_any": "file:///desk/fbimg/6f08d3049b.jpg"
+    },
+    {
+     "url": "https://www.facebook.com/ign#img-938282926_1500435905366403_5383608457783",
+     "text_head": "Iraq has banned GTA 6, issuing an official warning not to sell the game. Link in comments for more.",
+     "eng": 2116,
+     "multiple_vs_median": 5.65,
+     "card_worthy": null,
+     "qwen_card_worthy": true,
+     "qwen_reason": "Gaming news with clear political controversy.",
+     "tags": [
+      "GTA 6",
+      "Iraq",
+      "Censorship",
+      "Gaming News"
+     ],
+     "story": "Iraq bans GTA 6 distribution citing harmful content.",
+     "queued": true,
+     "image_url_local_if_any": "file:///desk/fbimg/97c125a994.jpg"
     },
     {
      "url": "https://www.facebook.com/ign#img-927575173_1626530205437382_3740138352575",
      "text_head": "Metro 2039 is our IGN First for the month of December! Today, we're diving deep on a sneak preview of Bilyash, the leade",
-     "eng": 1244,
-     "multiple_vs_median": 4.9,
+     "eng": 1375,
+     "multiple_vs_median": 3.67,
      "card_worthy": null,
      "qwen_card_worthy": false,
-     "qwen_reason": "Game character reveal, not hardware or industry news.",
+     "qwen_reason": "Trailer drop, not hardware news or industry controversy.",
      "tags": [
-      "Metro 2039",
-      "Gaming"
+      "metro 2039",
+      "gaming news"
      ],
-     "story": "IGN preview of Metro 2039 character Bilyash.",
-     "queued": true,
-     "image_url_local_if_any": "file:///desk/fbimg/0f69ae797e.jpg"
-    },
-    {
-     "url": "https://www.facebook.com/ign#img-934512106_1143261328624819_5486101968121",
-     "text_head": "Doomsday co-director Joe Russo said that Avengers: Endgame and the Disney+ TV series Loki are the only two MCU movies or",
-     "eng": 1159,
-     "multiple_vs_median": 4.56,
-     "card_worthy": null,
-     "qwen_card_worthy": false,
-     "qwen_reason": "Movie news, not PC hardware or tech company news.",
-     "tags": [
-      "Marvel",
-      "MCU",
-      "Movies"
-     ],
-     "story": "Joe Russo says only Endgame and Loki are needed to understand Avengers: Doomsday.",
+     "story": "IGN reveals character Bilyash from Metro 2039 game.",
      "queued": false,
-     "image_url_local_if_any": "file:///desk/fbimg/09cc47b2c6.jpg"
+     "image_url_local_if_any": "file:///desk/fbimg/0f69ae797e.jpg"
     }
    ]
   },
   {
    "name": "PC Gamer",
    "url": "https://www.facebook.com/pcgamermagazine",
-   "posts_read": 22,
-   "median_eng": 63,
+   "posts_read": 20,
+   "median_eng": 60,
    "login_wall": false,
    "error": null,
    "standouts": [
     {
      "url": "https://www.facebook.com/pcgamermagazine#img-944571350_1740463527785002_7498591378867",
      "text_head": "PlayerUnknown Productions, the studio founded in 2021 by PUBG creator Brendan Greene, is no more—and, as it turns out, h",
-     "eng": 5370,
-     "multiple_vs_median": 85.24,
+     "eng": 5586,
+     "multiple_vs_median": 93.1,
      "card_worthy": null,
      "qwen_card_worthy": true,
-     "qwen_reason": "Studio bankruptcy sparks debate on PUBG's future.",
+     "qwen_reason": "Studio bankruptcy sparks debate on gaming industry stability.",
      "tags": [
       "PUBG",
-      "Studio Closure",
-      "Brendan Greene"
+      "Bankruptcy",
+      "Gaming News"
      ],
-     "story": "PUBG creator's PlayerUnknown Productions filed for bankruptcy and ceased operations in August.",
+     "story": "PlayerUnknown Productions quietly filed for bankruptcy and ceased operations in August.",
      "queued": false,
      "image_url_local_if_any": "file:///desk/fbimg/13a5067b89.jpg"
     },
     {
      "url": "https://www.facebook.com/pcgamermagazine#img-933744487_1225123113519062_8636469052465",
      "text_head": "Someone hid an anti-AI message in Rayman Legends Retold | News… See more",
-     "eng": 1532,
-     "multiple_vs_median": 24.32,
+     "eng": 1536,
+     "multiple_vs_median": 25.6,
      "card_worthy": null,
      "qwen_card_worthy": true,
-     "qwen_reason": "Anti-AI sentiment in Rayman Legends Retold sparks debate.",
+     "qwen_reason": "Anti-AI sentiment in gaming sparks debate.",
      "tags": [
       "anti-AI",
       "Rayman Legends",
       "gaming news"
      ],
-     "story": "A hidden anti-AI message was discovered in the Rayman Legends Retold game.",
+     "story": "Fans discover hidden anti-AI message in Rayman Legends Retold.",
      "queued": false,
      "image_url_local_if_any": "file:///desk/fbimg/e0508378f0.jpg"
     },
     {
      "url": "https://www.facebook.com/pcgamermagazine#img-938072210_1140517508962224_4676274856999",
      "text_head": "Warframe creative director says it'll be playable even if hardware manufacturers 'abandon the gaming consumer altogether",
-     "eng": 1327,
-     "multiple_vs_median": 21.06,
+     "eng": 1339,
+     "multiple_vs_median": 22.32,
      "card_worthy": null,
      "qwen_card_worthy": true,
-     "qwen_reason": "Hardware devs vs. consumers sparks debate.",
+     "qwen_reason": "Hardware devs vs manufacturers sparks debate.",
      "tags": [
       "Warframe",
-      "PC Hardware",
-      "Gaming News"
+      "PC Gaming",
+      "Hardware"
      ],
-     "story": "Warframe director claims game survives if hardware makers abandon gamers.",
+     "story": "Warframe director claims game survives even if hardware makers abandon gamers.",
      "queued": false,
      "image_url_local_if_any": "file:///desk/fbimg/e66d3ea125.jpg"
     }
@@ -476,7 +498,7 @@
    "name": "Tom's Hardware",
    "url": "https://www.facebook.com/tomshardware",
    "posts_read": 27,
-   "median_eng": 8,
+   "median_eng": 9,
    "login_wall": false,
    "error": null,
    "standouts": []
@@ -485,67 +507,67 @@
    "name": "Wccftech",
    "url": "https://www.facebook.com/wccftech",
    "posts_read": 26,
-   "median_eng": 601.5,
+   "median_eng": 613,
    "login_wall": false,
    "error": null,
    "standouts": [
     {
      "url": "https://www.facebook.com/wccftech#img-930595386_1902960440696173_9710326934793",
      "text_head": "The user used Claude AI to remove unnecessary pre-installed apps and bloatware from a Xiaomi phone and turn it into a mu",
-     "eng": 29599,
-     "multiple_vs_median": 49.21,
+     "eng": 30210,
+     "multiple_vs_median": 49.28,
      "card_worthy": null,
      "qwen_card_worthy": false,
-     "qwen_reason": "Mobile bloatware removal is not PC hardware or gaming news.",
+     "qwen_reason": "Mobile bloatware is outside Zack's PC hardware and gaming lane.",
      "tags": [
       "mobile",
       "bloatware",
-      "ai"
+      "xiaomi"
      ],
-     "story": "User used Claude AI to simplify a Xiaomi phone for grandparents.",
+     "story": "User used Claude AI to remove bloatware from a Xiaomi phone for his grandparents.",
      "queued": false,
      "image_url_local_if_any": "file:///desk/fbimg/c435bbad5e.jpg"
     },
     {
      "url": "https://www.facebook.com/wccftech#img-933880962_1730368788801035_6325255620966",
      "text_head": "A modder has upgraded a $30 NVIDIA GTX 970 from 4GB to 8GB of VRAM using eight replacement memory chips and a household ",
-     "eng": 11139,
-     "multiple_vs_median": 18.52,
+     "eng": 11144,
+     "multiple_vs_median": 18.18,
      "card_worthy": null,
      "qwen_card_worthy": true,
-     "qwen_reason": "Modding cheap hardware sparks debate on skill vs. risk.",
+     "qwen_reason": "GTX 970 modding sparks debate on feasibility and risk.",
      "tags": [
-      "PC Modding",
+      "PC Hardware",
       "Nvidia",
-      "DIY Hardware"
+      "Modding"
      ],
      "story": "Modder upgrades GTX 970 VRAM using a clothes iron.",
      "queued": false,
      "image_url_local_if_any": "file:///desk/fbimg/46b01973c1.jpg"
     },
     {
-     "url": "https://www.facebook.com/wccftech#img-934821956_1708550967448387_9021385441563",
-     "text_head": "The newly documented processor erratum affects several Intel CPU generations, including Arrow Lake-U, which causes one l",
-     "eng": 4239,
-     "multiple_vs_median": 7.05,
+     "url": "https://www.facebook.com/wccftech#img-934109762_1704883071190553_9190926645150",
+     "text_head": "An ASUS ROG Zephyrus G16 gaming laptop started developing problems ranging from recurring shutdowns to Windows update fa",
+     "eng": 2753,
+     "multiple_vs_median": 4.49,
      "card_worthy": null,
      "qwen_card_worthy": true,
-     "qwen_reason": "Intel bug hits 14th gen and Core Ultra; sparks debate.",
+     "qwen_reason": "Retail theft sparks debate on corporate accountability.",
      "tags": [
-      "Intel",
-      "CPU",
-      "Bug"
+      "Best Buy",
+      "Retail Theft",
+      "PC Hardware"
      ],
-     "story": "Intel lists a hyper-threading bug affecting 12th, 13th, 14th gen and Core Ultra 200U CPUs as 'no fix'.",
-     "queued": false,
-     "image_url_local_if_any": "file:///desk/fbimg/5982349c3c.jpg"
+     "story": "Best Buy accused of swapping a $1,100 SSD for a cheaper one during a laptop repair.",
+     "queued": true,
+     "image_url_local_if_any": "file:///desk/fbimg/8ea983b3fd.jpg"
     }
    ]
   },
   {
    "name": "Insider Gaming",
    "url": "https://www.facebook.com/InsiderGamingNews",
-   "posts_read": 25,
+   "posts_read": 26,
    "median_eng": 2,
    "login_wall": false,
    "error": null,
@@ -554,8 +576,8 @@
   {
    "name": "The Verge",
    "url": "https://www.facebook.com/verge",
-   "posts_read": 26,
-   "median_eng": 5.5,
+   "posts_read": 24,
+   "median_eng": 5,
    "login_wall": false,
    "error": null,
    "standouts": []
@@ -564,26 +586,26 @@
    "name": "Kotaku",
    "url": "https://www.facebook.com/kotaku",
    "posts_read": 25,
-   "median_eng": 8,
+   "median_eng": 11,
    "login_wall": false,
    "error": null,
    "standouts": [
     {
      "url": "https://www.facebook.com/kotaku#img-939601992_1508404497827823_7210360688168",
      "text_head": "GameStop Sells Off Its Half-Billion Investment In Bitcoin For A Massive 20 Percent Loss ",
-     "eng": 156,
-     "multiple_vs_median": 19.5,
+     "eng": 285,
+     "multiple_vs_median": 25.91,
      "card_worthy": null,
      "qwen_card_worthy": true,
-     "qwen_reason": "GameStop's Bitcoin sale fits PC finance and crypto debate.",
+     "qwen_reason": "GameStop's crypto pivot is a major PC gaming industry story.",
      "tags": [
       "GameStop",
       "Bitcoin",
       "Crypto",
-      "Finance"
+      "Retail"
      ],
-     "story": "GameStop liquidates its Bitcoin holdings at a 20% loss.",
-     "queued": true,
+     "story": "GameStop liquidated its Bitcoin holdings at a significant loss.",
+     "queued": false,
      "image_url_local_if_any": "file:///desk/fbimg/7e95aed91f.jpg"
     }
    ]
@@ -592,57 +614,57 @@
  "totals": {
   "pages": 15,
   "pages_read": 15,
-  "posts_read": 370,
-  "standouts": 26,
+  "posts_read": 363,
+  "standouts": 27,
   "newly_queued": 5,
-  "qwen_card_worthy": 13,
+  "qwen_card_worthy": 17,
   "login_wall": false
  },
  "newly_queued": [
   {
-   "id": "d1bd8ccc70",
-   "page": "TweakTown",
-   "url": "https://www.facebook.com/TweakTown#img-935472170_1752252223612939_2782084198948",
-   "eng": 313,
-   "ratio": 31.3,
-   "qwen_card_worthy": false,
-   "story": "False claim that GTA 6 streams to Samsung TVs via Xbox Cloud Gaming."
-  },
-  {
-   "id": "f3707a5081",
-   "page": "TweakTown",
-   "url": "https://www.facebook.com/TweakTown#img-935413437_1752410413597120_6493541049996",
-   "eng": 260,
-   "ratio": 26.0,
+   "id": "0915d129f1",
+   "page": "RammCodes",
+   "url": "https://www.facebook.com/rammcodes/posts/pfbid02sTQQCuCzwEWjQEfojJMWLS4ZE6pUMPsJt4x6Xv1d1gYbNWSuf358zM86rZa5hUKpl",
+   "eng": 1140,
+   "ratio": 7.76,
    "qwen_card_worthy": true,
-   "story": "Chinese GPU smugglers pivot to Europe as black-market RTX 5090 prices surge 150%."
+   "story": "New open-source desktop app makes running uncensored local AI models easier."
   },
   {
-   "id": "6f08d3049b",
-   "page": "IGN",
-   "url": "https://www.facebook.com/ign#img-935565816_2336321170493219_5608870731600",
-   "eng": 1601,
-   "ratio": 6.3,
-   "qwen_card_worthy": false,
-   "story": "CD Projekt Red is looking to acquire new intellectual property."
-  },
-  {
-   "id": "0f69ae797e",
-   "page": "IGN",
-   "url": "https://www.facebook.com/ign#img-927575173_1626530205437382_3740138352575",
-   "eng": 1244,
-   "ratio": 4.9,
-   "qwen_card_worthy": false,
-   "story": "IGN preview of Metro 2039 character Bilyash."
-  },
-  {
-   "id": "7e95aed91f",
-   "page": "Kotaku",
-   "url": "https://www.facebook.com/kotaku#img-939601992_1508404497827823_7210360688168",
-   "eng": 156,
-   "ratio": 19.5,
+   "id": "a1cb519cf8",
+   "page": "TweakTown",
+   "url": "https://www.facebook.com/TweakTown#img-932011252_1752685813569580_6654253361561",
+   "eng": 169,
+   "ratio": 14.7,
    "qwen_card_worthy": true,
-   "story": "GameStop liquidates its Bitcoin holdings at a 20% loss."
+   "story": "Nvidia's 2020 China deal allowed pairing weaker chips with Mellanox tech, potentially fueling AI rival DeepSeek."
+  },
+  {
+   "id": "6107b86fea",
+   "page": "VideoCardz",
+   "url": "https://www.facebook.com/VideoCardz/posts/pfbid02njWHZqyLRcYWBPjRLzv8hX7uwCjaArMXNfVH3RUQUSUYNyXCRoJyGS88z4zRbmxbl",
+   "eng": 193,
+   "ratio": 14.3,
+   "qwen_card_worthy": false,
+   "story": "The Radeon RX 9070 is a fictional product that does not exist."
+  },
+  {
+   "id": "97c125a994",
+   "page": "IGN",
+   "url": "https://www.facebook.com/ign#img-938282926_1500435905366403_5383608457783",
+   "eng": 2116,
+   "ratio": 5.65,
+   "qwen_card_worthy": true,
+   "story": "Iraq bans GTA 6 distribution citing harmful content."
+  },
+  {
+   "id": "8ea983b3fd",
+   "page": "Wccftech",
+   "url": "https://www.facebook.com/wccftech#img-934109762_1704883071190553_9190926645150",
+   "eng": 2753,
+   "ratio": 4.49,
+   "qwen_card_worthy": true,
+   "story": "Best Buy accused of swapping a $1,100 SSD for a cheaper one during a laptop repair."
   }
  ]
 }
