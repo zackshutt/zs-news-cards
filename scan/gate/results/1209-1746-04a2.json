@@ -1,0 +1,40 @@
+{
+ "id": "1209-1746-04a2",
+ "card": "2026-12-09-valve-jury-trial-fb.png",
+ "round": 1,
+ "mode": "enforce",
+ "at": "2026-12-09T17:47:37+00:00",
+ "checks": {
+  "story": [
+   4,
+   "Gamers vs Valve is tribal, it hits their own library/money/PC, and it's a company-vs-gamers running saga with a clear villain—none of the loser categories."
+  ],
+  "subject": [
+   2,
+   "Gabe Newell is a known face filling the frame, instantly recognizable at phone size, with room left for the receipt overlay."
+  ],
+  "receipt": [
+   1,
+   "One PC Gamer quote clip is present, but at phone size the body text is too small/cluttered to read; only the highlighted 'jury trial' pops."
+  ],
+  "headline": [
+   2,
+   "Opens with the villain (Valve/Steam), states the stakes (monopoly, jury trial), and is big and readable."
+  ],
+  "punch": [
+   1,
+   "High-contrast yellow/black helps, but the face + quote box + Steam logo + take card make it busier and quieter than the clean reference bangers."
+  ]
+ },
+ "score": 8.3,
+ "verdict": "maybe",
+ "one_line": "Gabe's face and the juror joke are strong, but the tiny receipt and busy layout keep it below reference-level punch.",
+ "fixes": [
+  "enlarge and isolate the receipt so 'jury trial' and the key numbers are readable at phone size",
+  "strip competing clutter (Steam logo corner, extra tags) so Gabe + headline dominate the frame",
+  "make the take card bigger/higher-contrast so the joke lands in the half-second scroll"
+ ],
+ "closest_reference": "Image 4 (Sam Altman famous face + villain headline) — weaker because its receipt is smaller and the layout is busier.",
+ "refs": 7,
+ "secs": 118.5
+}
