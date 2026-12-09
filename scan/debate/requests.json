@@ -455,6 +455,194 @@
      }
     }
    ]
+  },
+  {
+   "id": "1209-2156-9ecc",
+   "round": 1,
+   "status": "open",
+   "created": "2026-12-09T21:56:23+00:00",
+   "dials": "# Daily dials for Wed Dec 9, 2026 (from the 3:17am review)\n\nVoyager scoreboard late, judged from the cloud pull (FB pull 10:18Z worked; the perfdesk inbox could not be written this morning, so scoreboard.md and trends.json are from Dec 8). X metrics MISSING: the X API returned \"monthly spend cap reached\" on both search endpoints, so no X numbers today. Page card median (cards 36h+, last 10 days, n=46): $10.09 (28d perfdesk median $11.38). Dec 8 cards are 6-20h old, so called early; Dec 7 graded at 30-46h.\n\n## Yesterday in 3 lines\n- FB: 9 cards of 10 (2 rebuild, 6 extras, lab) + 4 videos = 13 posts, one over the 12 cap. Cards $30.55 / 226K views at 6-20h, the weakest card day of the month (Dec 7 was $40 at the same age, Dec 6 $207). Only winner: used GTX 970 for $30 mod (11:30) $12.17 / 100K at 16h. Videos carried the day: GTA 6 runs on PC video $20.93 and \"Your PC isn't yours\" long-form $21.19 at 10h ($43.74 videos vs $30.55 cards).\n- Dec 7 graded at 30-46h: Rayman anti-AI lab $25.61 / 168K at 30h (2.5x, best card), GTA 6 malware PSA $13.60 / 108K, ZeroHook $13.39 / 155K, Win11 folder lock $11.04 / 84K. The privacy three stayed dead: Hisense $1.29, Meta Muse $0.96, Meta IRL $1.94. Corsair $1.58. PS4-plays-PS1 video $25.29.\n- X: no data (API spend cap). The pending log shows 1 X promotion (GTX 970 image, 12:48pm, auto). Count unknown otherwise.\n\n## Lean into (max 5, each with the evidence)\n1. Hands-on PC wins a regular person pulled off: GTX 970 $30 used GPU mod $12.17 / 100K ",
+   "candidates": [
+    {
+     "n": 1,
+     "platform": "fb",
+     "slot": "5:30am",
+     "slug": "solitaire-ads-1999",
+     "story_id": "s09e21e68",
+     "headline": "Solitaire was free for 20 years. Now Windows 11 shows you mattress ads and wants $19.99 a year to make them stop",
+     "story": "Windows Latest (Dec 9): Microsoft Solitaire Collection on Windows 11 shows banner ads (a mattress ad in their test) on the Daily Challenges screen; Premium is $2.99/mo or $19.99/yr, covers only the one device, and some paying players report ads came back (Microsoft Q&A moderator saw similar reports). Solitaire shipped free from Windows 3.0 through Windows 7.",
+     "take": "they took the one game every office worker ever played and turned it into a subscription. $20 a year for solitaire is wild",
+     "crowd": "Microsoft ruined a free nostalgic staple with ads and a paywall",
+     "top_comments": [
+      "(2530) Solitaire was free from Windows 3.0 to Windows 7, now it shows mattress ads on Windows 11 and wants $19.99 a year to go ad-free",
+      "(lemmy) some paying players say ads came back"
+     ],
+     "sources": [
+      "https://www.windowslatest.com/2026/12/09/solitaire-was-free-from-windows-3-0-to-windows-7-now-it-shows-mattress-ads-on-windows-11-and-wants-19-99-a-year-to-go-ad-free-on-one-pc-and-some-paying-players-say-ads-came-back/",
+      "https://www.reddit.com/r/pcmasterrace/comments/1ygwoph/"
+     ],
+     "demand": 7,
+     "saga": "your PC isn't yours",
+     "age_h": 5,
+     "claude_case_for": "Brand vs its own customers on software everyone owns (Win10 Shop-now popup 74.8K, 'your PC isnt yours' long-form $21). r/pcmasterrace 2530 upvotes at 858/h, top post in the list. Mass audience, not niche.",
+     "tags": {
+      "archetype": "company-vs-gamers",
+      "stakes": "direct",
+      "topic": "Windows 11",
+      "subject_type": "screenshot",
+      "emotion": "anger"
+     }
+    },
+    {
+     "n": 2,
+     "platform": "fb",
+     "slot": "6:25am",
+     "slug": "rtx5090-fe-discarded",
+     "story_id": "s00a228ed",
+     "headline": "A store threw away a gamer's RTX 5090 during a warranty claim. Nvidia stepped in",
+     "story": "Club386/VideoCardz/Notebookcheck (Dec 9): Polish retailer Proshop refused a warranty claim on an RTX 5090 FE (Nov 6), then told the owner the card had been destroyed/discarded by a service partner (confirmed in writing Nov 23). Proshop refunded the purchase price; Nvidia found no RMA record and let him buy a new 5090 FE at the original 2,369 euro price; it arrived Dec 7.",
+     "take": "imagine sending in a $2,400 gpu for warranty and the store just throws it in the trash. respect to nvidia for fixing what the store wouldnt",
+     "crowd": "Retailer is in the wrong; good on Nvidia",
+     "top_comments": [
+      "(378 r/nvidia post) NVIDIA steps in after retailer throws away gamer's RTX 5090 FE"
+     ],
+     "sources": [
+      "https://www.club386.com/nvidia-rtx-5090-discarded/",
+      "https://videocardz.com/newz/nvidia-steps-in-after-retailer-throws-away-gamers-geforce-rtx-5090-fe-and-refuses-to-replace-it",
+      "https://www.notebookcheck.net/Nvidia-replaces-RTX-5090-FE-discarded-by-shop.1472870.0.html"
+     ],
+     "demand": 6,
+     "saga": "brand vs customer",
+     "age_h": 8,
+     "claude_case_for": "Brand vs customer with a human hero and a big number receipt; same shape as Best Buy Geek Squad laptop ($150, 933K) and Hogwarts 5090. RTX 5090 is a page-proven topic.",
+     "tags": {
+      "archetype": "company-vs-gamers",
+      "stakes": "indirect",
+      "topic": "RTX 5090",
+      "subject_type": "hardware",
+      "emotion": "anger"
+     }
+    },
+    {
+     "n": 3,
+     "platform": "fb",
+     "slot": "8:05am",
+     "slug": "win11-sleep-fix",
+     "story_id": "s8a1294cc",
+     "headline": "Microsoft admits nearly half of Windows 11 laptops on full battery were hibernating instead of sleeping. The fix is out",
+     "story": "Windows Central (Dec 7) + Microsoft Tech Community blog: Microsoft data showed 45.4% of sleep sessions started above 90% battery still ended in hibernation (slow wake). Latest Windows 11 security updates change adaptive hibernate so laptops stay in Modern Standby longer and hibernate only when battery is low.",
+     "take": "so that's why your laptop took forever to wake up. took them long enough",
+     "crowd": "Relief plus 'about time' at Microsoft",
+     "top_comments": [
+      "(watch desk) relieved the sleep/wake bug is finally fixed"
+     ],
+     "sources": [
+      "https://windowscentral.com/microsoft/windows-11/your-windows-11-laptop-now-wakes-instantly-from-sleep-when-its-supposed-to-microsoft-confirms-major-changes-to-modern-standby-and-hibernation-after-admitting-adaptive-hibernate-didnt-work-well",
+      "https://techcommunity.microsoft.com/blog/windowsosplatform/a-dynamic-approach-to-sleep/4572688"
+     ],
+     "demand": 5,
+     "saga": "Windows bugs",
+     "age_h": 50,
+     "claude_case_for": "psa-fix lane is the best morning lane (median 43, Win11 folder lock 84K). Hard Microsoft number as a receipt.",
+     "tags": {
+      "archetype": "psa-fix",
+      "stakes": "direct",
+      "topic": "Windows 11",
+      "subject_type": "screenshot",
+      "emotion": "curiosity"
+     }
+    },
+    {
+     "n": 4,
+     "platform": "fb",
+     "slot": "8:50am",
+     "slug": "nintendo-ndsr",
+     "story_id": "s1ac5cb50",
+     "headline": "Nintendo has DLSS on the Switch 2 and built its own worse upscaler anyway",
+     "story": "Dataminer OatmealDome (Dec 9, via Nintendo Life, TweakTown): Nintendo's in-house 'NDSR' neural spatial upscaler runs on Switch 2 tensor cores in Mario Kart World photo mode, DK Bananza, Kirby Air Riders and more. Single-frame, no temporal data, closer to FSR 1 than DLSS.",
+     "take": "nintendo having dlss and choosing to make their own worse version is the most nintendo thing ever",
+     "crowd": "Classic Nintendo; but some say it's to avoid Nvidia lock-in",
+     "top_comments": [
+      "(630) Nintendo having access to something better and choosing to make their own worse version is the most Nintendo thing I've ever heard.",
+      "(445) they're avoiding the DLSS lock-in in case their next console does not use Nvidia hardware"
+     ],
+     "sources": [
+      "https://www.nintendolife.com/news/2026/12/report-sheds-light-on-nintendos-ndsr-upscaler-for-switch-2",
+      "https://www.tweaktown.com/rss/click/news/115191/?c=news-mf"
+     ],
+     "demand": 5,
+     "saga": null,
+     "age_h": 14,
+     "claude_case_for": "Big-name company does a very on-brand thing, top comment is a ready-made joke (630). Switch 2 is mass hardware; tech angle fits the page's upscaler/DLSS audience.",
+     "tags": {
+      "archetype": "company-vs-gamers",
+      "stakes": "indirect",
+      "topic": "Nintendo",
+      "subject_type": "hardware",
+      "emotion": "amusement"
+     }
+    },
+    {
+     "n": 5,
+     "platform": "fb",
+     "slot": "9:55am",
+     "slug": "gta6-online-2027",
+     "story_id": "s4a5754f1",
+     "headline": "GTA 6 Online reportedly won't arrive until summer 2027 at the earliest",
+     "story": "Dexerto, Insider Gaming, Neowin (Dec 9): reports say GTA 6's online mode is still in development and won't launch until at least summer 2027, months after the base game.",
+     "take": "honestly fine. let the story mode cook, gta online can wait",
+     "crowd": "Disappointed but many prefer single player focus",
+     "top_comments": [
+      "(150) disappointment multiplayer is pushed so far back"
+     ],
+     "sources": [
+      "https://www.dexerto.com/gta/gta-6-online-reportedly-still-in-development-and-wont-arrive-until-at-least-summer-2027-3435476/",
+      "https://insider-gaming.com/gta-6-online-reportedly-wont-release-until-at-least-summer-2027/",
+      "https://www.neowin.net/news/gta-6-multiplayer-reportedly-still-months-away-eyeing-summer-2027-or-later/"
+     ],
+     "demand": 4,
+     "saga": "GTA 6",
+     "age_h": 2,
+     "claude_case_for": "Biggest game on earth, 4 outlets in 2h. Honest: the dial says GTA 6 side news flops (Stephen Root 0.08x); this is the test of whether a real GTA Online timing story is different.",
+     "tags": {
+      "archetype": "leak-rumor",
+      "stakes": "indirect",
+      "topic": "GTA 6",
+      "subject_type": "key-art",
+      "emotion": "curiosity"
+     }
+    },
+    {
+     "n": 6,
+     "platform": "fb",
+     "slot": "1:10pm",
+     "slug": "bioshock-achievements",
+     "story_id": "s1fc88200",
+     "headline": "Someone just changed every BioShock achievement on Steam. Fans think a remaster is coming",
+     "story": "SteamDB shows the BioShock trilogy's Steam achievement descriptions were updated; r/GamingLeaksAndRumours (332) reads it as a remaster/definitive edition sign.",
+     "take": "if theyre doing it again just fix the water this time",
+     "crowd": "Hopeful but tired of shallow remasters",
+     "top_comments": [
+      "(242) best case? existing owners get some Definitive edition upgrade",
+      "(126) Another version... hope they fix water this time"
+     ],
+     "sources": [
+      "https://www.reddit.com/r/GamingLeaksAndRumours/comments/1yfw4c5/steam_achievements_descriptions_for_bioshock/",
+      "https://steamdb.info"
+     ],
+     "demand": 4,
+     "saga": null,
+     "age_h": 24,
+     "claude_case_for": "Nostalgia + leak, beloved franchise. Weak: single-source SteamDB, single-game news is on the Avoid list.",
+     "tags": {
+      "archetype": "leak-rumor",
+      "stakes": "none",
+      "topic": "Steam",
+      "subject_type": "key-art",
+      "emotion": "nostalgia"
+     }
+    }
+   ]
   }
  ]
 }
