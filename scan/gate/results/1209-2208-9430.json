@@ -1,0 +1,40 @@
+{
+ "id": "1209-2208-9430",
+ "card": "2026-12-10-ai-clone-demo-1m-fb.png",
+ "round": 1,
+ "mode": "enforce",
+ "at": "2026-12-09T22:08:30+00:00",
+ "checks": {
+  "story": [
+   3,
+   "tribal gamers-vs-AI plus an indie-dev win with a clear villain, but 1M sales is indirect stakes rather than the viewer's own PC/money"
+  ],
+  "subject": [
+   0,
+   "anime key art fills the frame; per the rule, game key art filling the whole frame scores 0 and leaves no room for receipts"
+  ],
+  "receipt": [
+   2,
+   "the 1,000,000-copies box and the demo-cancelled quote clip are both readable proof"
+  ],
+  "headline": [
+   1,
+   "has the AI villain and 1M-in-a-day stakes, readable at phone size, but no famous name or quote in the first words"
+  ],
+  "punch": [
+   1,
+   "busy dark anime scene with stacked overlay boxes; quieter and more cluttered than the clean references"
+  ]
+ },
+ "score": 5.8,
+ "verdict": "maybe",
+ "one_line": "The indie-vs-AI story pulls, but full-frame key art scores zero on subject and the card is too busy to stop a half-second scroll.",
+ "fixes": [
+  "replace the full-frame key art with a known face/real screenshot per the face-first sourcing order",
+  "add a second readable receipt clip (Steam #1 top sellers or $4.99 price) and un-clutter the overlays",
+  "lead the headline with the dev/game name or a quote so a famous name hits in the first words"
+ ],
+ "closest_reference": "our Discord RAM banger (image 2); weaker, because it uses a clean giant logo plus one boxed receipt while this uses full-frame key art and stacked boxes",
+ "refs": 7,
+ "secs": 225.1
+}
