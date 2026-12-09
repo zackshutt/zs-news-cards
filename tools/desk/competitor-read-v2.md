@@ -1,3 +1,11 @@
+**Dec 8, 2026: Voyager does the read now.** Voyager-1 reads every FB page in scan/inspo/pages.json in its webdesk Chrome at :13 past 5,9,13,17,21 Phoenix (`~/webdesk-src/fbpages.sh`, see tools/desk/README.md "Page read"), queues new standouts itself and writes scan/inspo/pages-latest.json. The cloud 4h task NO LONGER opens Facebook or Zack's Chrome. Its whole job now:
+1. Clone the repo (step 1 below), read scan/inspo/pages-latest.json and scan/inspo/feed-latest.json.
+2. If pages-latest.json "at" is under 3 hours old: one line (pages read, standouts, newly queued), then the newly_queued list numbered (page, eng and multiple vs median, qwen story one-liner, link; mark qwen_card_worthy ones and add your own judgment). If any page has login_wall true, say "Facebook signed out on Voyager webdesk" first. If it's older or missing, say "Voyager page read missing" in one line.
+3. Then the feed list from step 3b. Nothing to commit.
+The old Chrome steps below are kept for reference only (fallback if Voyager is down and Zack asks).
+
+---
+
 Competitor watch for Zack Shutt's Facebook news cards (Voyager project), run every 4 hours from 5am to 9pm Phoenix so posts get caught while they're taking off. Goal: log the competitor FB posts that are clearly beating their page's normal numbers, so Voyager (Zack's DGX Spark) can download them and break down why they work. Read-only: never like, comment, follow, share or post anything, and never message anyone.
 
 0. If Zack's office Chrome is off, skip the browser part (steps 2-3) quietly, no retries, but still do step 3b. If there is no feed list either, end with one line: "ZACK-OFFICE Chrome offline, skipped".
