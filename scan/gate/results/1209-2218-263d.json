@@ -1,0 +1,40 @@
+{
+ "id": "1209-2218-263d",
+ "card": "2026-12-10-ai-clone-demo-1m-v3-fb.png",
+ "round": 1,
+ "mode": "enforce",
+ "at": "2026-12-09T22:18:53+00:00",
+ "checks": {
+  "story": [
+   4,
+   "Tribal (gamers/dev vs AI clone theft), direct stakes (Steam games/library), a winning kind (indie dev/gamer win), and none of the loser categories"
+  ],
+  "subject": [
+   0,
+   "A Steam brand logo on a blurred background is not a known face, real screenshot, or hardware; logo-heavy frames score 0"
+  ],
+  "receipt": [
+   1,
+   "One readable '1,000,000 copies' text receipt proves the number, but there's no actual Steam page/demo-cancelled screenshot clip for second proof"
+  ],
+  "headline": [
+   1,
+   "Starts with 'Steam's #1 seller' rather than a famous name or quote, and the villain (AI/dev) isn't named in the first words"
+  ],
+  "punch": [
+   1,
+   "Busy blurred background with a modest logo reads quieter and more homemade than the giant clean logo-on-brand-color references"
+  ]
+ },
+ "score": 5.8,
+ "verdict": "maybe",
+ "one_line": "A strong gamer-vs-AI story is undermined by a generic Steam logo subject and a single thin receipt, so it scrolls past instead of stopping.",
+ "fixes": [
+  "Replace the Steam logo with the game's real key art or an actual screenshot/face filling the frame",
+  "Add a second readable receipt clip showing the Steam #1 top-sellers row or the cancelled-demo notice",
+  "Lead the headline with a named villain or quote, e.g. 'AI couldn't clone it — then it sold 1 million in a day'"
+ ],
+ "closest_reference": "Our Discord logo banger (image 2) — weaker, because it swaps a giant clean mark on brand color plus one boxed receipt for a small logo on a busy blur.",
+ "refs": 7,
+ "secs": 140.1
+}
