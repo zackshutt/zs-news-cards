@@ -458,7 +458,7 @@
   },
   {
    "id": "1209-2156-9ecc",
-   "round": 1,
+   "round": 2,
    "status": "open",
    "created": "2026-12-09T21:56:23+00:00",
    "dials": "# Daily dials for Wed Dec 9, 2026 (from the 3:17am review)\n\nVoyager scoreboard late, judged from the cloud pull (FB pull 10:18Z worked; the perfdesk inbox could not be written this morning, so scoreboard.md and trends.json are from Dec 8). X metrics MISSING: the X API returned \"monthly spend cap reached\" on both search endpoints, so no X numbers today. Page card median (cards 36h+, last 10 days, n=46): $10.09 (28d perfdesk median $11.38). Dec 8 cards are 6-20h old, so called early; Dec 7 graded at 30-46h.\n\n## Yesterday in 3 lines\n- FB: 9 cards of 10 (2 rebuild, 6 extras, lab) + 4 videos = 13 posts, one over the 12 cap. Cards $30.55 / 226K views at 6-20h, the weakest card day of the month (Dec 7 was $40 at the same age, Dec 6 $207). Only winner: used GTX 970 for $30 mod (11:30) $12.17 / 100K at 16h. Videos carried the day: GTA 6 runs on PC video $20.93 and \"Your PC isn't yours\" long-form $21.19 at 10h ($43.74 videos vs $30.55 cards).\n- Dec 7 graded at 30-46h: Rayman anti-AI lab $25.61 / 168K at 30h (2.5x, best card), GTA 6 malware PSA $13.60 / 108K, ZeroHook $13.39 / 155K, Win11 folder lock $11.04 / 84K. The privacy three stayed dead: Hisense $1.29, Meta Muse $0.96, Meta IRL $1.94. Corsair $1.58. PS4-plays-PS1 video $25.29.\n- X: no data (API spend cap). The pending log shows 1 X promotion (GTX 970 image, 12:48pm, auto). Count unknown otherwise.\n\n## Lean into (max 5, each with the evidence)\n1. Hands-on PC wins a regular person pulled off: GTX 970 $30 used GPU mod $12.17 / 100K ",
@@ -491,7 +491,8 @@
       "topic": "Windows 11",
       "subject_type": "screenshot",
       "emotion": "anger"
-     }
+     },
+     "rebuttal": "Not stale and not single source: Windows Latest published it today (Dec 9 10:33 UTC), the Xbox FAQ confirms Premium is $2.99/mo or $19.99/yr per device, and the r/pcmasterrace post is the hottest PC post on the list right now (2,530 upvotes at 858/h). That IS Zack's audience: PC people are the ones mad about Windows 11 ads, same lane as the Win10 'Shop now' popup card (74.8K) and the 'your PC isn't yours' long-form. Taking qwen's better angle into the card: headline keeps the free-for-20-years contrast and adds 'some paying players say the ads came back' as the receipt, labeled as user reports. Ads are scoped correctly to the Daily Challenges screen in the caption."
     },
     {
      "n": 2,
@@ -521,7 +522,8 @@
       "topic": "RTX 5090",
       "subject_type": "hardware",
       "emotion": "anger"
-     }
+     },
+     "rebuttal": "Not niche: the page's two biggest brand-vs-customer cards were one-off customer stories (Best Buy Geek Squad laptop 933K, $150; Hogwarts 5090 97.7K). Nobody needs to own a 5090 to be mad that a store threw away a $2,400 card during a warranty claim. Three outlets with the paper trail (Proshop's written confirmation Nov 23, refund, Nvidia sale Dec 2, delivery Dec 7), so no defamation risk if we stick to what Club386 reported; the customer is unnamed. Correction taken: Nvidia let him buy a new FE at the original 2,369 euro price, not a free replacement, so the headline says 'Nvidia stepped in' and the caption says exactly that. Villain stays the store, which keeps the gamer-vs-company tribal side."
     },
     {
      "n": 3,
@@ -550,7 +552,8 @@
       "topic": "Windows 11",
       "subject_type": "screenshot",
       "emotion": "curiosity"
-     }
+     },
+     "rebuttal": "Fair that desktop gamers skip sleep, but gaming laptops and handhelds are a big share of the audience and Windows 11 fixes on everyday annoyances are the page's best morning lane (Win11 folder lock card 84K, psa-fix median highest of any archetype). Microsoft's own 45.4% number is the receipt precisely because it is an admission. Moving it to 9:55am so it doesn't take a prime early slot, and framing it as 'Microsoft admits your laptop wasn't really sleeping', not a PR puff piece."
     },
     {
      "n": 4,
@@ -580,67 +583,8 @@
       "topic": "Nintendo",
       "subject_type": "hardware",
       "emotion": "amusement"
-     }
-    },
-    {
-     "n": 5,
-     "platform": "fb",
-     "slot": "9:55am",
-     "slug": "gta6-online-2027",
-     "story_id": "s4a5754f1",
-     "headline": "GTA 6 Online reportedly won't arrive until summer 2027 at the earliest",
-     "story": "Dexerto, Insider Gaming, Neowin (Dec 9): reports say GTA 6's online mode is still in development and won't launch until at least summer 2027, months after the base game.",
-     "take": "honestly fine. let the story mode cook, gta online can wait",
-     "crowd": "Disappointed but many prefer single player focus",
-     "top_comments": [
-      "(150) disappointment multiplayer is pushed so far back"
-     ],
-     "sources": [
-      "https://www.dexerto.com/gta/gta-6-online-reportedly-still-in-development-and-wont-arrive-until-at-least-summer-2027-3435476/",
-      "https://insider-gaming.com/gta-6-online-reportedly-wont-release-until-at-least-summer-2027/",
-      "https://www.neowin.net/news/gta-6-multiplayer-reportedly-still-months-away-eyeing-summer-2027-or-later/"
-     ],
-     "demand": 4,
-     "saga": "GTA 6",
-     "age_h": 2,
-     "claude_case_for": "Biggest game on earth, 4 outlets in 2h. Honest: the dial says GTA 6 side news flops (Stephen Root 0.08x); this is the test of whether a real GTA Online timing story is different.",
-     "tags": {
-      "archetype": "leak-rumor",
-      "stakes": "indirect",
-      "topic": "GTA 6",
-      "subject_type": "key-art",
-      "emotion": "curiosity"
-     }
-    },
-    {
-     "n": 6,
-     "platform": "fb",
-     "slot": "1:10pm",
-     "slug": "bioshock-achievements",
-     "story_id": "s1fc88200",
-     "headline": "Someone just changed every BioShock achievement on Steam. Fans think a remaster is coming",
-     "story": "SteamDB shows the BioShock trilogy's Steam achievement descriptions were updated; r/GamingLeaksAndRumours (332) reads it as a remaster/definitive edition sign.",
-     "take": "if theyre doing it again just fix the water this time",
-     "crowd": "Hopeful but tired of shallow remasters",
-     "top_comments": [
-      "(242) best case? existing owners get some Definitive edition upgrade",
-      "(126) Another version... hope they fix water this time"
-     ],
-     "sources": [
-      "https://www.reddit.com/r/GamingLeaksAndRumours/comments/1yfw4c5/steam_achievements_descriptions_for_bioshock/",
-      "https://steamdb.info"
-     ],
-     "demand": 4,
-     "saga": null,
-     "age_h": 24,
-     "claude_case_for": "Nostalgia + leak, beloved franchise. Weak: single-source SteamDB, single-game news is on the Avoid list.",
-     "tags": {
-      "archetype": "leak-rumor",
-      "stakes": "none",
-      "topic": "Steam",
-      "subject_type": "key-art",
-      "emotion": "nostalgia"
-     }
+     },
+     "rebuttal": "Agreed on the headline, it was wrong: NDSR is single-frame and closer to FSR 1 than DLSS. New headline: 'Switch 2 has Nvidia tensor cores, and Nintendo built its own upscaler that's closer to FSR 1 than DLSS'. Two outlets (Nintendo Life, TweakTown) plus the dataminer's own blog, and the 630-upvote top comment is the take. Switch 2 is the best-selling console of Black Friday (45% share), so it is mass hardware, not a niche deep dive. Moving it to 1:10pm where a mass-tech story belongs."
     }
    ]
   },
