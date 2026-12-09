@@ -50,6 +50,7 @@ Before writing the take and caption, read the most-upvoted reactions on the stor
 Industry and business news (IPOs, earnings, AI-industry), price/data with no villain, nostalgia, random absurd one-offs, politics framing.
 
 ## Gate
+A missing log line never blocks a card (Zack OK'd Dec 9 2026, Sparks proposal). Decide publish on archetype + demand: psa-fix, free tool/mod, brand-vs-customer and mass-tech at demand 6+ can go out even if they came from a rebuild with no gate/demand/crowd line; privacy and niche cards bench whatever their log status. Still write the pending-log line (gate, demand, crowd, vars) at post time, for grading only. Why: the unlogged GTA 6 fake PC port malware PSA (rebuild, 8:50 Dec 7) was the day's best card, $13.60 / 108K at 42h; the weak unlogged ones lost on topic (privacy, niche), not on the missing log.
 The pre-post gate (tools/gate.py) now scores story 0-4 + subject, receipt, headline, punch 0-2 each (max 12, scaled to 10). Bar 8, enforce. A weak story can't pass on looks.
 Grade and calibrate only on FB numbers 36h+ old. Cards bloom late: Blizzard classics team was 22K views at 10h and 576K / $77.55 at 28h; Sony rage-quit 76K at 8h, 132K at 27h. The Dec 4 recalibration used Blizzard as a flop (new rubric 4.2); it was the #2 earner of Dec 3, so recheck that test case before trusting the new rubric's low scores.
 Unknown exec face = no lift: Twitch CEO card (big Dan Clancy face, gate 10) made $2.56. The face rule means faces gamers already know (Gabe, Jensen, Altman, Nadella-level).
