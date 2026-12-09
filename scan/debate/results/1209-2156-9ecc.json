@@ -122,9 +122,75 @@
      "better_angle": ""
     }
    }
+  },
+  "2": {
+   "1": {
+    "brain": {
+     "verdict": "kill",
+     "survive": 3,
+     "why": "Claude mostly rebutted with recency metrics and adjacent Windows-11 ad anger, but did not genuinely answer the strongest objection: an aged, single-source Solitaire nostalgia item mismatched to Zack's PC-builder/gamer audience with no actionable outrage or clear villain/fix.",
+     "case_against_one_line": "Aged single-source nostalgia piece mismatched to Zack's gamer audience; weak engagement."
+    },
+    "qwen": {
+     "verdict": "kill",
+     "survive": 4,
+     "why": "Claude confirms the story is from Dec 9, which validates the 'stale' objection that the breaking news angle is dead.",
+     "case_against_one_line": "Stale news with low engagement potential for niche audience."
+    },
+    "survive_avg": 3.5,
+    "kills": 2
+   },
+   "2": {
+    "brain": {
+     "verdict": "kill",
+     "survive": 4,
+     "why": "Claude cites past one-off brand-vs-customer hits but never answers the core objection that a single Polish RTX 5090 warranty dispute is niche and barred from the 6:25am morning slot.",
+     "case_against_one_line": "Niche one-off warranty dispute unfit for the 6:25am morning slot."
+    },
+    "qwen": {
+     "verdict": "kill",
+     "survive": 4,
+     "why": "Claude's analogy to low-value items fails to address the high barrier of entry and lack of mass relatability inherent to a $2,400 GPU.",
+     "case_against_one_line": "High price point limits mass audience relatability and engagement potential."
+    },
+    "survive_avg": 4.0,
+    "kills": 2
+   },
+   "3": {
+    "brain": {
+     "verdict": "kill",
+     "survive": 3,
+     "why": "Claude concedes the 8:05am slot is too prime and reframes the admission angle, but never rebuts the core objection that a Dec 7 single-source Microsoft recirc is stale and lacks gamer-audience novelty or heat.",
+     "case_against_one_line": "Stale Dec 7 recirc lacks novelty and gamer-audience heat."
+    },
+    "qwen": {
+     "verdict": "keep",
+     "survive": 8,
+     "why": "Claude successfully bridges the desktop-gaming gap by highlighting the gaming laptop audience and leverages the 'admission' angle to justify the morning slot despite the niche topic.",
+     "case_against_one_line": "Still low novelty for core desktop gamers at 8:05am. "
+    },
+    "survive_avg": 5.5,
+    "kills": 1
+   },
+   "4": {
+    "brain": {
+     "verdict": "kill",
+     "survive": 4,
+     "why": "Claude fixed the false DLSS headline and noted mass hardware, but never answered that the story is just the top comment repeated as a take with no tribal stake or win.",
+     "case_against_one_line": "It's the top comment as a story, with no stake or win."
+    },
+    "qwen": {
+     "verdict": "keep",
+     "survive": 7,
+     "why": "Claude successfully neutralized the factual inaccuracy by rewriting the headline, though the niche technical angle remains a weak fit for a general news desk.",
+     "case_against_one_line": "Still a niche technical deep-dive with low mass appeal."
+    },
+    "survive_avg": 5.5,
+    "kills": 1
+   }
   }
  },
- "round": 1,
- "at": "2026-12-09T22:02:48+00:00",
- "secs": 364.8
+ "round": 2,
+ "at": "2026-12-09T22:06:20+00:00",
+ "secs": 99.1
 }
