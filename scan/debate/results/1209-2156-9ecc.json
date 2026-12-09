@@ -1,0 +1,130 @@
+{
+ "id": "1209-2156-9ecc",
+ "rounds": {
+  "1": {
+   "1": {
+    "brain": {
+     "against": "It’s a single-source, years-old Solitaire ad/paywall recirc aimed at Zack’s PC-builder/gamer crowd, who largely don’t play Solitaire, so it reads as nostalgia/business news and will likely fall below the $10.09 card median.",
+     "other_risks": [
+      "It overstates the scope—ads are mainly in Daily Challenges, Premium is per-device, and “ads came back” reports are unverified Microsoft Q&A claims, creating correction/embarrassment risk.",
+      "5:30am FB slot with missing X data and no perfdesk scoreboard today means no reliable optimization signal on a day when cards were already the weakest format."
+     ],
+     "kill": 5,
+     "better_angle": "Keep the “your PC isn’t yours” saga but make it a PSA/fix: screenshot receipts of Windows 11 built-in app ads, headline starting with Microsoft/Windows, no question, and show how to disable or replace ad-supported Solitaire rather than just complaining about a $20/yr optional plan."
+    },
+    "qwen": {
+     "against": "The story is already stale news from Windows Latest's Dec 9 report, meaning the 'breaking' angle is dead, and the primary audience reaction (r/pcmasterrace) is purely nostalgic complaining rather than actionable outrage, which historically yields low engagement for 'business/price' stories without a villain or fix.",
+     "other_risks": [
+      "It triggers the '-1 industry/business, price or data with no villain' penalty because Microsoft is the platform owner, not an external exploiter, making it feel like a standard subscription update rather than a 'us vs them' conflict.",
+      "The 'mattress ad' detail is anecdotal and weak; if the screenshot isn't a clear, undeniable receipt of the ad on the specific screen mentioned, it will be dismissed as clickbait by the tech-savvy crowd."
+     ],
+     "kill": 6,
+     "better_angle": "Focus strictly on the 'Premium users still seeing ads' failure as a broken product/PSA angle: 'Microsoft Solitaire Premium ($20/yr) is broken: paying users report ads are still showing,' which shifts the blame from 'greedy company' to 'incompetent execution,' a stronger driver for comments."
+    }
+   },
+   "2": {
+    "brain": {
+     "against": "It is a niche, one-off warranty story about a $2,400 RTX 5090 and one Polish retailer/customer that almost no viewer owns or can relate to, and under the niche cap it scores at most 4 and is barred from the 6:25am morning slot, so it will flop.",
+     "other_risks": [
+      "The incident is already being carried by three tech outlets (Club386, VideoCardz, Notebookcheck), so it is likely recirculated/stale by the time it hits FB;",
+      "Naming a specific retailer and private customer over a discarded GPU carries defamation/private-person risk if any detail is off."
+     ],
+     "kill": 7,
+     "better_angle": "Drop the single 5090 incident; if covering Nvidia, pivot to a mass-hardware warranty/PSA angle that affects RTX 40/50 owners broadly, or run the proven used-GTX-970-mod story instead."
+    },
+    "qwen": {
+     "against": "The story is a resolved, one-off customer service dispute that lacks the visceral 'systemic villainy' required for high engagement, resulting in a low-demand score of 4 due to its niche focus on a single retailer's failure rather than a broad industry practice.",
+     "other_risks": [
+      "The 'Nvidia saved the day' narrative may alienate the core 'gamers vs. corporate greed' tribal base, making the take feel like corporate PR rather than a win for the community.",
+      "The slot (6:25am) is suboptimal for a resolved story with no new actionable info, especially when the page's morning performance is already weaker than the afternoon peak."
+     ],
+     "kill": 7,
+     "better_angle": ""
+    }
+   },
+   "3": {
+    "brain": {
+     "against": "It is a stale, single-source Microsoft recirc (Windows Central, Dec 7) about laptop sleep/hibernate—a productivity/laptop issue, not a gaming or desktop PC-builder story—so by an 8:05am slot it has no novelty, no tribal heat, and little reason for Zack's gamer audience to stop and react.",
+     "other_risks": [
+      "The 45.4% figure is Microsoft's own self-serving data, so the card risks reading like a PR puff piece rather than an independent receipt;",
+      "Card slots are already the weakest format (Dec 8 was the weakest card day of the month), and a mild 'about time' take is unlikely to overcome that."
+     ],
+     "kill": 4,
+     "better_angle": ""
+    },
+    "qwen": {
+     "against": "The story is a 'niche audience' flop (score capped at 4) because it targets laptop battery management—a pain point for office workers and students, not the PC gaming/enthusiast core—making it indistinguishable from generic tech support news that consistently underperforms on Zack's page.",
+     "other_risks": [
+      "Zero tribal villain: Microsoft admitting a bug and fixing it is a 'corporate PSA,' not a 'gamer vs. company' win, lacking the emotional trigger required for high engagement.",
+      "Low stakes for the primary demographic: Desktop gamers (Zack's core) rarely use hibernation/sleep modes due to fast SSD boot times, so the 'direct stake' is weak for the audience paying the ad costs."
+     ],
+     "kill": 8,
+     "better_angle": ""
+    }
+   },
+   "4": {
+    "brain": {
+     "against": "The headline claims Nintendo \"has DLSS\" when the reporting says its NDSR is single-frame, no temporal data, and closer to FSR 1 than DLSS — running it misstates the core fact and sets Zack up for a correction/comment pile-on.",
+     "other_risks": [
+      "Enthusiast dataminer/photo-mode upscaler story has weak direct stakes for a mass morning slot despite Switch 2 being mass hardware",
+      "Essentially single-sourced through OatmealDome/Nintendo Life, so a recirc or correction could leave the card looking stale or wrong"
+     ],
+     "kill": 6,
+     "better_angle": "Drop the false \"has DLSS\" claim; lead with \"Switch 2's in-house upscaler is closer to FSR 1 than DLSS — Nintendo chose its own weaker version\" or the Nvidia lock-in angle from the top comment."
+    },
+    "qwen": {
+     "against": "The story is a niche technical deep-dive (upscaler architecture) rather than a tribal win or direct stake, and the 'worse version' angle is already exhausted by the top comment, making it a low-energy repeat of the 'Nintendo does it their own way' trope that has flopped recently.",
+     "other_risks": [
+      "Demand score of 5 is capped by the niche cap rule (specific hardware feature vs mass appeal), meaning it cannot compete for morning slots against broader hits.",
+      "The headline is passive and descriptive ('Nintendo has DLSS...') rather than starting with a name or quote, violating the binding checklist for engagement."
+     ],
+     "kill": 7,
+     "better_angle": ""
+    }
+   },
+   "5": {
+    "brain": {
+     "against": "It’s a low-stakes GTA 6 side rumor with no new receipts, no direct PC/console/money impact, no villain, and a crowd-side take that reads as apathetic, making a 9:55am card likely to sit below the $10.09 card median and waste paid reach.",
+     "other_risks": [
+      "Three outlets appear to be recirculating the same report, so if Rockstar clarifies or announces sooner the card looks stale and embarrassing;",
+      "The top comment shows disappointment, but the editor take says “fine, let it cook,” which is not crowd-aligned and will suppress comments/shares."
+     ],
+     "kill": 7,
+     "better_angle": ""
+    },
+    "qwen": {
+     "against": "The story is a stale recirculation of rumors that have already saturated the feed, offering zero direct stakes or actionable advice for the PC builder audience, resulting in a predicted demand score of 4 (niche cap) which guarantees it will underperform the page median.",
+     "other_risks": [
+      "The 'honestly fine' take contradicts the high-urgency tone of yesterday's top performer (GTA 6 malware PSA), risking audience fatigue for low-stakes delay news.",
+      "No new evidence or 'receipts' are presented beyond existing reports, making it indistinguishable from generic aggregator content that the algorithm is already deprioritizing."
+     ],
+     "kill": 8,
+     "better_angle": ""
+    }
+   },
+   "6": {
+    "brain": {
+     "against": "It is a single-source SteamDB rumor about one old game with only ~332 subreddit upvotes—niche single-game nostalgia/leak capped at demand 4, no villain, no direct PC stakes, no readable receipt clip, and a headline that does not start with a name or quote, so it will scroll past and lose money.",
+     "other_risks": [
+      "The take is snarky rather than crowd-aligned; top comments want a Definitive edition upgrade for existing owners, not a water joke.",
+      "Unconfirmed achievement-update rumor already recirculated; if no remaster is announced, the page looks like it cried wolf."
+     ],
+     "kill": 8,
+     "better_angle": "Wait for 2K to confirm a BioShock Definitive Edition/remaster, then lead with the confirmation, existing-owner upgrade path, and price rather than a SteamDB achievement-description tea-leaf read."
+    },
+    "qwen": {
+     "against": "The story is a single-source rumor (SteamDB metadata) with no concrete proof of a remaster, making it a 'niche' leak that fails the 'winning kind' test because it offers no actionable stake or villain, only vague hope.",
+     "other_risks": [
+      "The 'BioShock' franchise is a legacy IP; without a major publisher announcement or trailer, it falls under the 'nostalgia' penalty which drags demand below the card median.",
+      "The top comments express skepticism ('Another version...'), indicating the audience is fatigued by shallow remasters, reducing the likelihood of high engagement."
+     ],
+     "kill": 7,
+     "better_angle": ""
+    }
+   }
+  }
+ },
+ "round": 1,
+ "at": "2026-12-09T22:02:48+00:00",
+ "secs": 364.8
+}
