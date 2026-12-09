@@ -1,0 +1,385 @@
+{
+ "date": "2026-12-08",
+ "base": {
+  "pulled_at": "2026-12-09T05:08Z",
+  "fb_eng_med14": 446.5,
+  "fb_views_med14": 94042.0,
+  "fb_n14": 52,
+  "x_likes_med7": null,
+  "x_n7": 0,
+  "errors": 1
+ },
+ "summary": {
+  "headline": "Receipts and stakes lift cards above median; a large known face is what makes them hits",
+  "lessons": [
+   {
+    "text": "A boxed receipt with direct stakes gets a card above the median, but it needs a known face at about half the frame to become a hit. intel-ht-nofix hit 8.0x with a dead-CPU shot, a highlighted No Fix receipt, and Zack's admission quote. zerohook stayed flat at 1.04x with boxed numbers but Zack as a tiny corner circle and a long headline. win11-folder-inuse reached only 1.38x with a named-app receipt and a small avatar.",
+    "cards": [
+     "intel-ht-nofix",
+     "zerohook",
+     "win11-folder-inuse"
+    ],
+    "n": 3,
+    "lead": false
+   },
+   {
+    "text": "Logo-led, tiny-face, and split-layout cards miss the banger format and fall below the 0.4x miss floor. meta-muse-photo earned 58 engagement at 0.13x with an abstract Meta logo, no face, and no receipt. meta-irl earned 125 engagement at 0.28x splitting a phone mockup, a small receipt, and a face instead of one dominant face with a big boxed receipt. corsair-nautilus earned 31 engagement at 0.07x with hardware and Zack as a tiny circle. hisense-tracking earned 81 engagement at 0.18x as a generic TV UI screenshot with no face and no boxed number.",
+    "cards": [
+     "meta-muse-photo",
+     "meta-irl",
+     "corsair-nautilus",
+     "hisense-tracking"
+    ],
+    "n": 4,
+    "lead": false
+   },
+   {
+    "text": "Key art and scene cards only clear the bar when they carry tribal villain stakes and one readable receipt. lab-rayman-anti-ai hit 6.76x with an oversized character face, one cheat-code receipt, and anti-AI villain framing. gta6-fake-pc-port reached only above at 1.61x because the GTA scene and malware warning lack a famous face and a clean boxed receipt and use a text-heavy PSA caption.",
+    "cards": [
+     "lab-rayman-anti-ai",
+     "gta6-fake-pc-port"
+    ],
+    "n": 2,
+    "lead": true
+   }
+  ],
+  "photo_sources": "FB face-req n=3 median 3.23 and face-lib n=3 median 3.0 both beat logo n=2 median 0.6, so on-request and library faces outperform logo-only cards.",
+  "watch_next": "Check whether adding a known face at about half the frame and one boxed receipt lifts the flat hardware and infographic cards past the 1.3x hit band."
+ },
+ "table": [
+  {
+   "platform": "fb",
+   "photo_source": "face (source not logged)",
+   "n": 4,
+   "median_ratio": 0.84,
+   "best": 1.33,
+   "worst": 0.15
+  },
+  {
+   "platform": "fb",
+   "photo_source": "face-lib",
+   "n": 3,
+   "median_ratio": 3.0,
+   "best": 14.02,
+   "worst": 0.43
+  },
+  {
+   "platform": "fb",
+   "photo_source": "face-req",
+   "n": 3,
+   "median_ratio": 3.23,
+   "best": 4.26,
+   "worst": 1.56
+  },
+  {
+   "platform": "fb",
+   "photo_source": "hardware",
+   "n": 15,
+   "median_ratio": 1.12,
+   "best": 8.0,
+   "worst": 0.12
+  },
+  {
+   "platform": "fb",
+   "photo_source": "infographic",
+   "n": 3,
+   "median_ratio": 0.94,
+   "best": 2.61,
+   "worst": 0.61
+  },
+  {
+   "platform": "fb",
+   "photo_source": "key-art",
+   "n": 5,
+   "median_ratio": 0.17,
+   "best": 8.98,
+   "worst": 0.06
+  },
+  {
+   "platform": "fb",
+   "photo_source": "logo",
+   "n": 2,
+   "median_ratio": 0.6,
+   "best": 1.02,
+   "worst": 0.18
+  },
+  {
+   "platform": "fb",
+   "photo_source": "meme",
+   "n": 1,
+   "median_ratio": 5.91,
+   "best": 5.91,
+   "worst": 5.91
+  },
+  {
+   "platform": "fb",
+   "photo_source": "scene",
+   "n": 5,
+   "median_ratio": 0.14,
+   "best": 0.24,
+   "worst": 0.06
+  },
+  {
+   "platform": "fb",
+   "photo_source": "text",
+   "n": 2,
+   "median_ratio": 0.43,
+   "best": 0.7,
+   "worst": 0.17
+  },
+  {
+   "platform": "fb",
+   "photo_source": "unknown",
+   "n": 2,
+   "median_ratio": 5.6,
+   "best": 10.98,
+   "worst": 0.22
+  },
+  {
+   "platform": "x",
+   "photo_source": "face-req",
+   "n": 1,
+   "median_ratio": 6.17,
+   "best": 6.17,
+   "worst": 6.17
+  },
+  {
+   "platform": "x",
+   "photo_source": "hardware",
+   "n": 9,
+   "median_ratio": 1.31,
+   "best": 34.69,
+   "worst": 0.17
+  },
+  {
+   "platform": "x",
+   "photo_source": "infographic",
+   "n": 1,
+   "median_ratio": 1.09,
+   "best": 1.09,
+   "worst": 1.09
+  },
+  {
+   "platform": "x",
+   "photo_source": "key-art",
+   "n": 2,
+   "median_ratio": 0.42,
+   "best": 0.52,
+   "worst": 0.31
+  },
+  {
+   "platform": "x",
+   "photo_source": "logo",
+   "n": 5,
+   "median_ratio": 0.82,
+   "best": 1.86,
+   "worst": 0.34
+  },
+  {
+   "platform": "x",
+   "photo_source": "scene",
+   "n": 2,
+   "median_ratio": 0.42,
+   "best": 0.49,
+   "worst": 0.35
+  },
+  {
+   "platform": "x",
+   "photo_source": "text",
+   "n": 2,
+   "median_ratio": 0.63,
+   "best": 1.09,
+   "worst": 0.17
+  },
+  {
+   "platform": "x",
+   "photo_source": "unknown",
+   "n": 2,
+   "median_ratio": 1.04,
+   "best": 1.78,
+   "worst": 0.31
+  }
+ ],
+ "cards": {
+  "fb:656551117547269_122209703732913141": {
+   "subject": "key-art",
+   "face_person": null,
+   "subject_fill": "about 65%",
+   "what_it_shows": "A large Rayman close-up dominates the frame with a fake pause-menu cheat-code receipt box overlaid, an Ubisoft logo in the corner, a yellow NEWS tag, and a bold anti-AI headline with a Zack Shutt quote badge at the bottom.",
+   "verdict": "hit",
+   "why": "The oversized character face stops the scroll like the banger faces, and the single readable cheat-code receipt gives scrollers a concrete story to react to. The anti-AI villain framing against Ubisoft matches the tribal story demand that drives the top cards, even though game key art is normally discouraged.",
+   "design_points": [
+    "Rayman's expressive face fills roughly two-thirds of the photo area, dominating the frame",
+    "One receipt-style cheat-code box with highlighted text makes the story feel concrete",
+    "Ubisoft logo in the top-left corner on black gives instant brand recognition",
+    "Yellow NEWS tag and Zack Shutt quote badge add personality and credibility"
+   ],
+   "one_change": null,
+   "had_image": true,
+   "judged": "2026-12-08",
+   "ratio_at_judge": 6.76
+  },
+  "fb:656551117547269_122209552100913141": {
+   "subject": "face",
+   "face_person": "Mark Zuckerberg",
+   "subject_fill": "40%",
+   "what_it_shows": "Zuckerberg's face on the right next to an IRL App Store listing and a small privacy receipt highlighting precise location and data linked to you, under a long headline about Meta tracking.",
+   "verdict": "miss",
+   "why": "It scored 125 engagement, 0.28x the 14-day FB median of 446.5, which is below the 0.4x miss threshold. The privacy-PSA story lacks tribal stakes or a saga chapter, and the frame splits attention between a phone mockup, a small hard-to-read receipt, and the face instead of using one dominant face with a big boxed receipt like the bangers.",
+   "design_points": [
+    "Zuck's face is recognizable and large, which matches the winning face pattern, but it shares the frame with an app mockup and dilutes the scroll-stop.",
+    "The App Store privacy receipt is small and low contrast, so the key 'precise location' detail does not read at phone size.",
+    "The long all-caps headline and Zack quote bubble add too many text layers on top of an already busy image.",
+    "There is no single boxed number or villain-style one-liner to anchor the take the way the Altman and Discord bangers use."
+   ],
+   "one_change": "Replace the split layout with one large Zuck face filling about half the frame, one big readable receipt clip with the precise-location detail boxed, and a short villain headline, cutting the phone mockup and extra quote bubble.",
+   "had_image": true,
+   "judged": "2026-12-08",
+   "ratio_at_judge": 0.28
+  },
+  "fb:656551117547269_122209546442913141": {
+   "subject": "hardware",
+   "face_person": null,
+   "subject_fill": "65%",
+   "what_it_shows": "A Corsair Nautilus II cooler leaking green fluid onto a motherboard, with big yellow text offering a free replacement bracket and a small Zack Shutt face circle at the bottom.",
+   "verdict": "miss",
+   "why": "It earned only 31 engagement (0.07x the 14-day median of 446.5), a clear miss. The design uses hardware as the subject with two receipt-style callouts (1 in 2,000 leak rate, about $2,000 damage) and high-contrast yellow text, but it is a dry niche product PSA rather than a tribal, direct-stakes saga chapter, and Zack's face is a tiny circle instead of the roughly half-frame known face that the top bangers rely on.",
+   "design_points": [
+    "The green leak and yellow FREE REPLACEMENT BRACKET banner create strong visual contrast and a clear hook.",
+    "Two concrete receipts (1 in 2,000 coolers leak; about $2,000 in killed hardware) give the card specific stakes.",
+    "Zack's recognizable face is shrunk to a small bottom-left circle, violating the known-face-at-about-half-frame pattern of the bangers.",
+    "The subject is a hardware recall scene rather than a famous face, giant brand logo, or absurd full-bleed moment, so it lacks scroll-stopping familiarity."
+   ],
+   "one_change": "Replace the hardware-only frame with a known face at roughly half the photo area (make Zack much larger or use a recognizable personality) and reframe the take as a direct-stakes warning instead of a dry PSA.",
+   "had_image": true,
+   "judged": "2026-12-08",
+   "ratio_at_judge": 0.07
+  },
+  "fb:656551117547269_122209546466913141": {
+   "subject": "logo",
+   "face_person": null,
+   "subject_fill": "45%",
+   "what_it_shows": "A giant white Meta infinity logo on blue with consent quote boxes and a phone mockup of Muse, under a headline about using a dead boy's tribute photo without consent.",
+   "verdict": "miss",
+   "why": "The card earned 58 engagement (47 reactions, 5 comments, 6 shares) at 0.13x the 14-day median, which is below the 0.4x miss threshold. It leads with an abstract corporate logo instead of a large recognizable face and has no single readable receipt clip, both of which the current FB bangers show drive engagement.",
+   "design_points": [
+    "The Meta infinity logo fills about half the frame but reads as corporate branding rather than a human story.",
+    "Two quote boxes stack text on the left and compete with the headline for attention.",
+    "The phone screen shows a placeholder [your photo here] instead of an actual tribute photo receipt.",
+    "Zack's face circle at bottom left is too small to carry the face-driven take."
+   ],
+   "one_change": "Swap the Meta logo for a large close-up face filling about half the photo area and keep one clear receipt clip of the tribute photo.",
+   "had_image": true,
+   "judged": "2026-12-08",
+   "ratio_at_judge": 0.13
+  },
+  "fb:656551117547269_122209546400913141": {
+   "subject": "scene",
+   "face_person": null,
+   "subject_fill": "75%",
+   "what_it_shows": "GTA VI artwork with two characters under a sunset, overlaid by a fake GitHub repo card stamped MALWARE and a 51 FAKE box, plus a PSA banner, a large password-stealer headline, and a Zack Shutt quote bubble.",
+   "verdict": "above",
+   "why": "It earned 717 engagement (446 reactions, 241 comments, 30 shares) on 107,136 views, which is 1.61x the 14-day FB median of 446.5, so it clears the above threshold but is not a hit. The GTA scene and malware warning draw comments, but the card lacks a famous face and a clean receipt clip, uses a text-heavy PSA layout, and starts the caption with a dry statement, so it underperforms the bangers that pair a known face or giant logo with one boxed number.",
+   "design_points": [
+    "The game scene fills most of the frame but is largely covered by two dark overlay cards, weakening the scroll-stopping image.",
+    "The red MALWARE stamp and 51 FAKE box add contrast and urgency that likely drove the 241 comments.",
+    "There is no recognizable famous face and no single receipt clip with a boxed number, breaking the binding face/receipt rules.",
+    "The Zack Shutt avatar is tiny and the headline is text-dense, making the card read like a PSA rather than a story."
+   ],
+   "one_change": "Replace the text-heavy game-scene background with a known face at about half the photo area and add one clean receipt clip with the number boxed, per the binding story-demand rules.",
+   "had_image": true,
+   "judged": "2026-12-08",
+   "ratio_at_judge": 1.61
+  },
+  "fb:656551117547269_122209546430913141": {
+   "subject": "scene",
+   "face_person": null,
+   "subject_fill": "65%",
+   "what_it_shows": "A Hisense TV interface with app tiles, a Reddit post about tracking, a highlighted settings checkbox, and a yellow banner reading AUDIO FINGERPRINT SENT EVERY 2.7 SEC.",
+   "verdict": "miss",
+   "why": "The card scored 81 engagement (57 reactions, 16 comments, 8 shares) against a 446.5 median, or 0.18x, which is below the 0.4x miss threshold. It is a generic privacy-PSA UI screenshot with no famous face, no tribal or direct-stakes story, and no single boxed receipt number, so it fails the story-demand checklist that the 4 face-led FB bangers satisfy.",
+   "design_points": [
+    "The only face is a tiny circular Zack avatar that does not read at scroll size, so it does not act as the face story that drives banger engagement.",
+    "The TV UI screenshot fills most of the frame but is a cluttered scene with competing overlays (Reddit post, settings menu, PSA label, headline) rather than one clean focal subject.",
+    "High-contrast yellow callouts (EVERY 2.7 SEC, UNTICK THIS ONE) grab attention but are attached to a low-stakes privacy take, so they do not convert views into reactions or shares.",
+    "The caption is cut off mid-sentence and the card asks no question, matching the rule against weak FB captions but offering no hook to drive comments."
+   ],
+   "one_change": "Replace the TV UI screenshot with a known face filling about half the photo area paired with a direct-stakes villain headline and one boxed receipt number, matching the face-led banger format.",
+   "had_image": true,
+   "judged": "2026-12-08",
+   "ratio_at_judge": 0.18
+  },
+  "fb:656551117547269_122209539614913141": {
+   "subject": "infographic",
+   "face_person": null,
+   "subject_fill": "65%",
+   "what_it_shows": "A Windows 'Folder In Use' error dialog naming Command Processor, topped by an r/pcmasterrace complaint and a Zack Shutt Thumbs.db quote, with a big yellow 'IT NAMES THE APP' receipt banner.",
+   "verdict": "above",
+   "why": "It cleared the median at 1.38x engagement (617 vs 446.5) because the PSA/fix lane has direct stakes and a scannable named-app receipt, matching the banger receipt pattern. It did not hit because it lacks a famous face (only a small avatar), has no 1K+ reactions or 100+ shares, and the dry truncated caption does not drive the comment/share volume of the face- or saga-led bangers.",
+   "design_points": [
+    "The large yellow receipt box boxes the one takeaway (Windows Command Processor), which is the proven receipt pattern.",
+    "The Reddit r/pcmasterrace header adds tribal '40 years' outrage framing at the top of the frame.",
+    "Zack's avatar is a small bottom-corner circle, so the card has no face-driven stop power despite the face rule favoring known faces at about half the photo area.",
+    "The caption cuts off mid-sentence ('...deleti'), giving scrollers no clear hook before they reach the image."
+   ],
+   "one_change": "Replace the tiny avatar with a recognizable face sized at roughly half the photo area, or reframe the take around a named villain/hero, to push engagement past the 1K-reaction hit threshold.",
+   "had_image": true,
+   "judged": "2026-12-08",
+   "ratio_at_judge": 1.38
+  },
+  "fb:656551117547269_122209495532913141": {
+   "subject": "infographic",
+   "face_person": null,
+   "subject_fill": "60%",
+   "what_it_shows": "A ZeroHook app screenshot with highlighted blocked-overlay counts and a 96 to 104 FPS test, big FREE TOOL text, and a small Zack Shutt quote bubble at the bottom.",
+   "verdict": "flat",
+   "why": "Engagement is 465, exactly 1.04x the 14-day median of 446.5, so it sits in the flat band and is not a hit by the 1K reactions or 100 shares standard. It uses the receipt pattern with boxed numbers like the bangers, but the headline is long and explanatory, Zack's face is a tiny corner circle instead of a large emotional subject, and the dark UI screenshot lacks the scroll-stopping contrast of the top cards.",
+   "design_points": [
+    "Boxed receipt numbers (192/192 blocked, 96 to 104 FPS) follow the banger receipt-clip pattern.",
+    "Zack's face is a small bottom-left circle, not the half-frame known-face that drives the top cards.",
+    "The multi-line yellow and white headline is dense and reads poorly at phone size.",
+    "The dark software UI blends into the background, reducing first-glance contrast."
+   ],
+   "one_change": "Replace the long headline with a short villain-style hook and make Zack's face a large close-up filling about half the frame so the take reads in one glance.",
+   "had_image": true,
+   "judged": "2026-12-08",
+   "ratio_at_judge": 1.04
+  },
+  "fb:656551117547269_122209376366913141": {
+   "subject": "hardware",
+   "face_person": null,
+   "subject_fill": "25%",
+   "what_it_shows": "A hand holds an Intel Core i5-14600K CPU under a spec-update banner that reads Hyper-Threading erratum on 12th, 13th, 14th Gen Core with Status: No Fix, plus the Intel logo in the corner.",
+   "verdict": "hit",
+   "why": "It earned 2902 reactions and 297 shares because the dead-CPU hardware shot plus the highlighted No Fix receipt creates direct stakes for 12th-14th Gen owners, and the Zack Shutt admission quote adds a villain take that drives comments. Against the bangers it lacks a famous face filling half the frame, but the PSA lane and clear receipt still pushed it to 8.0x median engagement.",
+   "design_points": [
+    "The No Fix receipt is boxed and readable at the top, giving the take immediate stakes.",
+    "The Intel logo in the corner brands the card without crowding the CPU subject.",
+    "The yellow NEWS chip and high-contrast headline are scannable at phone size.",
+    "The Zack Shutt quote bubble at the bottom adds a personality-driven admission frame."
+   ],
+   "one_change": null,
+   "had_image": true,
+   "judged": "2026-12-08",
+   "ratio_at_judge": 8.0
+  },
+  "fb:656551117547269_122209279550913141": {
+   "subject": "hardware",
+   "face_person": null,
+   "subject_fill": "unknown",
+   "what_it_shows": "No image available; from the caption a scroller sees a giveaway story about someone winning an NVIDIA 5090 with Hogwarts Legacy, cut off mid-sentence at \"half of Red\".",
+   "verdict": "flat",
+   "why": "Engagement was 321 versus the 14-day FB median of 446.5, or 0.72x, which lands in the flat band even though views were 1.08x of median. The 143 comments show the topic drew replies, but only 173 reactions and 5 shares means it failed to convert views into the reactions/shares that define a hit, and it lacks the face-plus-receipt structure of the bangers.",
+   "design_points": [
+    "No image is available, so subject fill, contrast, and any receipt clip cannot be verified from the card itself.",
+    "The caption is truncated mid-sentence, weakening the one-second hook and violating the no-question caption rule.",
+    "photo_source_logged is unknown and logged_vars is empty, so there is no logged face, receipt, or hardware subject to evaluate.",
+    "The giveaway lane lacks story-demand elements such as tribal stakes, a saga chapter, or direct stakes that the binding rules require before building."
+   ],
+   "one_change": "Rebuild with a readable receipt (winner screenshot or boxed 5090 number), a known face or hardware subject filling about half the frame, and a complete caption that states the take without a question.",
+   "had_image": false,
+   "judged": "2026-12-08",
+   "ratio_at_judge": 0.72
+  }
+ }
+}
