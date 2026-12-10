@@ -1,0 +1,40 @@
+{
+ "id": "1210-2219-17a4",
+ "card": "2026-12-11-win11-bt-calls-v2-fb.png",
+ "round": 1,
+ "mode": "enforce",
+ "at": "2026-12-10T22:19:31+00:00",
+ "checks": {
+  "story": [
+   4,
+   "Gamers vs Microsoft, direct stakes (their own PC/headset calls), PSA/fix winning kind, and none of the loser categories"
+  ],
+  "subject": [
+   1,
+   "Real Windows Settings screenshot, but the KB5135566 proof popup is too small to read at phone size and it is not a face or hardware filling the frame"
+  ],
+  "receipt": [
+   1,
+   "One receipt clip (the release-health popup) exists but is cluttered and unreadable at scroll speed; needs a second, boxed readable clip"
+  ],
+  "headline": [
+   2,
+   "Leads with Microsoft (villain) and states the stake—broke Bluetooth headset calls—readable and punchy"
+  ],
+  "punch": [
+   1,
+   "Dark composed UI is busier and quieter than the giant-logo/face bangers; contrast is okay but feels homemade next to references"
+  ]
+ },
+ "score": 7.5,
+ "verdict": "maybe",
+ "one_line": "The story is strong but the proof is unreadable at phone size, so it scrolls past instead of stopping.",
+ "fixes": [
+  "make the KB5135566 confirmed-issue popup a large, boxed, readable receipt clip",
+  "swap the busy settings screenshot for a headset/hardware or face subject that reads in half a second",
+  "raise contrast/saturation to match the bangers so it is not quieter than the reference cards"
+ ],
+ "closest_reference": "our Discord logo/receipt bangers (images 2 and 5); weaker because it relies on a small composed screenshot instead of a giant brand mark or face and its receipt is illegible at phone size",
+ "refs": 7,
+ "secs": 125.9
+}
