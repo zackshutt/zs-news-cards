@@ -1,0 +1,40 @@
+{
+ "id": "1210-2201-96ed",
+ "card": "2026-12-11-cdpr-modder-credits-fb.png",
+ "round": 1,
+ "mode": "enforce",
+ "at": "2026-12-10T22:03:04+00:00",
+ "checks": {
+  "story": [
+   3,
+   "Gamer-win tribal (CDPR crediting modders, community kept the game alive) and a winning kind, but direct stakes are weak—credits don't hit the viewer's own PC/money, and there's no villain."
+  ],
+  "subject": [
+   0,
+   "Full-frame Cyberpunk 2077 key art (V from behind, Night City); the rules score game key art filling the frame as 0, and it's not a known face, real screenshot, or hardware."
+  ],
+  "receipt": [
+   1,
+   "The top-left '18 MODDERS / via GamesRadar, Game Rant' box is readable but labels rather than proves; no actual credits screenshot or patch-note clip."
+  ],
+  "headline": [
+   2,
+   "Leads with CD PROJEKT RED (known name) and the stake (modders in official credits), big yellow/white text readable at phone size."
+  ],
+  "punch": [
+   1,
+   "Yellow NEWS tag and saturated headline help, but the dark back-turned key art is quieter and less scroll-stopping than the face/logo/split-screen bangers."
+  ]
+ },
+ "score": 5.8,
+ "verdict": "maybe",
+ "one_line": "The story is a decent gamer-win, but full-frame key art scores 0 on subject and there's no readable proof clip, so it won't stop scrolls like the face/logo bangers.",
+ "fixes": [
+  "Replace the full-frame key art with a readable screenshot of the actual credits/modder names (or a known modder face) to fix the subject=0 problem.",
+  "Add a second receipt clip showing patch 2.51 notes or the in-game credit screen so the claim is provable at a glance.",
+  "Box the '18 MODDERS' proof next to the headline and raise contrast/saturation to match the bangers' punch."
+ ],
+ "closest_reference": "The GTA 6 modders banger (image 3) — same modders-beat-the-publisher theme — but weaker because that card used a split-screen scene with UI tags/FPS, while this falls back to static key art with no real receipt.",
+ "refs": 7,
+ "secs": 424.2
+}
