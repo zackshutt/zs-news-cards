@@ -1,0 +1,40 @@
+{
+ "id": "1210-2201-cac6",
+ "card": "2026-12-11-jensen-1-salary-fb.png",
+ "round": 1,
+ "mode": "enforce",
+ "at": "2026-12-10T22:03:04+00:00",
+ "checks": {
+  "story": [
+   1,
+   "Tribal (Nvidia/Jensen love-hate) but it is industry/business news with no direct stakes on the viewer’s PC, games, data or money, and not a winning kind — a loser category."
+  ],
+  "subject": [
+   2,
+   "Jensen Huang face close-up fills the frame, a known face, leaving room for the filing receipt."
+  ],
+  "receipt": [
+   1,
+   "One 10-Q filing box proves the story, but the text is small/cluttered at phone size and there is only one clip."
+  ],
+  "headline": [
+   2,
+   "JENSEN HUANG leads with the famous name, plus the $1 salary and SEC/DOJ/Commerce stakes, big and yellow, readable at phone size."
+  ],
+  "punch": [
+   2,
+   "High-contrast yellow on dark with a NEWS pill and scroll-stopping face; matches reference vitality, not quieter or busier."
+  ]
+ },
+ "score": 5.7,
+ "verdict": "maybe",
+ "one_line": "Great face and headline, but the story is business news with no direct stakes, so it won’t pull like a banger.",
+ "fixes": [
+  "pick a stronger story",
+  "enlarge and box the $1 and SEC/DOJ/Commerce text in the filing receipt so it reads instantly",
+  "sharpen the take into a clearer jab rather than a safe summary"
+ ],
+ "closest_reference": "Image 4 (Sam Altman face + villain headline) — same face/headline structure, but weaker because the story is business news rather than a tribal, high-stakes chapter.",
+ "refs": 7,
+ "secs": 589.2
+}
