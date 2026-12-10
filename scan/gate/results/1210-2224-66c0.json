@@ -1,0 +1,40 @@
+{
+ "id": "1210-2224-66c0",
+ "card": "2026-12-11-win11-bt-calls-v3-fb.png",
+ "round": 1,
+ "mode": "enforce",
+ "at": "2026-12-10T22:25:22+00:00",
+ "checks": {
+  "story": [
+   4,
+   "Tribal (gamers vs Microsoft), direct stakes (viewer's own PC/headset calls), winning kind (PSA/company-vs-gamers fix), and none of the loser categories."
+  ],
+  "subject": [
+   1,
+   "It is a real screenshot/UI, but it is two stacked settings panels rather than a face or hardware hero, and it reads cluttered at phone size."
+  ],
+  "receipt": [
+   2,
+   "The Microsoft known-issue card with KB5135566 and \"calls may fail\" is one readable receipt that proves the story."
+  ],
+  "headline": [
+   2,
+   "Leads with Microsoft (villain) plus the stakes (broke Bluetooth headset calls) and is large enough to read."
+  ],
+  "punch": [
+   1,
+   "High-contrast red text helps, but the stacked UI top is busier and less scroll-stopping than the giant-logo/face bangers."
+  ]
+ },
+ "score": 8.3,
+ "verdict": "maybe",
+ "one_line": "Strong Windows PSA story, but the stacked UI screenshots lack a face/hero image and read busier than the giant-logo bangers.",
+ "fixes": [
+  "Replace the top UI stack with a real photo of a person wearing a Bluetooth headset/headphones so a face fills the frame.",
+  "Keep only one boxed receipt clip (the known-issue/KB line) and make it large and readable.",
+  "Tighten the take to a jab at Microsoft rather than a safe workaround suggestion."
+ ],
+ "closest_reference": "Most like the Discord RAM/known-issue banger (giant brand mark on brand color with one boxed UI receipt); this draft is weaker because it uses stacked UI screenshots instead of a single iconic mark or face.",
+ "refs": 7,
+ "secs": 141.4
+}
