@@ -1318,5 +1318,222 @@
   "had_image": false,
   "judged": "2026-12-08",
   "ratio_at_judge": 0.72
+ },
+ "fb:656551117547269_122209883270913141": {
+  "subject": "hardware",
+  "face_person": null,
+  "subject_fill": "about 50%",
+  "what_it_shows": "A PS5 console with its disc slot circled and labeled, two Sony date receipts, and a Zack Shutt quote bubble at the bottom.",
+  "verdict": "hit",
+  "why": "It cleared the hit bar on shares (172, over 100) because the anti-consumer story has direct tribal stakes and a readable date receipt that drives comments and shares. Against the bangers it lacks a dominant famous face filling the frame, so the hardware and the take carried it rather than a face-led scroll-stop.",
+  "design_points": [
+   "The PS5 console and circled disc slot take up the left half and are instantly readable at phone size.",
+   "Two receipt-style boxes with highlighted dates (end in 2028, DEC 1, 2027) give the story concrete stakes.",
+   "Zack's face is only a small bottom-left circle, not the roughly half-frame face the design guidance prefers.",
+   "High-contrast yellow text on dark blue makes the headline and date pop against the console photo."
+  ],
+  "one_change": null,
+  "had_image": true,
+  "judged": "2026-12-09",
+  "ratio_at_judge": 2.0
+ },
+ "fb:656551117547269_122209769870913141": {
+  "subject": "face",
+  "face_person": "Jensen Huang",
+  "subject_fill": "50%",
+  "what_it_shows": "Jensen Huang's face on the right next to a red NVDA chart showing -30% in one month, with a bold headline and Zack Shutt quote",
+  "verdict": "hit",
+  "why": "It earned 1934 reactions and 80 shares (2183 engagement, 4.81x median) because it pairs a recognizable face filling about half the frame with a direct-stakes receipt clip, matching the Dec 4 face-plus-receipt pattern seen in the Nvidia 621 black-screens banger. The villain framing through Zack's \"drop the GPU prices\" quote gives scroll-stopping tribal stakes rather than dry business data.",
+  "design_points": [
+   "Jensen's face occupies roughly half the photo area on the right and reads clearly at phone size",
+   "The -30% chart receipt on the left gives one scannable number with high red contrast",
+   "Yellow NEWS tag and bold white/yellow headline create strong visual hierarchy",
+   "Zack quote card at the bottom adds a personal, jab-style take that drives comments"
+  ],
+  "one_change": null,
+  "had_image": true,
+  "judged": "2026-12-09",
+  "ratio_at_judge": 4.81
+ },
+ "fb:656551117547269_122209769852913141": {
+  "subject": "key-art",
+  "face_person": null,
+  "subject_fill": "60%",
+  "what_it_shows": "Persona 1 and 2 anime characters with PERSONA 1 & 2 and REMAKE badges over a red background, plus a news headline and a small Zack quote chip",
+  "verdict": "miss",
+  "why": "It relied on game key art instead of a famous face, real scene, or receipt, which the bangers show is what stops FB scrolls, and the REMAKE question badge conflicts with the no-question caption rule. Engagement of 21 is 0.05x the 454 median, so it failed to convert views into reactions, comments, or shares.",
+  "design_points": [
+   "Anime key art fills most of the frame but is not a real face or recognizable fan moment",
+   "Large PERSONA 1 & 2 and REMAKE badges clutter the top-left and ask a question rather than stating stakes",
+   "No receipt clip or boxed number gives the remake claim no proof",
+   "The Zack face chip is tiny and not the main subject, so it cannot carry the card"
+  ],
+  "one_change": "Replace the key art with a recognizable face or real scene plus a receipt, and swap the REMAKE question badge for a direct-stakes headline",
+  "had_image": true,
+  "judged": "2026-12-09",
+  "ratio_at_judge": 0.05
+ },
+ "fb:656551117547269_122209769696913141": {
+  "subject": "hardware",
+  "face_person": null,
+  "subject_fill": "55%",
+  "what_it_shows": "A War Thunder fighter jet in flight with a red CLASSIFIED stamp and a forum receipt reading READ-ONLY DELETED overlaid, plus a long yellow headline about deleted military secrets.",
+  "verdict": "miss",
+  "why": "The card earned 87 engagement, 0.19x the 14-day FB median, which is below the miss threshold of 0.4x. It relies on a generic jet and a small receipt instead of the famous face or giant brand logo that the top FB bangers use, and the caption opens mid-sentence with no clear scroll-stopping hook.",
+  "design_points": [
+   "The jet fills about half the frame but is a hardware subject, not a face, which underperforms against face-driven bangers.",
+   "The CLASSIFIED stamp and read-only receipt add contrast and a document feel, but the receipt is small and not boxed like the high-performing Discord cards.",
+   "The yellow all-caps headline is readable on the black lower third, and the Zack Shutt quote card is present at the bottom.",
+   "No recognizable person appears, violating the design lesson that a known face at about half the photo area beats a full-frame subject."
+  ],
+  "one_change": "Swap the jet for a recognizable face or a giant War Thunder/Gaijin logo on brand color, and lead the caption with a complete tribal hook instead of a fragment.",
+  "had_image": true,
+  "judged": "2026-12-09",
+  "ratio_at_judge": 0.19
+ },
+ "x:2130388128653361415": {
+  "subject": "hardware",
+  "face_person": null,
+  "subject_fill": "85%",
+  "what_it_shows": "a GTX 970 PCB with the GPU die and memory chips highlighted by yellow boxes, overlaid with \"$30 GTX 970 VRAM 3.5GB -> 8GB + A CLOTHES IRON\" and a large news headline below",
+  "verdict": "flat",
+  "why": "It uses a full-bleed hardware subject like the 25x RAM banger, but the annotated PCB with stacked text and yellow callout boxes makes the take hard to read at phone size. At 0.95x the X median likes it is flat: the clothes-iron hook is strong but buried under technical detail, with no face or logo to anchor the scroll stop.",
+  "design_points": [
+   "Hardware fills nearly the whole photo area, matching the X full-bleed product pattern",
+   "Yellow bounding boxes and multiple text blocks clutter the PCB and compete with the headline",
+   "The $30 to 8GB clothes-iron hook is strong but split between image overlay and a truncated caption",
+   "No recognizable face or brand logo appears, so the card relies entirely on the mod story"
+  ],
+  "one_change": "Make the clothes iron pressed on the card the single hero image instead of the annotated PCB, with one big receipt-style number box so the absurdity reads in one glance",
+  "had_image": true,
+  "judged": "2026-12-09",
+  "ratio_at_judge": 0.95
+ },
+ "fb:656551117547269_122209769708913141": {
+  "subject": "scene",
+  "face_person": null,
+  "subject_fill": "45%",
+  "what_it_shows": "A fake bank Open an account form with Jane Doe, a highlighted SSN field, and red arrows pointing to Reddit and X logos, under a NEWS banner and a Zack Shutt quote card.",
+  "verdict": "miss",
+  "why": "It earned 144 engagement at 0.32x the 14-day median, below the 0.4x miss threshold, with only 108 reactions and 28 shares. The privacy-PSA HTML scene lacks the famous face, giant brand mark, or boxed real receipt that the bangers rely on, and the caption starts mid-sentence without a direct tribal stake.",
+  "design_points": [
+   "The SSN field is yellow-highlighted and boxed, the closest thing to a receipt, but it is a drawn form field rather than a real platform receipt clip.",
+   "Reddit and X appear as small circular logos with dashed arrows, not the giant full-frame brand marks seen on top cards.",
+   "No recognizable face carries the photo area; Zack appears only as a tiny bottom avatar.",
+   "The form fills under half the frame and the headline sits below it, so the take does not read in one glance."
+  ],
+  "one_change": "Replace the HTML form scene with a known face at about half the photo area plus one real receipt clip with the number boxed, and rewrite the caption as a direct-stakes statement with no question.",
+  "had_image": true,
+  "judged": "2026-12-09",
+  "ratio_at_judge": 0.32
+ },
+ "fb:656551117547269_122209769744913141": {
+  "subject": "hardware",
+  "face_person": null,
+  "subject_fill": "85%",
+  "what_it_shows": "A GTX 970 PCB close-up with yellow boxes around VRAM chips and a big overlay reading $30 GTX 970 VRAM 3.5GB to 8GB plus a clothes iron.",
+  "verdict": "above",
+  "why": "It cleared the median with 2.33x engagement because the hardware shot is full-bleed and the VRAM receipt is readable, matching the banger receipt rule. But it has no famous face and reads like a price-data nostalgia hack, so it stayed below the 1K-reaction hit bar.",
+  "design_points": [
+   "Full-bleed PCB with yellow highlight boxes makes the mod obvious in one glance",
+   "The 3.5GB to 8GB overlay works as one readable receipt",
+   "Zack's avatar is a tiny circle, not a half-frame known face like the bangers use",
+   "The caption is cut off mid-sentence and the headline is long and stacked"
+  ],
+  "one_change": "Add a reacting or known face filling about half the photo area instead of hardware-only, since face stories at half frame are the banger pattern.",
+  "had_image": true,
+  "judged": "2026-12-09",
+  "ratio_at_judge": 2.33
+ },
+ "fb:656551117547269_122209769678913141": {
+  "subject": "logo",
+  "face_person": null,
+  "subject_fill": "12%",
+  "what_it_shows": "TeamViewer logo, a large 10/10 severity score box, a PATCH NOW stamp, and a security-flaw headline with a tiny Zack Shutt quote circle",
+  "verdict": "miss",
+  "why": "It scored 112 engagement, 0.25x the 14-day FB median of 454, which is below the 0.4x miss threshold. The design relies on a small brand logo and a severity graphic instead of the famous face, real scene, or boxed receipt that the top FB bangers use, and the security-PSA story lacks tribal stakes or a direct admission hook.",
+  "design_points": [
+   "The TeamViewer logo is only about an eighth of the frame, far smaller than the dominant brand marks in banger cards.",
+   "The red 10/10 severity box is the largest high-contrast element and carries most of the visual weight.",
+   "The PATCH NOW stamp adds urgency but sits in the middle with weak contrast against the dark red background.",
+   "Zack's face is a tiny bottom-left circle, too small to read at phone size or anchor the take."
+  ],
+  "one_change": "Swap the small logo/severity layout for a large recognizable face or real compromised-screen scene filling about half the frame, plus one boxed receipt number, to match the proven banger formula.",
+  "had_image": true,
+  "judged": "2026-12-09",
+  "ratio_at_judge": 0.25
+ },
+ "fb:656551117547269_122209703654913141": {
+  "subject": "face",
+  "face_person": "Stephen Root",
+  "subject_fill": "about 55%",
+  "what_it_shows": "Stephen Root close-up in a car holding a script and pointing, with a yellow-boxed quote \"Well, 15,000 lines of ADR.\" and a big headline about GTA 6's Brian actor.",
+  "verdict": "miss",
+  "why": "It uses the banger formula of a famous face filling the frame, but the take is a dry line-count stat rather than tribal stakes or a saga chapter, and it lacks a single readable receipt, so it scored 29 engagement versus the 454 median (0.06x). The face and quote box are present, but the story does not give scrollers a reason to react or share.",
+  "design_points": [
+   "Stephen Root's close-up face fills roughly half the photo area, matching the face-heavy banger pattern.",
+   "The white quote receipt box with \"15,000\" boxed in yellow is a readable receipt element, which the rules say beats none.",
+   "The large yellow headline and bottom Zack quote card add competing text that crowds the card.",
+   "The ADR line count is business/price-data style, which the story-demand checklist flags as a weak take.",
+   "There are zero shares and only two comments, showing the hook did not prompt forwarding."
+  ],
+  "one_change": "Swap the dry 15,000-lines business stat for a tribal or saga hook tied to Brian's role in the GTA 6 story and keep one clean receipt, since the face already works but the take does not.",
+  "had_image": true,
+  "judged": "2026-12-09",
+  "ratio_at_judge": 0.06
+ },
+ "fb:656551117547269_122209703630913141": {
+  "subject": "face",
+  "face_person": "Tim Sweeney",
+  "subject_fill": "60%",
+  "what_it_shows": "Tim Sweeney close-up with a small AI quote receipt, Facebook logo, big all-caps headline, and a bottom comment bubble with a clown emoji",
+  "verdict": "below",
+  "why": "It uses a famous face like the bangers but buries the key claim in a small low-contrast receipt and adds a cluttering comment bubble, so the story does not land in one glance. At 0.41x median engagement it underperforms because it lacks the boxed-number receipt and clean face-plus-receipt focus that drove the top cards.",
+  "design_points": [
+   "Tim Sweeney's face fills most of the frame, matching the face-heavy banger pattern",
+   "The AI quote receipt is small and unboxed, so the key number or claim is not scannable at phone size",
+   "The bottom Zack Shutt comment bubble with a clown emoji adds meme clutter that competes with the villain-quote take",
+   "The generic NEWS badge and long all-caps headline reduce one-second readability"
+  ],
+  "one_change": "Make the receipt the hero with a boxed key claim and remove the bottom comment bubble so the card reads as face plus one readable receipt",
+  "had_image": true,
+  "judged": "2026-12-09",
+  "ratio_at_judge": 0.41
+ },
+ "x:2129966758119235591": {
+  "subject": "key-art",
+  "face_person": null,
+  "subject_fill": "60%",
+  "what_it_shows": "GTA VI key art of the two leads under a sunset with a fake GTA-VI-PC-Port download button stamped MALWARE, a 51 FAKE repos warning box, a yellow PSA tag, and a Zack Shutt quote card below.",
+  "verdict": "above",
+  "why": "The card earned 83 likes, 1.34x the X 7-day median of 62, so it clears the above threshold but is not a hit. The GTA VI key art and malware/PSA receipt overlays communicate the threat in one second, which fits the security lane, but key art is a weaker subject than the faces and real scenes in the bangers and there is no famous face to anchor the scroll.",
+  "design_points": [
+   "GTA VI key art fills the top portion and is instantly recognizable to fans.",
+   "Two receipt-style overlays, the MALWARE stamp and the 51 FAKE stat box, give the scroller a one-second threat read.",
+   "The PSA label and Zack Shutt quote card add authority but are text-heavy.",
+   "No recognizable face and a key-art subject depart from the face-driven banger pattern."
+  ],
+  "one_change": "Replace the key art with a real photo or scene, or add a recognizable face, to better match the face-driven X bangers while keeping the malware receipt overlay.",
+  "had_image": true,
+  "judged": "2026-12-09",
+  "ratio_at_judge": 1.34
+ },
+ "x:2129955880498069943": {
+  "subject": "text",
+  "face_person": null,
+  "subject_fill": "unknown",
+  "what_it_shows": "a caption about a Skyrim fan fearing he would not live long enough to play Elder Scrolls",
+  "verdict": "below",
+  "why": "This X card is judged on likes, and 27 likes is 0.44x the 7-day median of 62, which falls in the below band. The long sad fan-story caption has no dominant face, logo, hardware, or recognizable scene to stop a scroll, and zero reposts and zero replies show it offered no shareable hook compared with X bangers that lead with a big subject plus a short quote or jab take.",
+  "design_points": [
+   "No image is available for this card, so the judgment is based only on the caption and logged vars.",
+   "27 likes equals 0.44x the X 7-day median card likes of 62, placing it in the below range.",
+   "The caption is a lengthy personal story with no clear visual subject to compete against X bangers that use a dominant image-1 subject.",
+   "Zero reposts and zero replies indicate the card lacked a spreadable villain, jab, or highlighted quote."
+  ],
+  "one_change": "Lead with a dominant Skyrim or Elder Scrolls scene or face as image 1 and replace the long caption with a short jab take plus one highlighted quote, matching the X banger format.",
+  "had_image": false,
+  "judged": "2026-12-09",
+  "ratio_at_judge": 0.44
  }
 }
