@@ -161,9 +161,107 @@
      "better_angle": ""
     }
    }
+  },
+  "2": {
+   "1": {
+    "brain": {
+     "verdict": "kill",
+     "survive": 2,
+     "why": "Claude did not independently verify the launch; it just re-cited the candidate's own claimed sources, so the core hallucination/factuality objection remains unanswered.",
+     "case_against_one_line": "Unverified future launch backed only by the same unconfirmed sources; likely fabricated."
+    },
+    "qwen": {
+     "verdict": "keep",
+     "survive": 8,
+     "why": "Claude successfully neutralizes the hallucination claim by citing specific sources and reframes the single-game limitation as a standard phased rollout rather than an overpromise.",
+     "case_against_one_line": "Latency gains are game-specific and best-case, limiting broad utility. "
+    },
+    "survive_avg": 5.0,
+    "kills": 1
+   },
+   "2": {
+    "brain": {
+     "verdict": "kill",
+     "survive": 2,
+     "why": "Claude relied on name recognition and Reddit volume without answering whether gamers have any direct stake in a $1 CEO salary and federal probes.",
+     "case_against_one_line": "No direct PC/gaming stake; performative CEO pay trope is overdone."
+    },
+    "qwen": {
+     "verdict": "kill",
+     "survive": 2,
+     "why": "Claude conceded the core objection by accepting it as the weakest card rather than proving it fits the 6:25am gaming audience.",
+     "case_against_one_line": "Pure business news with zero direct stake for gamers in a morning slot."
+    },
+    "survive_avg": 2.0,
+    "kills": 2
+   },
+   "3": {
+    "brain": {
+     "verdict": "kill",
+     "survive": 3,
+     "why": "Claude narrows to Bluetooth gaming headsets but still overgeneralizes a niche HFP bug to most PC gamers and offers no real fix beyond pausing updates, so the strongest objection is only partially addressed, not answered.",
+     "case_against_one_line": "Narrow Bluetooth bug overstated for most gamers; no fix, clickbaity take."
+    },
+    "qwen": {
+     "verdict": "keep",
+     "survive": 7,
+     "why": "Claude successfully refutes the technical objection by clarifying that HFP breaks all Bluetooth mic usage, not just phone calls, but the story remains a low-impact PSA.",
+     "case_against_one_line": "Generic Windows bug PSA lacks unique hook or specific villain quote."
+    },
+    "survive_avg": 5.0,
+    "kills": 1
+   },
+   "4": {
+    "brain": {
+     "verdict": "kill",
+     "survive": 3,
+     "why": "Claude only agrees to label it China-first and cites Reddit upvotes, never answering that most readers can't buy or act on a China-only rumor with no price or US date.",
+     "case_against_one_line": "China-only rumor, no US price/date, readers can't act on it"
+    },
+    "qwen": {
+     "verdict": "kill",
+     "survive": 3,
+     "why": "Claude admits it is China-only, which confirms the original objection that US readers cannot act on it, failing to address the core relevance issue.",
+     "case_against_one_line": "China-only rumor lacks actionable value for US audience."
+    },
+    "survive_avg": 3.0,
+    "kills": 2
+   },
+   "5": {
+    "brain": {
+     "verdict": "kill",
+     "survive": 4,
+     "why": "Claude defends Cyberpunk's popularity and the gamer-win archetype but does not resolve the core direct-stakes/niche-cap objection: a credits-roll courtesy still does not affect the viewer's PC, wallet, or game, and the Take-Two villain is outside this story.",
+     "case_against_one_line": "No direct viewer stake; credits roll is soft inside-baseball despite studio popularity."
+    },
+    "qwen": {
+     "verdict": "keep",
+     "survive": 8,
+     "why": "Claude successfully bridges the niche story to the broader 'Studios vs Modders' saga, providing the necessary tribal conflict and direct stake to answer the objection.",
+     "case_against_one_line": "Still lacks immediate personal utility or financial impact for the average viewer."
+    },
+    "survive_avg": 6.0,
+    "kills": 1
+   },
+   "6": {
+    "brain": {
+     "verdict": "kill",
+     "survive": 3,
+     "why": "Claude rebrands crowd cynicism as engagement but never answers the core objections: a 2027 PR promise, no immediate reader action, no villain, no independent receipt, and weak saga fit.",
+     "case_against_one_line": "Future-dated PR promise with no action, villain, or saga fit."
+    },
+    "qwen": {
+     "verdict": "kill",
+     "survive": 4,
+     "why": "Claude admits it is mid-tier and fails to refute the core objection that it lacks immediate utility or a villain to drive paid reach.",
+     "case_against_one_line": "Future PR promise lacks immediate utility or villain for paid reach."
+    },
+    "survive_avg": 3.5,
+    "kills": 2
+   }
   }
  },
- "round": 1,
- "at": "2026-12-10T22:02:54+00:00",
- "secs": 325.1
+ "round": 2,
+ "at": "2026-12-10T22:14:48+00:00",
+ "secs": 105.9
 }
