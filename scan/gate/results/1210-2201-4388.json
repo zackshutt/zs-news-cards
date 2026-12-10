@@ -1,0 +1,40 @@
+{
+ "id": "1210-2201-4388",
+ "card": "2026-12-11-win11-bt-calls-fb.png",
+ "round": 1,
+ "mode": "enforce",
+ "at": "2026-12-10T22:03:04+00:00",
+ "checks": {
+  "story": [
+   4,
+   "Tribal (gamers vs Microsoft), direct stakes (viewer's own PC/headset), winning kind (PSA/company vs gamers), none of the loser categories"
+  ],
+  "subject": [
+   0,
+   "Generic Windows logo plus a clip-art headset icon with a red X and Bluetooth symbol—no known face, real screenshot, or actual hardware; violates the no-clip-art subject rule"
+  ],
+  "receipt": [
+   1,
+   "One receipt clip (the Windows Release Health KB5135566 note) proves the issue, but there's no second clip and the small text may not read at phone size"
+  ],
+  "headline": [
+   2,
+   "Leads with the villain (Microsoft) and states the stakes (broke Bluetooth headset calls) in large readable caps"
+  ],
+  "punch": [
+   1,
+   "High contrast yellow-on-blue, but busier and more icon-heavy than the giant-logo/face references, so less scroll-stopping"
+  ]
+ },
+ "score": 6.7,
+ "verdict": "maybe",
+ "one_line": "Strong PSA story and villain headline, but the clip-art headset icon and generic Windows logo won't stop a scroll like a real face or hardware photo.",
+ "fixes": [
+  "Replace the icon/clip-art subject with a real Bluetooth headset photo or a person-on-call face filling the frame",
+  "Add a second readable receipt clip (the actual KB5135566 changelog or a user complaint screenshot)",
+  "Keep the Microsoft-first villain headline but make the take tighter and more jab-like"
+ ],
+ "closest_reference": "Most like the Discord giant-logo bangers, but weaker because it uses clip-art icons instead of a single dominant real logo/face and lacks a clean, dominant receipt.",
+ "refs": 7,
+ "secs": 288.2
+}
