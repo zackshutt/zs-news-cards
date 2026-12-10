@@ -1,0 +1,169 @@
+{
+ "id": "1210-2156-37a9",
+ "rounds": {
+  "1": {
+   "1": {
+    "brain": {
+     "against": "The headline overpromises a universal RTX free upgrade when the 74% latency claim is best-case and limited to THE FINALS, so most RTX 20/30 owners get nothing actionable and the post will draw corrections instead of shares.",
+     "other_risks": [
+      "Tech press and r/nvidia already circulated the launch, so a 5:30am card may feel stale rather than breaking",
+      "If Frame Warp actually requires newer RTX hardware or specific displays, \"every RTX card\" is a credibility/embarrassment risk"
+     ],
+     "kill": 3,
+     "better_angle": "Nvidia’s Reflex 2 is out for all RTX cards, but the 74% latency cut only works in THE FINALS right now—here’s how to enable it and what it actually does"
+    },
+    "qwen": {
+     "against": "The story is factually impossible as written because Nvidia has not released 'Reflex 2' or 'Frame Warp' on Dec 10, 2026, making the card a hallucination that will immediately destroy page credibility and invite mockery rather than engagement.",
+     "other_risks": [
+      "The sources cited (videocardz, overclock3d, hwbusters) do not exist for this specific headline in the provided context, indicating a complete fabrication of evidence.",
+      "Even if true, 'Reflex 2' is a driver-level feature update that rarely drives mass Facebook engagement compared to hardware sales or major game controversies, likely falling under the 'industry/business' penalty."
+     ],
+     "kill": 10,
+     "better_angle": ""
+    }
+   },
+   "2": {
+    "brain": {
+     "against": "It's executive-compensation/business news with no direct stake in the reader's PC, console, games, or money, so a scrolling gamer won't stop to react, and the \"$1 CEO salary\" performative trope is already overdone (the Dec 8 Jensen/Nvidia card only earned ~1x median), making it a dud in a 6:25am hit-driven morning slot.",
+     "other_risks": [
+      "Major-outlet sources make the facts solid, so the risk isn't accuracy—it's relevance; the crowd's \"performative BS\" take is already the top comment, so there's little left to add.",
+      "SEC/DOJ/Commerce probes are abstract legal news that ages fast and gives commenters nothing gaming-specific to tag friends about."
+     ],
+     "kill": 6,
+     "better_angle": "Tie the federal probes to what they could mean for GPU pricing, drivers, or the RTX 50-series launch—direct stakes for PC builders—with a headline like \"Nvidia's under SEC/DOJ/Commerce probe: what it means for your next GPU\""
+    },
+    "qwen": {
+     "against": "The story is a corporate governance filing (SEC/DOJ probes) that fails the 'direct stakes' test because it does not change GPU pricing, driver stability, or hardware availability for the viewer, making it pure business news that the gaming audience ignores.",
+     "other_risks": [
+      "The 'crowd side' is explicitly negative ('performative BS'), meaning the post will likely generate low-value engagement (comments) without the high-value shares or reactions needed to offset the ad spend.",
+      "Jensen Huang is a known face, but the 'villain' narrative is diluted by the fact that he is still the CEO and the company is profitable, reducing the tribal 'us vs them' urgency compared to a direct product failure."
+     ],
+     "kill": 7,
+     "better_angle": ""
+    }
+   },
+   "3": {
+    "brain": {
+     "against": "The take overstates a narrow Bluetooth hands-free calling bug as “your headset mic died,” when most PC gamers use wired/USB/2.4GHz headsets and in-game/Discord audio isn’t the same as HFP calls, so the card invites comment-backlash for being clickbaity while offering no fix beyond “pause updates.”",
+     "other_risks": [
+      "5:30am is a weak slot for a time-sensitive PSA that needs immediate shares; FB card spend is real money and demand 6 is only median-ish, not a hit",
+      "Multiple sources are derivative of the same Microsoft known-issue note, so the “confirmation” adds little new and top comments show readers already mitigating rather than reacting"
+     ],
+     "kill": 4,
+     "better_angle": "Microsoft: December Win11 update breaks Bluetooth headset calls—if you game on Bluetooth, switch to a USB/2.4GHz dongle until it’s fixed (screenshot of Windows release health known issue)"
+    },
+    "qwen": {
+     "against": "The story is a generic 'Windows Update breaks something' PSA that lacks a specific villain quote or unique hardware hook, making it indistinguishable from the dozens of similar low-value alerts that have already saturated the feed.",
+     "other_risks": [
+      "The 'Annoyed' crowd is fatigued by this specific narrative; without a fix or a clear workaround, engagement will be low frustration rather than active discussion.",
+      "The slot (5:30am) is suboptimal for a reactive PSA; this content performs better when users are actively troubleshooting (evening/weekend), risking wasted spend on a low-velocity card."
+     ],
+     "kill": 7,
+     "better_angle": "None; the story is too narrow and lacks the 'villain' or 'win' elements required for a high-impact card. If forced, pivot to a 'How to Rollback' guide with a direct link, but even then, it's a utility play, not a viral one."
+    }
+   },
+   "4": {
+    "brain": {
+     "against": "It’s a China-only supply-chain rumor from trade press with no confirmed US availability, price, or receipt, so most PC builder readers can’t act on it and the “selling you 2021 again” take reads as indirect industry news rather than a direct stake in their own rig.",
+     "other_risks": [
+      "Likely stale by tomorrow after VideoCardz/TweakTown/Guru3D coverage; no readable screenshot or receipt clip to anchor the card.",
+      "Older-gen/China-only framing risks the niche cap and is a poor fit for the 8:05am morning slot."
+     ],
+     "kill": 4,
+     "better_angle": "Lead with whether RTX 50 shortages/pricing actually affect local buyers, using a screenshot of current 3070 Ti or 50-series listings/MSRP, with a direct buy-or-wait take instead of a China fab rumor."
+    },
+    "qwen": {
+     "against": "The story is a stale recirculation of a rumor that has already been debunked or clarified as limited to specific China-bound OEM units, meaning the 'AI ate the RAM' narrative is factually weak and will trigger the 'clickbait fatigue' penalty rather than tribal engagement.",
+     "other_risks": [
+      "The headline implies a global consumer launch, but reports suggest this is primarily for Chinese market OEMs, making the 'direct stakes' for the average US/UK PC builder non-existent.",
+      "The RTX 3060 12GB revival was already covered heavily in the last 72 hours; adding the 3070 Ti now feels like padding the slate with low-value repeats, risking a 'content spam' flag from the algorithm."
+     ],
+     "kill": 8,
+     "better_angle": ""
+    }
+   },
+   "5": {
+    "brain": {
+     "against": "It's a one-game (Cyberpunk 2077) credits-roll item—niche inside-baseball with no direct stake to the viewer's PC, money, or games—so the NICHE CAP caps it at 4 and the Take-Two 'villain' exists only in Claude's take, not the story, giving scrollers nothing to react to.",
+     "other_risks": [
+      "The 'other studios send cease and desists' line is editorial not backed by the two sources, risking an unsupported/mean claim; single-game subject caps reach beyond CP2077 players."
+     ],
+     "kill": 6,
+     "better_angle": "Flip it to the studio war: 'Take-Two DMCA'd mods while CDPR put 18 modders in Cyberpunk's credits' — headline starts with the villain/quote, gives gamers a side, and ties to the running studios-vs-modders saga."
+    },
+    "qwen": {
+     "against": "The story is a 'nice-to-have' rather than a 'need-to-have' that fails the direct stakes test, as crediting modders in a 2077 patch does not impact the viewer's current PC, console, or wallet, making it a low-engagement nostalgia piece that will underperform against the page's demand for tribal conflict or immediate utility.",
+     "other_risks": [
+      "The 'gamer win' archetype is losing traction when the 'villain' (CDPR) is already viewed positively by the core audience, removing the necessary friction for high engagement.",
+      "The top Reddit comment (725 upvotes) indicates a small, niche reaction rather than a mass-market spark, confirming the niche audience cap."
+     ],
+     "kill": 7,
+     "better_angle": ""
+    }
+   },
+   "6": {
+    "brain": {
+     "against": "It’s a future-dated Microsoft PR promise for 2027 with no immediate reader action, no villain, no readable receipt, and only a cynical joke as engagement, so it will likely draw comments but not paid reach and weakly misfits the “Your PC isn’t yours” saga.",
+     "other_risks": [
+      "The “downloadable RAM” take misstates software/delivery improvements as RAM and invites corrections.",
+      "No screenshot, clip, or dated beta means Zack looks credulous if Microsoft’s details are thin or delayed."
+     ],
+     "kill": 4,
+     "better_angle": "Only run with a dated screenshot/beta of Advanced Shader Delivery; otherwise angle it as “Microsoft promises 2027 fixes, not today—don’t wait for downloadable RAM” using the blog as the receipt."
+    },
+    "qwen": {
+     "against": "The story is a corporate PR promise with zero hardware impact, making it a 'business/industry' flop that triggers the -1 penalty and likely underperforms the $10.88 median because it offers no immediate utility or villain to hate.",
+     "other_risks": [
+      "The 'downloadable RAM' joke is stale and misrepresents the technical reality (shader caching/optimization), risking credibility with the core PC builder audience.",
+      "The 'Your PC isn't yours' saga angle is misapplied here; this is a pro-consumer update, not a restrictive DRM move, diluting the emotional resonance of the thread."
+     ],
+     "kill": 7,
+     "better_angle": "Drop the Microsoft angle; pivot to the 'Raptor Lake again' or 'Valve jury trial' stories which have active villains or legal stakes, or use the 'Your PC isn't yours' slot for a story about actual data harvesting or DRM restrictions."
+    }
+   },
+   "7": {
+    "brain": {
+     "against": "The load-bearing \"Xbox didn't even show up\" is misleading—Xbox simply doesn't report to Circana, so unit-share data can't prove Xbox absence and Zack risks being corrected for calling it dead.",
+     "other_risks": [
+      "Black Friday-week Circana data is already about 10 days old and single-source, so it may read as stale recirc by Dec 10",
+      "No readable receipt clip/screenshot in the card pack, weakening the demand checklist for a numbers-heavy claim"
+     ],
+     "kill": 4,
+     "better_angle": "Lead with the verifiable receipt: \"Switch 2 took 45% of US Black Friday-week console units while PS5 stock shortages cut its share to 21%\"—drop the Xbox-dead claim and use a Circana chart screenshot."
+    },
+    "qwen": {
+     "against": "The story is a stale business report (Circana data) that failed to engage even at a high demand score of 7 in recent tests, and the 'Xbox didn't show up' angle is factually misleading since Xbox still reports to Circana, risking credibility with the core audience.",
+     "other_risks": [
+      "The 'Xbox dead' narrative is easily debunked by checking current Circana reports, exposing the page for spreading misinformation.",
+      "Console war content has saturated the feed; without a new villain or specific game tie-in, it reads like generic industry news."
+     ],
+     "kill": 8,
+     "better_angle": ""
+    }
+   },
+   "8": {
+    "brain": {
+     "against": "It's a niche achievement-hunters policy story already capped at demand 4, and the niche rule bars niche stories from filling an afternoon slot—so a 2:30pm FB card is both rule-breaking and a low-ceiling filler with no receipt clip, no villain, and no known subject.",
+     "other_risks": [
+      "Single-source/Reddit-derived with no Microsoft confirmation, so the 250G cap could be stale or misreported",
+      "Achievement rules are industry/business news with no villain quote or readable receipt, so scrollers won't stop"
+     ],
+     "kill": 7,
+     "better_angle": "Lead with the retroactive Morrowind/original-Xbox achievements from old saves—a known game and gamer win—framed as Microsoft finally killing 1000G-in-10-minute shovelware, with a screenshot receipt."
+    },
+    "qwen": {
+     "against": "The story is functionally dead on arrival because the core mechanic (250G cap) is a known policy shift from earlier in the year, not breaking news, and the audience is restricted to hardcore achievement hunters rather than the mass PC/console player base.",
+     "other_risks": [
+      "The 'silent achievements' detail is a minor technicality that adds zero emotional stakes or tribal value for the general audience.",
+      "The slot (2:30pm) is low-traffic, and the demand score of 4 already predicts it will underperform the page median, wasting a paid impression."
+     ],
+     "kill": 8,
+     "better_angle": ""
+    }
+   }
+  }
+ },
+ "round": 1,
+ "at": "2026-12-10T22:02:54+00:00",
+ "secs": 325.1
+}
