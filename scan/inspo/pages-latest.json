@@ -1,6 +1,6 @@
 {
- "at": "2026-12-10T12:22:07+00:00",
- "at_phoenix": "2026-12-10 05:22 MST",
+ "at": "2026-12-10T16:22:14+00:00",
+ "at_phoenix": "2026-12-10 09:22 MST",
  "by": "Voyager-1 webdesk (~/webdesk-src/fbpages.sh)",
  "note": "card_worthy is null: tools/inspo_fb.js has no card-worthy flag of its own; qwen_card_worthy is V1 qwen's call.",
  "pages": [
@@ -8,63 +8,62 @@
    "name": "RammCodes",
    "url": "https://www.facebook.com/rammcodes",
    "posts_read": 23,
-   "median_eng": 192,
+   "median_eng": 173,
    "login_wall": false,
    "error": null,
    "standouts": [
     {
-     "url": "https://www.facebook.com/rammcodes/posts/pfbid0RD1xFQP4aQKSERpCd4GJ7fyaQ4viCtHZL2tb1NiGwvgdVJndmUNKzRmvZiCaon5ol",
-     "text_head": "That's staggering... you can now run Android 17 entirely inside your browser without installing an emulator. \n… See more",
-     "eng": 1924,
-     "multiple_vs_median": 10.02,
-     "card_worthy": null,
-     "qwen_card_worthy": true,
-     "qwen_reason": "WebAssembly tech beats emulators, sparking debate.",
-     "tags": [
-      "WebAssembly",
-      "Android",
-      "PC Gaming",
-      "Tech"
-     ],
-     "story": "Android 17 runs natively in browser via WebAssembly, bypassing emulators.",
-     "queued": false,
-     "image_url_local_if_any": "file:///desk/fbimg/e65d9583d1.jpg"
-    },
-    {
      "url": "https://www.facebook.com/rammcodes/posts/pfbid0oRogj61SGNHShiMvhqECeFFdTbJPuYPe27FDJGhiNQD4ZfLZKhBBX29Qjq4duznAl",
      "text_head": "Oops... they really made it easier to run uncensored AI models locally. \n… See more",
-     "eng": 1188,
-     "multiple_vs_median": 6.19,
+     "eng": 1194,
+     "multiple_vs_median": 6.9,
      "card_worthy": null,
      "qwen_card_worthy": true,
-     "qwen_reason": "Local AI tools spark debate on censorship and hardware demands.",
+     "qwen_reason": "Local AI tools spark debate on hardware needs and censorship.",
      "tags": [
-      "AI",
       "Local AI",
-      "Uncensored",
-      "PC Hardware"
+      "PC Hardware",
+      "Uncensored AI"
      ],
-     "story": "New open-source desktop app makes running uncensored local AI models accessible to average users.",
+     "story": "New open-source desktop app simplifies running uncensored AI models locally.",
      "queued": false,
      "image_url_local_if_any": "file:///desk/fbimg/94e87eb79b.jpg"
     },
     {
      "url": "https://www.facebook.com/rammcodes#img-933165207_1151937421050912_2197200210947",
      "text_head": "Wait What??... we really got an uncensored DeepSeek-style model for phones \n… See more",
-     "eng": 1002,
-     "multiple_vs_median": 5.22,
+     "eng": 1096,
+     "multiple_vs_median": 6.34,
      "card_worthy": null,
      "qwen_card_worthy": true,
-     "qwen_reason": "Uncensored AI on phones sparks privacy and ethics debate.",
+     "qwen_reason": "AI uncensored models spark intense debate on tech forums.",
      "tags": [
       "AI",
       "DeepSeek",
-      "Privacy",
-      "Mobile"
+      "Uncensored",
+      "Open Source"
      ],
-     "story": "An uncensored DeepSeek-style AI model is available for mobile phones, raising privacy concerns.",
-     "queued": true,
+     "story": "An uncensored DeepSeek-style AI model for phones is trending.",
+     "queued": false,
      "image_url_local_if_any": "file:///desk/fbimg/abe27518a5.jpg"
+    },
+    {
+     "url": "https://www.facebook.com/rammcodes/posts/pfbid0tt5Ttn5eyyqwnQv3Mi1qoHiDsSPsbQ6uuHDbe1sTd4GRGioZa5VS8tkRRFg9CtwWl",
+     "text_head": "They cooked an uncensored version of Qwen Image 2.1, and it has already crossed 1 MILLION downloads in a month! \n… See m",
+     "eng": 746,
+     "multiple_vs_median": 4.31,
+     "card_worthy": null,
+     "qwen_card_worthy": true,
+     "qwen_reason": "AI models impact GPU demand and hardware pricing.",
+     "tags": [
+      "AI",
+      "Nvidia",
+      "GPU",
+      "Qwen"
+     ],
+     "story": "Uncensored Qwen Image 2.1 hits 1M downloads, driving local GPU demand.",
+     "queued": true,
+     "image_url_local_if_any": "file:///desk/fbimg/d9e046955f.jpg"
     }
    ]
   },
@@ -72,98 +71,114 @@
    "name": "TweakTown",
    "url": "https://www.facebook.com/TweakTown",
    "posts_read": 26,
-   "median_eng": 12.5,
+   "median_eng": 13,
    "login_wall": false,
    "error": null,
    "standouts": [
     {
      "url": "https://www.facebook.com/TweakTown#img-937565983_1753945880110240_4651362037803",
      "text_head": "TrendForce reports 512Gb TLC wafer spot prices fell 20.46% this week as excess inventory put pressure on sellers. That c",
-     "eng": 731,
-     "multiple_vs_median": 58.48,
+     "eng": 1850,
+     "multiple_vs_median": 142.31,
      "card_worthy": null,
      "qwen_card_worthy": true,
-     "qwen_reason": "SSD price drops directly impact PC builders' wallets.",
+     "qwen_reason": "SSD price drops directly benefit PC builders.",
      "tags": [
       "SSD",
+      "NAND",
       "PC Hardware",
       "Prices"
      ],
-     "story": "TrendForce reports NAND flash spot prices fell 20%, signaling cheaper SSDs for consumers.",
-     "queued": true,
+     "story": "TrendForce reports a 20% drop in NAND flash prices, signaling cheaper SSDs for consumers.",
+     "queued": false,
      "image_url_local_if_any": "file:///desk/fbimg/33d427a8c5.jpg"
+    },
+    {
+     "url": "https://www.facebook.com/TweakTown#img-936089564_1753571713480990_3778404976267",
+     "text_head": "GTA 6 Online may not arrive until summer 2027 at the earliest, sources tell Kotaku. \n… See more",
+     "eng": 1388,
+     "multiple_vs_median": 106.77,
+     "card_worthy": null,
+     "qwen_card_worthy": true,
+     "qwen_reason": "Massive delay sparks debate on Rockstar's development.",
+     "tags": [
+      "GTA 6",
+      "Rockstar",
+      "Gaming News"
+     ],
+     "story": "Sources claim GTA 6 Online release is delayed until Summer 2027.",
+     "queued": true,
+     "image_url_local_if_any": "file:///desk/fbimg/bfeab41451.jpg"
     },
     {
      "url": "https://www.facebook.com/TweakTown#img-933846278_1753338900170938_9157813062010",
      "text_head": "Google researchers estimate up to 13 networked quantum computers could recover a Bitcoin private key in about 21 seconds",
-     "eng": 576,
-     "multiple_vs_median": 46.08,
+     "eng": 586,
+     "multiple_vs_median": 45.08,
      "card_worthy": null,
      "qwen_card_worthy": true,
-     "qwen_reason": "Quantum threat to Bitcoin sparks massive debate.",
+     "qwen_reason": "Quantum threat to crypto sparks massive debate.",
      "tags": [
-      "quantum computing",
-      "bitcoin",
-      "security",
-      "google"
+      "Quantum Computing",
+      "Bitcoin",
+      "Cybersecurity"
      ],
      "story": "Google researchers estimate 13 networked quantum computers could crack Bitcoin keys in 21 seconds.",
      "queued": false,
      "image_url_local_if_any": "file:///desk/fbimg/2713f5a632.jpg"
-    },
-    {
-     "url": "https://www.facebook.com/TweakTown#img-935311024_1753799226791572_4924175142662",
-     "text_head": "Marathon's Symbiosis update sent its Steam concurrent-player count up 1,341% from the day before it launched, according ",
-     "eng": 370,
-     "multiple_vs_median": 29.6,
-     "card_worthy": null,
-     "qwen_card_worthy": true,
-     "qwen_reason": "Massive player surge proves Bungie's comeback is real.",
-     "tags": [
-      "Bungie",
-      "Marathon",
-      "Steam",
-      "Gaming"
-     ],
-     "story": "Marathon's Symbiosis update drove a 1,341% concurrent player spike on Steam.",
-     "queued": true,
-     "image_url_local_if_any": "file:///desk/fbimg/e5bb6110b7.jpg"
     }
    ]
   },
   {
    "name": "VideoCardz",
    "url": "https://www.facebook.com/VideoCardz/",
-   "posts_read": 31,
-   "median_eng": 21,
+   "posts_read": 29,
+   "median_eng": 27,
    "login_wall": false,
    "error": null,
    "standouts": [
     {
      "url": "https://www.facebook.com/VideoCardz/posts/pfbid0jBs6egLyaQehMiaCMKUT4akMov7yohy8Effb3Wdf8NYXMneRUzuJU3sxmRwJaM8Al",
      "text_head": "Radeon RX 9070 catches up with RTX 5070 in ray tracing after 21 months \nhttps://videocardz.com/.../radeon-rx-9070-catche",
-     "eng": 302,
-     "multiple_vs_median": 14.38,
+     "eng": 325,
+     "multiple_vs_median": 12.04,
      "card_worthy": null,
      "qwen_card_worthy": false,
      "qwen_reason": "RX 9070 does not exist; this is fake news.",
      "tags": [
       "fake news",
       "AMD",
-      "Nvidia",
-      "GPU"
+      "Nvidia"
      ],
-     "story": "False claim that a non-existent RX 9070 beats RTX 5070.",
+     "story": "False claim that Radeon RX 9070 matches RTX 5070 ray tracing.",
      "queued": false,
      "image_url_local_if_any": "file:///desk/fbimg/76141acf4b.jpg"
+    },
+    {
+     "url": "https://www.facebook.com/VideoCardz/posts/pfbid0W1q8YpDghiGHMiFC3xzJ3wzxymTp9up3RqUeeREZmnGcXinJ3gQjH88biP164pf3l",
+     "text_head": "NVIDIA finally launches Reflex 2 after 23 months, supports all GeForce RTX GPUs \nhttps://videocardz.com/.../nvidia-final",
+     "eng": 293,
+     "multiple_vs_median": 10.85,
+     "card_worthy": null,
+     "qwen_card_worthy": true,
+     "qwen_reason": "Nvidia finally delivers promised tech, sparking debate on value.",
+     "tags": [
+      "Nvidia",
+      "Reflex 2",
+      "PC Gaming",
+      "Latency"
+     ],
+     "story": "Nvidia launches Reflex 2 for all RTX GPUs, finally delivering promised latency tech.",
+     "queued": true,
+     "image_url_local_if_any": "file:///desk/fbimg/0fae7f74d6.jpg"
     }
    ]
   },
   {
    "name": "UFD Tech",
    "url": "https://www.facebook.com/UFDTech",
-   "posts_read": 14,
-   "median_eng": 10.5,
+   "posts_read": 15,
+   "median_eng": 11,
    "login_wall": false,
    "error": null,
    "standouts": []
@@ -172,66 +187,66 @@
    "name": "Meme Extreme",
    "url": "https://www.facebook.com/memeextremeofficial",
    "posts_read": 22,
-   "median_eng": 162.5,
+   "median_eng": 200,
    "login_wall": false,
    "error": null,
    "standouts": [
     {
      "url": "https://www.facebook.com/memeextremeofficial/posts/pfbid02tHZoTWgiBwpBp5NcPFfWxP4Qu43Fwtt1YSceZiawoRCKoMmt4NH89PpfLSX8hqC3l",
      "text_head": "The upcoming Fable reboot will feature around 15–20 hours of main story content and an equal amount of side content, Pla",
-     "eng": 4814,
-     "multiple_vs_median": 29.62,
+     "eng": 5451,
+     "multiple_vs_median": 27.25,
      "card_worthy": null,
      "qwen_card_worthy": true,
-     "qwen_reason": "Fable length debate sparks gamer arguments.",
+     "qwen_reason": "Fable game length sparks debate on value and scope.",
      "tags": [
       "Fable",
       "Playground Games",
-      "Game Length"
+      "Game Length",
+      "Xbox"
      ],
-     "story": "Playground Games confirms Fable reboot features 15-20 hours of main story and equal side content.",
+     "story": "Playground Games confirms Fable reboot will have 15-20 hours of main story and equal side content.",
      "queued": false,
      "image_url_local_if_any": "file:///desk/fbimg/b504b6a4e8.jpg"
     },
     {
      "url": "https://www.facebook.com/memeextremeofficial/posts/pfbid02c5V9iBZpd9NRuQrngx7fRD58w97Km6bANXKP2UzkWQUipBETSpfiaJ5kGseuiu7xl",
      "text_head": "According to some GTA 6 players, Rockstar has created another iconic character in Raul Bautista, who they consider the b",
-     "eng": 2368,
-     "multiple_vs_median": 14.57,
+     "eng": 2576,
+     "multiple_vs_median": 12.88,
      "card_worthy": null,
      "qwen_card_worthy": false,
-     "qwen_reason": "Premature speculation, not real news or event.",
+     "qwen_reason": "Premature character praise before game release is not real news.",
      "tags": [
-      "gta 6",
-      "rockstar",
-      "raul"
+      "GTA 6",
+      "Rockstar"
      ],
-     "story": "Players claim GTA 6 character Raul is an iconic best character.",
+     "story": "Fans claim GTA 6 character Raul is an iconic best character.",
      "queued": false,
      "image_url_local_if_any": "file:///desk/fbimg/5a41d323f4.jpg"
     },
     {
-     "url": "https://www.facebook.com/memeextremeofficial/posts/pfbid02YpmenjkAZRJN2wwB8QYoodHFcKfb6ZEtjoLFwaJQrNwfdbJQvSQao9gh8E3YKFbxl",
-     "text_head": "Owning a private jet in GTA 6 is completely free thanks to a hidden unlock discovered by players \n… See more",
-     "eng": 1784,
-     "multiple_vs_median": 10.98,
+     "url": "https://www.facebook.com/memeextremeofficial/posts/pfbid023qo8ntvZRqjHYeivrfzZWKR8QU3u3VKfvuPZNTKMprvVaz7raeaTNJZpjMg4MTJl",
+     "text_head": "One GTA 6 player reached the end of the main story after 45 hours with his recorded kill count still sitting at zero \n… ",
+     "eng": 1843,
+     "multiple_vs_median": 9.21,
      "card_worthy": null,
      "qwen_card_worthy": false,
-     "qwen_reason": "It is a game mechanic, not real news or a company controversy.",
+     "qwen_reason": "GTA 6 is not yet released, making this story factually impossible.",
      "tags": [
       "GTA 6",
-      "Gaming"
+      "gaming news"
      ],
-     "story": "GTA 6 players found a way to unlock a private jet for free.",
+     "story": "False claim about a GTA 6 player completing the game without violence.",
      "queued": false,
-     "image_url_local_if_any": "file:///desk/fbimg/140567ffbc.jpg"
+     "image_url_local_if_any": "file:///desk/fbimg/83a766d9c1.jpg"
     }
    ]
   },
   {
    "name": "eTeknix.com",
    "url": "https://www.facebook.com/eTeknix",
-   "posts_read": 23,
+   "posts_read": 22,
    "median_eng": 3,
    "login_wall": false,
    "error": null,
@@ -239,11 +254,11 @@
     {
      "url": "https://www.facebook.com/eTeknix#img-929894960_2588910228253734_4319853349669",
      "text_head": "Intel Core Ultra 9 4950K Shows Up on Geekbench \n… See more",
-     "eng": 286,
-     "multiple_vs_median": 95.33,
+     "eng": 326,
+     "multiple_vs_median": 108.67,
      "card_worthy": null,
      "qwen_card_worthy": true,
-     "qwen_reason": "Intel benchmark leak sparks AMD vs Intel debate.",
+     "qwen_reason": "Intel benchmark leak sparks AMD vs Intel rivalry.",
      "tags": [
       "Intel",
       "Geekbench",
@@ -259,7 +274,7 @@
    "name": "It's FOSS",
    "url": "https://www.facebook.com/itsfoss",
    "posts_read": 23,
-   "median_eng": 423,
+   "median_eng": 362,
    "login_wall": false,
    "error": null,
    "standouts": [
@@ -267,53 +282,52 @@
      "url": "https://www.facebook.com/itsfoss/posts/pfbid037KJNTyT8WGCiBJzqttzVv2PMNqjbF6oZF4ubPZedF8f1pX8cwtmnprLhsgqiftfBl",
      "text_head": "Lenovo has developed a new open-source Linux kernel driver for its upcoming 2027 ThinkPad, ThinkStation, and ThinkCenter",
      "eng": 7007,
-     "multiple_vs_median": 16.57,
+     "multiple_vs_median": 19.36,
      "card_worthy": null,
      "qwen_card_worthy": true,
      "qwen_reason": "Lenovo's Linux driver move sparks Windows vs Linux debate.",
      "tags": [
       "Lenovo",
       "Linux",
-      "Drivers",
-      "ThinkPad"
+      "ThinkPad",
+      "Drivers"
      ],
-     "story": "Lenovo developing native Linux drivers for 2027 hardware.",
+     "story": "Lenovo developing native Linux drivers for 2027 ThinkPads.",
      "queued": false,
      "image_url_local_if_any": "file:///desk/fbimg/016c34ecd5.jpg"
     },
     {
      "url": "https://www.facebook.com/itsfoss/posts/pfbid0u9uwqQA5SPpTU4rFwr9Q6NbXgRtDcTemTg8Sd7KkKZyViGTurEkXos6eijoYaQKwl",
      "text_head": "LibreOffice is gaining serious momentum as Europe looks to reduce its dependence on US tech giants. \n… See more",
-     "eng": 5854,
-     "multiple_vs_median": 13.84,
+     "eng": 5977,
+     "multiple_vs_median": 16.51,
      "card_worthy": null,
      "qwen_card_worthy": true,
-     "qwen_reason": "LibreOffice surge fits PC software and anti-US tech sentiment.",
+     "qwen_reason": "LibreOffice surge fits PC hardware and big tech rivalry.",
      "tags": [
       "LibreOffice",
       "Europe",
-      "Open Source",
-      "Software"
+      "Open Source"
      ],
-     "story": "LibreOffice downloads and donations surge as Europe moves away from US tech.",
+     "story": "LibreOffice downloads and donations surge as Europe reduces US tech dependence.",
      "queued": false,
      "image_url_local_if_any": "file:///desk/fbimg/5273464f8f.jpg"
     },
     {
      "url": "https://www.facebook.com/itsfoss/posts/pfbid0LCdKwGuECiKepYCfpDnXCo6eRaYeBtNhBvwLN6BDuMM31suKGiBzkF3xHP8xNEQml",
      "text_head": "Linus Torvalds has finally fixed a Wi-Fi issue that plagued his Dell XPS 13 for years by simply changing a driver settin",
-     "eng": 3618,
-     "multiple_vs_median": 8.55,
+     "eng": 3832,
+     "multiple_vs_median": 10.59,
      "card_worthy": null,
      "qwen_card_worthy": true,
-     "qwen_reason": "Linus, Dell, and Linux drivers spark debate.",
+     "qwen_reason": "Linus, Dell, and Linux driver debates spark immediate community arguments.",
      "tags": [
       "Linus Torvalds",
       "Dell",
       "Linux",
       "Drivers"
      ],
-     "story": "Linus Torvalds fixed his Dell XPS Wi-Fi issues by changing a driver setting from false to true.",
+     "story": "Linus Torvalds fixed his Dell XPS Wi-Fi issues by changing a single driver setting from false to true.",
      "queued": false,
      "image_url_local_if_any": "file:///desk/fbimg/ce8b84f8a4.jpg"
     }
@@ -322,60 +336,57 @@
   {
    "name": "Dexerto",
    "url": "https://www.facebook.com/Dexerto",
-   "posts_read": 28,
-   "median_eng": 412,
+   "posts_read": 30,
+   "median_eng": 381,
    "login_wall": false,
    "error": null,
    "standouts": [
     {
      "url": "https://www.facebook.com/Dexerto#img-935030715_1757220365961147_6802273198759",
      "text_head": "A game where you take shots with an anime demon girl to save your soul has sold over 500,000 copies on Steam… See more",
-     "eng": 3140,
-     "multiple_vs_median": 7.62,
+     "eng": 3245,
+     "multiple_vs_median": 8.52,
      "card_worthy": null,
-     "qwen_card_worthy": true,
-     "qwen_reason": "Anime game sales success sparks debate on genre popularity.",
+     "qwen_card_worthy": false,
+     "qwen_reason": "Pure gaming news, no hardware or tech industry angle.",
      "tags": [
-      "PC Gaming",
-      "Steam Sales",
-      "Anime Games"
+      "gaming",
+      "steam"
      ],
-     "story": "Anime demon girl shooter sells 500k copies on Steam.",
+     "story": "Anime demon girl shooter game sells 500k copies on Steam.",
      "queued": false,
      "image_url_local_if_any": "file:///desk/fbimg/029e0e2ef9.jpg"
     },
     {
      "url": "https://www.facebook.com/Dexerto#img-933741260_1202211025567067_2753624058835",
      "text_head": "A new Umamusume browser game lets you direct your own horse girl concert… See more",
-     "eng": 2450,
-     "multiple_vs_median": 5.95,
+     "eng": 2565,
+     "multiple_vs_median": 6.73,
      "card_worthy": null,
      "qwen_card_worthy": false,
-     "qwen_reason": "Anime game news, not PC hardware or tech industry news.",
+     "qwen_reason": "Anime game news, not hardware or big tech.",
      "tags": [
       "umamusume",
-      "browser game",
-      "anime"
+      "gaming"
      ],
-     "story": "New browser game based on the horse girl anime franchise Umamusume.",
+     "story": "New browser game lets players direct horse girl concerts.",
      "queued": false,
      "image_url_local_if_any": "file:///desk/fbimg/62a46944e2.jpg"
     },
     {
      "url": "https://www.facebook.com/Dexerto#img-932393817_1193150979810854_4933671283344",
      "text_head": "An 11-year-old girl’s obsession with Pokemon saved her from a mountain lion encounter on her way to school… See more",
-     "eng": 1673,
-     "multiple_vs_median": 4.06,
+     "eng": 1676,
+     "multiple_vs_median": 4.4,
      "card_worthy": null,
      "qwen_card_worthy": false,
-     "qwen_reason": "Not in lane: general news, not PC hardware or gaming.",
+     "qwen_reason": "Not in PC hardware, gaming, or big tech lane.",
      "tags": [
       "wildlife",
-      "viral",
-      "human interest"
+      "news"
      ],
      "story": "A girl's Pokemon obsession saved her from a mountain lion.",
-     "queued": true,
+     "queued": false,
      "image_url_local_if_any": "file:///desk/fbimg/9ea913cbf5.jpg"
     }
    ]
@@ -383,61 +394,61 @@
   {
    "name": "IGN",
    "url": "https://www.facebook.com/ign",
-   "posts_read": 23,
-   "median_eng": 132,
+   "posts_read": 22,
+   "median_eng": 190,
    "login_wall": false,
    "error": null,
    "standouts": [
     {
-     "url": "https://www.facebook.com/ign#img-933741261_2228412934769902_8805842751819",
-     "text_head": "Leon Kennedy has officially made his way into the list of Pornhub’s most-searched video game characters of 2026, alongsi",
-     "eng": 1493,
-     "multiple_vs_median": 11.31,
+     "url": "https://www.facebook.com/ign#img-933471655_1544737404185788_3746312712731",
+     "text_head": "We have confirmation that Iman Vellani will return as Ms. Marvel in Doomsday. Link in comments for more.",
+     "eng": 2122,
+     "multiple_vs_median": 11.17,
      "card_worthy": null,
      "qwen_card_worthy": false,
-     "qwen_reason": "Pornhub search stats are not PC hardware or tech news.",
+     "qwen_reason": "Purely movie news, not PC hardware or gaming.",
      "tags": [
-      "gaming",
-      "internet culture",
-      "resident evil"
+      "Marvel",
+      "Cinema"
      ],
-     "story": "Leon Kennedy and Lucia Caminos ranked on Pornhub's 2026 search list.",
+     "story": "Iman Vellani confirmed to return as Ms. Marvel in Avengers: Doomsday.",
+     "queued": true,
+     "image_url_local_if_any": "file:///desk/fbimg/6870808c0f.jpg"
+    },
+    {
+     "url": "https://www.facebook.com/ign#img-933741261_2228412934769902_8805842751819",
+     "text_head": "Leon Kennedy has officially made his way into the list of Pornhub’s most-searched video game characters of 2026, alongsi",
+     "eng": 1821,
+     "multiple_vs_median": 9.58,
+     "card_worthy": null,
+     "qwen_card_worthy": false,
+     "qwen_reason": "Pornhub search stats are not PC hardware or big tech news.",
+     "tags": [
+      "Resident Evil",
+      "Pornhub",
+      "Leon Kennedy"
+     ],
+     "story": "Leon Kennedy and Lucia Caminos appear on Pornhub's 2026 top game character list.",
      "queued": false,
      "image_url_local_if_any": "file:///desk/fbimg/5ea377fab3.jpg"
     },
     {
-     "url": "https://www.facebook.com/ign#img-936722237_1148403428058278_1946608161759",
-     "text_head": "South of Midnight is getting its very own TV series courtesy of a partnership between developer Compulsion Games and Hig",
-     "eng": 1287,
-     "multiple_vs_median": 9.75,
+     "url": "https://www.facebook.com/ign#img-929522337_29904136072552484_298996784332",
+     "text_head": "Microsoft has reportedly leaked a trailer and screenshots of the Star Wars: Knights of the Old Republic remake, which, g",
+     "eng": 1119,
+     "multiple_vs_median": 5.89,
      "card_worthy": null,
-     "qwen_card_worthy": false,
-     "qwen_reason": "TV series news is explicitly excluded from the card criteria.",
+     "qwen_card_worthy": true,
+     "qwen_reason": "Microsoft leak sparks debate on Star Wars remake timing.",
      "tags": [
-      "South of Midnight",
-      "TV Adaptation",
-      "Compulsion Games"
+      "Microsoft",
+      "Star Wars KOTOR",
+      "GameLeaks",
+      "PCGaming"
      ],
-     "story": "South of Midnight game getting a TV series produced by the Obamas.",
-     "queued": false,
-     "image_url_local_if_any": "file:///desk/fbimg/d87edb7902.jpg"
-    },
-    {
-     "url": "https://www.facebook.com/ign#img-939417357_985346421053120_44708806036180",
-     "text_head": "Michael Waldron, series creator on the Disney+ Loki series, has officially been tapped to write and direct a Nova film f",
-     "eng": 1085,
-     "multiple_vs_median": 8.22,
-     "card_worthy": null,
-     "qwen_card_worthy": false,
-     "qwen_reason": "Movie news, not PC hardware or tech.",
-     "tags": [
-      "MCU",
-      "Nova",
-      "Loki"
-     ],
-     "story": "Loki creator Michael Waldron to write and direct Nova film.",
-     "queued": false,
-     "image_url_local_if_any": "file:///desk/fbimg/e2f9c40b59.jpg"
+     "story": "Microsoft reportedly leaked the KOTOR remake trailer ahead of Game Awards 2026.",
+     "queued": true,
+     "image_url_local_if_any": "file:///desk/fbimg/59fe5299a2.jpg"
     }
    ]
   },
@@ -445,52 +456,53 @@
    "name": "PC Gamer",
    "url": "https://www.facebook.com/pcgamermagazine",
    "posts_read": 21,
-   "median_eng": 52,
+   "median_eng": 53,
    "login_wall": false,
    "error": null,
    "standouts": [
     {
      "url": "https://www.facebook.com/pcgamermagazine#img-944571350_1740463527785002_7498591378867",
      "text_head": "PlayerUnknown Productions, the studio founded in 2021 by PUBG creator Brendan Greene, is no more—and, as it turns out, h",
-     "eng": 5725,
-     "multiple_vs_median": 110.1,
+     "eng": 5832,
+     "multiple_vs_median": 110.04,
      "card_worthy": null,
      "qwen_card_worthy": true,
-     "qwen_reason": "PUBG creator's studio bankruptcy sparks industry debate.",
+     "qwen_reason": "PUBG creator's studio bankruptcy sparks debate.",
      "tags": [
       "PUBG",
       "Studio Closure",
       "Brendan Greene"
      ],
-     "story": "PlayerUnknown Productions quietly filed for bankruptcy and ceased operations in August.",
+     "story": "PlayerUnknown Productions filed for bankruptcy and ceased operations in August.",
      "queued": false,
      "image_url_local_if_any": "file:///desk/fbimg/13a5067b89.jpg"
     },
     {
      "url": "https://www.facebook.com/pcgamermagazine#img-938072210_1140517508962224_4676274856999",
      "text_head": "Warframe creative director says it'll be playable even if hardware manufacturers 'abandon the gaming consumer altogether",
-     "eng": 1454,
-     "multiple_vs_median": 27.96,
+     "eng": 1456,
+     "multiple_vs_median": 27.47,
      "card_worthy": null,
      "qwen_card_worthy": true,
-     "qwen_reason": "Hardware pessimism sparks debate on PC gaming's future.",
+     "qwen_reason": "Hardware makers abandoning gamers sparks debate.",
      "tags": [
       "Warframe",
       "PC Gaming",
-      "Hardware"
+      "Hardware",
+      "Controversy"
      ],
-     "story": "Warframe director claims gaming survives even if hardware makers abandon consumers.",
+     "story": "Warframe director claims game survives if hardware makers quit gaming.",
      "queued": false,
      "image_url_local_if_any": "file:///desk/fbimg/e66d3ea125.jpg"
     },
     {
      "url": "https://www.facebook.com/pcgamermagazine#img-933165324_3362069053980023_7451912421365",
      "text_head": "5 years, 10 months, and over 700 documents later, a lawsuit against Valve will finally be going to court for a jury tria",
-     "eng": 1120,
-     "multiple_vs_median": 21.54,
+     "eng": 1248,
+     "multiple_vs_median": 23.55,
      "card_worthy": null,
      "qwen_card_worthy": true,
-     "qwen_reason": "Valve lawsuit sparks debate on platform monopolies.",
+     "qwen_reason": "Valve lawsuit trial sparks debate on anti-competitive practices.",
      "tags": [
       "Valve",
       "Steam",
@@ -498,7 +510,7 @@
       "Lawsuit"
      ],
      "story": "Valve faces a jury trial in a major antitrust lawsuit.",
-     "queued": true,
+     "queued": false,
      "image_url_local_if_any": "file:///desk/fbimg/e9ce8790d3.jpg"
     }
    ]
@@ -507,7 +519,7 @@
    "name": "Tom's Hardware",
    "url": "https://www.facebook.com/tomshardware",
    "posts_read": 27,
-   "median_eng": 3,
+   "median_eng": 8,
    "login_wall": false,
    "error": null,
    "standouts": []
@@ -515,23 +527,23 @@
   {
    "name": "Wccftech",
    "url": "https://www.facebook.com/wccftech",
-   "posts_read": 26,
-   "median_eng": 623,
+   "posts_read": 27,
+   "median_eng": 626,
    "login_wall": false,
    "error": null,
    "standouts": [
     {
      "url": "https://www.facebook.com/wccftech#img-930595386_1902960440696173_9710326934793",
      "text_head": "The user used Claude AI to remove unnecessary pre-installed apps and bloatware from a Xiaomi phone and turn it into a mu",
-     "eng": 30918,
-     "multiple_vs_median": 49.63,
+     "eng": 31018,
+     "multiple_vs_median": 49.55,
      "card_worthy": null,
      "qwen_card_worthy": false,
-     "qwen_reason": "Mobile phone news is outside Zack Shutt's PC hardware and gaming lane.",
+     "qwen_reason": "Mobile news is outside Zack Shutt's PC hardware and gaming lane.",
      "tags": [
       "mobile",
       "AI",
-      "tech tips"
+      "bloatware"
      ],
      "story": "User used Claude AI to simplify a Xiaomi phone for grandparents.",
      "queued": false,
@@ -540,33 +552,32 @@
     {
      "url": "https://www.facebook.com/wccftech#img-935705421_2225959361646078_7495204204735",
      "text_head": "A PC builder came up with an unusual way to cool a rear-mounted M.2 SSD, stacking 14 thermal pads on top of each other. ",
-     "eng": 22629,
-     "multiple_vs_median": 36.32,
+     "eng": 25184,
+     "multiple_vs_median": 40.23,
      "card_worthy": null,
      "qwen_card_worthy": true,
-     "qwen_reason": "Unconventional cooling hack sparks debate on thermal pad stacking.",
+     "qwen_reason": "Absurd thermal pad stacking sparks debate on PC building.",
      "tags": [
       "PC Hardware",
-      "Cooling",
       "M.2 SSD",
-      "PC Building"
+      "Thermal Mods"
      ],
-     "story": "PC builder stacks 14 thermal pads on an M.2 SSD to cut temperatures by 36°C.",
+     "story": "PC builder stacks 14 thermal pads on M.2 SSD to cut temps by 36°C.",
      "queued": false,
      "image_url_local_if_any": "file:///desk/fbimg/19271377f4.jpg"
     },
     {
      "url": "https://www.facebook.com/wccftech#img-933880962_1730368788801035_6325255620966",
      "text_head": "A modder has upgraded a $30 NVIDIA GTX 970 from 4GB to 8GB of VRAM using eight replacement memory chips and a household ",
-     "eng": 11149,
-     "multiple_vs_median": 17.9,
+     "eng": 11154,
+     "multiple_vs_median": 17.82,
      "card_worthy": null,
      "qwen_card_worthy": true,
-     "qwen_reason": "GTX 970 modding sparks debate on hardware ethics.",
+     "qwen_reason": "GTX 970 modding sparks debate on value and feasibility.",
      "tags": [
       "Nvidia",
       "Modding",
-      "Gaming"
+      "GTX 970"
      ],
      "story": "Modder upgrades GTX 970 VRAM using a clothes iron.",
      "queued": false,
@@ -586,8 +597,8 @@
   {
    "name": "The Verge",
    "url": "https://www.facebook.com/verge",
-   "posts_read": 24,
-   "median_eng": 10,
+   "posts_read": 23,
+   "median_eng": 6,
    "login_wall": false,
    "error": null,
    "standouts": []
@@ -596,58 +607,24 @@
    "name": "Kotaku",
    "url": "https://www.facebook.com/kotaku",
    "posts_read": 25,
-   "median_eng": 27,
+   "median_eng": 9,
    "login_wall": false,
    "error": null,
    "standouts": [
     {
-     "url": "https://www.facebook.com/kotaku/posts/pfbid02bvXitL3Cf3grnWn6XyqNuny4MzDerTQ6VLghRAbi2CC4TrPzpwZeWXFWyCLwnzQKl",
-     "text_head": "California Kid Says She Didn’t Notice A Mountain Lion On Her Way To School Because She Was Too Busy Thinking About Pokém",
-     "eng": 5812,
-     "multiple_vs_median": 215.26,
-     "card_worthy": null,
-     "qwen_card_worthy": false,
-     "qwen_reason": "Not PC hardware, gaming news, or big tech company news.",
-     "tags": [
-      "viral",
-      "pokemon go",
-      "news"
-     ],
-     "story": "A girl in California didn't notice a mountain lion on her way to school because she was playing Pokemon Go.",
-     "queued": false,
-     "image_url_local_if_any": "file:///desk/fbimg/3928f1a50c.jpg"
-    },
-    {
-     "url": "https://www.facebook.com/kotaku/posts/pfbid02EzLEs4tu3aevE35N3yAt7FiucMdbX2dqEAJRFUerGkKysqA6AhJ5J6G2AKU4XjAcl",
-     "text_head": "Sources: Grand Theft Auto 6′s Multiplayer Mode Might Not Arrive Until Summer 2027 Or Later \n https://l.kotaku.com/Avj366",
-     "eng": 580,
-     "multiple_vs_median": 21.48,
-     "card_worthy": null,
-     "qwen_card_worthy": true,
-     "qwen_reason": "GTA 6 multiplayer delay sparks massive gamer frustration.",
-     "tags": [
-      "GTA 6",
-      "Rockstar",
-      "Gaming News"
-     ],
-     "story": "GTA 6 multiplayer mode delayed until 2027 or later.",
-     "queued": false,
-     "image_url_local_if_any": "file:///desk/fbimg/a2f20785d4.jpg"
-    },
-    {
      "url": "https://www.facebook.com/kotaku#img-933410607_1508898231111783_5744595039294",
      "text_head": "Grand Theft Auto 6 Is Actually A Game About Dealing With Terrible Landlords ",
-     "eng": 307,
-     "multiple_vs_median": 11.37,
+     "eng": 322,
+     "multiple_vs_median": 35.78,
      "card_worthy": null,
      "qwen_card_worthy": false,
-     "qwen_reason": "Satirical meme, not real news or event.",
+     "qwen_reason": "Satire, not real news or event.",
      "tags": [
-      "GTA 6",
-      "meme",
-      "satire"
+      "gaming",
+      "satire",
+      "gta6"
      ],
-     "story": "Kotaku's satirical take on GTA 6's Florida setting.",
+     "story": "Kotaku satirical post claiming GTA 6 is about landlords.",
      "queued": false,
      "image_url_local_if_any": "file:///desk/fbimg/b7f6607257.jpg"
     }
@@ -657,57 +634,57 @@
  "totals": {
   "pages": 15,
   "pages_read": 15,
-  "posts_read": 362,
-  "standouts": 29,
+  "posts_read": 361,
+  "standouts": 28,
   "newly_queued": 5,
   "qwen_card_worthy": 18,
   "login_wall": false
  },
  "newly_queued": [
   {
-   "id": "abe27518a5",
+   "id": "d9e046955f",
    "page": "RammCodes",
-   "url": "https://www.facebook.com/rammcodes#img-933165207_1151937421050912_2197200210947",
-   "eng": 1002,
-   "ratio": 5.22,
+   "url": "https://www.facebook.com/rammcodes/posts/pfbid0tt5Ttn5eyyqwnQv3Mi1qoHiDsSPsbQ6uuHDbe1sTd4GRGioZa5VS8tkRRFg9CtwWl",
+   "eng": 746,
+   "ratio": 4.31,
    "qwen_card_worthy": true,
-   "story": "An uncensored DeepSeek-style AI model is available for mobile phones, raising privacy concerns."
+   "story": "Uncensored Qwen Image 2.1 hits 1M downloads, driving local GPU demand."
   },
   {
-   "id": "33d427a8c5",
+   "id": "bfeab41451",
    "page": "TweakTown",
-   "url": "https://www.facebook.com/TweakTown#img-937565983_1753945880110240_4651362037803",
-   "eng": 731,
-   "ratio": 58.48,
+   "url": "https://www.facebook.com/TweakTown#img-936089564_1753571713480990_3778404976267",
+   "eng": 1388,
+   "ratio": 106.77,
    "qwen_card_worthy": true,
-   "story": "TrendForce reports NAND flash spot prices fell 20%, signaling cheaper SSDs for consumers."
+   "story": "Sources claim GTA 6 Online release is delayed until Summer 2027."
   },
   {
-   "id": "e5bb6110b7",
-   "page": "TweakTown",
-   "url": "https://www.facebook.com/TweakTown#img-935311024_1753799226791572_4924175142662",
-   "eng": 370,
-   "ratio": 29.6,
+   "id": "0fae7f74d6",
+   "page": "VideoCardz",
+   "url": "https://www.facebook.com/VideoCardz/posts/pfbid0W1q8YpDghiGHMiFC3xzJ3wzxymTp9up3RqUeeREZmnGcXinJ3gQjH88biP164pf3l",
+   "eng": 293,
+   "ratio": 10.85,
    "qwen_card_worthy": true,
-   "story": "Marathon's Symbiosis update drove a 1,341% concurrent player spike on Steam."
+   "story": "Nvidia launches Reflex 2 for all RTX GPUs, finally delivering promised latency tech."
   },
   {
-   "id": "9ea913cbf5",
-   "page": "Dexerto",
-   "url": "https://www.facebook.com/Dexerto#img-932393817_1193150979810854_4933671283344",
-   "eng": 1673,
-   "ratio": 4.06,
+   "id": "6870808c0f",
+   "page": "IGN",
+   "url": "https://www.facebook.com/ign#img-933471655_1544737404185788_3746312712731",
+   "eng": 2122,
+   "ratio": 11.17,
    "qwen_card_worthy": false,
-   "story": "A girl's Pokemon obsession saved her from a mountain lion."
+   "story": "Iman Vellani confirmed to return as Ms. Marvel in Avengers: Doomsday."
   },
   {
-   "id": "e9ce8790d3",
-   "page": "PC Gamer",
-   "url": "https://www.facebook.com/pcgamermagazine#img-933165324_3362069053980023_7451912421365",
-   "eng": 1120,
-   "ratio": 21.54,
+   "id": "59fe5299a2",
+   "page": "IGN",
+   "url": "https://www.facebook.com/ign#img-929522337_29904136072552484_298996784332",
+   "eng": 1119,
+   "ratio": 5.89,
    "qwen_card_worthy": true,
-   "story": "Valve faces a jury trial in a major antitrust lawsuit."
+   "story": "Microsoft reportedly leaked the KOTOR remake trailer ahead of Game Awards 2026."
   }
  ]
 }
