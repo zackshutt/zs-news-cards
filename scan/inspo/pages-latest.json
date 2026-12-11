@@ -1,65 +1,64 @@
 {
- "at": "2026-12-11T12:22:43+00:00",
- "at_phoenix": "2026-12-11 05:22 MST",
+ "at": "2026-12-11T16:22:13+00:00",
+ "at_phoenix": "2026-12-11 09:22 MST",
  "by": "Voyager-1 webdesk (~/webdesk-src/fbpages.sh)",
  "note": "card_worthy is null: tools/inspo_fb.js has no card-worthy flag of its own; qwen_card_worthy is V1 qwen's call.",
  "pages": [
   {
    "name": "RammCodes",
    "url": "https://www.facebook.com/rammcodes",
-   "posts_read": 23,
-   "median_eng": 242,
+   "posts_read": 24,
+   "median_eng": 251.5,
    "login_wall": false,
    "error": null,
    "standouts": [
     {
      "url": "https://www.facebook.com/rammcodes/posts/pfbid0s251AovkWHxBCGKRH6ZNaUxfXaBgDJmqHerEXAwxLf1dE8yPL5bLHn2nHXmo2j7dl",
      "text_head": "We gotta gatekeep this sh*t... don't let the non-techies find out \n… See more",
-     "eng": 1532,
-     "multiple_vs_median": 6.33,
+     "eng": 2009,
+     "multiple_vs_median": 7.99,
      "card_worthy": null,
      "qwen_card_worthy": false,
-     "qwen_reason": "Software tool, not hardware or major tech company news.",
+     "qwen_reason": "Software tool, not PC hardware or gaming news.",
      "tags": [
       "Live2D",
       "Software"
      ],
-     "story": "LangCore Live2D Studio is a new open-source tool for creating VTuber models.",
+     "story": "LangCore Live2D Studio software announcement.",
      "queued": false,
      "image_url_local_if_any": "file:///desk/fbimg/9438ee706a.jpg"
     },
     {
      "url": "https://www.facebook.com/rammcodes/posts/pfbid02rnCW5rBDAse9hTCcJnQwVbRjMtztUccoi1LLVy6uJ7y4KJRZceWYbZbyZaNBJv1al",
      "text_head": "THE INTERNET IS A WILD PLACE. \n… See more",
-     "eng": 1242,
-     "multiple_vs_median": 5.13,
+     "eng": 1260,
+     "multiple_vs_median": 5.01,
      "card_worthy": null,
      "qwen_card_worthy": false,
-     "qwen_reason": "Tool review, not news or controversy.",
+     "qwen_reason": "It is a niche software tool, not major hardware or tech news.",
      "tags": [
-      "windows",
-      "software",
-      "macos"
+      "Windows 11",
+      "Software"
      ],
-     "story": "PixelPerch adds macOS Dynamic Island to Windows 11.",
+     "story": "PixelPerch adds a macOS-style Dynamic Island to Windows 11.",
      "queued": false,
      "image_url_local_if_any": "file:///desk/fbimg/3a8b808a8f.jpg"
     },
     {
      "url": "https://www.facebook.com/rammcodes#img-933165207_1151937421050912_2197200210947",
      "text_head": "Wait What??... we really got an uncensored DeepSeek-style model for phones \n… See more",
-     "eng": 1215,
-     "multiple_vs_median": 5.02,
+     "eng": 1237,
+     "multiple_vs_median": 4.92,
      "card_worthy": null,
      "qwen_card_worthy": true,
-     "qwen_reason": "AI model news sparks debate on censorship and ethics.",
+     "qwen_reason": "AI uncensored models spark intense debate on ethics and safety.",
      "tags": [
       "AI",
       "DeepSeek",
       "Uncensored",
       "Tech"
      ],
-     "story": "An uncensored DeepSeek-style AI model for phones is trending.",
+     "story": "An uncensored DeepSeek-style AI model for phones is trending, sparking debate.",
      "queued": false,
      "image_url_local_if_any": "file:///desk/fbimg/abe27518a5.jpg"
     }
@@ -69,42 +68,60 @@
    "name": "TweakTown",
    "url": "https://www.facebook.com/TweakTown",
    "posts_read": 26,
-   "median_eng": 10,
+   "median_eng": 16.5,
    "login_wall": false,
    "error": null,
    "standouts": [
     {
      "url": "https://www.facebook.com/TweakTown#img-936994861_1755042896667205_4161951808004",
      "text_head": "An enthusiast stacked 14 thermal pads behind a motherboard, and the SSD's temperature under load fell from 80C to 44C. \n",
-     "eng": 1382,
-     "multiple_vs_median": 138.2,
+     "eng": 1605,
+     "multiple_vs_median": 97.27,
      "card_worthy": null,
      "qwen_card_worthy": true,
      "qwen_reason": "Absurd mod sparks debate on thermal pad thickness.",
      "tags": [
       "PC Modding",
-      "Thermal Pads",
-      "SSD Cooling"
+      "Thermals",
+      "SSD"
      ],
      "story": "Enthusiast stacks 14 thermal pads behind motherboard SSD to drop temps by 36C.",
-     "queued": true,
+     "queued": false,
      "image_url_local_if_any": "file:///desk/fbimg/d77a02d20a.jpg"
+    },
+    {
+     "url": "https://www.facebook.com/TweakTown#img-938277669_1754985860006242_8187368537453",
+     "text_head": "AMD's RDNA 5 graphics work is getting a memory boost: Linux patches point to 50% more shared memory per compute unit. \nR",
+     "eng": 268,
+     "multiple_vs_median": 16.24,
+     "card_worthy": null,
+     "qwen_card_worthy": true,
+     "qwen_reason": "AMD RDNA 5 leaks spark debate on GPU architecture.",
+     "tags": [
+      "AMD",
+      "RDNA 5",
+      "PC Hardware",
+      "Leaks"
+     ],
+     "story": "Linux patches suggest AMD RDNA 5 gets 50% more shared memory per compute unit.",
+     "queued": true,
+     "image_url_local_if_any": "file:///desk/fbimg/d21473c6ce.jpg"
     },
     {
      "url": "https://www.facebook.com/TweakTown#img-938102268_1754856196685875_4264023422604",
      "text_head": "Intel expects PC demand to fall 10% in 2027, putting annual volume at its lowest since 2005. \nR… See more",
-     "eng": 163,
-     "multiple_vs_median": 16.3,
+     "eng": 214,
+     "multiple_vs_median": 12.97,
      "card_worthy": null,
      "qwen_card_worthy": true,
-     "qwen_reason": "Intel blames memory prices for PC demand drop, sparking debate.",
+     "qwen_reason": "Intel blames memory prices for PC slump, sparking debate.",
      "tags": [
       "Intel",
       "PC Market",
       "Memory Prices"
      ],
-     "story": "Intel predicts PC demand will fall 10% by 2027 due to soaring memory costs.",
-     "queued": true,
+     "story": "Intel warns soaring memory prices will cause PC demand to fall 10% by 2027.",
+     "queued": false,
      "image_url_local_if_any": "file:///desk/fbimg/02be7328d6.jpg"
     }
    ]
@@ -112,8 +129,8 @@
   {
    "name": "VideoCardz",
    "url": "https://www.facebook.com/VideoCardz/",
-   "posts_read": 30,
-   "median_eng": 31.5,
+   "posts_read": 29,
+   "median_eng": 33,
    "login_wall": false,
    "error": null,
    "standouts": [
@@ -121,50 +138,35 @@
      "url": "https://www.facebook.com/VideoCardz/posts/pfbid02ZsGqjV9WZAvsLFuhFNfnWgBHd9h4z71EnCKSRpihsBYCKdj13FzB9FNR3GoTki21l",
      "text_head": "NVIDIA finally launches Reflex 2 after 23 months, supports all GeForce RTX GPUs \nhttps://videocardz.com/.../nvidia-final",
      "eng": 427,
-     "multiple_vs_median": 13.56,
+     "multiple_vs_median": 12.94,
      "card_worthy": null,
      "qwen_card_worthy": true,
-     "qwen_reason": "Nvidia finally delivers Reflex 2 to all RTX cards.",
+     "qwen_reason": "Reflex 2 launch sparks debate over Nvidia's software strategy.",
      "tags": [
       "Nvidia",
       "Reflex 2",
-      "PC Gaming"
+      "PC Gaming",
+      "Latency"
      ],
-     "story": "Nvidia launches Reflex 2 for all RTX GPUs after 23 months.",
+     "story": "Nvidia launches Reflex 2 for all RTX GPUs, cutting latency by half.",
      "queued": false,
      "image_url_local_if_any": "file:///desk/fbimg/427c1831f7.jpg"
     },
     {
-     "url": "https://www.facebook.com/VideoCardz/posts/pfbid02o3JoqMGoRy6TZZG5kGPaAaK3MfC5DAmAR3ymPJ2fSc5vHGP48hSyNoMVNgpFjeFxl",
-     "text_head": "Radeon RX 9070 catches up with RTX 5070 in ray tracing after 21 months \nhttps://videocardz.com/.../radeon-rx-9070-catche",
-     "eng": 357,
-     "multiple_vs_median": 11.33,
-     "card_worthy": null,
-     "qwen_card_worthy": false,
-     "qwen_reason": "RX 9070 does not exist; story is fake news.",
-     "tags": [
-      "fake news",
-      "AMD",
-      "Nvidia"
-     ],
-     "story": "False claim that a non-existent RX 9070 beats RTX 5070.",
-     "queued": false,
-     "image_url_local_if_any": "file:///desk/fbimg/cae50d58b0.jpg"
-    },
-    {
      "url": "https://www.facebook.com/VideoCardz/posts/pfbid02XrrbfSbkuu9tWM9ao31hvwxoeFTwZEqgFFt6F6pMRLeLSvcby36FwMRoTJmkY8kgl",
      "text_head": "NVIDIA reportedly restarting GeForce RTX 3070 Ti production \nhttps://videocardz.com/.../nvidia-reportedly-restarting...",
-     "eng": 298,
-     "multiple_vs_median": 9.46,
+     "eng": 301,
+     "multiple_vs_median": 9.12,
      "card_worthy": null,
      "qwen_card_worthy": true,
-     "qwen_reason": "Nvidia restarting old GPU production sparks immediate debate.",
+     "qwen_reason": "Nvidia restarting old GPU production sparks immediate debate on value.",
      "tags": [
       "Nvidia",
       "RTX 3070 Ti",
-      "GPU Prices"
+      "GPU Prices",
+      "PC Hardware"
      ],
-     "story": "Nvidia reportedly restarting RTX 3070 Ti production.",
+     "story": "Nvidia reportedly restarting RTX 3070 Ti production, sparking debate on value.",
      "queued": false,
      "image_url_local_if_any": "file:///desk/fbimg/d395b08b1c.jpg"
     }
@@ -174,7 +176,7 @@
    "name": "UFD Tech",
    "url": "https://www.facebook.com/UFDTech",
    "posts_read": 18,
-   "median_eng": 5,
+   "median_eng": 6,
    "login_wall": false,
    "error": null,
    "standouts": []
@@ -183,18 +185,18 @@
    "name": "Meme Extreme",
    "url": "https://www.facebook.com/memeextremeofficial",
    "posts_read": 22,
-   "median_eng": 200,
+   "median_eng": 174,
    "login_wall": false,
    "error": null,
    "standouts": [
     {
      "url": "https://www.facebook.com/memeextremeofficial/posts/pfbid0pFy5yhV9Wwn2msmTkJk6VpuwJoTNMArWPvvF2GajgM1uzDJMB6CGQMxP9NGzwGbfl",
      "text_head": "The upcoming Fable reboot will feature around 15–20 hours of main story content and an equal amount of side content, Pla",
-     "eng": 7159,
-     "multiple_vs_median": 35.8,
+     "eng": 7301,
+     "multiple_vs_median": 41.96,
      "card_worthy": null,
      "qwen_card_worthy": true,
-     "qwen_reason": "Fable length sparks debate on value and scope.",
+     "qwen_reason": "Fable length sparks debate on game value and scope.",
      "tags": [
       "Fable",
       "Playground Games",
@@ -208,8 +210,8 @@
     {
      "url": "https://www.facebook.com/memeextremeofficial/posts/pfbid0ucfr4Hhxj6VeAMr5duz5iwK7taZMcPLwFZR46KseqQfQCMTvuTCkNTL6ZvE3fhKjl",
      "text_head": "Rockstar's GTA 6 was Obsession actress Inde Navarrette's choice of distraction as she tried to calm her nerves before th",
-     "eng": 3491,
-     "multiple_vs_median": 17.45,
+     "eng": 3695,
+     "multiple_vs_median": 21.24,
      "card_worthy": null,
      "qwen_card_worthy": false,
      "qwen_reason": "Celebrity news, not hardware or industry news.",
@@ -224,17 +226,16 @@
     {
      "url": "https://www.facebook.com/memeextremeofficial/posts/pfbid0YXqxo1wTmrrV3gnYYSB7AuiZ8gJgpuEhVgBLNfdniSbHC7gHxTcXW2kX7yK2Lkynl",
      "text_head": "According to some GTA 6 players, Rockstar has created another iconic character in Raul Bautista, who they consider the b",
-     "eng": 2584,
-     "multiple_vs_median": 12.92,
+     "eng": 2585,
+     "multiple_vs_median": 14.86,
      "card_worthy": null,
      "qwen_card_worthy": false,
-     "qwen_reason": "Trailer drop, not real news or event.",
+     "qwen_reason": "Speculation on unreleased game characters is not real news.",
      "tags": [
       "GTA 6",
-      "Rockstar",
-      "Raul"
+      "Rockstar"
      ],
-     "story": "GTA 6 trailer shows Raul character.",
+     "story": "Players speculate Raul is a top GTA 6 character.",
      "queued": false,
      "image_url_local_if_any": "file:///desk/fbimg/1723951c2a.jpg"
     }
@@ -243,8 +244,8 @@
   {
    "name": "eTeknix.com",
    "url": "https://www.facebook.com/eTeknix",
-   "posts_read": 24,
-   "median_eng": 3,
+   "posts_read": 25,
+   "median_eng": 4,
    "login_wall": false,
    "error": null,
    "standouts": [
@@ -252,16 +253,17 @@
      "url": "https://www.facebook.com/eTeknix#img-929894960_2588910228253734_4319853349669",
      "text_head": "Intel Core Ultra 9 4950K Shows Up on Geekbench \n… See more",
      "eng": 351,
-     "multiple_vs_median": 117.0,
+     "multiple_vs_median": 87.75,
      "card_worthy": null,
      "qwen_card_worthy": true,
-     "qwen_reason": "Intel benchmark leak sparks AMD vs Intel debate.",
+     "qwen_reason": "Intel benchmark leak sparks AMD vs Intel rivalry.",
      "tags": [
       "Intel",
-      "Geekbench",
-      "CPU"
+      "AMD",
+      "CPU",
+      "Geekbench"
      ],
-     "story": "Intel Core Ultra 9 4950K benchmark results surfaced online.",
+     "story": "Intel Core Ultra 9 4950K benchmark leak fuels CPU war debate.",
      "queued": false,
      "image_url_local_if_any": "file:///desk/fbimg/b9ec15b52f.jpg"
     }
@@ -270,24 +272,24 @@
   {
    "name": "It's FOSS",
    "url": "https://www.facebook.com/itsfoss",
-   "posts_read": 22,
-   "median_eng": 468,
+   "posts_read": 23,
+   "median_eng": 439,
    "login_wall": false,
    "error": null,
    "standouts": [
     {
      "url": "https://www.facebook.com/itsfoss/posts/pfbid023HhezAFZqMi2WVyoShi9HSoQvjzQEiHkTEwMgLU1o9R2G1qmHUkKajpP7JLiVuMcl",
      "text_head": "Lenovo has developed a new open-source Linux kernel driver for its upcoming 2027 ThinkPad, ThinkStation, and ThinkCenter",
-     "eng": 7008,
-     "multiple_vs_median": 14.97,
+     "eng": 7009,
+     "multiple_vs_median": 15.97,
      "card_worthy": null,
      "qwen_card_worthy": true,
      "qwen_reason": "Lenovo's Linux driver move sparks Windows vs Linux debate.",
      "tags": [
-      "Lenovo",
       "Linux",
+      "Lenovo",
       "ThinkPad",
-      "Drivers"
+      "Open Source"
      ],
      "story": "Lenovo developing native Linux drivers for 2027 hardware.",
      "queued": false,
@@ -296,36 +298,36 @@
     {
      "url": "https://www.facebook.com/itsfoss/posts/pfbid02y1Mf255uHpi7MwHgsZ5vimQrUMVXhXbAnSVsfDVL9cdxPHDEixU1yVoCr9xgsKmpl",
      "text_head": "LibreOffice is gaining serious momentum as Europe looks to reduce its dependence on US tech giants. \n… See more",
-     "eng": 6550,
-     "multiple_vs_median": 14.0,
+     "eng": 6553,
+     "multiple_vs_median": 14.93,
      "card_worthy": null,
      "qwen_card_worthy": true,
-     "qwen_reason": "LibreOffice surge ties to EU tech independence and US rivalry.",
+     "qwen_reason": "LibreOffice surge vs US tech giants sparks debate.",
      "tags": [
       "LibreOffice",
-      "EU tech policy",
-      "open source",
-      "US tech rivalry"
+      "Europe",
+      "Open Source",
+      "US Tech"
      ],
-     "story": "LibreOffice sees download and donation spikes as Europe shifts away from US tech.",
+     "story": "LibreOffice sees massive growth as Europe reduces reliance on US tech.",
      "queued": false,
      "image_url_local_if_any": "file:///desk/fbimg/29ea278da7.jpg"
     },
     {
      "url": "https://www.facebook.com/itsfoss/posts/pfbid02Pa7WZJFrEHnhHtKJHxrj1sxq9yG72wnWwgWay2G3rKzs9soZY9SSJKSjA6AYRnrDl",
      "text_head": "Linus Torvalds has finally fixed a Wi-Fi issue that plagued his Dell XPS 13 for years by simply changing a driver settin",
-     "eng": 4159,
-     "multiple_vs_median": 8.89,
+     "eng": 4262,
+     "multiple_vs_median": 9.71,
      "card_worthy": null,
      "qwen_card_worthy": true,
-     "qwen_reason": "Linus, Dell, and Linux driver drama.",
+     "qwen_reason": "Linus vs Dell hardware driver fix sparks debate.",
      "tags": [
       "Linus Torvalds",
-      "Dell",
       "Linux",
+      "Dell",
       "Wi-Fi"
      ],
-     "story": "Linus Torvalds fixed his Dell XPS Wi-Fi by changing a driver setting.",
+     "story": "Linus Torvalds fixed his Dell XPS 13 Wi-Fi issues by changing a single driver setting from false to true.",
      "queued": false,
      "image_url_local_if_any": "file:///desk/fbimg/dfacfa3e77.jpg"
     }
@@ -334,49 +336,32 @@
   {
    "name": "Dexerto",
    "url": "https://www.facebook.com/Dexerto",
-   "posts_read": 30,
-   "median_eng": 384,
+   "posts_read": 32,
+   "median_eng": 305,
    "login_wall": false,
    "error": null,
    "standouts": [
     {
      "url": "https://www.facebook.com/Dexerto#img-930455901_1176507314837940_2056488271029",
      "text_head": "Manni L. Perez has won Best Performance for her role as Lucia in GTA 6 at The Game Awards",
-     "eng": 5251,
-     "multiple_vs_median": 13.67,
+     "eng": 5358,
+     "multiple_vs_median": 17.57,
      "card_worthy": null,
      "qwen_card_worthy": false,
-     "qwen_reason": "Factual error: Perez was not nominated or won.",
+     "qwen_reason": "Celebrity gossip, not hardware or tech news.",
      "tags": [
       "GTA 6",
-      "The Game Awards",
-      "Fact Check"
+      "Celebrity"
      ],
-     "story": "False claim that Manni L. Perez won Best Performance for GTA 6.",
+     "story": "Manni L. Perez named Lucia in GTA 6.",
      "queued": false,
      "image_url_local_if_any": "file:///desk/fbimg/e259902731.jpg"
     },
     {
-     "url": "https://www.facebook.com/Dexerto#img-937799141_1632552252221561_1150466122072",
-     "text_head": "The Simpsons: Hit & Run remaster has been announced… See more",
-     "eng": 2901,
-     "multiple_vs_median": 7.55,
-     "card_worthy": null,
-     "qwen_card_worthy": false,
-     "qwen_reason": "TV show news, not PC hardware or gaming.",
-     "tags": [
-      "Simpsons",
-      "Remaster"
-     ],
-     "story": "The Simpsons: Hit & Run remaster has been announced.",
-     "queued": true,
-     "image_url_local_if_any": "file:///desk/fbimg/ee4aa080d6.jpg"
-    },
-    {
      "url": "https://www.facebook.com/Dexerto#img-933468068_1199768839147314_8375503983025",
      "text_head": "The Legend of Zelda: Ocarina of Time has won Best Art Direction at The Game Awards",
-     "eng": 2436,
-     "multiple_vs_median": 6.34,
+     "eng": 3039,
+     "multiple_vs_median": 9.96,
      "card_worthy": null,
      "qwen_card_worthy": false,
      "qwen_reason": "Pure gaming news, no hardware or tech angle.",
@@ -384,69 +369,85 @@
       "zelda",
       "game awards"
      ],
-     "story": "Zelda: Ocarina of Time won Best Art Direction at The Game Awards.",
+     "story": "Zelda: Ocarina of Time wins Best Art Direction at The Game Awards.",
      "queued": false,
      "image_url_local_if_any": "file:///desk/fbimg/a9cee7167b.jpg"
+    },
+    {
+     "url": "https://www.facebook.com/Dexerto#img-937799141_1632552252221561_1150466122072",
+     "text_head": "The Simpsons: Hit & Run remaster has been announced… See more",
+     "eng": 2977,
+     "multiple_vs_median": 9.76,
+     "card_worthy": null,
+     "qwen_card_worthy": false,
+     "qwen_reason": "TV show news, not PC hardware or gaming industry.",
+     "tags": [
+      "TV",
+      "Simpsons"
+     ],
+     "story": "The Simpsons: Hit & Run remaster has been announced.",
+     "queued": false,
+     "image_url_local_if_any": "file:///desk/fbimg/ee4aa080d6.jpg"
     }
    ]
   },
   {
    "name": "IGN",
    "url": "https://www.facebook.com/ign",
-   "posts_read": 16,
-   "median_eng": 767.5,
+   "posts_read": 19,
+   "median_eng": 328,
    "login_wall": false,
    "error": null,
    "standouts": [
     {
-     "url": "https://www.facebook.com/ign#img-937488500_1873955966934954_7913800516565",
-     "text_head": "The Injustice 3 reveal trailer showcased new characters for the series, including Static, Beast Boy, Batwoman, and Const",
-     "eng": 4573,
-     "multiple_vs_median": 5.96,
+     "url": "https://www.facebook.com/ign/posts/pfbid02uZwS1zwS648axHKgtE2sW3bwjKvTfyN9aqcK5YYsMtr8k5pWTWhRCm7sAbnizTgAl",
+     "text_head": "Punch, a macaque living in Ichikawa city zoo, known for carrying an orangutan plushie, has died.",
+     "eng": 30919,
+     "multiple_vs_median": 94.27,
      "card_worthy": null,
      "qwen_card_worthy": false,
-     "qwen_reason": "Comics news, not hardware or PC gaming.",
+     "qwen_reason": "Not in lane. Animal news does not fit PC hardware or tech.",
      "tags": [
-      "Injustice 3",
-      "Comics",
-      "NetherRealm"
+      "animal",
+      "zoo"
      ],
-     "story": "IGN reveals Static, Beast Boy, and others joining Injustice 3 roster.",
+     "story": "Punch the macaque at Ichikawa City Zoo has died.",
      "queued": true,
-     "image_url_local_if_any": "file:///desk/fbimg/741ea5bd51.jpg"
+     "image_url_local_if_any": "file:///desk/fbimg/6d8f7b2aec.jpg"
     },
     {
-     "url": "https://www.facebook.com/ign#img-934669824_1680915470205033_9178977386853",
-     "text_head": "The debut trailer for Injustice 3 shows a very angry Superman fighting Batman, Supergirl fighting Static, Batwoman fight",
-     "eng": 3168,
-     "multiple_vs_median": 4.13,
+     "url": "https://www.facebook.com/ign#img-937488500_1873955966934954_7913800516565",
+     "text_head": "The Injustice 3 reveal trailer showcased new characters for the series, including Static, Beast Boy, Batwoman, and Const",
+     "eng": 6051,
+     "multiple_vs_median": 18.45,
      "card_worthy": null,
      "qwen_card_worthy": false,
-     "qwen_reason": "Trailer drop and game news, not hardware or tech industry news.",
+     "qwen_reason": "Comics and character roster news, not hardware or tech.",
      "tags": [
       "gaming",
       "injustice 3"
      ],
-     "story": "New images and trailer for Injustice 3 featuring Superman and Batman.",
-     "queued": true,
-     "image_url_local_if_any": "file:///desk/fbimg/d52bfa6c99.jpg"
+     "story": "New characters added to Injustice 3 roster.",
+     "queued": false,
+     "image_url_local_if_any": "file:///desk/fbimg/741ea5bd51.jpg"
     },
     {
-     "url": "https://www.facebook.com/ign/posts/pfbid02oWifUz58cJH65osJ2rp3ZzPGZCaaR2Uxn4V4NLmJtesDMqK9Ly8ghJVKA2JAL3yil",
-     "text_head": "The Remake of Star Wars: Knights of the Old Republic was finally re-revealed, let's check out new images from the traile",
-     "eng": 2309,
-     "multiple_vs_median": 3.01,
+     "url": "https://www.facebook.com/ign#img-931845465_1043051452189550_1687932275542",
+     "text_head": "Microsoft has issued a statement in response to a developer’s call to boycott Xbox during an acceptance speech at The Ga",
+     "eng": 4053,
+     "multiple_vs_median": 12.36,
      "card_worthy": null,
-     "qwen_card_worthy": false,
-     "qwen_reason": "Trailer drop, not hardware news or industry argument.",
+     "qwen_card_worthy": true,
+     "qwen_reason": "Developer boycotts Xbox at Game Awards, Microsoft responds.",
      "tags": [
-      "Star Wars KOTOR",
-      "Remake",
-      "Trailer"
+      "Xbox",
+      "Boycott",
+      "Game Awards",
+      "Microsoft"
      ],
-     "story": "New images from the Star Wars: Knights of the Old Republic remake trailer.",
+     "story": "Microsoft responds after a developer calls for an Xbox boycott at The Game Awards.",
      "queued": true,
-     "image_url_local_if_any": "file:///desk/fbimg/638694195c.jpg"
+     "image_url_local_if_any": "file:///desk/fbimg/e8a8b033bf.jpg"
     }
    ]
   },
@@ -454,60 +455,59 @@
    "name": "PC Gamer",
    "url": "https://www.facebook.com/pcgamermagazine",
    "posts_read": 23,
-   "median_eng": 99,
+   "median_eng": 100,
    "login_wall": false,
    "error": null,
    "standouts": [
     {
      "url": "https://www.facebook.com/pcgamermagazine#img-936173520_1463030912149776_7056651465825",
      "text_head": "Lucia actor Manni L Perez wins Best Performance at The Game Awards, says GTA 6 is a testament to the work of 'actual art",
-     "eng": 9752,
-     "multiple_vs_median": 98.51,
+     "eng": 12439,
+     "multiple_vs_median": 124.39,
      "card_worthy": null,
      "qwen_card_worthy": false,
-     "qwen_reason": "Celebrity news, not hardware, pricing, or tech company controversy.",
+     "qwen_reason": "Celebrity news, not hardware or tech industry news.",
      "tags": [
-      "GTA 6",
-      "The Game Awards",
-      "Acting"
+      "celebrity",
+      "gta 6"
      ],
-     "story": "Lucia actor Manni L Perez wins Best Performance at The Game Awards.",
+     "story": "Lucia actor Manni L Perez wins award and praises GTA 6.",
      "queued": false,
      "image_url_local_if_any": "file:///desk/fbimg/346e02f036.jpg"
     },
     {
      "url": "https://www.facebook.com/pcgamermagazine#img-933165324_3362069053980023_7451912421365",
      "text_head": "5 years, 10 months, and over 700 documents later, a lawsuit against Valve will finally be going to court for a jury tria",
-     "eng": 1401,
-     "multiple_vs_median": 14.15,
+     "eng": 1411,
+     "multiple_vs_median": 14.11,
      "card_worthy": null,
      "qwen_card_worthy": true,
-     "qwen_reason": "Valve lawsuit trial sparks debate on platform monopolies.",
+     "qwen_reason": "Valve lawsuit sparks debate on platform monopolies.",
      "tags": [
       "Valve",
       "Steam",
       "Antitrust",
-      "Lawsuit"
+      "Gaming News"
      ],
-     "story": "Valve faces a jury trial in a long-running lawsuit over Steam platform practices.",
+     "story": "Valve faces a jury trial in a major antitrust lawsuit.",
      "queued": false,
      "image_url_local_if_any": "file:///desk/fbimg/e9ce8790d3.jpg"
     },
     {
      "url": "https://www.facebook.com/pcgamermagazine#img-936447778_2386477158852894_2128972891472",
      "text_head": "The next BioShock game, and 'a complete ground-up remake' of the original, revealed at The Game Awards | News… See more",
-     "eng": 914,
-     "multiple_vs_median": 9.23,
+     "eng": 1040,
+     "multiple_vs_median": 10.4,
      "card_worthy": null,
      "qwen_card_worthy": false,
-     "qwen_reason": "Trailer drop, not a news story about hardware or industry politics.",
+     "qwen_reason": "Trailer drop, not hardware news or debate.",
      "tags": [
       "BioShock",
       "Remake",
       "Trailer"
      ],
-     "story": "BioShock next game and remake revealed at The Game Awards.",
-     "queued": true,
+     "story": "BioShock next game and original remake revealed at The Game Awards.",
+     "queued": false,
      "image_url_local_if_any": "file:///desk/fbimg/a3b02c1bda.jpg"
     }
    ]
@@ -516,7 +516,7 @@
    "name": "Tom's Hardware",
    "url": "https://www.facebook.com/tomshardware",
    "posts_read": 26,
-   "median_eng": 6,
+   "median_eng": 8,
    "login_wall": false,
    "error": null,
    "standouts": []
@@ -524,59 +524,60 @@
   {
    "name": "Wccftech",
    "url": "https://www.facebook.com/wccftech",
-   "posts_read": 26,
-   "median_eng": 439,
+   "posts_read": 27,
+   "median_eng": 409,
    "login_wall": false,
    "error": null,
    "standouts": [
     {
      "url": "https://www.facebook.com/wccftech#img-930595386_1902960440696173_9710326934793",
      "text_head": "The user used Claude AI to remove unnecessary pre-installed apps and bloatware from a Xiaomi phone and turn it into a mu",
-     "eng": 31019,
-     "multiple_vs_median": 70.66,
+     "eng": 31020,
+     "multiple_vs_median": 75.84,
      "card_worthy": null,
      "qwen_card_worthy": false,
-     "qwen_reason": "Mobile software hack, not PC hardware or gaming news.",
+     "qwen_reason": "Mobile phone news is outside Zack Shutt's PC hardware and gaming lane.",
      "tags": [
       "mobile",
-      "software",
-      "ai"
+      "AI",
+      "tech"
      ],
-     "story": "User used Claude AI to simplify a Xiaomi phone for grandparents.",
+     "story": "User uses Claude AI to simplify Xiaomi phone interface for grandparents.",
      "queued": false,
      "image_url_local_if_any": "file:///desk/fbimg/c435bbad5e.jpg"
     },
     {
      "url": "https://www.facebook.com/wccftech#img-935705421_2225959361646078_7495204204735",
      "text_head": "A PC builder came up with an unusual way to cool a rear-mounted M.2 SSD, stacking 14 thermal pads on top of each other. ",
-     "eng": 27210,
-     "multiple_vs_median": 61.98,
+     "eng": 27319,
+     "multiple_vs_median": 66.79,
      "card_worthy": null,
      "qwen_card_worthy": true,
-     "qwen_reason": "Absurd thermal pad stack sparks debate on PC building best practices.",
+     "qwen_reason": "Absurd DIY hack sparks debate on thermal physics and PC building safety.",
      "tags": [
-      "PC Hardware",
-      "Cooling",
-      "PC Building"
+      "PC Building",
+      "Thermal Pads",
+      "DIY",
+      "M.2 SSD"
      ],
-     "story": "PC builder stacks 14 thermal pads on M.2 SSD to cut temps by 36°C.",
+     "story": "Builder stacks 14 thermal pads on M.2 SSD to cut temps by 36°C.",
      "queued": false,
      "image_url_local_if_any": "file:///desk/fbimg/19271377f4.jpg"
     },
     {
      "url": "https://www.facebook.com/wccftech#img-933880962_1730368788801035_6325255620966",
      "text_head": "A modder has upgraded a $30 NVIDIA GTX 970 from 4GB to 8GB of VRAM using eight replacement memory chips and a household ",
-     "eng": 11260,
-     "multiple_vs_median": 25.65,
+     "eng": 11261,
+     "multiple_vs_median": 27.53,
      "card_worthy": null,
      "qwen_card_worthy": true,
-     "qwen_reason": "GTX 970 modding sparks debate on value and tech ethics.",
+     "qwen_reason": "GTX 970 modding sparks debate on Nvidia's pricing and parts.",
      "tags": [
       "Nvidia",
       "Modding",
-      "Gaming Hardware"
+      "GTX 970"
      ],
-     "story": "Modder upgrades GTX 970 to 8GB VRAM using a clothes iron.",
+     "story": "Modder upgrades GTX 970 VRAM to 8GB using a clothes iron.",
      "queued": false,
      "image_url_local_if_any": "file:///desk/fbimg/46b01973c1.jpg"
     }
@@ -585,7 +586,7 @@
   {
    "name": "Insider Gaming",
    "url": "https://www.facebook.com/InsiderGamingNews",
-   "posts_read": 24,
+   "posts_read": 26,
    "median_eng": 2.5,
    "login_wall": false,
    "error": null,
@@ -594,87 +595,88 @@
   {
    "name": "The Verge",
    "url": "https://www.facebook.com/verge",
-   "posts_read": 23,
-   "median_eng": 5,
+   "posts_read": 24,
+   "median_eng": 7.5,
    "login_wall": false,
    "error": null,
    "standouts": [
     {
-     "url": "https://www.facebook.com/verge/posts/pfbid02zVrJmMCJigzsEgPTbXCLdRX3hEZUuCj4P21tfwSF6S4c1X7VtEZskV6kheTBwq58l",
+     "url": "https://www.facebook.com/verge/posts/pfbid0vxD7rBZwsSWtFrKD3DTejf1xL18S3fUZj9ewKAHKkNueMVWLvqPKNBVQhrdY32Ftl",
      "text_head": "“Cancel your Game Pass subscription, boycott Xbox games, free Palestine.”",
-     "eng": 504,
-     "multiple_vs_median": 100.8,
+     "eng": 565,
+     "multiple_vs_median": 75.33,
      "card_worthy": null,
      "qwen_card_worthy": true,
-     "qwen_reason": "Xbox leadership controversy sparks intense community debate.",
+     "qwen_reason": "GTA 6 controversy hits PC gaming and Xbox news.",
      "tags": [
+      "GTA 6",
+      "Rockstar",
       "Xbox",
-      "Gabe Newell",
-      "Gaming News"
+      "PC Gaming"
      ],
-     "story": "Gabe Newell's Game Awards speech calling for Xbox boycott over leadership controversy.",
+     "story": "Rockstar Games co-founder Dan Houser's pro-Palestine post sparks backlash and boycott calls.",
      "queued": false,
-     "image_url_local_if_any": "file:///desk/fbimg/b1127b0fbf.jpg"
+     "image_url_local_if_any": "file:///desk/fbimg/d5447ada94.jpg"
     }
    ]
   },
   {
    "name": "Kotaku",
    "url": "https://www.facebook.com/kotaku",
-   "posts_read": 21,
-   "median_eng": 46,
+   "posts_read": 23,
+   "median_eng": 3,
    "login_wall": false,
    "error": null,
    "standouts": [
     {
      "url": "https://www.facebook.com/kotaku/posts/pfbid0bEZX7qz3z42o9BjkPTZog6jN3HeeFvVeV8EMgXMsVAtdBGBhXLJHJAU6HbeGScn4l",
      "text_head": "Microsoft Responds To Big Walk Dev’s Call To Cancel Game Pass And Boycott Xbox: ‘We Take Human Rights Seriously’ \n https",
-     "eng": 1140,
-     "multiple_vs_median": 24.78,
+     "eng": 1415,
+     "multiple_vs_median": 471.67,
      "card_worthy": null,
      "qwen_card_worthy": true,
-     "qwen_reason": "Microsoft's corporate response to a boycott call sparks debate.",
+     "qwen_reason": "Microsoft's corporate stance on human rights sparks debate.",
      "tags": [
       "Microsoft",
       "Game Pass",
-      "Boycott",
       "Politics"
      ],
-     "story": "Microsoft defends Game Pass after a developer's boycott call over human rights.",
-     "queued": true,
+     "story": "Microsoft defends Game Pass after a developer's boycott call citing human rights.",
+     "queued": false,
      "image_url_local_if_any": "file:///desk/fbimg/d9072b0048.jpg"
     },
     {
      "url": "https://www.facebook.com/kotaku/posts/pfbid0DZzNZx1CAYYa37e9NFW8yrXRPvxoXKprbDcmT8JuuFgS7PnMsfnNSfhEV4VXL9xbl",
      "text_head": "Kingdom Hearts 4 Gave Sora A Fursona, Ensuring Millions Of Furry Artists Remain Employed \n https://l.kotaku.com/x7hWr1",
-     "eng": 517,
-     "multiple_vs_median": 11.24,
+     "eng": 844,
+     "multiple_vs_median": 281.33,
      "card_worthy": null,
      "qwen_card_worthy": false,
-     "qwen_reason": "Factual error: Sora is not a furry. Meme content.",
+     "qwen_reason": "Fictional meme, not real news or event.",
      "tags": [
       "Kingdom Hearts",
-      "Gaming News"
+      "meme",
+      "gaming"
      ],
-     "story": "Kotaku falsely claims Kingdom Hearts 4 character Sora is a furry.",
-     "queued": true,
+     "story": "Fake Kotaku post claiming Kingdom Hearts 4 character Sora is a furry.",
+     "queued": false,
      "image_url_local_if_any": "file:///desk/fbimg/30af544f0a.jpg"
     },
     {
-     "url": "https://www.facebook.com/kotaku#img-933422741_1510241307644142_5885129898806",
-     "text_head": "Everything We Saw At The 2026 Game Awards ",
-     "eng": 216,
-     "multiple_vs_median": 4.7,
+     "url": "https://www.facebook.com/kotaku#img-927895847_1510309897637283_2210907072160",
+     "text_head": "Legolas Is Finally Going To Be The Star Of His Own Lord Of The Rings Game ",
+     "eng": 546,
+     "multiple_vs_median": 182.0,
      "card_worthy": null,
      "qwen_card_worthy": false,
-     "qwen_reason": "General awards recap, not specific hardware or industry news.",
+     "qwen_reason": "Movie/TV news, not hardware or industry news.",
      "tags": [
-      "gaming news",
-      "awards"
+      "gaming",
+      "movies"
      ],
-     "story": "Kotaku's recap of the 2026 Game Awards.",
+     "story": "Legolas is getting his own Lord of the Rings game.",
      "queued": true,
-     "image_url_local_if_any": "file:///desk/fbimg/47fa921c85.jpg"
+     "image_url_local_if_any": "file:///desk/fbimg/e5a2127d0b.jpg"
     }
    ]
   }
@@ -682,102 +684,48 @@
  "totals": {
   "pages": 15,
   "pages_read": 15,
-  "posts_read": 354,
+  "posts_read": 367,
   "standouts": 31,
-  "newly_queued": 10,
-  "qwen_card_worthy": 15,
+  "newly_queued": 4,
+  "qwen_card_worthy": 17,
   "login_wall": false
  },
  "newly_queued": [
   {
-   "id": "d77a02d20a",
+   "id": "d21473c6ce",
    "page": "TweakTown",
-   "url": "https://www.facebook.com/TweakTown#img-936994861_1755042896667205_4161951808004",
-   "eng": 1382,
-   "ratio": 138.2,
+   "url": "https://www.facebook.com/TweakTown#img-938277669_1754985860006242_8187368537453",
+   "eng": 268,
+   "ratio": 16.24,
    "qwen_card_worthy": true,
-   "story": "Enthusiast stacks 14 thermal pads behind motherboard SSD to drop temps by 36C."
+   "story": "Linux patches suggest AMD RDNA 5 gets 50% more shared memory per compute unit."
   },
   {
-   "id": "02be7328d6",
-   "page": "TweakTown",
-   "url": "https://www.facebook.com/TweakTown#img-938102268_1754856196685875_4264023422604",
-   "eng": 163,
-   "ratio": 16.3,
+   "id": "6d8f7b2aec",
+   "page": "IGN",
+   "url": "https://www.facebook.com/ign/posts/pfbid02uZwS1zwS648axHKgtE2sW3bwjKvTfyN9aqcK5YYsMtr8k5pWTWhRCm7sAbnizTgAl",
+   "eng": 30919,
+   "ratio": 94.27,
+   "qwen_card_worthy": false,
+   "story": "Punch the macaque at Ichikawa City Zoo has died."
+  },
+  {
+   "id": "e8a8b033bf",
+   "page": "IGN",
+   "url": "https://www.facebook.com/ign#img-931845465_1043051452189550_1687932275542",
+   "eng": 4053,
+   "ratio": 12.36,
    "qwen_card_worthy": true,
-   "story": "Intel predicts PC demand will fall 10% by 2027 due to soaring memory costs."
+   "story": "Microsoft responds after a developer calls for an Xbox boycott at The Game Awards."
   },
   {
-   "id": "ee4aa080d6",
-   "page": "Dexerto",
-   "url": "https://www.facebook.com/Dexerto#img-937799141_1632552252221561_1150466122072",
-   "eng": 2901,
-   "ratio": 7.55,
-   "qwen_card_worthy": false,
-   "story": "The Simpsons: Hit & Run remaster has been announced."
-  },
-  {
-   "id": "741ea5bd51",
-   "page": "IGN",
-   "url": "https://www.facebook.com/ign#img-937488500_1873955966934954_7913800516565",
-   "eng": 4573,
-   "ratio": 5.96,
-   "qwen_card_worthy": false,
-   "story": "IGN reveals Static, Beast Boy, and others joining Injustice 3 roster."
-  },
-  {
-   "id": "d52bfa6c99",
-   "page": "IGN",
-   "url": "https://www.facebook.com/ign#img-934669824_1680915470205033_9178977386853",
-   "eng": 3168,
-   "ratio": 4.13,
-   "qwen_card_worthy": false,
-   "story": "New images and trailer for Injustice 3 featuring Superman and Batman."
-  },
-  {
-   "id": "638694195c",
-   "page": "IGN",
-   "url": "https://www.facebook.com/ign/posts/pfbid02oWifUz58cJH65osJ2rp3ZzPGZCaaR2Uxn4V4NLmJtesDMqK9Ly8ghJVKA2JAL3yil",
-   "eng": 2309,
-   "ratio": 3.01,
-   "qwen_card_worthy": false,
-   "story": "New images from the Star Wars: Knights of the Old Republic remake trailer."
-  },
-  {
-   "id": "a3b02c1bda",
-   "page": "PC Gamer",
-   "url": "https://www.facebook.com/pcgamermagazine#img-936447778_2386477158852894_2128972891472",
-   "eng": 914,
-   "ratio": 9.23,
-   "qwen_card_worthy": false,
-   "story": "BioShock next game and remake revealed at The Game Awards."
-  },
-  {
-   "id": "d9072b0048",
+   "id": "e5a2127d0b",
    "page": "Kotaku",
-   "url": "https://www.facebook.com/kotaku/posts/pfbid0bEZX7qz3z42o9BjkPTZog6jN3HeeFvVeV8EMgXMsVAtdBGBhXLJHJAU6HbeGScn4l",
-   "eng": 1140,
-   "ratio": 24.78,
-   "qwen_card_worthy": true,
-   "story": "Microsoft defends Game Pass after a developer's boycott call over human rights."
-  },
-  {
-   "id": "30af544f0a",
-   "page": "Kotaku",
-   "url": "https://www.facebook.com/kotaku/posts/pfbid0DZzNZx1CAYYa37e9NFW8yrXRPvxoXKprbDcmT8JuuFgS7PnMsfnNSfhEV4VXL9xbl",
-   "eng": 517,
-   "ratio": 11.24,
+   "url": "https://www.facebook.com/kotaku#img-927895847_1510309897637283_2210907072160",
+   "eng": 546,
+   "ratio": 182.0,
    "qwen_card_worthy": false,
-   "story": "Kotaku falsely claims Kingdom Hearts 4 character Sora is a furry."
-  },
-  {
-   "id": "47fa921c85",
-   "page": "Kotaku",
-   "url": "https://www.facebook.com/kotaku#img-933422741_1510241307644142_5885129898806",
-   "eng": 216,
-   "ratio": 4.7,
-   "qwen_card_worthy": false,
-   "story": "Kotaku's recap of the 2026 Game Awards."
+   "story": "Legolas is getting his own Lord of the Rings game."
   }
  ]
 }
