@@ -1535,5 +1535,113 @@
   "had_image": false,
   "judged": "2026-12-09",
   "ratio_at_judge": 0.44
+ },
+ "fb:656551117547269_122210073008913141": {
+  "subject": "face",
+  "face_person": "Gabe Newell",
+  "subject_fill": "55%",
+  "what_it_shows": "Gabe Newell close-up on the left with a Steam logo badge, a yellow MAY 17 2027 date box, and a big jury-trial headline plus a Zack Shutt quote at the bottom",
+  "verdict": "hit",
+  "why": "It cleared the hit bar with 1207 reactions and 52 shares at 3.67x median engagement because it pairs a recognizable face close-up with a concrete date receipt and villain framing, mirroring the Altman banger formula. The Zack quote jab drives comments, while the 30 percent cut highlight gives scrollers a single grievance to react to.",
+  "design_points": [
+   "Gabe's face fills the left half and reads in one glance at phone size",
+   "The yellow date box and highlighted 30 percent cut act as readable receipts",
+   "The Zack Shutt quote box at the bottom adds a shareable jab that fuels comments",
+   "The Steam logo is a small secondary badge rather than the main subject"
+  ],
+  "one_change": null,
+  "had_image": true,
+  "judged": "2026-12-10",
+  "ratio_at_judge": 3.67
+ },
+ "fb:656551117547269_122209854632913141": {
+  "subject": "key-art",
+  "face_person": null,
+  "subject_fill": "65%",
+  "what_it_shows": "Iron Man key art behind a Steam AI disclosure timeline and a highlighted top-comment quote about 99% AI, with a headline that EA deleted then restored the disclosure.",
+  "verdict": "miss",
+  "why": "The card put game key art in the photo area, which the binding rules say to avoid, and it has no famous face or dominant receipt to anchor the scroll. Its 164 engagement is 0.38x the 14-day median, below the 0.4x miss threshold, because the cluttered text boxes and niche AI-disclosure story did not drive reactions or shares like the face or logo bangers.",
+  "design_points": [
+   "Iron Man key art fills about two-thirds of the frame but key art is a known weak subject for FB cards",
+   "Three overlapping text boxes (quote, posted/deleted/back timeline, headline) compete and read cluttered at phone size",
+   "The yellow 99% highlight and deleted/back-again steps are receipt-like but are secondary to the character",
+   "The Zack Shutt bottom quote adds a host hook but the small circular avatar is low-impact next to the full Iron Man figure"
+  ],
+  "one_change": "Replace the Iron Man key art with a known face at roughly half the frame and make the Steam posted-deleted-back receipt the single dominant visual, removing the competing top-comment quote box.",
+  "had_image": true,
+  "judged": "2026-12-10",
+  "ratio_at_judge": 0.38
+ },
+ "fb:656551117547269_122209854590913141": {
+  "subject": "hardware",
+  "face_person": null,
+  "subject_fill": "65%",
+  "what_it_shows": "three Intel desktop CPU heat spreaders across the frame with a leaked-specs text box at top, a yellow LEAK badge, a big headline about Raptor Lake returning in 2027, and a small Zack Shutt quote receipt at the bottom",
+  "verdict": "flat",
+  "why": "The card is a dry leaked-specs story with no famous face, no tribal stakes, and no saga hook, which the binding rules say to avoid, so it landed at 0.7x the 14-day median engagement (302 vs 433) with only 249 reactions and 17 shares. The hardware fills the frame but the three gray chips look alike and low-contrast, and the only personality is a tiny circle avatar instead of a known face at about half the photo area, so it did not stop a scroll like the bangers.",
+  "design_points": [
+   "Three CPU IHS spread across most of the frame but are similar gray rectangles with low visual contrast",
+   "Top leaked-specs text box is readable but presents business/price-data rather than a stake or admission",
+   "Yellow LEAK badge and highlighted headline add contrast and scanability",
+   "Bottom Zack Shutt receipt is a nice hook but his face is a small avatar, not the large clean face the rules favor"
+  ],
+  "one_change": "Replace the three-chip hardware subject with a recognizable face at about half the photo area paired with one readable receipt that boxes a number, and reframe the take around tribal stakes or an admission instead of leaked specs",
+  "had_image": true,
+  "judged": "2026-12-10",
+  "ratio_at_judge": 0.7
+ },
+ "x:2130680080686813688": {
+  "subject": "hardware",
+  "face_person": null,
+  "subject_fill": "65%",
+  "what_it_shows": "Rows of RAM sticks with a Samsung logo chip and a red +20% badge, plus a news headline about Samsung wanting another 20% for RAM while making record profits.",
+  "verdict": "above",
+  "why": "It landed at 1.56x the X median likes (121 vs 77.5) because the hardware subject is large and the Samsung/+20% badges are high-contrast and readable at phone size, but it stays well below the bangers since it uses generic RAM stock art instead of a famous face or strong scene and tells a dry price-data story the rules flag as low demand.",
+  "design_points": [
+   "The Samsung logo and red +20% badge pop against the dark RAM background and read instantly.",
+   "The RAM sticks fill most of the frame as a clear hardware subject, though they look like generic stock art.",
+   "Zack's face circle at the bottom is tiny and does not function as a famous-face hook.",
+   "There is no boxed-number receipt clip; the +20% is just a badge, missing a banger-style evidence element."
+  ],
+  "one_change": "Add a recreated post/receipt clip with the price number boxed to give the price-hike story a scroll-stopping evidence hook.",
+  "had_image": true,
+  "judged": "2026-12-10",
+  "ratio_at_judge": 1.56
+ },
+ "fb:656551117547269_122209854620913141": {
+  "subject": "hardware",
+  "face_person": null,
+  "subject_fill": "70%",
+  "what_it_shows": "RAM sticks full-bleed with a Samsung logo chip, a red +20% badge, a top quote box, and a bold NEWS headline about RAM price hikes and record profits",
+  "verdict": "miss",
+  "why": "It scored 126 engagement, just 0.29x the 14-day Facebook median of 433, because it leads with dry business price-data on a full-frame hardware shot that the design rules flag as a weak story and subject. The bangers that pass use a famous face at about half the frame or a real absurd scene with one clear receipt, while this card has no face, no strong receipt clip, and a tribal/stakes-free headline that fails the story demand checklist.",
+  "design_points": [
+   "The Samsung logo and +20% badge are high-contrast and readable at phone size, which helps the price story register instantly.",
+   "The RAM sticks fill the frame but are dark and generic, so the subject does not stop a scroll the way a face or recognizable scene would.",
+   "The Zack Shutt avatar is small and tucked in the corner, adding no face authority to the take.",
+   "The top quote box uses a publication attribution rather than a recreated post receipt, which underperforms versus the bangers' one boxed number or recreated post clip."
+  ],
+  "one_change": "Replace the full-frame RAM hardware with a known face filling about half the photo area and reframe the caption around tribal stakes or a saga chapter instead of business price data, keeping one readable receipt with the 20% boxed.",
+  "had_image": true,
+  "judged": "2026-12-10",
+  "ratio_at_judge": 0.29
+ },
+ "fb:656551117547269_122209854596913141": {
+  "subject": "face",
+  "face_person": null,
+  "subject_fill": "65%",
+  "what_it_shows": "a close-up bearded game-character face under a quote box about Activision removing COD Points, with a +1,000 CP then took it back receipt badge, a big yellow and white headline, and a Zack Shutt quote bubble at the bottom",
+  "verdict": "miss",
+  "why": "It uses the banger pattern of a large face in the frame, but the story is a price-data business clawback about COD Points, which the story-demand rules say to avoid, and the card stacks a quote box, receipt badge, headline, and Zack quote bubble so nothing reads in one glance. That clutter plus a weak story drove engagement to 62, just 0.14x the 14-day median, well below the miss threshold.",
+  "design_points": [
+   "the face fills about two-thirds of the photo area, matching the big-face banger pattern",
+   "the +1,000 CP receipt badge is the one numbered receipt the rules want, but it is small and sits beside a large quote box",
+   "three text layers compete for the same one-second read",
+   "the caption is a statement rather than a question, which complies with the no-question rule but does not rescue a low-demand story"
+  ],
+  "one_change": "cut the Zack quote bubble and secondary text so the single +1,000 CP clawback receipt and headline own the frame",
+  "had_image": true,
+  "judged": "2026-12-10",
+  "ratio_at_judge": 0.14
  }
 }
