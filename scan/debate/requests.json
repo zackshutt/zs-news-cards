@@ -823,7 +823,7 @@
   },
   {
    "id": "1211-2157-7633",
-   "round": 1,
+   "round": 2,
    "status": "open",
    "created": "2026-12-11T21:57:29+00:00",
    "dials": "# Daily dials for Fri Dec 11, 2026 (from the 3:31am review)\n\nScoreboard on time (perfdesk matched pull 10:18Z). Page card median (28d, 36h+, n=126): $9.95. Dec 10 cards are 6-22h old, so called early; Dec 9 graded at 30-46h.\n\n## Yesterday in 3 lines\n- FB Dec 10: 5 cards of 10 (4 slate + lab) + 3 videos + 2 autoclips = 10 posts. Cards $25.98 / 209K at 6-22h. Proshop RTX 5090 $12.55 / 114K at 21h (only card over median), NDSR $7.69, Solitaire ads $2.74, Win11 sleep $0.67 / 5.7K (worst), lab #27 Skull and Bones $2.33 / 20K at 6h (Valve lab was 114K at 6h).\n- The day was carried by fix videos: \"Free RAM hiding in your startup apps\" autoclip (T4) $26.84 / 173K at 17h, best post of the day; Intel fix-is-no-fix video $13.73. Dec 9 aged well on video: overlays video now $50.93 / 273K.\n- X Dec 10: 5 posts, 1 image (Solitaire promote 2.5K, 0.7x image median). Dec 9 aged: Best Buy video 39K, native long-form 29.4K / 471 bm, Rockstar Game Awards quote 25.4K / 843 likes (6.9x the quote median). No tall post (4 days overdue), no 3-4pm image (T3 untested 5 days).\n\n## Lean into (max 5, each with the evidence)\n1. Free fixes as VIDEO, not cards: overlays video $50.93 / 273K, Free RAM autoclip $26.84 / 173K at 17h, Intel no-fix video $13.73 (n=3 over Dec 9-10). psa-fix cards run $6.60 median (n=11, 0.66x) and the Win11 sleep card did 0.07x. Promoted to fb-rules today.\n2. One customer vs a brand, with a receipt: Proshop RTX 5090 $12.55 / 114K at 21h (1.26x early, still climbing), Best Buy $162 c",
@@ -857,7 +857,8 @@
       "topic": "Nvidia RTX 5090 Proshop",
       "subject_type": "hardware",
       "emotion": "joy"
-     }
+     },
+     "rebuttal": "Facts: Proshop itself confirmed in writing that its external repair partner discarded the card despite written instructions (GameGPU/VideoCardz have the letter; EUR 2,369 refund), and the Nvidia replacement is reported by TweakTown, Notebookcheck, Club386 and PC Guide, so it is not one gamer's word. Timing: by 11:30am Sat it is 53h after the first Proshop card, and that card was the only one over median that day, so the crowd already knows the villain and a twist ending (Nvidia saves him) is the payoff they asked for in the comments. 11:30 is the page's best built-ahead hour (2.4x, n=9). I take brain's angle: Nvidia + money first: 'Nvidia replaced a trashed RTX 5090 at his old price, not today's $5,000+', Proshop as the receipt."
     },
     {
      "n": 2,
@@ -886,38 +887,8 @@
       "topic": "GTA 6 Game Awards AI speech",
       "subject_type": "face-known",
       "emotion": "joy"
-     }
-    },
-    {
-     "n": 3,
-     "platform": "fb",
-     "slot": "2:30pm",
-     "slug": "tga-spoiled-gta6",
-     "headline": "The Game Awards opened by playing a [GTA 6 final mission] clip behind The Weeknd",
-     "story": "The Game Awards 2026 opened with The Weeknd and Michael McDonald performing 'Starting From Zero' from GTA 6's soundtrack, with a montage behind them that included a ~30-second late-game cutscene from one of the final missions, no warning. GTA 6 launched Nov 19, so many players haven't finished. Fans: 'I'm livid man.'",
-     "take": "Some of us are still on the first island, Geoff.",
-     "crowd": "Players are mad TGA spoiled a 3-week-old game with no warning.",
-     "top_comments": [
-      "I'm livid man. This sucks.",
-      "Yeah honestly pissed me off a bit"
-     ],
-     "sources": [
-      "https://comicbook.com/gaming/news/game-awards-2026-spoiled-gta-6s-final-mission-in-the-first-30-seconds-fans-are-mad-im-livid/",
-      "https://tech.yahoo.com/gaming/articles/gta-6-fans-furious-game-113835121.html",
-      "https://readdork.com/news/weeknd-michael-mcdonald-opened-game-awards-gta",
-      "https://www.jeuxvideo.com/news/2119857/quand-les-game-awards-spoilent-gta-6-des-le-debut-de-la-ceremonie-les-joueurs-furieux.htm"
-     ],
-     "demand": 5,
-     "saga": "GTA 6",
-     "claude_case_for": "Event-vs-players villain (Geoff Keighley is meme-famous) on the biggest game alive, crowd plainly on one side; 4 outlets incl. jeuxvideo and Yahoo. Only one GTA card a day, so this competes with #2.",
-     "age_h": 40,
-     "tags": {
-      "archetype": "company-vs-gamers",
-      "stakes": "direct",
-      "topic": "Game Awards GTA 6 spoiler",
-      "subject_type": "face-known",
-      "emotion": "anger"
-     }
+     },
+     "rebuttal": "Heat is live, not stale: PC Gamer's post on her win is running 124x its page median and Dexerto 13x in today's competitor read, and it lands ~41h after the speech, the same age the Valve jury lab card was when it ran 2.5x. It is not industry news: the hero is the face of the game every gamer is playing, and the crowd side (human-made games over AI) is the page's strongest anti-AI sentiment. I take brain's quote-first fix: headline opens with her words: \"'Not just AI, but people': GTA 6's Lucia star used her Game Awards win to back Rockstar's devs\". Dropping #3 so this is the only GTA card that day."
     }
    ]
   }
