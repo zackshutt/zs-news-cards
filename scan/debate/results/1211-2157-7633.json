@@ -1,0 +1,70 @@
+{
+ "id": "1211-2157-7633",
+ "rounds": {
+  "1": {
+   "1": {
+    "brain": {
+     "against": "The load-bearing claims—that Proshop's workshop destroyed the card despite written instructions and that Nvidia replaced it at the old ~EUR 2,400 price—rest on one gamer's anecdote amplified by four tech blogs rather than an Nvidia or Proshop confirmation, so Zack risks recirculating an unverified single-source story as fact just 24h after the same Proshop card.",
+     "other_risks": [
+      "Sequel/recirc fatigue 24h after the Dec 10 Proshop card (114K, best card of the day) could depress the 11:30am morning slot despite the saga angle",
+      "Naming a specific shop's workshop and a private customer as \"destroyed despite written instructions\" carries defamation/embarrassment risk if the claim is only the customer's side"
+     ],
+     "kill": 3,
+     "better_angle": "Lead with the direct money stake and Nvidia as hero: \"Nvidia replaced a trashed RTX 5090 at the original $2,400 instead of today's $5,000+ street price\" — starts with the known company, puts the viewer's wallet first, keeps the Proshop receipt as the villain detail."
+    },
+    "qwen": {
+     "against": "The story is a direct sequel to the Dec 10 card which already captured the peak engagement for this specific narrative arc, meaning the 'new chapter' demand is exhausted and the audience has already reacted.",
+     "other_risks": [
+      "The 'Nvidia as hero' angle is fragile and likely to trigger backlash from the anti-monopoly tribal segment, turning the comment section into a debate on pricing rather than a unified win.",
+      "The slot (11:30am) is low-traffic compared to the afternoon/early evening windows where the 'fix' and 'brand vs customer' content performed best yesterday."
+     ],
+     "kill": 7,
+     "better_angle": ""
+    }
+   },
+   "2": {
+    "brain": {
+     "against": "By tomorrow's 1:10pm slot the TGA speech is already a widely recirculated awards story (PC Gamer/Dexerto have run it) with no direct stake to the viewer's PC, wallet or games, so it will likely underperform the $9.95 card median as stale industry news.",
+     "other_risks": [
+      "Headline opens with \"GTA 6's...\" not the name/quote, losing a checklist point and weakening the proven lab shape",
+      "AI artist-backlash is a saturated, done-to-death angle with little new chapter to add"
+     ],
+     "kill": 6,
+     "better_angle": "Lead with the actual speech clip/receipt and a quote-first headline like \"Not just AI, but people\" — GTA 6's Lucia star uses Game Awards speech to back Rockstar devs, or skip the card and run it as a short PSA/fix-style video."
+    },
+    "qwen": {
+     "against": "The story is a stale recirculation of an award ceremony speech that occurred yesterday (Dec 10), meaning the 'breaking news' hook is dead by the time it airs at 1:10 PM on Dec 11, and the 'AI vs Humans' angle has already been exhausted by the page's own high-performing video content from the previous day.",
+     "other_risks": [
+      "The 'crowd' is already saturated with this specific narrative; posting a text/image card now competes directly with the 'Free fixes' video format that drove the day's highest engagement ($26.84), making a static card look low-effort and outdated.",
+      "GTA 6 is a mass-audience topic, but the specific actor's speech is a 'niche' cultural moment within it; without a new development (e.g., Rockstar officially banning AI), it reads as generic PR fluff rather than a hard-hitting gamer win."
+     ],
+     "kill": 7,
+     "better_angle": ""
+    }
+   },
+   "3": {
+    "brain": {
+     "against": "It's a days-old, four-outlet recirc of a one-off spoiler outrage with no new receipt, no fix/PSA angle, and a headline that doesn't open with a name or quote, so gamers will scroll past it as stale industry news at a weak 2:30pm slot.",
+     "other_risks": [
+      "Single-game GTA 6 audience triggers the niche cap (max 4) and the top comments are just two generic 'livid' remarks, signaling a crowd too small to carry a card.",
+      "No readable receipt clip or screenshot of the actual cutscene, so there's nothing for a scroller to stop on and the 'Geoff' villain take is already meme-saturated."
+     ],
+     "kill": 6,
+     "better_angle": "Lead with Geoff Keighley by name and a screenshot of the cutscene ('Geoff Keighley just spoiled GTA 6's ending at his own show'), or pivot to a spoiler-avoidance PSA/video instead of a card."
+    },
+    "qwen": {
+     "against": "The story is a 'business/industry' flop (demand -1) because it lacks a direct hardware or wallet stake for the viewer, and the 'villain' (Geoff Keighley) is a meme figure rather than a corporate entity, making the outrage feel like niche fandom noise rather than a tribal win.",
+     "other_risks": [
+      "The 'spoiler' angle is stale by Dec 11 (3 weeks post-launch); the top comments show mild annoyance ('pissed a bit') rather than the viral rage needed for high CTR, predicting low engagement.",
+      "Competes directly with the Proshop RTX 5090 card (#2) which has proven mass-market hardware appeal and higher demand score, risking cannibalization of the limited 'one GTA card' slot."
+     ],
+     "kill": 7,
+     "better_angle": ""
+    }
+   }
+  }
+ },
+ "round": 1,
+ "at": "2026-12-11T22:02:30+00:00",
+ "secs": 261.6
+}
