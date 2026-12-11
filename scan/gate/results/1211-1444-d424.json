@@ -1,0 +1,39 @@
+{
+ "id": "1211-1444-d424",
+ "card": "2026-12-11-simpsons-gta7-fb.png",
+ "round": 1,
+ "mode": "enforce",
+ "at": "2026-12-11T14:44:28+00:00",
+ "checks": {
+  "story": [
+   1,
+   "Fake 'GTA 7' headline is just nostalgia + a random absurd one-off (both listed losers); no tribal villain, no direct stakes to the viewer's PC/console/games/money, not a running saga."
+  ],
+  "subject": [
+   1,
+   "Homer is a known face and readable at phone size, but the frame is a cluttered meme/composite of character plus logos rather than a clean real screenshot or hardware, so it nears the 'meme filling the whole frame = 0' rule."
+  ],
+  "receipt": [
+   1,
+   "One Reddit comment clip is present and roughly readable, but it proves a joke, not the story, and there's no second confirming receipt."
+  ],
+  "headline": [
+   1,
+   "Famous names (GTA, Simpsons) lead and it's readable, but it's a fabricated announcement with no real villain or genuine stakes, so it reads as misleading clickbait."
+  ],
+  "punch": [
+   1,
+   "Bright colors and the red 'ANNOUNCED' stamp pop, but next to the clean high-contrast references it looks busier and more homemade, not scroll-stopping in the same way."
+  ]
+ },
+ "score": 4.2,
+ "verdict": "miss",
+ "one_line": "The fake GTA 7 premise is nostalgia/absurd clickbait with no real stakes, and the cluttered meme frame can't carry a weak story.",
+ "fixes": [
+  "pick a stronger story",
+  "replace the joke Reddit clip with a real reveal screenshot or official receipt clip proving the remaster",
+  "simplify the photo area to one clear subject (real key art or hardware) with big contrast and room for receipts"
+ ],
+ "refs": 7,
+ "secs": 170.5
+}
