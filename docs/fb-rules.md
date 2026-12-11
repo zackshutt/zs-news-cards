@@ -20,6 +20,16 @@ From a study of every Zack Shutt FB post since Oct 14, 2026 (Voyager tagged each
 6 or 7 = best slots (5:45 to 8:50am). 5 = build. 4 = only if nothing better. 3 or less = don't build.
 The brain's blind "how far will it spread" gut score did NOT predict results. Use the checklist.
 
+## LAB-PROVEN CHECKLIST (Zack Dec 11 2026: the lab teaches every card)
+BINDING for the 2:53pm slate and the fast lane, on top of STORY DEMAND and the gate. The 9pm lab is the page's most reliable card (it beats the morning slate cards by several x), so every non-lab card must look like a lab winner before it gets built. The 3:17am review grows this list from each lab that grades 2x+ at 36h+ (evidence in Voyager project files voyager/lab/lab-proven.md, private).
+- L1 Clear side: a named company or exec vs players (takes, locks, prices, AI over gamers), a brand vs one customer, or a gamer win over a company. The crowd is plainly on one side.
+- L2 Hero: a face gamers know (Gabe, Jensen, Lisa Su, Nadella level), a character who IS the story, or the real hardware when it IS the story (key part boxed). Plus the brand badge.
+- L3 One big receipt: recreated quote, date, memo or number, key words highlighted, readable at 360px wide.
+- L4 Fresh heat: broke within 36h of the post time AND already proved itself (Reddit 3K+ in one post or across threads, or a brand X post 50K+). A cooler story passes only when L1, L2 and L3 are all strong.
+- L5 One-line take on the crowd's side, lifting the top comment's angle: a line people smash like on or argue with, never a summary.
+- L6 One story, one hero, one receipt. No stamps, vote rows, scoreboards, nostalgia, meme two-panels or A/B comment bait.
+Pass = all six. A fail is dropped (an empty slot beats a dud), or, if it's a do-this-now fix, routed to a video ask or autoclip (see Fix stories). Log it in pending-log as vars.labproven = {"pass": true/false, "miss": ["L4", ...], "v": 1}, and put the miss list in the pitch line. Caption style is NOT on the list yet: the lab is still testing question vs no question (#21, #27), so the Caption rule below stands until the review promotes a result.
+
 ## Running sagas (update every week; a new chapter beats a fresh one-off)
 - Drivers and apps writing to your SSD (Nvidia, Razer, who's next)
 - RAM prices and Sam Altman
