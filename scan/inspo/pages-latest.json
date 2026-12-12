@@ -1,68 +1,67 @@
 {
- "at": "2026-12-12T12:22:01+00:00",
- "at_phoenix": "2026-12-12 05:22 MST",
+ "at": "2026-12-12T16:21:53+00:00",
+ "at_phoenix": "2026-12-12 09:21 MST",
  "by": "Voyager-1 webdesk (~/webdesk-src/fbpages.sh)",
  "note": "card_worthy is null: tools/inspo_fb.js has no card-worthy flag of its own; qwen_card_worthy is V1 qwen's call.",
  "pages": [
   {
    "name": "RammCodes",
    "url": "https://www.facebook.com/rammcodes",
-   "posts_read": 23,
-   "median_eng": 163,
+   "posts_read": 22,
+   "median_eng": 143,
    "login_wall": false,
    "error": null,
    "standouts": [
     {
      "url": "https://www.facebook.com/rammcodes/posts/pfbid02vPZBnqHNY1fmzM5kes2LECNQuseJX8BA57T6gvMKSMjk7YphXExvDQhiJsLZxZfol",
      "text_head": "We gotta gatekeep this sh*t... don't let the non-techies find out \n… See more",
-     "eng": 2208,
-     "multiple_vs_median": 13.55,
+     "eng": 2212,
+     "multiple_vs_median": 15.47,
      "card_worthy": null,
      "qwen_card_worthy": false,
-     "qwen_reason": "Software tool, not PC hardware or gaming news.",
+     "qwen_reason": "Anime VTuber software, not PC hardware or big tech news.",
      "tags": [
-      "software",
-      "live2d",
-      "vtuber"
+      "Live2D",
+      "VTuber",
+      "Software"
      ],
-     "story": "LangCore Live2D Studio is a new open-source tool for creating VTuber models.",
+     "story": "LangCore Live2D Studio is a tool for creating anime-style VTuber avatars.",
      "queued": false,
      "image_url_local_if_any": "file:///desk/fbimg/027f3b141b.jpg"
     },
     {
-     "url": "https://www.facebook.com/rammcodes/posts/pfbid02EpBD8gz4PLM7QJmZxwyUKiKjooTdV2vijRiNhAa2tL7q2Cx4UFsYpsMvCSSygPQml",
+     "url": "https://www.facebook.com/rammcodes/posts/pfbid0AnaVesnViKRNW3Doczv8tajSoqZzy6fjEtYhN2UgqRBMXiHdX5KhDmP8uxTiPDgil",
      "text_head": "CEO of Apple punching the wall rn... \n… See more",
-     "eng": 1103,
-     "multiple_vs_median": 6.77,
+     "eng": 1115,
+     "multiple_vs_median": 7.8,
      "card_worthy": null,
-     "qwen_card_worthy": true,
-     "qwen_reason": "iOS on Android breaks Apple's ecosystem; sparks debate.",
+     "qwen_card_worthy": false,
+     "qwen_reason": "Not real news, just a GitHub project.",
      "tags": [
-      "Apple",
-      "Android",
       "iOS",
-      "iDroid"
+      "Android",
+      "GitHub"
      ],
-     "story": "iDroid app runs unmodified iOS natively on Android devices without emulation.",
+     "story": "iDroid project claims to run iOS on Android natively.",
      "queued": false,
-     "image_url_local_if_any": "file:///desk/fbimg/7e11b02b19.jpg"
+     "image_url_local_if_any": "file:///desk/fbimg/eb09dd2a08.jpg"
     },
     {
-     "url": "https://www.facebook.com/rammcodes/posts/pfbid0bGJtgKhYgF8UdEQcN4LhLPEbuGW22TUUezhueq27w4nzybzgats4BueLg2wrDmxZl",
-     "text_head": "Holy F*ck... someone cooked an entire Microsoft Office suite alternative with AI agent support. \n… See more",
-     "eng": 1030,
-     "multiple_vs_median": 6.32,
+     "url": "https://www.facebook.com/rammcodes/posts/pfbid02V6eNXN3UqVtXhMv2P96wv4NwnyT2bcewBC9EGYwusoh3JN535BJ6Ua2RMzb4wemYl",
+     "text_head": "WAIT... PS2 GAMING ON YOUR PHONE IS GETTING CRAZY. \n… See more",
+     "eng": 741,
+     "multiple_vs_median": 5.18,
      "card_worthy": null,
      "qwen_card_worthy": true,
-     "qwen_reason": "Open-source AI tool challenging Microsoft Office dominance.",
+     "qwen_reason": "Native PS2 emulation on phones sparks emulation debates.",
      "tags": [
-      "AI",
-      "Microsoft",
-      "Open Source"
+      "PS2",
+      "Emulation",
+      "Mobile Gaming"
      ],
-     "story": "GenOffice is an open-source AI alternative to Microsoft Office.",
-     "queued": false,
-     "image_url_local_if_any": "file:///desk/fbimg/024b249ab0.jpg"
+     "story": "ARM-based PS2 emulator ARMSX2 enables native console gaming on mobile devices.",
+     "queued": true,
+     "image_url_local_if_any": "file:///desk/fbimg/964efaa8a4.jpg"
     }
    ]
   },
@@ -70,7 +69,7 @@
    "name": "TweakTown",
    "url": "https://www.facebook.com/TweakTown",
    "posts_read": 26,
-   "median_eng": 21.5,
+   "median_eng": 23.5,
    "login_wall": false,
    "error": null,
    "standouts": [
@@ -78,10 +77,10 @@
      "url": "https://www.facebook.com/TweakTown#img-936994861_1755042896667205_4161951808004",
      "text_head": "An enthusiast stacked 14 thermal pads behind a motherboard, and the SSD's temperature under load fell from 80C to 44C. \n",
      "eng": 1733,
-     "multiple_vs_median": 80.6,
+     "multiple_vs_median": 73.74,
      "card_worthy": null,
      "qwen_card_worthy": true,
-     "qwen_reason": "Absurd mod sparks debate on thermal pad thickness.",
+     "qwen_reason": "Absurd mod sparks debate on thermal pad layering.",
      "tags": [
       "PC Modding",
       "Thermal Pads",
@@ -90,6 +89,42 @@
      "story": "Enthusiast stacks 14 thermal pads behind motherboard SSD to drop temps by 36C.",
      "queued": false,
      "image_url_local_if_any": "file:///desk/fbimg/d77a02d20a.jpg"
+    },
+    {
+     "url": "https://www.facebook.com/TweakTown#img-938388482_1756598109845017_6862087235883",
+     "text_head": "Samsung, SK hynix and Micron are reportedly reconsidering NAND expansion as prices fall. YMTC, by contrast, is pushing a",
+     "eng": 885,
+     "multiple_vs_median": 37.66,
+     "card_worthy": null,
+     "qwen_card_worthy": true,
+     "qwen_reason": "NAND price wars and YMTC's rise spark debate.",
+     "tags": [
+      "NAND",
+      "YMTC",
+      "Samsung",
+      "Storage"
+     ],
+     "story": "Western NAND giants slow expansion as YMTC pushes growth amid falling prices.",
+     "queued": true,
+     "image_url_local_if_any": "file:///desk/fbimg/3a97199429.jpg"
+    },
+    {
+     "url": "https://www.facebook.com/TweakTown#img-933101288_1756564259848402_1991663752856",
+     "text_head": "Leaked Geekbench listings spotted by HXL put Intel's Core Ultra 9 4970K BFC 20% ahead of the Core Ultra 9 285K in single",
+     "eng": 354,
+     "multiple_vs_median": 15.06,
+     "card_worthy": null,
+     "qwen_card_worthy": true,
+     "qwen_reason": "Intel vs AMD benchmark leak sparks debate.",
+     "tags": [
+      "Intel",
+      "CPU",
+      "Benchmark",
+      "Leak"
+     ],
+     "story": "Leaked Geekbench scores show Intel Core Ultra 9 4970K beating 285K by 20%.",
+     "queued": true,
+     "image_url_local_if_any": "file:///desk/fbimg/c2aace91ab.jpg"
     }
    ]
   },
@@ -97,86 +132,86 @@
    "name": "VideoCardz",
    "url": "https://www.facebook.com/VideoCardz/",
    "posts_read": 29,
-   "median_eng": 48,
+   "median_eng": 39,
    "login_wall": false,
    "error": null,
    "standouts": [
     {
      "url": "https://www.facebook.com/VideoCardz/posts/pfbid0zPxPsLFwY74dKBWGx1AW8iU47jnFfTtF8aCqsdktAT9WTkSRTqRhhLV4n7KjgUmbl",
      "text_head": "GTA VI modders get GTA Vice City running on the in-game smartphone \nhttps://videocardz.com/.../gta-vi-modders-get-gta-vi",
-     "eng": 506,
-     "multiple_vs_median": 10.54,
+     "eng": 838,
+     "multiple_vs_median": 21.49,
      "card_worthy": null,
-     "qwen_card_worthy": true,
-     "qwen_reason": "GTA VI modding pushes hardware limits, sparking debate.",
+     "qwen_card_worthy": false,
+     "qwen_reason": "Gaming news, but no hardware or tech company controversy.",
      "tags": [
-      "GTA VI",
-      "PC Modding",
-      "Hardware"
+      "gaming",
+      "mods"
      ],
-     "story": "Modders run GTA Vice City on GTA VI's smartphone, highlighting PC performance.",
-     "queued": true,
+     "story": "Modders port GTA Vice City to GTA VI's smartphone.",
+     "queued": false,
      "image_url_local_if_any": "file:///desk/fbimg/fdca10fe5e.jpg"
     },
     {
-     "url": "https://www.facebook.com/VideoCardz/posts/pfbid0WKdepKX9i6qqtqpRkHDpAcFd4Ea7MK5RRmnJWXxaNxzrg3UY1M7z3oPGfj6Ry3SXl",
-     "text_head": "NVIDIA finally launches Reflex 2 after 23 months, supports all GeForce RTX GPUs \nhttps://videocardz.com/.../nvidia-final",
-     "eng": 436,
-     "multiple_vs_median": 9.08,
-     "card_worthy": null,
-     "qwen_card_worthy": true,
-     "qwen_reason": "Nvidia finally delivers promised tech, sparking debate on value.",
-     "tags": [
-      "Nvidia",
-      "Reflex 2",
-      "PC Gaming"
-     ],
-     "story": "Nvidia launches Reflex 2 for all RTX GPUs, finally delivering promised latency tech.",
-     "queued": false,
-     "image_url_local_if_any": "file:///desk/fbimg/a38250eaff.jpg"
-    },
-    {
-     "url": "https://www.facebook.com/VideoCardz/posts/pfbid02Na1kLiNrBLK1Mb22gzCjv9WV9fAEov6tqcBhjrLubKjjThK6bZHKthYMVyu6MpSbl",
+     "url": "https://www.facebook.com/VideoCardz/posts/pfbid0K2NZRYkVL5TtfEYaeA15wqNiFGoCEEnK9eyBMXeZD3zu9iwrYaSaoi4Bdfe4J5z2l",
      "text_head": "Discord rolls out Rust-based client with lower RAM and CPU usage \nhttps://videocardz.com/.../discord-rolls-out-rust-base",
-     "eng": 407,
-     "multiple_vs_median": 8.48,
+     "eng": 451,
+     "multiple_vs_median": 11.56,
      "card_worthy": null,
      "qwen_card_worthy": true,
-     "qwen_reason": "Discord's new Rust client directly impacts PC performance.",
+     "qwen_reason": "Rust rewrite sparks debate on performance vs. stability.",
      "tags": [
       "Discord",
-      "PC Performance",
+      "Rust",
+      "Performance",
       "Software"
      ],
-     "story": "Discord launches Phoenix client built in Rust for lower resource usage.",
+     "story": "Discord launches Phoenix, a Rust-based client to reduce resource usage.",
      "queued": false,
-     "image_url_local_if_any": "file:///desk/fbimg/ddd7290156.jpg"
+     "image_url_local_if_any": "file:///desk/fbimg/469c720ab8.jpg"
+    },
+    {
+     "url": "https://www.facebook.com/VideoCardz/posts/pfbid02QpdSB73JWTfRqP8FrTE5H5Peuutpe99p7JmYifxnwQDzZB8Hf1ovrUU4TUP6up8Tl",
+     "text_head": "Intel’s first Ryzen X3D competitor appears on Geekbench, Core Ultra 9 4970K BFC features 144MB cache \nhttps://videocardz",
+     "eng": 322,
+     "multiple_vs_median": 8.26,
+     "card_worthy": null,
+     "qwen_card_worthy": true,
+     "qwen_reason": "Intel finally fights AMD's X3D cache dominance.",
+     "tags": [
+      "Intel",
+      "AMD",
+      "CPU",
+      "X3D"
+     ],
+     "story": "Intel's Core Ultra 9 4970K BFC appears on Geekbench, signaling its first direct competitor to AMD's Ryzen X3D.",
+     "queued": false,
+     "image_url_local_if_any": "file:///desk/fbimg/517257b4af.jpg"
     }
    ]
   },
   {
    "name": "UFD Tech",
    "url": "https://www.facebook.com/UFDTech",
-   "posts_read": 11,
-   "median_eng": 11,
+   "posts_read": 10,
+   "median_eng": 11.5,
    "login_wall": false,
    "error": null,
    "standouts": [
     {
      "url": "https://www.facebook.com/UFDTech/posts/pfbid02s5TMSLhoXrBoGsFFb3ZVn3APEGXhrKQ8MqPPuUR9xUZQtWnrXq4ZDLKkivfuiQZLl",
      "text_head": "Someone got Vice City running on the smartphone in GTA VI… See more",
-     "eng": 152,
-     "multiple_vs_median": 13.82,
+     "eng": 172,
+     "multiple_vs_median": 14.96,
      "card_worthy": null,
-     "qwen_card_worthy": true,
-     "qwen_reason": "Modding GTA VI's phone to run Vice City sparks hardware debate.",
+     "qwen_card_worthy": false,
+     "qwen_reason": "It is a game mod, not real PC hardware or tech news.",
      "tags": [
-      "GTA VI",
-      "Modding",
-      "PC Gaming"
+      "Gaming",
+      "Modding"
      ],
-     "story": "Modders successfully run GTA Vice City on the in-game smartphone in GTA VI.",
-     "queued": true,
+     "story": "Modders run GTA Vice City on a phone inside GTA VI.",
+     "queued": false,
      "image_url_local_if_any": "file:///desk/fbimg/3cdb53505c.jpg"
     }
    ]
@@ -185,57 +220,58 @@
    "name": "Meme Extreme",
    "url": "https://www.facebook.com/memeextremeofficial",
    "posts_read": 22,
-   "median_eng": 356,
+   "median_eng": 392,
    "login_wall": false,
    "error": null,
    "standouts": [
     {
      "url": "https://www.facebook.com/memeextremeofficial/posts/pfbid02t7QoANQyNEtvfFdKFtxMbP4qepLGBb96G4zbTPpog1bN3NV55N32TUxETWwLKa3Sl",
      "text_head": "The upcoming Fable reboot will feature around 15–20 hours of main story content and an equal amount of side content, Pla",
-     "eng": 7310,
-     "multiple_vs_median": 20.53,
+     "eng": 7311,
+     "multiple_vs_median": 18.65,
      "card_worthy": null,
      "qwen_card_worthy": true,
-     "qwen_reason": "Fable length debate triggers Xbox vs PC and value arguments.",
+     "qwen_reason": "Fable length sparks debate on game value and scope.",
      "tags": [
       "Fable",
-      "Xbox",
-      "Gaming News"
+      "Playground Games",
+      "Game Length",
+      "Xbox"
      ],
-     "story": "Playground Games confirms Fable reboot will have 15-20 hours of main story and equal side content.",
+     "story": "Playground Games confirms Fable reboot features 15-20 hours of main story and equal side content.",
      "queued": false,
      "image_url_local_if_any": "file:///desk/fbimg/4d7df634f5.jpg"
     },
     {
      "url": "https://www.facebook.com/memeextremeofficial/posts/pfbid02ayi32J5e8gCBuowEyQPwuh275JcE6egoAeCtkVMqh4UkoWCZi8eSsiWGjgtjZkcYl",
      "text_head": "House House co-founder and Big Walk developer Jake Strasser called on gamers to cancel Game Pass and boycott Xbox games ",
-     "eng": 5539,
-     "multiple_vs_median": 15.56,
+     "eng": 6642,
+     "multiple_vs_median": 16.94,
      "card_worthy": null,
      "qwen_card_worthy": true,
-     "qwen_reason": "Xbox boycott call sparks immediate political and gaming debate.",
+     "qwen_reason": "Xbox boycott call sparks intense gamer debate.",
      "tags": [
       "Xbox",
       "Game Pass",
-      "Politics",
-      "Boycott"
+      "Boycott",
+      "Gaming News"
      ],
-     "story": "Big Walk creator Jake Strasser urges gamers to boycott Xbox and cancel Game Pass in support of Palestine.",
-     "queued": true,
+     "story": "Big Walk creator Jake Strasser urges gamers to cancel Game Pass and boycott Xbox in support of Palestine.",
+     "queued": false,
      "image_url_local_if_any": "file:///desk/fbimg/9513455b61.jpg"
     },
     {
      "url": "https://www.facebook.com/memeextremeofficial/posts/pfbid02YNnBzD378RKPet34z9n6AE22VPEy7Fy5iU1LJn8DEuY9mU8cTP2ZBVmzipJec1eNl",
      "text_head": "Lady Gaga is taking on the role of a vampire villain in The Witcher 4 after the latest trailer revealed her character, A",
-     "eng": 5066,
-     "multiple_vs_median": 14.23,
+     "eng": 5480,
+     "multiple_vs_median": 13.98,
      "card_worthy": null,
      "qwen_card_worthy": false,
      "qwen_reason": "Celebrity casting news, not hardware or industry news.",
      "tags": [
-      "The Witcher 4",
-      "Lady Gaga",
-      "CD Projekt Red"
+      "witcher 4",
+      "lady gaga",
+      "casting"
      ],
      "story": "Lady Gaga cast as vampire villain in The Witcher 4 trailer.",
      "queued": false,
@@ -261,11 +297,11 @@
      "qwen_reason": "Intel benchmark leak sparks AMD vs Intel rivalry.",
      "tags": [
       "Intel",
+      "Geekbench",
       "CPU",
-      "Benchmark",
       "AMD"
      ],
-     "story": "Intel Core Ultra 9 4950K appears on Geekbench, fueling CPU wars.",
+     "story": "Intel Core Ultra 9 4950K appears on Geekbench, fueling performance debates.",
      "queued": false,
      "image_url_local_if_any": "file:///desk/fbimg/b9ec15b52f.jpg"
     }
@@ -275,7 +311,7 @@
    "name": "It's FOSS",
    "url": "https://www.facebook.com/itsfoss",
    "posts_read": 22,
-   "median_eng": 481.5,
+   "median_eng": 484.5,
    "login_wall": false,
    "error": null,
    "standouts": [
@@ -283,35 +319,35 @@
      "url": "https://www.facebook.com/itsfoss/posts/pfbid03799NAqBPgnvcgytDg5h8mv8WgP2pJGeCrv2GsMz7m1pnHn5KAYbJ5wnv4Hbf4jtjl",
      "text_head": "Lenovo has developed a new open-source Linux kernel driver for its upcoming 2027 ThinkPad, ThinkStation, and ThinkCenter",
      "eng": 7009,
-     "multiple_vs_median": 14.56,
+     "multiple_vs_median": 14.47,
      "card_worthy": null,
      "qwen_card_worthy": true,
-     "qwen_reason": "Lenovo's Linux driver move sparks Windows vs Linux debate.",
+     "qwen_reason": "Lenovo supports Linux hardware, sparking Windows vs Linux debate.",
      "tags": [
-      "Linux",
       "Lenovo",
+      "Linux",
       "ThinkPad",
       "Drivers"
      ],
-     "story": "Lenovo developing native Linux drivers for 2027 hardware.",
+     "story": "Lenovo developing native Linux drivers for 2027 ThinkPads to submit to mainline kernel.",
      "queued": false,
      "image_url_local_if_any": "file:///desk/fbimg/57733c04cc.jpg"
     },
     {
      "url": "https://www.facebook.com/itsfoss/posts/pfbid0uTiU6uTYSetvbxsirJYs77X64gpkLXHoZFhwJrc3Rd73mWGWQKUopHJJFyySntJUl",
      "text_head": "LibreOffice is gaining serious momentum as Europe looks to reduce its dependence on US tech giants. \n… See more",
-     "eng": 6668,
-     "multiple_vs_median": 13.85,
+     "eng": 6669,
+     "multiple_vs_median": 13.76,
      "card_worthy": null,
      "qwen_card_worthy": true,
-     "qwen_reason": "EU de-Americanization fuels LibreOffice vs Microsoft rivalry.",
+     "qwen_reason": "LibreOffice surge ties PC software to big tech rivalry.",
      "tags": [
       "LibreOffice",
-      "EU",
-      "Microsoft",
+      "Europe",
+      "Big Tech",
       "Open Source"
      ],
-     "story": "LibreOffice sees massive growth as Europe reduces reliance on US tech.",
+     "story": "LibreOffice downloads and donations surge as Europe shifts away from US tech.",
      "queued": false,
      "image_url_local_if_any": "file:///desk/fbimg/32eb82bbb0.jpg"
     },
@@ -319,17 +355,17 @@
      "url": "https://www.facebook.com/itsfoss/posts/pfbid0L2UKe8dVP5QBnMDYELvYnpKbkqW7iEbCDLWU9rcERtfQnCPLzKqsJEFHhMXnzyRcl",
      "text_head": "Linus Torvalds has finally fixed a Wi-Fi issue that plagued his Dell XPS 13 for years by simply changing a driver settin",
      "eng": 4266,
-     "multiple_vs_median": 8.86,
+     "multiple_vs_median": 8.8,
      "card_worthy": null,
      "qwen_card_worthy": true,
-     "qwen_reason": "Torvalds vs Dell hardware driver fix sparks debate.",
+     "qwen_reason": "Linus, Dell, and Linux driver controversy.",
      "tags": [
-      "Linux",
+      "Linus Torvalds",
       "Dell",
-      "Drivers",
-      "Hardware"
+      "Linux",
+      "Wi-Fi"
      ],
-     "story": "Linus Torvalds fixed his Dell XPS Wi-Fi issues by changing a single driver setting.",
+     "story": "Linus Torvalds fixed his Dell XPS Wi-Fi issues by changing a driver setting.",
      "queued": false,
      "image_url_local_if_any": "file:///desk/fbimg/45e522cfca.jpg"
     }
@@ -339,51 +375,52 @@
    "name": "Dexerto",
    "url": "https://www.facebook.com/Dexerto",
    "posts_read": 31,
-   "median_eng": 541,
+   "median_eng": 437,
    "login_wall": false,
    "error": null,
    "standouts": [
     {
      "url": "https://www.facebook.com/Dexerto#img-938214716_1981032453267559_2763648652063",
      "text_head": "Microsoft has responded after a Big Walk developer called for an Xbox boycott at The Game Awards… See more",
-     "eng": 4611,
-     "multiple_vs_median": 8.52,
+     "eng": 4746,
+     "multiple_vs_median": 10.86,
      "card_worthy": null,
      "qwen_card_worthy": true,
      "qwen_reason": "Xbox boycott call sparks immediate community debate.",
      "tags": [
       "Xbox",
-      "Boycott",
-      "Game Awards"
+      "boycott",
+      "big tech"
      ],
-     "story": "Microsoft responds after Big Walk developer calls for Xbox boycott at The Game Awards.",
+     "story": "Microsoft responds to a Big Walk developer's Game Awards Xbox boycott call.",
      "queued": false,
      "image_url_local_if_any": "file:///desk/fbimg/f9fffd117e.jpg"
     },
     {
      "url": "https://www.facebook.com/Dexerto#img-935043949_1176738954840380_8772926630860",
      "text_head": "A VTuber who was accused of faking her voice by a Twitch Partner revealed it was the result of her rare condition… See m",
-     "eng": 4301,
-     "multiple_vs_median": 7.95,
+     "eng": 4628,
+     "multiple_vs_median": 10.59,
      "card_worthy": null,
      "qwen_card_worthy": false,
-     "qwen_reason": "VTuber drama is outside PC hardware and big tech news.",
+     "qwen_reason": "Not PC hardware, gaming news, or big tech.",
      "tags": [
       "VTuber",
-      "Twitch"
+      "Twitch",
+      "Controversy"
      ],
-     "story": "VTuber accused of faking voice reveals rare medical condition.",
+     "story": "VTuber accused of faking voice reveals rare condition.",
      "queued": false,
      "image_url_local_if_any": "file:///desk/fbimg/c6fb3610cb.jpg"
     },
     {
      "url": "https://www.facebook.com/Dexerto#img-937799141_1632552252221561_1150466122072",
      "text_head": "The Simpsons: Hit & Run remaster has been announced… See more",
-     "eng": 3363,
-     "multiple_vs_median": 6.22,
+     "eng": 3375,
+     "multiple_vs_median": 7.72,
      "card_worthy": null,
      "qwen_card_worthy": false,
-     "qwen_reason": "TV show news, not PC hardware or tech company news.",
+     "qwen_reason": "TV show news, not PC hardware or gaming industry.",
      "tags": [
       "TV",
       "Remaster"
@@ -397,104 +434,104 @@
   {
    "name": "IGN",
    "url": "https://www.facebook.com/ign",
-   "posts_read": 24,
-   "median_eng": 253,
+   "posts_read": 25,
+   "median_eng": 218,
    "login_wall": false,
    "error": null,
    "standouts": [
     {
-     "url": "https://www.facebook.com/ign#img-935607364_1698879174957433_4198976903493",
-     "text_head": "Josh Gad plays Spew, the son of the late John Candy’s character, Barf, in Spaceballs: The New One. Gad not only acted in",
-     "eng": 5337,
-     "multiple_vs_median": 21.09,
-     "card_worthy": null,
-     "qwen_card_worthy": false,
-     "qwen_reason": "Celebrity and movie news, not PC hardware or tech.",
-     "tags": [
-      "Spaceballs",
-      "Josh Gad",
-      "Movie News"
-     ],
-     "story": "Josh Gad cast as Spew in Spaceballs sequel.",
-     "queued": false,
-     "image_url_local_if_any": "file:///desk/fbimg/136347b860.jpg"
-    },
-    {
      "url": "https://www.facebook.com/ign#img-935607364_1935757907803998_3708892320864",
      "text_head": "Microsoft has issued a statement in response to a developer’s call to boycott Xbox during an acceptance speech at The Ga",
-     "eng": 2561,
-     "multiple_vs_median": 10.12,
+     "eng": 3803,
+     "multiple_vs_median": 17.44,
      "card_worthy": null,
      "qwen_card_worthy": true,
-     "qwen_reason": "Microsoft/Xbox controversy sparks immediate community debate.",
+     "qwen_reason": "Microsoft vs. developer boycott sparks massive community debate.",
      "tags": [
       "Xbox",
       "Microsoft",
       "Game Awards",
       "Boycott"
      ],
-     "story": "Microsoft responds to Big Walk Games' Game Awards speech calling for an Xbox boycott.",
+     "story": "Microsoft responds to Big Walk developer's Game Awards Xbox boycott call.",
      "queued": false,
      "image_url_local_if_any": "file:///desk/fbimg/943085b412.jpg"
     },
     {
-     "url": "https://www.facebook.com/ign#img-938072650_1911681019821304_8893906351656",
-     "text_head": "The Injustice 3 reveal trailer showcased new characters for the series, including Static, Beast Boy, Batwoman, and Const",
-     "eng": 2523,
-     "multiple_vs_median": 9.97,
+     "url": "https://www.facebook.com/ign#img-937980774_1840410330725427_6453855749635",
+     "text_head": "Anthony Mackie and Simu Liu exposed one of their castmates for wearing a prosthetic bum, crediting the built-in muscles ",
+     "eng": 1637,
+     "multiple_vs_median": 7.51,
      "card_worthy": null,
      "qwen_card_worthy": false,
-     "qwen_reason": "Comics news, not hardware or tech industry news.",
+     "qwen_reason": "Celebrity and movie news, not PC hardware or tech.",
      "tags": [
-      "comics",
-      "games"
+      "Marvel",
+      "Avengers",
+      "Anthony Mackie"
      ],
-     "story": "Injustice 3 reveals Static, Beast Boy, Batwoman, and Constantine as playable characters.",
-     "queued": false,
-     "image_url_local_if_any": "file:///desk/fbimg/8d0914657c.jpg"
+     "story": "Anthony Mackie and Simu Liu joke about a castmate wearing a prosthetic butt in Avengers: Doomsday.",
+     "queued": true,
+     "image_url_local_if_any": "file:///desk/fbimg/8f85f5ec0c.jpg"
+    },
+    {
+     "url": "https://www.facebook.com/ign/posts/pfbid02KjYVGjPMthQPTmAZX5AYbqofyLaJyQPyPLvLHxFFCNagPPJeUAPUezeZF253Q2gtl",
+     "text_head": "ICYMI: Punch, a macaque living in Ichikawa city zoo, known for carrying an orangutan plushie, has died.",
+     "eng": 1120,
+     "multiple_vs_median": 5.14,
+     "card_worthy": null,
+     "qwen_card_worthy": false,
+     "qwen_reason": "Not in lane; animal news does not fit PC hardware or gaming.",
+     "tags": [
+      "animal",
+      "zoo"
+     ],
+     "story": "Punch the macaque at Ichikawa City Zoo has died.",
+     "queued": true,
+     "image_url_local_if_any": "file:///desk/fbimg/053a737899.jpg"
     }
    ]
   },
   {
    "name": "PC Gamer",
    "url": "https://www.facebook.com/pcgamermagazine",
-   "posts_read": 20,
-   "median_eng": 199,
+   "posts_read": 19,
+   "median_eng": 203,
    "login_wall": false,
    "error": null,
    "standouts": [
     {
      "url": "https://www.facebook.com/pcgamermagazine#img-936026153_1921135789301354_4984195598626",
      "text_head": "During his acceptance speech for Big Walk's \"Games for Impact\" win at The Game Awards, House House co-founder Jake Stras",
-     "eng": 22424,
-     "multiple_vs_median": 112.68,
+     "eng": 24783,
+     "multiple_vs_median": 122.08,
      "card_worthy": null,
      "qwen_card_worthy": true,
-     "qwen_reason": "Direct Xbox boycott call sparks intense debate.",
+     "qwen_reason": "Directly targets Microsoft/Xbox, guaranteeing heated debate.",
      "tags": [
+      "Microsoft",
       "Xbox",
-      "Boycott",
       "Politics",
-      "Game Awards"
+      "Boycott"
      ],
-     "story": "House House co-founder Jake Strasser calls for Xbox boycott at The Game Awards.",
+     "story": "House House co-founder calls for Xbox boycott at The Game Awards.",
      "queued": false,
      "image_url_local_if_any": "file:///desk/fbimg/a1bb17f923.jpg"
     },
     {
      "url": "https://www.facebook.com/pcgamermagazine#img-936173520_1463030912149776_7056651465825",
      "text_head": "Lucia actor Manni L Perez wins Best Performance at The Game Awards, says GTA 6 is a testament to the work of 'actual art",
-     "eng": 14048,
-     "multiple_vs_median": 70.59,
+     "eng": 14058,
+     "multiple_vs_median": 69.25,
      "card_worthy": null,
      "qwen_card_worthy": false,
-     "qwen_reason": "Celebrity news, not hardware or industry debate.",
+     "qwen_reason": "Celebrity news, not hardware or tech company news.",
      "tags": [
       "GTA 6",
-      "Game Awards",
-      "Lucia"
+      "Acting",
+      "Awards"
      ],
-     "story": "Manni L Perez wins Game Awards and praises GTA 6's artistry.",
+     "story": "Lucia actor Manni L Perez wins Best Performance at The Game Awards.",
      "queued": false,
      "image_url_local_if_any": "file:///desk/fbimg/346e02f036.jpg"
     },
@@ -502,15 +539,16 @@
      "url": "https://www.facebook.com/pcgamermagazine#img-936447778_2386477158852894_2128972891472",
      "text_head": "The next BioShock game, and 'a complete ground-up remake' of the original, revealed at The Game Awards | News… See more",
      "eng": 1165,
-     "multiple_vs_median": 5.85,
+     "multiple_vs_median": 5.74,
      "card_worthy": null,
      "qwen_card_worthy": false,
-     "qwen_reason": "Trailer drop, not a controversial hardware or tech story.",
+     "qwen_reason": "Trailer drop. No hardware or pricing news.",
      "tags": [
       "BioShock",
-      "Gaming News"
+      "Remake",
+      "Game Awards"
      ],
-     "story": "BioShock 4 and a remake revealed at The Game Awards.",
+     "story": "BioShock game and remake announced at The Game Awards.",
      "queued": false,
      "image_url_local_if_any": "file:///desk/fbimg/a3b02c1bda.jpg"
     }
@@ -520,7 +558,7 @@
    "name": "Tom's Hardware",
    "url": "https://www.facebook.com/tomshardware",
    "posts_read": 26,
-   "median_eng": 15,
+   "median_eng": 15.5,
    "login_wall": false,
    "error": null,
    "standouts": []
@@ -529,40 +567,23 @@
    "name": "Wccftech",
    "url": "https://www.facebook.com/wccftech",
    "posts_read": 27,
-   "median_eng": 426,
+   "median_eng": 429,
    "login_wall": false,
    "error": null,
    "standouts": [
     {
-     "url": "https://www.facebook.com/wccftech#img-930595386_1902960440696173_9710326934793",
-     "text_head": "The user used Claude AI to remove unnecessary pre-installed apps and bloatware from a Xiaomi phone and turn it into a mu",
-     "eng": 31020,
-     "multiple_vs_median": 72.82,
-     "card_worthy": null,
-     "qwen_card_worthy": false,
-     "qwen_reason": "Mobile news is outside Zack Shutt's PC hardware and gaming lane.",
-     "tags": [
-      "mobile",
-      "ai",
-      "tech"
-     ],
-     "story": "User used Claude AI to simplify a Xiaomi phone for his grandparents.",
-     "queued": false,
-     "image_url_local_if_any": "file:///desk/fbimg/c435bbad5e.jpg"
-    },
-    {
      "url": "https://www.facebook.com/wccftech#img-935705421_2225959361646078_7495204204735",
      "text_head": "A PC builder came up with an unusual way to cool a rear-mounted M.2 SSD, stacking 14 thermal pads on top of each other. ",
      "eng": 27538,
-     "multiple_vs_median": 64.64,
+     "multiple_vs_median": 64.19,
      "card_worthy": null,
      "qwen_card_worthy": true,
-     "qwen_reason": "Unconventional cooling hack sparks debate on thermal pad stacking.",
+     "qwen_reason": "Absurd DIY hack sparks debate on thermal pad physics.",
      "tags": [
       "PC Hardware",
-      "Cooling",
-      "M.2 SSD",
-      "DIY"
+      "DIY",
+      "Thermals",
+      "M.2"
      ],
      "story": "PC builder stacks 14 thermal pads on M.2 SSD to cut temps by 36°C.",
      "queued": false,
@@ -571,20 +592,37 @@
     {
      "url": "https://www.facebook.com/wccftech#img-927854684_1738847774572380_2408206456801",
      "text_head": "Not just the RTX 3060, but the RTX 3070 Ti is also set to make a comeback after a long hiatus to meet market demand.",
-     "eng": 9132,
-     "multiple_vs_median": 21.44,
+     "eng": 9135,
+     "multiple_vs_median": 21.29,
      "card_worthy": null,
      "qwen_card_worthy": true,
-     "qwen_reason": "Nvidia restarting RTX 3070 Ti production sparks immediate debate.",
+     "qwen_reason": "Nvidia restarting old GPU production sparks immediate debate.",
      "tags": [
       "Nvidia",
       "RTX 3070 Ti",
-      "PC Hardware",
-      "Rumor"
+      "GPU News"
      ],
-     "story": "Nvidia and partners reportedly restarting RTX 3070 Ti production to meet demand.",
+     "story": "Nvidia reportedly restarting RTX 3070 Ti production to meet demand.",
      "queued": false,
      "image_url_local_if_any": "file:///desk/fbimg/8f7ffd4d68.jpg"
+    },
+    {
+     "url": "https://www.facebook.com/wccftech/posts/pfbid0TpiBqNzDm4JRQmFUJDhMWq3vjby3sjPduabXby87NWZav95fmitx7X68EhWjyULnl",
+     "text_head": "Anthropic CEO Dario Amodei believes people like NVIDIA's Jensen Huang and Meta's Mark Zuckerberg underestimate the chall",
+     "eng": 2890,
+     "multiple_vs_median": 6.74,
+     "card_worthy": null,
+     "qwen_card_worthy": true,
+     "qwen_reason": "Major AI safety debate involving Nvidia and Meta.",
+     "tags": [
+      "AI Safety",
+      "Nvidia",
+      "Meta",
+      "Anthropic"
+     ],
+     "story": "Anthropic CEO claims Nvidia and Meta underestimate AI safety challenges.",
+     "queued": true,
+     "image_url_local_if_any": "file:///desk/fbimg/9d54289a6a.jpg"
     }
    ]
   },
@@ -600,7 +638,7 @@
   {
    "name": "The Verge",
    "url": "https://www.facebook.com/verge",
-   "posts_read": 24,
+   "posts_read": 23,
    "median_eng": 9,
    "login_wall": false,
    "error": null,
@@ -608,38 +646,55 @@
     {
      "url": "https://www.facebook.com/verge#img-935831651_1547716727217795_1232846403684",
      "text_head": "Months ago, recordings of Peter Thiel’s Antichrist lectures were leaked to The Verge. We have listened to and read trans",
-     "eng": 714,
-     "multiple_vs_median": 79.33,
+     "eng": 785,
+     "multiple_vs_median": 87.22,
      "card_worthy": null,
      "qwen_card_worthy": false,
-     "qwen_reason": "Not PC hardware or gaming news.",
+     "qwen_reason": "Peter Thiel is not a PC hardware or gaming company.",
      "tags": [
       "Peter Thiel",
-      "AI Ethics",
-      "Tech Culture"
+      "AI",
+      "Tech News"
      ],
-     "story": "The Verge analyzed leaked lectures by Peter Thiel about the Antichrist.",
+     "story": "The Verge analyzed leaked Peter Thiel lectures on the Antichrist.",
      "queued": false,
      "image_url_local_if_any": "file:///desk/fbimg/9ac8ba9feb.jpg"
+    },
+    {
+     "url": "https://www.facebook.com/verge#img-935832249_1547898010533000_5924812057555",
+     "text_head": "The Muse Charm lives up to its name: It is charming. But after using it for a week, I can’t for the life of me tell you ",
+     "eng": 211,
+     "multiple_vs_median": 23.44,
+     "card_worthy": null,
+     "qwen_card_worthy": false,
+     "qwen_reason": "Product review, not news or industry controversy.",
+     "tags": [
+      "Meta",
+      "Review",
+      "Hardware"
+     ],
+     "story": "The Verge reviews Meta's Muse Charm wearable.",
+     "queued": true,
+     "image_url_local_if_any": "file:///desk/fbimg/1fd4cfc982.jpg"
     }
    ]
   },
   {
    "name": "Kotaku",
    "url": "https://www.facebook.com/kotaku",
-   "posts_read": 23,
-   "median_eng": 14,
+   "posts_read": 22,
+   "median_eng": 18,
    "login_wall": false,
    "error": null,
    "standouts": [
     {
      "url": "https://www.facebook.com/kotaku#img-935520468_1510901724244767_4073955386250",
      "text_head": "Zip It! BioShock And Knights Of The Old Republic Need To Be Put Back On The ‘Do Not Spoil’ List ",
-     "eng": 960,
-     "multiple_vs_median": 68.57,
+     "eng": 996,
+     "multiple_vs_median": 55.33,
      "card_worthy": null,
      "qwen_card_worthy": false,
-     "qwen_reason": "Opinion piece, not real news or event.",
+     "qwen_reason": "Pure opinion piece, not real news or event.",
      "tags": [
       "gaming",
       "opinion"
@@ -651,34 +706,34 @@
     {
      "url": "https://www.facebook.com/kotaku#img-936120568_1510993407568932_7217904294545",
      "text_head": "Final Fantasy 7 Revelation Will Demand 250 GB ‘Or More’ Of Your SSD ",
-     "eng": 605,
-     "multiple_vs_median": 43.21,
+     "eng": 631,
+     "multiple_vs_median": 35.06,
      "card_worthy": null,
      "qwen_card_worthy": true,
-     "qwen_reason": "SSD storage wars spark immediate hardware debate.",
+     "qwen_reason": "High storage demands spark hardware upgrade debates.",
      "tags": [
-      "PC Hardware",
+      "PC Gaming",
       "Storage",
-      "Gaming News"
+      "Final Fantasy 7"
      ],
-     "story": "Final Fantasy 7 Rebirth requires 250GB SSD space, fueling storage debates.",
+     "story": "Final Fantasy 7 Rebirth requires 250GB SSD space, fueling storage upgrade debates.",
      "queued": false,
      "image_url_local_if_any": "file:///desk/fbimg/a0262336f7.jpg"
     },
     {
      "url": "https://www.facebook.com/kotaku#img-933410727_1510949464239993_1191535206424",
      "text_head": "Injustice 3’s $300 Collector’s Edition May Have Revealed More Of The Roster ",
-     "eng": 301,
-     "multiple_vs_median": 21.5,
+     "eng": 320,
+     "multiple_vs_median": 17.78,
      "card_worthy": null,
      "qwen_card_worthy": true,
-     "qwen_reason": "High price sparks debate on collector edition value.",
+     "qwen_reason": "High price fuels price gouging debate.",
      "tags": [
       "Injustice 3",
       "Collector's Edition",
       "Pricing"
      ],
-     "story": "Injustice 3's $300 Collector's Edition reveals roster details.",
+     "story": "Injustice 3's $300 Collector's Edition reveals roster but sparks pricing outrage.",
      "queued": false,
      "image_url_local_if_any": "file:///desk/fbimg/bfbf4092c5.jpg"
     }
@@ -688,39 +743,75 @@
  "totals": {
   "pages": 15,
   "pages_read": 15,
-  "posts_read": 357,
-  "standouts": 31,
-  "newly_queued": 3,
+  "posts_read": 353,
+  "standouts": 34,
+  "newly_queued": 7,
   "qwen_card_worthy": 20,
   "login_wall": false
  },
  "newly_queued": [
   {
-   "id": "fdca10fe5e",
-   "page": "VideoCardz",
-   "url": "https://www.facebook.com/VideoCardz/posts/pfbid0zPxPsLFwY74dKBWGx1AW8iU47jnFfTtF8aCqsdktAT9WTkSRTqRhhLV4n7KjgUmbl",
-   "eng": 506,
-   "ratio": 10.54,
+   "id": "964efaa8a4",
+   "page": "RammCodes",
+   "url": "https://www.facebook.com/rammcodes/posts/pfbid02V6eNXN3UqVtXhMv2P96wv4NwnyT2bcewBC9EGYwusoh3JN535BJ6Ua2RMzb4wemYl",
+   "eng": 741,
+   "ratio": 5.18,
    "qwen_card_worthy": true,
-   "story": "Modders run GTA Vice City on GTA VI's smartphone, highlighting PC performance."
+   "story": "ARM-based PS2 emulator ARMSX2 enables native console gaming on mobile devices."
   },
   {
-   "id": "3cdb53505c",
-   "page": "UFD Tech",
-   "url": "https://www.facebook.com/UFDTech/posts/pfbid02s5TMSLhoXrBoGsFFb3ZVn3APEGXhrKQ8MqPPuUR9xUZQtWnrXq4ZDLKkivfuiQZLl",
-   "eng": 152,
-   "ratio": 13.82,
+   "id": "3a97199429",
+   "page": "TweakTown",
+   "url": "https://www.facebook.com/TweakTown#img-938388482_1756598109845017_6862087235883",
+   "eng": 885,
+   "ratio": 37.66,
    "qwen_card_worthy": true,
-   "story": "Modders successfully run GTA Vice City on the in-game smartphone in GTA VI."
+   "story": "Western NAND giants slow expansion as YMTC pushes growth amid falling prices."
   },
   {
-   "id": "9513455b61",
-   "page": "Meme Extreme",
-   "url": "https://www.facebook.com/memeextremeofficial/posts/pfbid02ayi32J5e8gCBuowEyQPwuh275JcE6egoAeCtkVMqh4UkoWCZi8eSsiWGjgtjZkcYl",
-   "eng": 5539,
-   "ratio": 15.56,
+   "id": "c2aace91ab",
+   "page": "TweakTown",
+   "url": "https://www.facebook.com/TweakTown#img-933101288_1756564259848402_1991663752856",
+   "eng": 354,
+   "ratio": 15.06,
    "qwen_card_worthy": true,
-   "story": "Big Walk creator Jake Strasser urges gamers to boycott Xbox and cancel Game Pass in support of Palestine."
+   "story": "Leaked Geekbench scores show Intel Core Ultra 9 4970K beating 285K by 20%."
+  },
+  {
+   "id": "8f85f5ec0c",
+   "page": "IGN",
+   "url": "https://www.facebook.com/ign#img-937980774_1840410330725427_6453855749635",
+   "eng": 1637,
+   "ratio": 7.51,
+   "qwen_card_worthy": false,
+   "story": "Anthony Mackie and Simu Liu joke about a castmate wearing a prosthetic butt in Avengers: Doomsday."
+  },
+  {
+   "id": "053a737899",
+   "page": "IGN",
+   "url": "https://www.facebook.com/ign/posts/pfbid02KjYVGjPMthQPTmAZX5AYbqofyLaJyQPyPLvLHxFFCNagPPJeUAPUezeZF253Q2gtl",
+   "eng": 1120,
+   "ratio": 5.14,
+   "qwen_card_worthy": false,
+   "story": "Punch the macaque at Ichikawa City Zoo has died."
+  },
+  {
+   "id": "9d54289a6a",
+   "page": "Wccftech",
+   "url": "https://www.facebook.com/wccftech/posts/pfbid0TpiBqNzDm4JRQmFUJDhMWq3vjby3sjPduabXby87NWZav95fmitx7X68EhWjyULnl",
+   "eng": 2890,
+   "ratio": 6.74,
+   "qwen_card_worthy": true,
+   "story": "Anthropic CEO claims Nvidia and Meta underestimate AI safety challenges."
+  },
+  {
+   "id": "1fd4cfc982",
+   "page": "The Verge",
+   "url": "https://www.facebook.com/verge#img-935832249_1547898010533000_5924812057555",
+   "eng": 211,
+   "ratio": 23.44,
+   "qwen_card_worthy": false,
+   "story": "The Verge reviews Meta's Muse Charm wearable."
   }
  ]
 }
