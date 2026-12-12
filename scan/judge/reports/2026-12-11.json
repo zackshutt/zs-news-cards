@@ -1,0 +1,309 @@
+{
+ "date": "2026-12-11",
+ "base": {
+  "pulled_at": "2026-12-12T05:08Z",
+  "fb_eng_med14": 408.0,
+  "fb_views_med14": 80344.0,
+  "fb_n14": 66,
+  "x_likes_med7": 72.0,
+  "x_n7": 12,
+  "errors": 0
+ },
+ "summary": {
+  "headline": "Known face at half frame plus one boxed receipt clears the median; small logo or tiny face stays below",
+  "lessons": [
+   {
+    "text": "A known face at about half the frame with one readable receipt cleared the FB median at 1.7x for lab-skull-bones-free, but the business price-data story did not break out.",
+    "cards": [
+     "lab-skull-bones-free"
+    ],
+    "n": 1,
+    "lead": true
+   },
+   {
+    "text": "Small corner face, hardware shot, or small logo with no single boxed receipt and no dominant known face stayed below on FB: switch2-ndsr 0.5x, rtx5090-trashed 0.63x, solitaire-ads 0.65x.",
+    "cards": [
+     "switch2-ndsr",
+     "rtx5090-trashed",
+     "solitaire-ads"
+    ],
+    "n": 3,
+    "lead": false
+   },
+   {
+    "text": "Text blocks and a small logo on X stayed flat at 0.72x for solitaire-ads; it needs a giant full-bleed logo with one short receipt line.",
+    "cards": [
+     "solitaire-ads"
+    ],
+    "n": 1,
+    "lead": true
+   }
+  ],
+  "photo_sources": "On FB face-lib n=5 median 4.16 beats face-req n=3 median 3.23 and logo n=4 median 0.23; on X face-req n=1 median 6.17 beats logo n=6 median 0.78.",
+  "watch_next": "Check whether adding a known face at about half the frame and one boxed receipt lifts the below FB hardware cards past the 1.3x hit band."
+ },
+ "table": [
+  {
+   "platform": "fb",
+   "photo_source": "face (source not logged)",
+   "n": 8,
+   "median_ratio": 0.42,
+   "best": 1.39,
+   "worst": 0.08
+  },
+  {
+   "platform": "fb",
+   "photo_source": "face-lib",
+   "n": 5,
+   "median_ratio": 4.16,
+   "best": 13.81,
+   "worst": 0.43
+  },
+  {
+   "platform": "fb",
+   "photo_source": "face-req",
+   "n": 3,
+   "median_ratio": 3.23,
+   "best": 4.26,
+   "worst": 1.56
+  },
+  {
+   "platform": "fb",
+   "photo_source": "hardware",
+   "n": 21,
+   "median_ratio": 1.04,
+   "best": 8.29,
+   "worst": 0.09
+  },
+  {
+   "platform": "fb",
+   "photo_source": "infographic",
+   "n": 5,
+   "median_ratio": 1.29,
+   "best": 3.08,
+   "worst": 0.61
+  },
+  {
+   "platform": "fb",
+   "photo_source": "key-art",
+   "n": 8,
+   "median_ratio": 0.29,
+   "best": 8.98,
+   "worst": 0.05
+  },
+  {
+   "platform": "fb",
+   "photo_source": "logo",
+   "n": 4,
+   "median_ratio": 0.23,
+   "best": 1.02,
+   "worst": 0.17
+  },
+  {
+   "platform": "fb",
+   "photo_source": "meme",
+   "n": 1,
+   "median_ratio": 5.91,
+   "best": 5.91,
+   "worst": 5.91
+  },
+  {
+   "platform": "fb",
+   "photo_source": "scene",
+   "n": 8,
+   "median_ratio": 0.18,
+   "best": 1.84,
+   "worst": 0.07
+  },
+  {
+   "platform": "fb",
+   "photo_source": "text",
+   "n": 2,
+   "median_ratio": 0.43,
+   "best": 0.7,
+   "worst": 0.17
+  },
+  {
+   "platform": "fb",
+   "photo_source": "unknown",
+   "n": 2,
+   "median_ratio": 5.6,
+   "best": 10.98,
+   "worst": 0.22
+  },
+  {
+   "platform": "x",
+   "photo_source": "face-req",
+   "n": 1,
+   "median_ratio": 6.17,
+   "best": 6.17,
+   "worst": 6.17
+  },
+  {
+   "platform": "x",
+   "photo_source": "hardware",
+   "n": 11,
+   "median_ratio": 1.31,
+   "best": 36.35,
+   "worst": 0.17
+  },
+  {
+   "platform": "x",
+   "photo_source": "infographic",
+   "n": 1,
+   "median_ratio": 0.93,
+   "best": 0.93,
+   "worst": 0.93
+  },
+  {
+   "platform": "x",
+   "photo_source": "key-art",
+   "n": 3,
+   "median_ratio": 0.52,
+   "best": 1.15,
+   "worst": 0.31
+  },
+  {
+   "platform": "x",
+   "photo_source": "logo",
+   "n": 6,
+   "median_ratio": 0.78,
+   "best": 1.98,
+   "worst": 0.34
+  },
+  {
+   "platform": "x",
+   "photo_source": "scene",
+   "n": 2,
+   "median_ratio": 0.42,
+   "best": 0.49,
+   "worst": 0.35
+  },
+  {
+   "platform": "x",
+   "photo_source": "text",
+   "n": 3,
+   "median_ratio": 0.39,
+   "best": 0.93,
+   "worst": 0.17
+  },
+  {
+   "platform": "x",
+   "photo_source": "unknown",
+   "n": 2,
+   "median_ratio": 1.04,
+   "best": 1.78,
+   "worst": 0.31
+  }
+ ],
+ "cards": {
+  "fb:656551117547269_122210319188913141": {
+   "subject": "face",
+   "face_person": "Yves Guillemot",
+   "subject_fill": "about 55%",
+   "what_it_shows": "Yves Guillemot in a serious pose on the left, a yellow-highlighted receipt clip quoting his \"quadruple-A game\" defense and the Epic \"FREE TO KEEP\" line, with the headline that Skull and Bones is now free on Epic.",
+   "verdict": "above",
+   "why": "It earned 693 engagement, 1.7x the 14-day FB median of 408, so it cleared the flat band but did not become a hit. The famous face at roughly half the frame and the receipt contrast between a $70 quadruple-A claim and free help it stop a scroll, but the story is business/price-data rather than tribal stakes or a saga chapter, and the serious posed face reads less emotionally than the banger close-ups, so it landed above median without breaking out.",
+   "design_points": [
+    "Yves Guillemot fills about half the photo area, matching the rule that a known face beats a full-frame subject.",
+    "The yellow boxed receipt quotes create high contrast and make the $70 versus free conflict readable at phone size.",
+    "The headline uses all-caps yellow emphasis on \"QUADRUPLE-A\" and \"FREE,\" which draws the eye but frames a business price story rather than a fan-tribal take.",
+    "The Ubisoft logo is small and off to the side, so it does not compete with the face or the receipt."
+   ],
+   "one_change": "Replace the posed serious portrait with a tighter, more expressive reaction shot of Guillemot and box the \"FREE TO KEEP\" number larger so the absurdity reads in one glance.",
+   "had_image": true,
+   "judged": "2026-12-11",
+   "ratio_at_judge": 1.7
+  },
+  "fb:656551117547269_122210032448913141": {
+   "subject": "infographic",
+   "face_person": null,
+   "subject_fill": "35%",
+   "what_it_shows": "A Windows 11 laptop screen behind a large Microsoft data callout reading 45.4% of sleep sessions with 90%+ battery ended in hibernation, with a Zack Shutt quote card at the bottom.",
+   "verdict": "miss",
+   "why": "It scored 32 engagement, 0.08x the 14-day FB median of 408, which is below the 0.4x miss threshold. The card relies on business sleep-session data and a long all-caps headline instead of a famous face, giant logo, or single boxed receipt number like the bangers, and Zack's face is only a tiny avatar so it does not read as the subject.",
+   "design_points": [
+    "The 45.4% red number is high contrast and readable at phone size, which is the one strong element.",
+    "The main photo area is a blurred hardware screenshot with a data overlay, not a face or brand mark, so it lacks scroll-stopping power.",
+    "Zack's quote avatar is small at the bottom, violating the known-face-at-about-half-area pattern from the binding rules.",
+    "The headline is text-heavy and the story is business data rather than tribal stakes or a saga chapter."
+   ],
+   "one_change": "Swap the hardware/data background for a recognizable face or giant Windows logo filling about half the frame, keep one boxed receipt number, and shorten the headline to a villain or fix take.",
+   "had_image": true,
+   "judged": "2026-12-11",
+   "ratio_at_judge": 0.08
+  },
+  "x:2131042824338493546": {
+   "subject": "logo",
+   "face_person": null,
+   "subject_fill": "15%",
+   "what_it_shows": "Windows logo in the corner above a then-vs-now pricing table and a Zack Shutt quote card on a blurred Solitaire background",
+   "verdict": "flat",
+   "why": "It earned 52 likes, which is 0.72x the X 7-day median of 72, landing in the flat band. The design relies on text blocks and a small logo rather than the dominant face, giant logo, or full-bleed scene that the top X cards use, so it did not stop the scroll.",
+   "design_points": [
+    "The Windows logo is small and off-center instead of filling the frame like the Steam logo banger.",
+    "The card is text-heavy with a pricing table, quote, and news label competing for attention.",
+    "Zack's face is a tiny circle and does not anchor the image the way a main face would.",
+    "The blurred Solitaire background is a scene but is not the focal point."
+   ],
+   "one_change": "Make the Windows logo giant and full-bleed as the single image with one short receipt-style line, matching the high-performing logo-first X format.",
+   "had_image": true,
+   "judged": "2026-12-11",
+   "ratio_at_judge": 0.72
+  },
+  "fb:656551117547269_122210032424913141": {
+   "subject": "hardware",
+   "face_person": null,
+   "subject_fill": "about 65%",
+   "what_it_shows": "A dark Nintendo Switch 2 console angled across most of the frame, with a yellow datamine stat box saying its upscaler looks at 1 frame and is closest to FSR 1 not DLSS, a Reddit top-comment receipt, a LEAK badge, a dense all-caps headline, and Zack Shutt's face as a tiny bottom-left circle with a quote.",
+   "verdict": "below",
+   "why": "Engagement is 203 versus a 408 median, or 0.5x, which lands in the below band, and it is not a hit by the 1K reactions or 100 shares test. The design follows the receipt pattern with two clips, but the story is niche upscaler tech rather than tribal stakes or a saga chapter, and the only face is a small corner circle instead of a known face at about half the frame like the bangers.",
+   "design_points": [
+    "The Switch 2 hardware fills most of the frame but is a static product shot with no recognizable moment or character to stop a scroll.",
+    "Two receipts are present (datamine stat box and Reddit comment), which matches banger structure, but the FSR-versus-DLSS detail is dry business/price-data-adjacent content that the rules flag as low story demand.",
+    "Zack's face is only a tiny bottom-left circle, violating the known-face-at-about-half-frame pattern seen in the top cards.",
+    "The dense all-caps headline and LEAK badge compete with the photo rather than letting one subject read in a single glance."
+   ],
+   "one_change": "Replace the static console shot with a recognizable known face filling about half the photo area and keep only the single strongest readable receipt.",
+   "had_image": true,
+   "judged": "2026-12-11",
+   "ratio_at_judge": 0.5
+  },
+  "fb:656551117547269_122210032484913141": {
+   "subject": "hardware",
+   "face_person": null,
+   "subject_fill": "65%",
+   "what_it_shows": "an RTX 5090 Founders Edition with two fans filling the frame, overlaid with a Club386 paper-trail timeline, an NVIDIA fix price box, a long headline, and a small Zack Shutt quote circle",
+   "verdict": "below",
+   "why": "The card earned 256 engagement (203 reactions, 49 comments, 4 shares), which is 0.63x the 14-day FB median of 408, placing it in the below band despite 1.71x median views. It relies on hardware full-bleed and a multi-box text story instead of a big famous face or one clean boxed receipt, so the scroll-stopping emotion the bangers use is missing.",
+   "design_points": [
+    "The GPU fills most of the frame but there is no recognizable face, breaking the binding rule that a known face at about half the photo area beats a full-frame subject",
+    "Four text layers compete: paper trail timeline, NVIDIA fix box, long headline, and Zack quote, so nothing reads in one second at phone size",
+    "Zack's face is a tiny bottom-left circle rather than a large readable expression, so it cannot carry the take",
+    "The €2,369 price is highlighted but not presented as one big boxed receipt number like the top bangers use"
+   ],
+   "one_change": "Collapse the timeline and fix boxes into a single large receipt-style box around the $2,400 / €2,369 number and put a known face such as Jensen or Zack at roughly half the photo area with a short villain headline",
+   "had_image": true,
+   "judged": "2026-12-11",
+   "ratio_at_judge": 0.63
+  },
+  "fb:656551117547269_122210032442913141": {
+   "subject": "logo",
+   "face_person": null,
+   "subject_fill": "18%",
+   "what_it_shows": "Windows logo top-left over blurred solitaire cards, with a then-vs-now FREE vs ADS vs $19.99/yr receipt box and Zack's subscription quote below.",
+   "verdict": "below",
+   "why": "It pairs a readable receipt-style price contrast with Zack's quote, echoing banger receipt and face elements, but the logo is small and the story is price-data/nostalgia rather than tribal stakes, so it scored 267 engagement, 0.65x the 408 median, in the below band.",
+   "design_points": [
+    "Windows logo is clean and on-brand but only fills about a fifth of the photo area, weaker than the giant full-frame logos in bangers.",
+    "The then-vs-now box gives a clear numeric receipt (FREE vs ADS vs $19.99/yr) that matches the one-receipt banger pattern.",
+    "Zack's face is a small bottom-left circle instead of a large close-up, so the face-story boost is lost.",
+    "All-caps headline with yellow highlights is high-contrast and readable, and the caption avoids a question per the FB rule."
+   ],
+   "one_change": "Make the Windows logo fill the frame on a solid brand color and box the $19.99 number as the single receipt, like the Discord/GTA bangers, instead of a small logo over a busy blurred background.",
+   "had_image": true,
+   "judged": "2026-12-11",
+   "ratio_at_judge": 0.65
+  }
+ }
+}
