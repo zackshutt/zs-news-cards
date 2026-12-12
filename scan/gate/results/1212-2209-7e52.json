@@ -1,0 +1,40 @@
+{
+ "id": "1212-2209-7e52",
+ "card": "2026-12-13-nand-expansion-fb.png",
+ "round": 1,
+ "mode": "enforce",
+ "at": "2026-12-12T22:09:59+00:00",
+ "checks": {
+  "story": [
+   1,
+   "Industry/business news with no villain—explicitly a loser type; only direct stakes (SSD prices/viewer's wallet) saves it from zero"
+  ],
+  "subject": [
+   1,
+   "Real hardware chips, but small and unreadable at phone size; no face or screenshot, not scroll-stopping"
+  ],
+  "receipt": [
+   1,
+   "One readable receipt (the -20.46% wafer price box), but no second clip and nothing tying it to SSD prices for the viewer"
+  ],
+  "headline": [
+   1,
+   "Famous names up front and readable, but no quote, villain, or stakes in the first words—pure business hedging"
+  ],
+  "punch": [
+   2,
+   "High-contrast yellow-on-black is scroll-stopping and matches reference energy"
+  ]
+ },
+ "score": 4.2,
+ "verdict": "miss",
+ "one_line": "It's business news about chip expansion with no villain or face, so it won't trigger the gamer replies that drive shares.",
+ "fixes": [
+  "pick a stronger story",
+  "replace the chip photo with a famous face or a readable SSD price tag/receipt",
+  "put a villain jab or direct-stakes quote in the first words of the headline"
+ ],
+ "closest_reference": "weaker than the Discord RAM banger (image 2/5) and the Sam Altman face card (image 4)—those use a known face/brand plus a readable receipt and a villain hook",
+ "refs": 7,
+ "secs": 134.8
+}
