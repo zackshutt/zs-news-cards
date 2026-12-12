@@ -42,9 +42,43 @@
      "better_angle": ""
     }
    }
+  },
+  "2": {
+   "1": {
+    "brain": {
+     "verdict": "kill",
+     "survive": 3,
+     "why": "Claude concedes the production cut is only an analyst report and merely adds \"reportedly,\" leaving the core objection—unconfirmed corporate action and no actual consumer SSD price impact—unanswered.",
+     "case_against_one_line": "Still rests on an unconfirmed analyst report with no proven production cut."
+    },
+    "qwen": {
+     "verdict": "kill",
+     "survive": 4,
+     "why": "Claude only softened the headline phrasing but failed to refute the core objection that the story is speculative industry news with no immediate consumer impact.",
+     "case_against_one_line": "Speculative capex report lacks actionable consumer value for the 11:30 slot."
+    },
+    "survive_avg": 3.5,
+    "kills": 2
+   },
+   "2": {
+    "brain": {
+     "verdict": "kill",
+     "survive": 3,
+     "why": "Claude reframes the same key-card outrage as a \"new chapter\" without new receipts or proof, failing to overcome the staleness/recirc objection.",
+     "case_against_one_line": "Stale recirc of prior empty-cart outrage with no new receipts."
+    },
+    "qwen": {
+     "verdict": "kill",
+     "survive": 4,
+     "why": "Claude admits the story is a stale recirculation of existing outrage without adding new facts, failing to overcome the core objection that it lacks velocity.",
+     "case_against_one_line": "Stale recirculation of existing outrage with no new facts or velocity."
+    },
+    "survive_avg": 3.5,
+    "kills": 2
+   }
   }
  },
- "round": 1,
- "at": "2026-12-12T22:04:09+00:00",
- "secs": 420.3
+ "round": 2,
+ "at": "2026-12-12T22:07:48+00:00",
+ "secs": 148.2
 }
