@@ -891,6 +891,76 @@
      "rebuttal": "Heat is live, not stale: PC Gamer's post on her win is running 124x its page median and Dexerto 13x in today's competitor read, and it lands ~41h after the speech, the same age the Valve jury lab card was when it ran 2.5x. It is not industry news: the hero is the face of the game every gamer is playing, and the crowd side (human-made games over AI) is the page's strongest anti-AI sentiment. I take brain's quote-first fix: headline opens with her words: \"'Not just AI, but people': GTA 6's Lucia star used her Game Awards win to back Rockstar's devs\". Dropping #3 so this is the only GTA card that day."
     }
    ]
+  },
+  {
+   "id": "1212-2156-aedd",
+   "round": 1,
+   "status": "open",
+   "created": "2026-12-12T21:56:38+00:00",
+   "dials": "# Daily dials for Sat Dec 12, 2026 (from the 3:33am review)\n\nScoreboard on time (perfdesk matched pull 10:18Z). Page card median (28d, n=127): $10.70; lab doc views baseline 80.2K. Dec 11 is 6-22h old, so called early; Dec 10 graded at 36-46h.\n\n## Yesterday in 3 lines\n- FB Dec 11: 6 cards of 10 + 4 videos + 2 autoclips = 12 posts (cap 12 hit). Cards $30.02 / 217K at 6-22h. Reflex 2 all RTX $14.22 / 110K at 22h (only card near median, 1.4x views), 3070 Ti revival $7.90, MS 2027 $1.44, Simpsons/GTA 7 meme (Zack's ask) $1.64, Win11 Bluetooth $1.40 / 9K (worst), lab #28 GTA 6 art direction $3.42 / 28K at 6h.\n- Best post of the day again a 9:55 fix autoclip: \"What's hammering your SSD\" 254K / $12.30 at 17h. The 1:10 autoclip (Windows updates) did 6.6K / $0.65. Dec 10 aged: Free RAM autoclip $42.98 / 276K, Proshop 5090 $16.23 / 144K (1.8x views), lab #27 Skull and Bones $16.07 / 154K at 30h (1.9x).\n- X Dec 11: 6 posts (cap held), 2 images (GTA 6 sweep 3.0K, GTA 7 meme 1.1K). Best: Alexander PCs closing quote 8.1K / 217 likes (2.5x quote median), Reflex 2 video 6.8K. Dec 10 Switch 2 cartridge video now 36K / 78 bm.\n\n## Lean into (max 5, each with the evidence)\n1. Fix autoclips at 9:55am: Free RAM 276K / $42.98, SSD hammering 254K / $12.30 at 17h (n=2, both day's best post). Same clip format at 1:10pm: Nvidia log 8.1K / $1.52, Windows updates 6.6K / $0.65 (n=2, under 0.2x). The slot decides, not the clip. On a no-break morning the second clip goes 5:30 or 6:25, not 1:10.\n2. One custo",
+   "candidates": [
+    {
+     "n": 1,
+     "platform": "fb",
+     "slot": "11:30am",
+     "headline": "NAND prices just [fell 20% in a week]. Now Samsung, SK hynix and Micron are [rethinking expansion]",
+     "story": "Spot prices for 512Gb TLC NAND wafers fell 20.46% in one week (to about $10.07) as distributors dumped inventory, the first real sign SSDs could get cheaper in 2027. Days later, Morgan Stanley research (via Jukan) says Samsung, SK hynix and Micron are reconsidering NAND capacity expansion and cutting capex, which TweakTown says could curb SSD price relief.",
+     "take": "The second prices drop, they [cut supply]. Every time.",
+     "crowd": "r/pcmasterrace 3K+ in under 3h: gamers read it as memory makers protecting their margins the moment SSDs start getting affordable, same playbook as RAM.",
+     "top_comments": [
+      "(r/pcmasterrace 3052) NAND Flash Prices Plunged 20% in a Week And SK Hynix Is Reportedly Already Cutting Production Plans to Keep SSDs From Getting Too Cheap",
+      "(TweakTown) slower capacity growth could curb SSD price relief",
+      "(r/pcmasterrace RAM thread 671) Why anyone's a fanboy of a corporation is a complete mystery"
+     ],
+     "sources": [
+      "https://www.tweaktown.com/news/115241/samsung-sk-hynix-and-micron-reportedly-reconsider-nand-expansion-plans-as-prices-tumble/index.html",
+      "https://wccftech.com/nand-flash-spot-prices-plummet-by-over-20-in-a-single-week-as-sellers-rush-to-dump-inventory-offering-renewed-hope-for-cheaper-ssds-in-2027/",
+      "https://www.notebookcheck.net/SSDs-too-expensive-for-consumers-NAND-wafer-prices-plunge-20-in-one-week.1473007.0.html",
+      "https://respawnfirst.com/nand-flash-prices-plunged-20-in-a-week-and-sk-hynix-is-reportedly-cutting-production/"
+     ],
+     "demand": 7,
+     "saga": "RAM/SSD prices (memory makers vs gamers)",
+     "claude_case_for": "Fresh (Reddit 3K in 3h, still rising), villain move with a number receipt on hardware every PC owner buys; RAM-price saga is in fb-rules running sagas and the Proshop/Reflex wins show hardware-stake cards earn. Fits 11:30 prime slot.",
+     "age_h": 14,
+     "tags": {
+      "archetype": "company-vs-gamers",
+      "stakes": "direct",
+      "topic": "SSD prices",
+      "subject_type": "product",
+      "emotion": "anger"
+     }
+    },
+    {
+     "n": 2,
+     "platform": "fb",
+     "slot": "1:10pm",
+     "headline": "Activision says Spyro's Switch 2 physical copy is a [Game Key Card], [no game on the cart]",
+     "story": "Activision told Video Games Plus that the Switch 2 physical edition of Spyro: A Realm Beyond (out April 2, 2027, $59.99) is a Game Key Card: the cart only unlocks a download, the game isn't on it. Reported by My Nintendo News and Twisted Voxel. Earlier listings and the IsGameKeyCard tracker had said it was a full cartridge.",
+     "take": "Paying $60 for a [download code] in a box.",
+     "crowd": "r/NintendoSwitch 312 upvotes / 296 comments, overwhelmingly against key cards (not a real physical copy, game dies when servers do).",
+     "top_comments": [
+      "(r/NintendoSwitch) Activision has confirmed the Switch 2 version of Spyro: A Realm Beyond is a Game Key Card release",
+      "(common reply) A key card isn't a physical game",
+      "(Zack Switch 2 cartridge video 36K on X) real 64GB cards cost publishers $17-20"
+     ],
+     "sources": [
+      "https://mynintendonews.com/2026/12/12/vgp-activision-says-nintendo-switch-2-version-of-spyro-a-realm-beyond-is-game-key-card/",
+      "https://twistedvoxel.com/spyro-a-realm-beyond-switch-2-game-key-card/",
+      "https://x.com/VideoGamesPlus_/status/2131722061743599802"
+     ],
+     "demand": 5,
+     "saga": "Switch 2 costs / key cards",
+     "claude_case_for": "Company vs players with a known character as hero; sequel to Zack's Switch 2 empty-cartridge video (60K FB, 36K X). Ownership angle is the page's strongest lane.",
+     "age_h": 7,
+     "tags": {
+      "archetype": "company-vs-gamers",
+      "stakes": "direct",
+      "topic": "Switch 2 game key card",
+      "subject_type": "key-art",
+      "emotion": "anger"
+     }
+    }
+   ]
   }
  ]
 }
