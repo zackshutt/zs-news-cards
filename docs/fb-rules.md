@@ -61,6 +61,7 @@ Before writing the take and caption, read the most-upvoted reactions on the stor
 
 ## Skip
 Industry and business news (IPOs, earnings, AI-industry), price/data with no villain, nostalgia, random absurd one-offs, politics framing.
+Windows statistics, promises and minor bug notices with no villain face, no one person hurt and nothing the reader does (Dec 12 review, n=4 over Dec 10-11: sleep-drain stat, Bluetooth calls bug, "faster in 2027" promise, Solitaire ads card, all far under the page median). A Windows story runs only when it has a clear villain move against users (a lock, a forced ad, a takeaway) with a face or the real screen, or when it's a do-this-now fix (route to video).
 
 ## Gate
 A missing log line never blocks a card (Zack OK'd Dec 9 2026, Sparks proposal). Decide publish on archetype + demand: psa-fix, free tool/mod, brand-vs-customer and mass-tech at demand 6+ can go out even if they came from a rebuild with no gate/demand/crowd line; privacy and niche cards bench whatever their log status. Still write the pending-log line (gate, demand, crowd, vars) at post time, for grading only. Why: the unlogged GTA 6 fake PC port malware PSA (rebuild, 8:50 Dec 7) was the day's best card, $13.60 / 108K at 42h; the weak unlogged ones lost on topic (privacy, niche), not on the missing log.
