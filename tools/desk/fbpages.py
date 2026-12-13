@@ -17,6 +17,9 @@ SRC = open(OUT + '/inspo_fb.js').read()
 # take the async IIFE out of inspo_fb.js (it is written for the cloud's javascript_tool) and return its image src too
 IIFE = SRC[SRC.index('(async () =>'):SRC.rindex('})();') + 4]
 IIFE = IIFE.replace("image_url: ''", "image_url: (img.currentSrc || img.src)")
+# Dec 13: also return EVERY post read (url, text head, eng) so velocity.py can measure engagement gained between reads
+IIFE = IIFE.replace("posts: wins })", "posts: wins, all: all.map(p => ({ url: p.url, t: (p.text || '').slice(0, 60), eng: p.eng })) })")
+assert 'all: all.map' in IIFE, 'inspo_fb.js changed shape; velocity needs the all-posts list'
 JS = 'async () => ' + IIFE
 
 
@@ -47,6 +50,7 @@ async def read_page(page, p):
         return r
     d = decode(await page.evaluate(JS))
     r.update(posts_read=d['n'], median_eng=d['median'], top_eng=d['top_eng'])
+    r['all'] = d.get('all', [])
     os.makedirs(OUT + '/pages', exist_ok=True)
     for s in d['posts']:
         src = s.pop('image_url', '') or ''
