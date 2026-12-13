@@ -3,7 +3,7 @@
 # fbpages.py reads each page in scan/inspo/pages.json in the webdesk `web` Chrome (read-only, one tab, sequential),
 # running tools/inspo_fb.js as-is; pagesq.py (desk container) tags standouts with V1 qwen in parallel, queues new ones
 # into scan/inspo/queue.jsonl and pushes scan/inspo/pages-latest.json. Cron 13 5,9,13,17,21 (Phoenix), log
-# ~/webdesk/logs/fbpages.log. Holds the fbfeed + fbgrab locks so it never shares the web profile with them.
+# ~/webdesk/logs/fbpages.log. velocity.py (Dec 13) then measures engagement gained since the last read. Holds the fbfeed + fbgrab locks so it never shares the web profile with them.
 # Source: ~/webdesk-src/fbpages.sh, fbpages.py, pagesq.py (mirror in the repo's tools/desk/).
 set -u
 W=$HOME/webdesk/fbgrab
@@ -29,4 +29,6 @@ cp -n "$W"/pages/*.jpg "$D/fbimg/" 2>/dev/null
 find "$W/pages" -name '*.jpg' -mtime +3 -delete
 cp "$W/pages_out.json" "$D/fbpages.json"
 sg docker -c "docker exec -i -w /desk desk python3 -" < "$HOME/webdesk-src/pagesq.py"
+# Dec 13: velocity (engagement gained since the last read) -> scan/inspo/velocity-latest.json for the cloud velocity lane
+sg docker -c "docker exec -i -w /desk desk python3 -" < "$HOME/webdesk-src/velocity.py"
 exit 0

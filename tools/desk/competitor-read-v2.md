@@ -2,6 +2,7 @@
 1. Clone the repo (step 1 below), read scan/inspo/pages-latest.json and scan/inspo/feed-latest.json.
 2. If pages-latest.json "at" is under 3 hours old: one line (pages read, standouts, newly queued), then the newly_queued list numbered (page, eng and multiple vs median, qwen story one-liner, link; mark qwen_card_worthy ones and add your own judgment). If any page has login_wall true, say "Facebook signed out on Voyager webdesk" first. If it's older or missing, say "Voyager page read missing" in one line.
 3. Then the feed list from step 3b. Nothing to commit.
+**Dec 13, 2026:** Voyager also writes scan/inspo/velocity-latest.json (posts gaining fast since the last read, see README "Velocity"); a separate cloud task, the Competitor velocity lane (:33), builds and auto-posts our own card for the top 2. This read task doesn't post.
 The old Chrome steps below are kept for reference only (fallback if Voyager is down and Zack asks).
 
 ---
