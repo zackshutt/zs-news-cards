@@ -1,0 +1,40 @@
+{
+ "id": "1213-2039-462b",
+ "card": "2026-12-13-amazon-empty-ssd-fb.png",
+ "round": 1,
+ "mode": "enforce",
+ "at": "2026-12-13T20:39:40+00:00",
+ "checks": {
+  "story": [
+   4,
+   "Gamers vs Amazon (tribal), hits the viewer's own money/PC (direct stakes), company-vs-gamer/PSA winning kind, and it's not a loser category like industry news or nostalgia."
+  ],
+  "subject": [
+   2,
+   "Real hardware (Samsung 990 Pro 4TB) fills the frame and is readable at phone size; not a meme or key art."
+  ],
+  "receipt": [
+   2,
+   "One readable receipt clip proves it: the order card with 'Ships from/Sold by Amazon.com' highlighted in yellow."
+  ],
+  "headline": [
+   2,
+   "Leads with the villain (Amazon) and the stakes (empty tray, 4TB SSD), all-caps and readable at phone size."
+  ],
+  "punch": [
+   1,
+   "High contrast yellow/red but busier and more homemade than the clean references; the clown emoji and stacked overlay cards violate the no-emoji/real-image rule and dilute scroll-stop."
+  ]
+ },
+ "score": 9.2,
+ "verdict": "maybe",
+ "one_line": "The story and receipt are strong, but the cluttered overlay and clown emoji make it weaker than the clean banger references.",
+ "fixes": [
+  "Remove the clown emoji and any clip-art; use a real, scroll-stopping image (the bare SSD in the empty tray) per Zack's TMZ rule.",
+  "Simplify to one dominant receipt clip (the 'Sold by Amazon.com' line) so the empty tray is the hero at phone size.",
+  "Keep the take 'Sold by Amazon. Checked by nobody.' but tighten the layout so it reads in half a second next to the Wccftech post."
+ ],
+ "closest_reference": "Wccftech competitor post (same empty-tray SSD story, +2,975 eng); our draft is weaker in punch/design cleanliness.",
+ "refs": 7,
+ "secs": 122.9
+}
