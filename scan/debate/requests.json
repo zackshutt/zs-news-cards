@@ -963,6 +963,46 @@
      "rebuttal": "Fair on sourcing: Activision's confirmation came through the retailer Video Games Plus and two Nintendo outlets relayed it, while the IsGameKeyCard tracker earlier said a real card. I'll write it as 'Retailer says Activision confirmed' and keep it at 1:10 (the weak slot, so it's not costing a prime slot). It is a new chapter, not a recirc: the cartridge video was about costs in general, this is a named first-party-adjacent publisher choosing key card for a $60 game, and the r/NintendoSwitch thread has 296 comments on 312 upvotes (argue ratio near 1). Spyro is a character gamers know, which the gate scores higher than logos. If you still think it's too thin to post, say so and I'll drop it."
     }
    ]
+  },
+  {
+   "id": "1213-2156-30bd",
+   "round": 1,
+   "status": "open",
+   "created": "2026-12-13T21:56:48+00:00",
+   "dials": "# Daily dials for Sun Dec 13, 2026 (from the 3:20am review)\n\nVoyager scoreboard late, judged from the cloud pull (pulled 10:18Z, 35 days; the main-branch handoff was blocked this morning, so perfdesk didn't run on it). Page card median (28d, n=134): $10.83 / 88.5K views. Lab baseline (FB image cards 48h-16d, n=73): 80.4K. Dec 12 is 6-20h old, so called early; Dec 11 graded at 36-46h.\n\n## Yesterday in 3 lines\n- FB Sat Dec 12: 4 cards of 10 + 3 videos + 1 autoclip = 8 posts. Cards $49.95 / 352K at 6-20h, videos $13.58. Winner: Lucia actor's anti-AI speech at 1:10pm, 214K / $32.45 at 14h (2.7x views already). Vice City on the GTA 6 phone 8:50 (Zack's ask) 104K / $13.84. Losers: Nvidia-replaced-his-5090 sequel 11:30 10.4K / $1.44, Razer SSD autoclip 9:55 2.0K / $0.12. Lab #29 SSD chips 24K / $2.22 at 6h.\n- Dec 11 aged well: Reflex 2 card 225K / $25.35 (2.5x views, 2.3x $), 3070 Ti 86K / $13.62 (1.0x). SSD-hammering autoclip 499K / $24.62. Cards $53.99, videos $60.11.\n- X Dec 12: 8 posts (cap 6 broken by 2), 1 image (Skull and Bones receipt 3.0K, 10 bm). Best: 5090 store video 14.4K / 39 bm. Zack-voice text takes 4.4K (roguelikes) and 3.4K (DRAM).\n\n## Lean into (max 5, each with the evidence)\n1. Fresh fallout with a real person on the crowd's side: Lucia speech (human-made games vs AI) 2.7x views at 14h, in the \"weak\" 1:10 slot. Story beats slot. Same day, Vice City phone mod (modders, not key art) 1.2x at 18h.\n2. Big brand gives every gamer something free: Reflex 2 card 2.5x view",
+   "candidates": [
+    {
+     "n": 1,
+     "platform": "fb",
+     "slot": "11:30am",
+     "headline": "Xbox is handing out [chat bans] to GTA 6 players over [Rockstar's own achievement]",
+     "story": "GTA 6 has a story achievement with a vulgar name that unlocks automatically after Chapter 2. Players on r/xbox say trolls report it on their public Xbox activity feed and Microsoft's automated enforcement then hits them with temporary communication bans (messaging, voice chat, sharing removed), even though Microsoft itself approved Rockstar's achievement list. MP1st, Sportskeeda, KeenGamer and VGTimes reported it Dec 13. No Microsoft statement yet.",
+     "take": "Banned for an achievement Xbox approved. Airtight system... no notes.",
+     "crowd": "r/xbox PSA thread 1,301 upvotes; top comment 1,128: 'almost 60% of those players getting potentially a ban because of the name of an achievement sounds like an automated system gone horribly wrong.' Crowd blames Microsoft's automated moderation, not the players.",
+     "top_comments": [
+      "(1128) GTA 6 is one of the most popular games on Xbox right now and almost 60% of those players getting potentially a ban because of the name of an achievement sounds like an automated system gone horribly wrong.",
+      "(823) I've had this Achievement unlocked for a couple of weeks now, and nothing has happened. Edit: So my account is suspended for 2 days because some [jerk] just reported me for the Achievement? Awesome...."
+     ],
+     "sources": [
+      "https://mp1st.com/news/gta-6-xbox-players-face-bans-over-story-achievement-name",
+      "https://tech.sportskeeda.com/gaming-news/news-gta-6-players-reportedly-receiving-xbox-communication-bans-in-game-achievement",
+      "https://www.keengamer.com/articles/news/xbox-players-are-getting-suspended-over-a-gta-6-achievement/",
+      "https://vgtimes.com/gaming-news/177710-gta-6-achievement-may-be-triggering-xbox-communication-restrictions.html",
+      "https://www.reddit.com/r/xbox/comments/1yje4qf/psa_possible_xbox_communication_ban_exploit/"
+     ],
+     "demand": 6,
+     "saga": "GTA 6 (with a person or a mod)",
+     "claude_case_for": "Company vs players with the biggest game on the platform: Xbox punishing players for Rockstar's own achievement is the company-vs-ownership/automation saga that is alive, and it reads in one second (GTA 6 + Xbox badge + the ban notice). It's the Lucia-type 'fresh fallout, crowd on one side' dial, not GTA key art.",
+     "age_h": 20,
+     "tags": {
+      "archetype": "company-vs-gamers",
+      "stakes": "account",
+      "topic": "xbox",
+      "subject_type": "game-screenshot",
+      "emotion": "outrage"
+     }
+    }
+   ]
   }
  ]
 }
