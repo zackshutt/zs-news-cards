@@ -32,10 +32,13 @@ BINDING for the 2:53pm slate and the fast lane, on top of STORY DEMAND and the g
 Pass = all six. A fail is dropped (an empty slot beats a dud), or, if it's a do-this-now fix, routed to a video ask or autoclip (see Fix stories). Log it in pending-log as vars.labproven = {"pass": true/false, "miss": ["L4", ...], "v": 1}, and put the miss list in the pitch line. Caption style is NOT on the list yet: the lab is still testing question vs no question (#21, #27), so the Caption rule below stands until the review promotes a result.
 
 ## Running sagas (update every week; a new chapter beats a fresh one-off)
-- Drivers and apps writing to your SSD (Nvidia, Razer, who's next)
-- RAM prices and Sam Altman
-- Discord changes (Auto Clips, the rebuild)
-- GTA 6 (once a day max, not as key art). The PC-port/DMCA thread is burnt out: Nov 27 $408, then $14, $6, $3.57 (GTX 1060), $0.59 (Take-Two 14K repos, Dec 4). Skip port/DMCA chapters unless it's a real launch or Rockstar itself.
+Re-checked Sun Dec 13 review.
+- Free fixes and tools for the PC you own ("your PC isn't yours", find what's hammering your SSD, startup apps). Best as video or autoclip, see Fix stories.
+- Nvidia or AMD gives gamers something (a driver feature for every card, a free upgrade). Alive.
+- Company vs ownership (disc cutoffs, game-key cards, empty carts). Alive with a fresh villain move.
+- GTA 6 (once a day max, never key art as the hero). Alive when a real person or a mod is the story (actor speech, game-in-a-game mod). The PC-port/DMCA thread is burnt out: skip port/DMCA chapters unless it's a real launch or Rockstar itself.
+- RAM and SSD prices. Cooling: run only with a named villain move (a maker cutting supply, a quote), never a price stat alone.
+- Retired as news cards: drivers and apps writing to your SSD (Nvidia, Razer), Discord changes (no new chapter in 2 weeks), one customer vs a store once chapter one has run.
 
 ## Design
 - Subject: a known face at about half the photo area, or the real screenshot, or the hardware. No game key art as the subject, no meme filling the whole frame.
@@ -62,6 +65,8 @@ Before writing the take and caption, read the most-upvoted reactions on the stor
 ## Skip
 Industry and business news (IPOs, earnings, AI-industry), price/data with no villain, nostalgia, random absurd one-offs, politics framing.
 Windows statistics, promises and minor bug notices with no villain face, no one person hurt and nothing the reader does (Dec 12 review, n=4 over Dec 10-11: sleep-drain stat, Bluetooth calls bug, "faster in 2027" promise, Solitaire ads card, all far under the page median). A Windows story runs only when it has a clear villain move against users (a lock, a forced ad, a takeaway) with a face or the real screen, or when it's a do-this-now fix (route to video).
+
+Repeat chapters (Dec 13 review, n=3 over Nov 17-Dec 12): a card on a story the page already ran as a card or video in the last 7 days, with no new villain move or real twist, lands far under the page median (GTA 6 30 FPS re-run, a same-day second Jensen-is-back card, the Nvidia-replaced-his-5090 follow-up posted hours after a video on the same story). Never card the story that day's video covers. A second chapter runs only if something new happened that the crowd is angry or thrilled about.
 
 ## Gate
 A missing log line never blocks a card (Zack OK'd Dec 9 2026, Sparks proposal). Decide publish on archetype + demand: psa-fix, free tool/mod, brand-vs-customer and mass-tech at demand 6+ can go out even if they came from a rebuild with no gate/demand/crowd line; privacy and niche cards bench whatever their log status. Still write the pending-log line (gate, demand, crowd, vars) at post time, for grading only. Why: the unlogged GTA 6 fake PC port malware PSA (rebuild, 8:50 Dec 7) was the day's best card, $13.60 / 108K at 42h; the weak unlogged ones lost on topic (privacy, niche), not on the missing log.
