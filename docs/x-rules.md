@@ -199,6 +199,7 @@ Shrek 2 looked better 22 years ago.
 
 ## Volume and topic (Dec 4 review)
 Don't mirror every FB card to X. The Dec 3 batch (10 news cards, 2-image format) did a median 1.5K impressions vs 9.7K for the week before. Post 3-4 X image posts a day max: the strongest hardware/PC story plus PSA, tool or "here's how to fix it" posts, which earn the bookmarks X rewards. Skip X for non-PC one-offs (Xerox, Shrek, Twitch exec news).
+- Text takes over weak images (Dec 14 review, n=5 over Dec 6-13): a Zack-voice text take (one flat claim plus his reaction, no image) beats a plain card image on X, about 2x the image median, and the best non-video post of Dec 13 was a text take. The 3 non-video X posts a day go to: a PSA/tool image or a famous-exec quote receipt image when one exists, otherwise a text take. Never fill a non-video slot with a GTA image or a straight news-card mirror.
 
 ## Crowd side + cadence (Dec 4, 2026 night)
 - Every take sides with the most popular public sentiment in the top replies/comments (Zack's rule). Lift the angle, never 5+ words in a row from another account.
