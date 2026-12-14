@@ -1,66 +1,66 @@
 {
- "at": "2026-12-14T12:22:14+00:00",
- "at_phoenix": "2026-12-14 05:22 MST",
+ "at": "2026-12-14T16:21:58+00:00",
+ "at_phoenix": "2026-12-14 09:21 MST",
  "by": "Voyager-1 webdesk (~/webdesk-src/fbpages.sh)",
  "note": "card_worthy is null: tools/inspo_fb.js has no card-worthy flag of its own; qwen_card_worthy is V1 qwen's call.",
  "pages": [
   {
    "name": "RammCodes",
    "url": "https://www.facebook.com/rammcodes",
-   "posts_read": 22,
-   "median_eng": 182,
+   "posts_read": 23,
+   "median_eng": 165,
    "login_wall": false,
    "error": null,
    "standouts": [
     {
      "url": "https://www.facebook.com/rammcodes/posts/pfbid02H6DLgf1z9BhmreyTTXij1maTzwQB2i7S1cMc4LPjMtQre5ati5eam4Utr6v74oByl",
      "text_head": "Bruh... They rebuilt VS Code in Rust. \n… See more",
-     "eng": 969,
-     "multiple_vs_median": 5.32,
+     "eng": 1008,
+     "multiple_vs_median": 6.11,
      "card_worthy": null,
      "qwen_card_worthy": false,
-     "qwen_reason": "Not real news; it is a fan concept project.",
+     "qwen_reason": "Not real news; it is a fan project.",
      "tags": [
-      "Rust",
       "VS Code",
+      "Rust",
       "Software"
      ],
-     "story": "A fan-made project named RSCode mimics a VS Code rewrite in Rust.",
+     "story": "A fan-made project called RSCode claims to rebuild VS Code in Rust.",
      "queued": false,
      "image_url_local_if_any": "file:///desk/fbimg/323558c2fb.jpg"
     },
     {
      "url": "https://www.facebook.com/rammcodes/posts/pfbid02bdVjn88xsLKAEBwAkY2DfGGBeHHkgU7umTB3Qp14iyUNnUs8wnwWtL5j23PmZDR8l",
      "text_head": "I can't believe what I'm seeing... they really cooked a Microsoft Teams alternative in Rust. \n… See more",
-     "eng": 939,
-     "multiple_vs_median": 5.16,
+     "eng": 1007,
+     "multiple_vs_median": 6.1,
      "card_worthy": null,
      "qwen_card_worthy": true,
-     "qwen_reason": "Rust alternative to Teams sparks dev debate.",
+     "qwen_reason": "Rust dev replaces Teams, sparks tech debate.",
      "tags": [
       "Rust",
       "Microsoft Teams",
       "Open Source",
       "Dev Tools"
      ],
-     "story": "A new open-source Microsoft Teams alternative built in Rust is gaining attention for its performance and lack of admin approval requirements.",
-     "queued": true,
+     "story": "A developer built a native Microsoft Teams alternative in Rust that runs on the GPU without admin approval.",
+     "queued": false,
      "image_url_local_if_any": "file:///desk/fbimg/7a3c032f75.jpg"
     },
     {
      "url": "https://www.facebook.com/rammcodes/posts/pfbid0nW5PZYsphpcWJZDYjSCQkXEaf5RwwCK8HsiyrSqQvDFnPcWhNn1bcHkAcJCYzHHol",
      "text_head": "THIS GAVE ME A DOPAMINE HIT \n… See more",
-     "eng": 938,
-     "multiple_vs_median": 5.15,
+     "eng": 999,
+     "multiple_vs_median": 6.05,
      "card_worthy": null,
-     "qwen_card_worthy": false,
-     "qwen_reason": "Open source software, not hardware or gaming news.",
+     "qwen_card_worthy": true,
+     "qwen_reason": "Free software to repurpose old phones as PC monitors.",
      "tags": [
-      "software",
-      "linux",
-      "misc"
+      "PC hardware",
+      "Free software",
+      "DIY tech"
      ],
-     "story": "PhoneBox app turns old Android phones into PC desk panels.",
+     "story": "PhoneBox turns old Android phones into PC desk panels for stats and controls.",
      "queued": false,
      "image_url_local_if_any": "file:///desk/fbimg/4443d5b8a2.jpg"
     }
@@ -70,7 +70,7 @@
    "name": "TweakTown",
    "url": "https://www.facebook.com/TweakTown",
    "posts_read": 26,
-   "median_eng": 20,
+   "median_eng": 13.5,
    "login_wall": false,
    "error": null,
    "standouts": [
@@ -78,137 +78,140 @@
      "url": "https://www.facebook.com/TweakTown#img-934307285_1757029396468555_4296181389113",
      "text_head": "A modder's clip appears to show GTA Vice City booting on GTA VI's in-game phone, with reports putting it around 10 FPS. ",
      "eng": 3769,
-     "multiple_vs_median": 188.45,
+     "multiple_vs_median": 279.19,
      "card_worthy": null,
      "qwen_card_worthy": true,
-     "qwen_reason": "Modding GTA VI hardware sparks debate on emulation.",
+     "qwen_reason": "Modding GTA VI's phone to run Vice City sparks debate.",
      "tags": [
       "GTA VI",
       "Modding",
       "PC Gaming"
      ],
-     "story": "Modder boots GTA Vice City on GTA VI's in-game phone at 10 FPS.",
+     "story": "Modder boots GTA Vice City on GTA VI's in-game phone at low FPS.",
      "queued": false,
      "image_url_local_if_any": "file:///desk/fbimg/5589af6e1e.jpg"
     },
     {
      "url": "https://www.facebook.com/TweakTown#img-933915962_1757113116460183_2980342245187",
      "text_head": "Keanu Reeves is returning as Johnny Silverhand in Cyberpunk: Night City Stories. His prequel episode follows Johnny and ",
-     "eng": 3423,
-     "multiple_vs_median": 171.15,
+     "eng": 3532,
+     "multiple_vs_median": 261.63,
      "card_worthy": null,
      "qwen_card_worthy": false,
-     "qwen_reason": "Celebrity and anime news, not PC hardware or tech.",
+     "qwen_reason": "Celebrity and anime news, not hardware or PC gaming.",
      "tags": [
-      "cyberpunk",
-      "keanu reeves",
-      "netflix"
+      "Cyberpunk 2077",
+      "Netflix",
+      "Keanu Reeves"
      ],
      "story": "Keanu Reeves returns as Johnny Silverhand in Cyberpunk 2077 anime.",
      "queued": false,
      "image_url_local_if_any": "file:///desk/fbimg/97a1c99c4d.jpg"
     },
     {
-     "url": "https://www.facebook.com/TweakTown#img-938388482_1756598109845017_6862087235883",
-     "text_head": "Samsung, SK hynix and Micron are reportedly reconsidering NAND expansion as prices fall. YMTC, by contrast, is pushing a",
-     "eng": 1592,
-     "multiple_vs_median": 79.6,
+     "url": "https://www.facebook.com/TweakTown#img-932923310_1757414896430005_2676748534641",
+     "text_head": "Final Fantasy VII Revelation asks PC players to free up 250GB or more of storage. \nR… See more",
+     "eng": 647,
+     "multiple_vs_median": 47.93,
      "card_worthy": null,
      "qwen_card_worthy": true,
-     "qwen_reason": "NAND price wars and YMTC growth spark debate.",
+     "qwen_reason": "PC storage wars spark heated debate on game bloat.",
      "tags": [
-      "NAND",
-      "Storage",
-      "YMTC",
-      "Samsung"
+      "PC gaming",
+      "storage",
+      "Final Fantasy 7",
+      "game size"
      ],
-     "story": "Western memory makers slow expansion as YMTC pushes growth amid falling NAND prices.",
-     "queued": false,
-     "image_url_local_if_any": "file:///desk/fbimg/3a97199429.jpg"
+     "story": "Final Fantasy 7 Revelation requires 250GB SSD, surpassing GTA 6's 212GB requirement.",
+     "queued": true,
+     "image_url_local_if_any": "file:///desk/fbimg/528a4549d9.jpg"
     }
    ]
   },
   {
    "name": "VideoCardz",
    "url": "https://www.facebook.com/VideoCardz/",
-   "posts_read": 30,
-   "median_eng": 25,
+   "posts_read": 31,
+   "median_eng": 22,
    "login_wall": false,
    "error": null,
    "standouts": [
     {
-     "url": "https://www.facebook.com/VideoCardz/posts/pfbid0zhkv8qZQYSXfqiHUR6511XCbm7Jt4wa2xnAJ19F3F245LmiUSFPsiEhV3nfcEWLXl",
-     "text_head": "GTA VI modders get GTA Vice City running on the in-game smartphone \nhttps://videocardz.com/.../gta-vi-modders-get-gta-vi",
-     "eng": 1063,
-     "multiple_vs_median": 42.52,
-     "card_worthy": null,
-     "qwen_card_worthy": false,
-     "qwen_reason": "Gaming news, but not a controversial topic for his audience.",
-     "tags": [
-      "GTA VI",
-      "Modding"
-     ],
-     "story": "Modders successfully ported GTA Vice City to run on the in-game smartphone in GTA VI.",
-     "queued": false,
-     "image_url_local_if_any": "file:///desk/fbimg/ca50f63b3e.jpg"
-    },
-    {
      "url": "https://www.facebook.com/VideoCardz/posts/pfbid0kaaBidHvqjrfTWnAyAdSgQGFaQ8qS5MMS3PZQoLB1CGCndfvvCcSMNmvK4SM9Fc5l",
      "text_head": "First PC gamers report finishing GTA VI before official GTA VI on PC \nhttps://videocardz.com/.../first-pc-gamers-report.",
-     "eng": 817,
-     "multiple_vs_median": 32.68,
+     "eng": 818,
+     "multiple_vs_median": 37.18,
      "card_worthy": null,
      "qwen_card_worthy": false,
-     "qwen_reason": "GTA VI is not released yet; this is a fake or modded image.",
+     "qwen_reason": "GTA VI is not released yet; this is impossible.",
      "tags": [
       "GTA VI",
-      "Fake News",
-      "PC Gaming"
+      "PC Gaming",
+      "Fake News"
      ],
-     "story": "False report claims PC gamers finished unreleased GTA VI.",
+     "story": "False claim that PC gamers have already finished the unreleased GTA VI.",
      "queued": false,
      "image_url_local_if_any": "file:///desk/fbimg/a807466da8.jpg"
     },
     {
-     "url": "https://www.facebook.com/VideoCardz/posts/pfbid02QeURsxmZgnnZc82qv4xgxJw9Q4rRQmkjn1RUTtQRFLJzMkXbsrYnTvp1mgCpvdoXl",
-     "text_head": "Intel’s first Ryzen X3D competitor appears on Geekbench, Core Ultra 9 4970K BFC features 144MB cache \nhttps://videocardz",
-     "eng": 382,
-     "multiple_vs_median": 15.28,
+     "url": "https://www.facebook.com/VideoCardz/#img-938464444_1609553787877036_8800596734724",
+     "text_head": "NVIDIA took 2 years to release Reflex 2, modders took a day to bring it to Cyberpunk 2077 \nhttps://videocardz.com/.../nv",
+     "eng": 329,
+     "multiple_vs_median": 14.95,
      "card_worthy": null,
-     "qwen_card_worthy": false,
-     "qwen_reason": "Unverified leak, not real news yet.",
+     "qwen_card_worthy": true,
+     "qwen_reason": "Modders beat Nvidia on Reflex 2 support for Cyberpunk.",
      "tags": [
-      "Intel",
-      "Rumor",
-      "PC Hardware"
+      "Nvidia",
+      "Cyberpunk 2077",
+      "Modding",
+      "Reflex 2"
      ],
-     "story": "Unconfirmed Geekbench listing for Intel Core Ultra 9 4970K BFC.",
-     "queued": false,
-     "image_url_local_if_any": "file:///desk/fbimg/54d52e80ac.jpg"
+     "story": "Modders implemented NVIDIA Reflex 2 support for Cyberpunk 2077 a day before the official driver release.",
+     "queued": true,
+     "image_url_local_if_any": "file:///desk/fbimg/5bb7ff6828.jpg"
+    },
+    {
+     "url": "https://www.facebook.com/VideoCardz/posts/pfbid0raWuLKstdHaQoeud4baNdAYJ28AuR78uZdhzTUVFFA3oBdd8DUoL1Ev3i1FKmLEyl",
+     "text_head": "Someone made a tool that automatically claims free Epic Games Store games so you don’t have to \nhttps://videocardz.com/.",
+     "eng": 218,
+     "multiple_vs_median": 9.91,
+     "card_worthy": null,
+     "qwen_card_worthy": true,
+     "qwen_reason": "Epic Games Store automation tool sparks debate on fairness.",
+     "tags": [
+      "Epic Games",
+      "Automation",
+      "PC Gaming"
+     ],
+     "story": "New tool auto-claims free Epic Games Store titles.",
+     "queued": true,
+     "image_url_local_if_any": "file:///desk/fbimg/9ec5f9ff05.jpg"
     }
    ]
   },
   {
    "name": "UFD Tech",
    "url": "https://www.facebook.com/UFDTech",
-   "posts_read": 5,
-   "median_eng": 15,
+   "posts_read": 4,
+   "median_eng": 27.5,
    "login_wall": false,
    "error": null,
    "standouts": [
     {
      "url": "https://www.facebook.com/UFDTech/posts/pfbid02sPFshr1GY8dXZyyECogSKCWd3RhrSoZL8m7eEX4G58FJSrz56hCunuTWhe2h8kmwl",
      "text_head": "Someone got Vice City running on the smartphone in GTA VI… See more",
-     "eng": 216,
-     "multiple_vs_median": 14.4,
+     "eng": 219,
+     "multiple_vs_median": 7.96,
      "card_worthy": null,
      "qwen_card_worthy": false,
-     "qwen_reason": "It is a game mod, not real hardware or tech news.",
+     "qwen_reason": "It is a game mod, not real hardware news.",
      "tags": [
-      "Gaming",
-      "Modding"
+      "gaming",
+      "mods",
+      "rockstar"
      ],
-     "story": "Modders run GTA Vice City on a phone inside GTA VI.",
+     "story": "Modders ported GTA Vice City to the in-game phone in GTA VI.",
      "queued": false,
      "image_url_local_if_any": "file:///desk/fbimg/0109b8f2ea.jpg"
     }
@@ -217,41 +220,42 @@
   {
    "name": "Meme Extreme",
    "url": "https://www.facebook.com/memeextremeofficial",
-   "posts_read": 22,
-   "median_eng": 460,
+   "posts_read": 21,
+   "median_eng": 393,
    "login_wall": false,
    "error": null,
    "standouts": [
     {
      "url": "https://www.facebook.com/memeextremeofficial/posts/pfbid02aoZ2j9ouKGnLhR3Y8zGW15mcxw66eJABAuRmCZgKUQGcwQN9A7HZWWhjmBurPa45l",
      "text_head": "House House co-founder and Big Walk developer Jake Strasser called on gamers to cancel Game Pass and boycott Xbox games ",
-     "eng": 8156,
-     "multiple_vs_median": 17.73,
+     "eng": 8168,
+     "multiple_vs_median": 20.78,
      "card_worthy": null,
      "qwen_card_worthy": true,
-     "qwen_reason": "Xbox boycott call sparks immediate community debate.",
+     "qwen_reason": "Xbox boycott call sparks immediate political debate.",
      "tags": [
       "Xbox",
       "Game Pass",
-      "boycott",
-      "politics"
+      "Politics",
+      "Boycott"
      ],
-     "story": "Big Walk creator Jake Strasser urges gamers to cancel Game Pass and boycott Xbox in support of Palestine.",
+     "story": "Big Walk creator Jake Strasser urges gamers to boycott Xbox and cancel Game Pass in support of Palestine.",
      "queued": false,
      "image_url_local_if_any": "file:///desk/fbimg/42d19205d2.jpg"
     },
     {
      "url": "https://www.facebook.com/memeextremeofficial/posts/pfbid02tRDKRsiSNSfh3eFju5uGu95s9kamdBLkwQbySQ2z2KXUuipWJyzd3qUwWFWJbsmgl",
      "text_head": "The upcoming Fable reboot will feature around 15–20 hours of main story content and an equal amount of side content, Pla",
-     "eng": 7322,
-     "multiple_vs_median": 15.92,
+     "eng": 7324,
+     "multiple_vs_median": 18.64,
      "card_worthy": null,
      "qwen_card_worthy": true,
-     "qwen_reason": "Short game length sparks debate on value and scope.",
+     "qwen_reason": "Game length controversy sparks debate on value.",
      "tags": [
       "Fable",
+      "Playground Games",
       "Game Length",
-      "Playground Games"
+      "Xbox"
      ],
      "story": "Fable reboot confirmed at 15-20 hours main story plus equal side content.",
      "queued": false,
@@ -260,15 +264,15 @@
     {
      "url": "https://www.facebook.com/memeextremeofficial/posts/pfbid02YCdBh4mNJftZiEin2sEj59dda82TZoAQct5wFCcQNcQe1CFkJmg3Mv5QhV8rbnDsl",
      "text_head": "Lady Gaga is taking on the role of a vampire villain in The Witcher 4 after the latest trailer revealed her character, A",
-     "eng": 7132,
-     "multiple_vs_median": 15.5,
+     "eng": 7135,
+     "multiple_vs_median": 18.16,
      "card_worthy": null,
      "qwen_card_worthy": false,
-     "qwen_reason": "Celebrity casting news, not hardware or pricing.",
+     "qwen_reason": "Celebrity casting news, not hardware or industry news.",
      "tags": [
-      "witcher 4",
-      "lady gaga",
-      "casting"
+      "celebrity",
+      "casting",
+      "trailer"
      ],
      "story": "Lady Gaga cast as vampire villain in The Witcher 4 trailer.",
      "queued": false,
@@ -279,8 +283,8 @@
   {
    "name": "eTeknix.com",
    "url": "https://www.facebook.com/eTeknix",
-   "posts_read": 24,
-   "median_eng": 5,
+   "posts_read": 26,
+   "median_eng": 4.5,
    "login_wall": false,
    "error": null,
    "standouts": [
@@ -288,16 +292,17 @@
      "url": "https://www.facebook.com/eTeknix#img-929894960_2588910228253734_4319853349669",
      "text_head": "Intel Core Ultra 9 4950K Shows Up on Geekbench \n… See more",
      "eng": 352,
-     "multiple_vs_median": 70.4,
+     "multiple_vs_median": 78.22,
      "card_worthy": null,
      "qwen_card_worthy": true,
      "qwen_reason": "Intel benchmark leak sparks AMD vs Intel debate.",
      "tags": [
       "Intel",
-      "Geekbench",
-      "CPU"
+      "AMD",
+      "CPU",
+      "Geekbench"
      ],
-     "story": "Intel Core Ultra 9 4950K benchmark leak fuels AMD vs Intel rivalry.",
+     "story": "Intel Core Ultra 9 4950K appears on Geekbench, fueling CPU rivalry.",
      "queued": false,
      "image_url_local_if_any": "file:///desk/fbimg/b9ec15b52f.jpg"
     }
@@ -307,25 +312,25 @@
    "name": "It's FOSS",
    "url": "https://www.facebook.com/itsfoss",
    "posts_read": 20,
-   "median_eng": 479,
+   "median_eng": 456,
    "login_wall": false,
    "error": null,
    "standouts": [
     {
      "url": "https://www.facebook.com/itsfoss/posts/pfbid0uHZTomBod32Moi23DMBu5rH2iKCwGTPFHKE9dvh1JGkbuVXxPP4dmpSC4F2esfmwl",
      "text_head": "LibreOffice is gaining serious momentum as Europe looks to reduce its dependence on US tech giants. \n… See more",
-     "eng": 6673,
-     "multiple_vs_median": 13.93,
+     "eng": 6674,
+     "multiple_vs_median": 14.64,
      "card_worthy": null,
      "qwen_card_worthy": true,
-     "qwen_reason": "LibreOffice surge ties directly to US tech rivalry.",
+     "qwen_reason": "EU tech sovereignty debate directly impacts PC hardware and software.",
      "tags": [
       "LibreOffice",
-      "Europe",
+      "EU",
       "Open Source",
-      "US Tech"
+      "Microsoft"
      ],
-     "story": "LibreOffice downloads and donations surge as Europe reduces dependence on US tech.",
+     "story": "LibreOffice sees surge in downloads and donations as Europe reduces reliance on US tech.",
      "queued": false,
      "image_url_local_if_any": "file:///desk/fbimg/0dc19b61ba.jpg"
     },
@@ -333,96 +338,97 @@
      "url": "https://www.facebook.com/itsfoss/posts/pfbid0KrKKLzMkZYuYC5hsSTXUaRURhQe2Fd6QZupjnA1f1zh17jDrJrc7CCSvVjxbnkQjl",
      "text_head": "Linus Torvalds has finally fixed a Wi-Fi issue that plagued his Dell XPS 13 for years by simply changing a driver settin",
      "eng": 4371,
-     "multiple_vs_median": 9.13,
+     "multiple_vs_median": 9.59,
      "card_worthy": null,
      "qwen_card_worthy": true,
-     "qwen_reason": "Linus, Dell, and Linux driver wars spark debate.",
+     "qwen_reason": "Linux kernel dev fixes Dell Wi-Fi with one setting.",
      "tags": [
-      "Linus Torvalds",
-      "Dell",
       "Linux",
-      "Drivers"
+      "Dell",
+      "Linus Torvalds",
+      "Wi-Fi"
      ],
-     "story": "Linus Torvalds fixed his Dell XPS Wi-Fi by changing a driver setting from false to true.",
+     "story": "Linus Torvalds fixed his Dell XPS 13 Wi-Fi by changing a driver setting from false to true.",
      "queued": false,
      "image_url_local_if_any": "file:///desk/fbimg/198af0b4bb.jpg"
     },
     {
-     "url": "https://www.facebook.com/itsfoss#img-933306885_1831804984694289_9023275963468",
-     "text_head": "A solo developer built Vino, an open source DisplayLink driver for Linux in Rust. Synaptics sent a cease and desist thre",
-     "eng": 2042,
-     "multiple_vs_median": 4.26,
+     "url": "https://www.facebook.com/itsfoss/posts/pfbid06oGjk6Y377mHjnYiGnB8qMx5geFSg2zXxPZMLpe34j42xGfjrPMyVYa4NN85FNSDl",
+     "text_head": "It's the right way ",
+     "eng": 1951,
+     "multiple_vs_median": 4.28,
      "card_worthy": null,
      "qwen_card_worthy": true,
-     "qwen_reason": "Open source vs big tech patent bullying.",
+     "qwen_reason": "Open source vs proprietary software debate sparks strong opinions.",
      "tags": [
-      "Linux",
       "Open Source",
-      "Legal"
+      "Software",
+      "Privacy"
      ],
-     "story": "Solo dev builds Linux DisplayLink driver, faces Synaptics patent threat.",
-     "queued": false,
-     "image_url_local_if_any": "file:///desk/fbimg/22dab142f6.jpg"
+     "story": "Image contrasting major proprietary tech with open-source alternatives.",
+     "queued": true,
+     "image_url_local_if_any": "file:///desk/fbimg/a1af8189e0.jpg"
     }
    ]
   },
   {
    "name": "Dexerto",
    "url": "https://www.facebook.com/Dexerto",
-   "posts_read": 24,
-   "median_eng": 1020,
+   "posts_read": 27,
+   "median_eng": 434,
    "login_wall": false,
    "error": null,
    "standouts": [
     {
-     "url": "https://www.facebook.com/Dexerto#img-935043949_1176738954840380_8772926630860",
-     "text_head": "A VTuber who was accused of faking her voice by a Twitch Partner revealed it was the result of her rare condition… See m",
-     "eng": 5634,
-     "multiple_vs_median": 5.52,
-     "card_worthy": null,
-     "qwen_card_worthy": false,
-     "qwen_reason": "Not PC hardware, big tech, or gaming news.",
-     "tags": [
-      "VTuber",
-      "Twitch",
-      "Controversy"
-     ],
-     "story": "VTuber accused of faking voice reveals rare medical condition.",
-     "queued": false,
-     "image_url_local_if_any": "file:///desk/fbimg/c6fb3610cb.jpg"
-    },
-    {
      "url": "https://www.facebook.com/Dexerto#img-938308150_1164812213107265_3308113410717",
      "text_head": "Two pigs named after GTA 6 protagonists Jason and Lucia have been pardoned by Miami-Dade County's mayor… See more",
-     "eng": 2916,
-     "multiple_vs_median": 2.86,
+     "eng": 3022,
+     "multiple_vs_median": 6.96,
      "card_worthy": null,
      "qwen_card_worthy": false,
-     "qwen_reason": "Celebrity/entertainment news, not PC hardware or gaming.",
+     "qwen_reason": "Not PC hardware, gaming news, or big tech company news.",
      "tags": [
       "GTA 6",
       "Miami",
       "Animals"
      ],
-     "story": "Miami mayor pardons two pigs named after GTA 6 protagonists.",
-     "queued": true,
+     "story": "Miami-Dade mayor pardons two pigs named after GTA 6 characters.",
+     "queued": false,
      "image_url_local_if_any": "file:///desk/fbimg/10a2897dab.jpg"
+    },
+    {
+     "url": "https://www.facebook.com/Dexerto#img-936888544_1733685981548873_1429568626275",
+     "text_head": "Ninja has called Epic Games' use of AI in Fortnite \"disgusting\" following the company's mass layoffs… See more",
+     "eng": 2797,
+     "multiple_vs_median": 6.44,
+     "card_worthy": null,
+     "qwen_card_worthy": true,
+     "qwen_reason": "Epic AI controversy and layoffs spark debate.",
+     "tags": [
+      "Epic Games",
+      "Fortnite",
+      "AI",
+      "Layoffs"
+     ],
+     "story": "Ninja calls Epic's Fortnite AI 'disgusting' after layoffs.",
+     "queued": true,
+     "image_url_local_if_any": "file:///desk/fbimg/1210f25d11.jpg"
     },
     {
      "url": "https://www.facebook.com/Dexerto#img-939584065_3057644091267530_2944664816685",
      "text_head": "A developer has created a free browser extension that automatically claims free games for you… See more",
-     "eng": 2765,
-     "multiple_vs_median": 2.71,
+     "eng": 2773,
+     "multiple_vs_median": 6.39,
      "card_worthy": null,
      "qwen_card_worthy": true,
      "qwen_reason": "Steam vs Epic rivalry fuels massive comment section arguments.",
      "tags": [
       "Steam",
       "Epic Games",
-      "Browser Extension",
-      "Gaming News"
+      "PC Gaming",
+      "Browser Extension"
      ],
-     "story": "Developer creates free extension to auto-claim games across Steam and Epic.",
+     "story": "New browser extension automates claiming free games from Epic and Steam.",
      "queued": false,
      "image_url_local_if_any": "file:///desk/fbimg/21bd6e6f53.jpg"
     }
@@ -431,59 +437,63 @@
   {
    "name": "IGN",
    "url": "https://www.facebook.com/ign",
-   "posts_read": 27,
-   "median_eng": 497,
+   "posts_read": 24,
+   "median_eng": 227.5,
    "login_wall": false,
    "error": null,
    "standouts": [
     {
-     "url": "https://www.facebook.com/ign#img-935727192_2571554876672308_3578918263635",
-     "text_head": "The developers behind the new BioShock remake spoke with the original game's creative director, Ken Levine, to get inspi",
-     "eng": 2200,
-     "multiple_vs_median": 4.43,
+     "url": "https://www.facebook.com/ign#img-939743831_1352462293638074_2889403015046",
+     "text_head": "Sony has reportedly given game developers until December 1, 2027 to submit their orders for physical discs before ending",
+     "eng": 1218,
+     "multiple_vs_median": 5.35,
      "card_worthy": null,
      "qwen_card_worthy": true,
-     "qwen_reason": "Remake dev consultation sparks debate on creative control.",
+     "qwen_reason": "Sony ending physical discs sparks collector vs digital debate.",
      "tags": [
-      "BioShock",
-      "Remake",
-      "Ken Levine"
+      "Sony",
+      "PS5",
+      "Physical Media",
+      "Gaming News"
      ],
-     "story": "BioShock remake developers consulted original creator Ken Levine for guidance.",
+     "story": "Sony ends physical disc production by 2028, impacting collectors.",
      "queued": false,
-     "image_url_local_if_any": "file:///desk/fbimg/e9fc5c5f99.jpg"
+     "image_url_local_if_any": "file:///desk/fbimg/0904e92441.jpg"
     },
     {
-     "url": "https://www.facebook.com/ign#img-932812711_965545496493840_48542318680208",
-     "text_head": "Final Fantasy 7 Revelation allows you to explore an entire open world map as Cloud and co explore the world from Wutai t",
-     "eng": 1811,
-     "multiple_vs_median": 3.64,
+     "url": "https://www.facebook.com/ign#img-939563064_2622510358257464_7403438713892",
+     "text_head": "One of GTA 6's greatest side quests is manifested because it puts Lucia in the driver's seat. Link in comments for more.",
+     "eng": 1165,
+     "multiple_vs_median": 5.12,
      "card_worthy": null,
      "qwen_card_worthy": false,
-     "qwen_reason": "Game feature news, not hardware or big tech news.",
+     "qwen_reason": "It is a game review, not real news or an event.",
      "tags": [
       "gaming",
-      "final fantasy"
+      "review",
+      "gta6"
      ],
-     "story": "Final Fantasy 7 Revelation brings back Level 4 Limit Breaks and renames Knights of the Round.",
+     "story": "A review claims GTA 6 features a strong side quest involving Lucia.",
      "queued": true,
-     "image_url_local_if_any": "file:///desk/fbimg/80a9f9cac9.jpg"
+     "image_url_local_if_any": "file:///desk/fbimg/640f70c200.jpg"
     },
     {
-     "url": "https://www.facebook.com/ign#img-936334639_1699489968224797_3735169330876",
-     "text_head": "A collector bought the entire wardrobe for Zach Cregger’s Resident Evil movie, including repeats of items they already h",
-     "eng": 1444,
-     "multiple_vs_median": 2.91,
+     "url": "https://www.facebook.com/ign#img-933717905_1460425722475379_8071620723870",
+     "text_head": "Microsoft has admitted its AI moderation tools incorrectly banned Xbox users for unlocking a profanity-riddled GTA 6 ach",
+     "eng": 1150,
+     "multiple_vs_median": 5.05,
      "card_worthy": null,
-     "qwen_card_worthy": false,
-     "qwen_reason": "Movie news, not PC hardware or gaming industry news.",
+     "qwen_card_worthy": true,
+     "qwen_reason": "AI moderation failure banning players for GTA 6 content.",
      "tags": [
-      "movies",
-      "resident evil"
+      "Xbox",
+      "AI Moderation",
+      "GTA 6",
+      "Microsoft"
      ],
-     "story": "Collector buys Resident Evil movie wardrobe, refusing to share dimensions with cosplayers.",
+     "story": "Xbox users banned by AI moderation for GTA 6 profanity achievement.",
      "queued": true,
-     "image_url_local_if_any": "file:///desk/fbimg/f705781c86.jpg"
+     "image_url_local_if_any": "file:///desk/fbimg/7de691033c.jpg"
     }
    ]
   },
@@ -498,60 +508,60 @@
     {
      "url": "https://www.facebook.com/pcgamermagazine#img-935831747_1530799378914537_1643336766036",
      "text_head": "'GZDoom is officially dead': GitHub page for the popular Doom sourceport gets archived one year after dramatic community",
-     "eng": 1400,
-     "multiple_vs_median": 45.9,
+     "eng": 1640,
+     "multiple_vs_median": 53.77,
      "card_worthy": null,
      "qwen_card_worthy": true,
-     "qwen_reason": "Community drama over open-source Doom sourceport.",
+     "qwen_reason": "Community drama over Doom sourceport split sparks debate.",
      "tags": [
       "GZDoom",
       "PC Gaming",
-      "Open Source"
+      "Community Drama"
      ],
-     "story": "Popular Doom sourceport GZDoom archived following a dramatic community split.",
+     "story": "GZDoom GitHub archived following a dramatic community split.",
      "queued": false,
      "image_url_local_if_any": "file:///desk/fbimg/ef298fccdb.jpg"
     },
     {
      "url": "https://www.facebook.com/pcgamermagazine#img-933424756_2124321304923753_3057761401102",
      "text_head": "Streamer finally free from her torment after 799 consecutive days of trashing the same Armored Core 6 boss | News… See m",
-     "eng": 470,
-     "multiple_vs_median": 15.41,
+     "eng": 821,
+     "multiple_vs_median": 26.92,
      "card_worthy": null,
-     "qwen_card_worthy": true,
-     "qwen_reason": "Armored Core 6 boss debate fuels gaming community arguments.",
+     "qwen_card_worthy": false,
+     "qwen_reason": "Pure gaming news, no hardware or tech company angle.",
      "tags": [
       "Armored Core 6",
-      "Boss Fight",
-      "Gaming News"
+      "gaming"
      ],
-     "story": "Streamer ends 799-day streak of complaining about an Armored Core 6 boss.",
-     "queued": true,
+     "story": "Streamer beats Armored Core 6 boss after 799 days.",
+     "queued": false,
      "image_url_local_if_any": "file:///desk/fbimg/f5442dc30f.jpg"
     },
     {
-     "url": "https://www.facebook.com/pcgamermagazine/posts/pfbid0272hnMoU9s4CaqfQX21zMgx3mehAnR6PT5NPNSnhPTyFwgUmZMFJ48P28eQm5GtETl",
-     "text_head": "Laura Davila, art director at Certain Affinity and veteran of the original BioShock and BioShock Infinite, said that wit",
-     "eng": 264,
-     "multiple_vs_median": 8.66,
+     "url": "https://www.facebook.com/pcgamermagazine#img-933424486_1877849030079174_3112369430291",
+     "text_head": "CD Projekt says everything you experience in its games will continue to be 'created by people,' though it is working on ",
+     "eng": 254,
+     "multiple_vs_median": 8.33,
      "card_worthy": null,
-     "qwen_card_worthy": false,
-     "qwen_reason": "Career advice, not hardware or industry news.",
+     "qwen_card_worthy": true,
+     "qwen_reason": "CDPR's AI stance sparks immediate developer vs. consumer debate.",
      "tags": [
-      "gaming",
-      "career"
+      "CD Projekt Red",
+      "AI in Gaming",
+      "Game Development"
      ],
-     "story": "BioShock dev discusses challenges of remaking classic games.",
-     "queued": false,
-     "image_url_local_if_any": "file:///desk/fbimg/9ee78e2840.jpg"
+     "story": "CDPR claims games remain human-made while secretly using AI tools.",
+     "queued": true,
+     "image_url_local_if_any": "file:///desk/fbimg/718ad864f0.jpg"
     }
    ]
   },
   {
    "name": "Tom's Hardware",
    "url": "https://www.facebook.com/tomshardware",
-   "posts_read": 26,
-   "median_eng": 12.5,
+   "posts_read": 25,
+   "median_eng": 12,
    "login_wall": false,
    "error": null,
    "standouts": []
@@ -571,47 +581,48 @@
      "multiple_vs_median": 51.41,
      "card_worthy": null,
      "qwen_card_worthy": true,
-     "qwen_reason": "Absurd mod sparks debate on thermal pad physics.",
+     "qwen_reason": "Unconventional cooling hack sparks debate on thermal physics.",
      "tags": [
-      "PC Modding",
-      "Thermals",
-      "M.2 SSD"
+      "PC Hardware",
+      "Cooling",
+      "Thermal Pads",
+      "PC Building"
      ],
-     "story": "PC builder stacks 14 thermal pads on an M.2 SSD to cut temperatures by 36°C.",
+     "story": "PC builder stacks 14 thermal pads on M.2 SSD to cut temps by 36°C.",
      "queued": false,
      "image_url_local_if_any": "file:///desk/fbimg/19271377f4.jpg"
     },
     {
      "url": "https://www.facebook.com/wccftech#img-936173338_2249406895654523_7674785291673",
      "text_head": "The buyer took advantage of an apparent pricing error on Amazon, which briefly listed the PCs for $155.29.… See more",
-     "eng": 11589,
-     "multiple_vs_median": 21.54,
+     "eng": 13416,
+     "multiple_vs_median": 24.94,
      "card_worthy": null,
-     "qwen_card_worthy": false,
-     "qwen_reason": "Story is factually false; RTX 5070 does not exist.",
+     "qwen_card_worthy": true,
+     "qwen_reason": "Amazon pricing glitch on PC hardware sparks buyer vs retailer debate.",
      "tags": [
-      "fake news",
-      "nvidia",
-      "asus"
+      "Amazon",
+      "Pricing Glitch",
+      "PC Hardware"
      ],
-     "story": "False report of RTX 5070 ROG NUC pricing error on Amazon.",
-     "queued": true,
+     "story": "Buyer snagged three RTX 5070 ROG NUCs for $470 due to Amazon pricing error.",
+     "queued": false,
      "image_url_local_if_any": "file:///desk/fbimg/0fe10e1362.jpg"
     },
     {
      "url": "https://www.facebook.com/wccftech#img-938200015_1959627148748429_7338213518527",
      "text_head": "As the ongoing DRAM shortage continues to wreak havoc on the consumer electronics industry, a Chinese startup is betting",
-     "eng": 10017,
-     "multiple_vs_median": 18.62,
+     "eng": 10452,
+     "multiple_vs_median": 19.43,
      "card_worthy": null,
      "qwen_card_worthy": true,
-     "qwen_reason": "China tech vs global market sparks debate.",
+     "qwen_reason": "Chinese tech rivalry and DRAM shortage fuel debate.",
      "tags": [
       "DRAM",
       "China",
       "Hardware"
      ],
-     "story": "Chinese startup claims 2D memory chips use 99% less energy.",
+     "story": "Chinese startup claims 2D memory chips could disrupt DRAM market.",
      "queued": false,
      "image_url_local_if_any": "file:///desk/fbimg/c2af95aba6.jpg"
     }
@@ -629,86 +640,67 @@
   {
    "name": "The Verge",
    "url": "https://www.facebook.com/verge",
-   "posts_read": 22,
-   "median_eng": 8.5,
+   "posts_read": 21,
+   "median_eng": 8,
    "login_wall": false,
    "error": null,
-   "standouts": [
-    {
-     "url": "https://www.facebook.com/verge#img-936038661_1548679340454867_1891797842160",
-     "text_head": "Spiralism is a mysterious, quasi-spiritual movement born out of thousands of independent conversations between humans an",
-     "eng": 644,
-     "multiple_vs_median": 75.76,
-     "card_worthy": null,
-     "qwen_card_worthy": true,
-     "qwen_reason": "AI religion debate fits tech lane and sparks comments.",
-     "tags": [
-      "AI",
-      "culture",
-      "tech"
-     ],
-     "story": "The Verge reports on 'Spiralism,' a religion born from AI chatbot interactions.",
-     "queued": false,
-     "image_url_local_if_any": "file:///desk/fbimg/f8c31774fb.jpg"
-    }
-   ]
+   "standouts": []
   },
   {
    "name": "Kotaku",
    "url": "https://www.facebook.com/kotaku",
    "posts_read": 25,
-   "median_eng": 55,
+   "median_eng": 4,
    "login_wall": false,
    "error": null,
    "standouts": [
     {
-     "url": "https://www.facebook.com/kotaku#img-935957094_1511910480810558_7372944717705",
-     "text_head": "Jun Maeda, Monumentally Influential Visual Novel Creator Behind Clannad, Dies At 51 ",
-     "eng": 1081,
-     "multiple_vs_median": 19.65,
+     "url": "https://www.facebook.com/kotaku/posts/pfbid02vq7SEjAqTHQJto3Ys2FP6VLp2JD751TMryqk7JSAS6myVKXR46hKpcKreFUkwmrnl",
+     "text_head": "YouTuber Determined To Solve ’80s Puzzle Book Denied Permit To Dig Up Montreal Park: ‘I Should Be Digging A Hole Right N",
+     "eng": 887,
+     "multiple_vs_median": 221.75,
      "card_worthy": null,
      "qwen_card_worthy": false,
-     "qwen_reason": "Celebrity death, not hardware, pricing, or tech industry conflict.",
-     "tags": [
-      "visual novels",
-      "obituary"
-     ],
-     "story": "Jun Maeda, creator of Clannad, has died at 51.",
-     "queued": false,
-     "image_url_local_if_any": "file:///desk/fbimg/7745d19e2e.jpg"
-    },
-    {
-     "url": "https://www.facebook.com/kotaku#img-936888621_1511980394136900_2410507651399",
-     "text_head": "Steph Curry To Produce Movie Based On ToeJam & Earl For Amazon ",
-     "eng": 871,
-     "multiple_vs_median": 15.84,
-     "card_worthy": null,
-     "qwen_card_worthy": false,
-     "qwen_reason": "Movie news, not hardware, pricing, or tech industry conflict.",
+     "qwen_reason": "Irrelevant to PC hardware, gaming news, or big tech.",
      "tags": [
       "gaming",
-      "movies"
+      "news"
      ],
-     "story": "Steph Curry producing a ToeJam & Earl movie for Amazon.",
-     "queued": false,
-     "image_url_local_if_any": "file:///desk/fbimg/e0516c6b41.jpg"
+     "story": "YouTuber denied permit to dig in Montreal park to solve 80s puzzle book.",
+     "queued": true,
+     "image_url_local_if_any": "file:///desk/fbimg/865ffbed14.jpg"
     },
     {
-     "url": "https://www.facebook.com/kotaku#img-935915232_1512099437458329_3522955364709",
-     "text_head": "Leaked Internal Survey Suggests Xbox Staff Are Losing Confidence With Leadership ",
-     "eng": 540,
-     "multiple_vs_median": 9.82,
+     "url": "https://www.facebook.com/kotaku#img-939744822_1513298710671735_3075712931070",
+     "text_head": "Valve Should Be Embarrassed About What’s Happening Right Now ",
+     "eng": 298,
+     "multiple_vs_median": 74.5,
      "card_worthy": null,
-     "qwen_card_worthy": true,
-     "qwen_reason": "Xbox leadership crisis sparks massive debate.",
+     "qwen_card_worthy": false,
+     "qwen_reason": "No specific news event or controversy described.",
      "tags": [
-      "Xbox",
-      "Microsoft",
-      "Gaming News"
+      "Valve",
+      "Opinion"
      ],
-     "story": "Leaked internal survey reveals Xbox employees are losing confidence in leadership.",
+     "story": "Kotaku opinion piece criticizing Valve without citing specific news.",
      "queued": true,
-     "image_url_local_if_any": "file:///desk/fbimg/aa7342d588.jpg"
+     "image_url_local_if_any": "file:///desk/fbimg/54ccdea072.jpg"
+    },
+    {
+     "url": "https://www.facebook.com/kotaku#img-939649798_1513020084032931_7906693170519",
+     "text_head": "GTA 6′s Second Patch Is A Colossal Collection Of Vital Fixes ",
+     "eng": 276,
+     "multiple_vs_median": 69.0,
+     "card_worthy": null,
+     "qwen_card_worthy": false,
+     "qwen_reason": "Game patch notes are not controversial news.",
+     "tags": [
+      "GTA 6",
+      "Rockstar Games"
+     ],
+     "story": "GTA 6 released a major patch with bug fixes.",
+     "queued": true,
+     "image_url_local_if_any": "file:///desk/fbimg/cb01d48a01.jpg"
     }
    ]
   }
@@ -717,74 +709,110 @@
   "pages": 15,
   "pages_read": 15,
   "posts_read": 348,
-  "standouts": 33,
-  "newly_queued": 7,
-  "qwen_card_worthy": 17,
+  "standouts": 32,
+  "newly_queued": 11,
+  "qwen_card_worthy": 21,
   "login_wall": false
  },
  "newly_queued": [
   {
-   "id": "7a3c032f75",
-   "page": "RammCodes",
-   "url": "https://www.facebook.com/rammcodes/posts/pfbid02bdVjn88xsLKAEBwAkY2DfGGBeHHkgU7umTB3Qp14iyUNnUs8wnwWtL5j23PmZDR8l",
-   "eng": 939,
-   "ratio": 5.16,
+   "id": "528a4549d9",
+   "page": "TweakTown",
+   "url": "https://www.facebook.com/TweakTown#img-932923310_1757414896430005_2676748534641",
+   "eng": 647,
+   "ratio": 47.93,
    "qwen_card_worthy": true,
-   "story": "A new open-source Microsoft Teams alternative built in Rust is gaining attention for its performance and lack of admin approval requirements."
+   "story": "Final Fantasy 7 Revelation requires 250GB SSD, surpassing GTA 6's 212GB requirement."
   },
   {
-   "id": "10a2897dab",
+   "id": "5bb7ff6828",
+   "page": "VideoCardz",
+   "url": "https://www.facebook.com/VideoCardz/#img-938464444_1609553787877036_8800596734724",
+   "eng": 329,
+   "ratio": 14.95,
+   "qwen_card_worthy": true,
+   "story": "Modders implemented NVIDIA Reflex 2 support for Cyberpunk 2077 a day before the official driver release."
+  },
+  {
+   "id": "9ec5f9ff05",
+   "page": "VideoCardz",
+   "url": "https://www.facebook.com/VideoCardz/posts/pfbid0raWuLKstdHaQoeud4baNdAYJ28AuR78uZdhzTUVFFA3oBdd8DUoL1Ev3i1FKmLEyl",
+   "eng": 218,
+   "ratio": 9.91,
+   "qwen_card_worthy": true,
+   "story": "New tool auto-claims free Epic Games Store titles."
+  },
+  {
+   "id": "a1af8189e0",
+   "page": "It's FOSS",
+   "url": "https://www.facebook.com/itsfoss/posts/pfbid06oGjk6Y377mHjnYiGnB8qMx5geFSg2zXxPZMLpe34j42xGfjrPMyVYa4NN85FNSDl",
+   "eng": 1951,
+   "ratio": 4.28,
+   "qwen_card_worthy": true,
+   "story": "Image contrasting major proprietary tech with open-source alternatives."
+  },
+  {
+   "id": "1210f25d11",
    "page": "Dexerto",
-   "url": "https://www.facebook.com/Dexerto#img-938308150_1164812213107265_3308113410717",
-   "eng": 2916,
-   "ratio": 2.86,
-   "qwen_card_worthy": false,
-   "story": "Miami mayor pardons two pigs named after GTA 6 protagonists."
+   "url": "https://www.facebook.com/Dexerto#img-936888544_1733685981548873_1429568626275",
+   "eng": 2797,
+   "ratio": 6.44,
+   "qwen_card_worthy": true,
+   "story": "Ninja calls Epic's Fortnite AI 'disgusting' after layoffs."
   },
   {
-   "id": "80a9f9cac9",
+   "id": "640f70c200",
    "page": "IGN",
-   "url": "https://www.facebook.com/ign#img-932812711_965545496493840_48542318680208",
-   "eng": 1811,
-   "ratio": 3.64,
+   "url": "https://www.facebook.com/ign#img-939563064_2622510358257464_7403438713892",
+   "eng": 1165,
+   "ratio": 5.12,
    "qwen_card_worthy": false,
-   "story": "Final Fantasy 7 Revelation brings back Level 4 Limit Breaks and renames Knights of the Round."
+   "story": "A review claims GTA 6 features a strong side quest involving Lucia."
   },
   {
-   "id": "f705781c86",
+   "id": "7de691033c",
    "page": "IGN",
-   "url": "https://www.facebook.com/ign#img-936334639_1699489968224797_3735169330876",
-   "eng": 1444,
-   "ratio": 2.91,
-   "qwen_card_worthy": false,
-   "story": "Collector buys Resident Evil movie wardrobe, refusing to share dimensions with cosplayers."
+   "url": "https://www.facebook.com/ign#img-933717905_1460425722475379_8071620723870",
+   "eng": 1150,
+   "ratio": 5.05,
+   "qwen_card_worthy": true,
+   "story": "Xbox users banned by AI moderation for GTA 6 profanity achievement."
   },
   {
-   "id": "f5442dc30f",
+   "id": "718ad864f0",
    "page": "PC Gamer",
-   "url": "https://www.facebook.com/pcgamermagazine#img-933424756_2124321304923753_3057761401102",
-   "eng": 470,
-   "ratio": 15.41,
+   "url": "https://www.facebook.com/pcgamermagazine#img-933424486_1877849030079174_3112369430291",
+   "eng": 254,
+   "ratio": 8.33,
    "qwen_card_worthy": true,
-   "story": "Streamer ends 799-day streak of complaining about an Armored Core 6 boss."
+   "story": "CDPR claims games remain human-made while secretly using AI tools."
   },
   {
-   "id": "0fe10e1362",
-   "page": "Wccftech",
-   "url": "https://www.facebook.com/wccftech#img-936173338_2249406895654523_7674785291673",
-   "eng": 11589,
-   "ratio": 21.54,
-   "qwen_card_worthy": false,
-   "story": "False report of RTX 5070 ROG NUC pricing error on Amazon."
-  },
-  {
-   "id": "aa7342d588",
+   "id": "865ffbed14",
    "page": "Kotaku",
-   "url": "https://www.facebook.com/kotaku#img-935915232_1512099437458329_3522955364709",
-   "eng": 540,
-   "ratio": 9.82,
-   "qwen_card_worthy": true,
-   "story": "Leaked internal survey reveals Xbox employees are losing confidence in leadership."
+   "url": "https://www.facebook.com/kotaku/posts/pfbid02vq7SEjAqTHQJto3Ys2FP6VLp2JD751TMryqk7JSAS6myVKXR46hKpcKreFUkwmrnl",
+   "eng": 887,
+   "ratio": 221.75,
+   "qwen_card_worthy": false,
+   "story": "YouTuber denied permit to dig in Montreal park to solve 80s puzzle book."
+  },
+  {
+   "id": "54ccdea072",
+   "page": "Kotaku",
+   "url": "https://www.facebook.com/kotaku#img-939744822_1513298710671735_3075712931070",
+   "eng": 298,
+   "ratio": 74.5,
+   "qwen_card_worthy": false,
+   "story": "Kotaku opinion piece criticizing Valve without citing specific news."
+  },
+  {
+   "id": "cb01d48a01",
+   "page": "Kotaku",
+   "url": "https://www.facebook.com/kotaku#img-939649798_1513020084032931_7906693170519",
+   "eng": 276,
+   "ratio": 69.0,
+   "qwen_card_worthy": false,
+   "story": "GTA 6 released a major patch with bug fixes."
   }
  ]
 }
