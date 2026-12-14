@@ -1,0 +1,69 @@
+{
+ "id": "1214-2156-9858",
+ "rounds": {
+  "1": {
+   "1": {
+    "brain": {
+     "against": "It’s a next-day recirc of a story Zack already ran at 11:30 today (gate 9.2) after Xbox already admitted fault and reversed the bans, so the outrage peak has passed and there’s no fresh receipt or visual to stop the scroll.",
+     "other_risks": [
+      "No readable receipt clip/screenshot of an actual suspension or achievement, just secondary articles; affected audience is only banned achievement hunters, not all GTA 6/Xbox viewers."
+     ],
+     "kill": 5,
+     "better_angle": "Lead with a banned player’s screenshot/appeal receipt and Xbox’s exact reversal quote, framed as a PSA on how to get unbanned, rather than repeating the admission."
+    },
+    "qwen": {
+     "against": "The story is factually impossible because GTA 6 has not been released yet, meaning no players can have unlocked any achievements, rendering the 'Xbox suspension' claim a complete fabrication or a confusion with a beta/test scenario that lacks the mass-market stakes required for a viral card.",
+     "other_risks": [
+      "Posting a demonstrably false headline about a major franchise's release status will damage Zack's credibility as a source for PC/gaming news.",
+      "The 'demand' score of 6 is artificially inflated by the GTA 6 keyword; actual engagement will be zero or negative due to confusion and correction comments."
+     ],
+     "kill": 10,
+     "better_angle": ""
+    }
+   },
+   "2": {
+    "brain": {
+     "against": "It rests on a single Reddit PSA accusing a specific retailer of review fraud/Trustpilot violations without an independently verified receipt, so Zack risks amplifying an unverified defamatory claim about Driffle for a low-urgency business/process story rather than a direct PC-gamer stake.",
+     "other_risks": [
+      "Headline doesn’t start with the name or a quote, and the take is snarky rather than clearly crowd-side.",
+      "Key-site/one-retailer audience may be niche-capped and is a poor fit for a 1:10pm afternoon slot."
+     ],
+     "kill": 4,
+     "better_angle": "Lead with a buyer-facing PSA: “Driffle buyers: 1- and 2-star clicks may go to a private Google form, not Trustpilot—check your review email before trusting the rating,” using the email screenshot and “Reddit users allege/according to the post” hedging, plus Trustpilot’s actual rule."
+    },
+    "qwen": {
+     "against": "The 'Amazon empty box' winner succeeded because it was a tangible, visual scam (a physical object) that triggered immediate outrage; Driffle's review gating is a bureaucratic nuance that requires explaining a Google Form workflow, which kills the scroll-stopping power of a simple image card.",
+     "other_risks": [
+      "Trustpilot's enforcement of review gating is historically inconsistent and often ignored, making the 'villain' status weak and the payoff low for the audience.",
+      "The story is already 9 hours old with a 2.2K upvote Reddit thread, meaning the 'breaking news' velocity is gone and it competes with fresher, more visceral hardware scams."
+     ],
+     "kill": 7,
+     "better_angle": ""
+    }
+   },
+   "3": {
+    "brain": {
+     "against": "The load-bearing claim is speculative (\"appears to be warning,\" \"may spike\") with no dated receipt screenshot or concrete new price, so the take's \"every month another 10%\" overstates a single prior quarterly hike and risks a correction/embarrassment if nothing materializes.",
+     "other_risks": [
+      "Reads as repeat business/price news in a cooling saga rather than a fresh chapter, so scroll-past risk is high despite the AMD villain",
+      "No readable receipt clip per the card rules; article-only sourcing gives scrolllers nothing to react to"
+     ],
+     "kill": 6,
+     "better_angle": "Lead with a dated Sapphire screenshot/receipt and a specific card + price (e.g., \"Sapphire just told retailers the RX 9070 XT is going up $50 next week\") with a \"buy now or pay more\" PSA, not a vague \"again\" claim."
+    },
+    "qwen": {
+     "against": "The story is a stale price-hike rumor that has already been covered by major outlets (PC Gamer, HotHardware) without a specific, actionable 'Sapphire warning' receipt, making it generic business news that fails the 'villain quote' and 'readable receipt' requirements.",
+     "other_risks": [
+      "High redundancy risk: GPU price hikes are a recurring saga; without a new, concrete event (like a specific SKU launch date or a leaked invoice), it feels like noise rather than news.",
+      "Low tribal engagement: Unlike Nvidia's perceived arrogance, AMD's price hikes are often viewed as market reality or less personal, resulting in lower anger-to-click ratio compared to direct consumer fraud stories."
+     ],
+     "kill": 7,
+     "better_angle": ""
+    }
+   }
+  }
+ },
+ "round": 1,
+ "at": "2026-12-14T21:58:26+00:00",
+ "secs": 109.7
+}
