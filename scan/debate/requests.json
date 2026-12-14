@@ -1007,7 +1007,7 @@
   },
   {
    "id": "1214-2156-9858",
-   "round": 1,
+   "round": 2,
    "status": "open",
    "created": "2026-12-14T21:56:06+00:00",
    "dials": "# Daily dials for Mon Dec 14, 2026 (from the 3:35am review)\n\nVoyager scoreboard on time (perfdesk pulled_at 10:18Z matched). Page card median (28d, n=132): $10.41. Lab baseline 80.4K views (FB image cards 48h-16d, Dec 13); the 6-day card median is much lower (31.5K this week), so \"x\" below is vs 80.4K. Dec 13 is 6-20h old, called early; Dec 12 graded at 30-44h.\n\n## Yesterday in 3 lines\n- FB Sun Dec 13: 2 cards of 10 + 4 videos (incl. 1 autoclip) = 6 posts, the fewest since Dec 2. Cards $28.07 / 170K, videos $27.87 at 6-20h. Winner: velocity lane's first card, Amazon resold an empty 990 Pro box, 160K / $27.24 at 14h (2.0x already). Lab #30 Seagate CFO 10.2K / $0.83 at 6h (slowest lab start this month).\n- Dec 12 aged great: Lucia anti-AI speech 362K / $53.76 (4.5x, the week's best card), Vice City phone mod 130K / $16.49 (1.6x). Nvidia-replaced-5090 repeat chapter 15.7K / $2.33 (0.19x, the rule we promoted).\n- X Dec 13: 4 posts (under cap, good), 0 images, 24.9K impr (week low). Best: Seagate sold-out text take 11.4K / 417 likes, beating every video that day.\n\n## Lean into (max 5, each with the evidence)\n1. Velocity lane copies (competitor story already proving itself): Amazon empty-box 990 Pro 2.0x / $27.24 at 14h, n=1. A brand vs one customer with a Reddit receipt, crowd 100% on one side. Let it fill empty 1:10/2:30 slots, up to its 4/day.\n2. Fresh fallout with a real person on the crowd's side: Lucia speech graded 4.5x / $53.76 at 38h (Dec 12 1:10pm, a \"weak\" slot). Story be",
@@ -1040,7 +1040,8 @@
       "topic": "Xbox moderation",
       "subject_type": "logo",
       "emotion": "anger"
-     }
+     },
+     "rebuttal": "qwen is wrong on the core fact: GTA 6 launched in November 2026 and the page has run GTA 6 cards all month; Windows Central, TrueAchievements, VideoCardz and Vice all report the suspensions and Xbox's statement (Windows Central update Dec 14: 'We've since issued a fix and began removing any suspensions that were given for this reason', suspensions made 'by our systems' after the achievement auto-shared). Brain's point taken: I'm not repeating chapter one. The new move is Xbox admitting its automated system banned people for playing the game as designed, and the card's receipt becomes Xbox's exact quote, boxed. Headline: 'Xbox admits its own system suspended GTA 6 players just for unlocking a story achievement'. I'm dropping 'AI' from the claim (Xbox says 'our systems', not AI). Crowd side is vindication: r/technology 12.4K on the ban, Dexerto's 'Xbox admits' post hit our velocity bar today."
     },
     {
      "n": 2,
@@ -1069,36 +1070,8 @@
       "topic": "key reseller reviews",
       "subject_type": "ui-screenshot",
       "emotion": "anger"
-     }
-    },
-    {
-     "n": 3,
-     "platform": "fb",
-     "slot": "2:30pm",
-     "headline": "AMD is raising Radeon GPU prices again, and Sapphire is already warning buyers",
-     "story": "PC Gamer reports Sapphire appears to be warning PC gamers of another incoming AMD GPU price hike; HotHardware says Radeon prices may spike again next month. Follows AMD's reported ~10% hike on GPU+VRAM bundles to partners (ASUS, XFX, Sapphire) earlier this quarter.",
-     "take": "so the 'buy now before prices go up' advice is just permanent now. every month it's another 10%",
-     "crowd": "Gamers angry at rising GPU prices; RAM/GPU price posts consistently draw anger at AMD/Nvidia/memory makers.",
-     "top_comments": [
-      "Another price hike, great",
-      "PC gaming is becoming a luxury hobby",
-      "Glad I bought last year"
-     ],
-     "sources": [
-      "https://www.pcgamer.com/hardware/graphics-cards/sapphire-seems-to-be-warning-pc-gamers-of-another-incoming-amd-gpu-price-hike/",
-      "https://hothardware.com/news/amd-radeon-gpu-price-spike-q4-2026"
-     ],
-     "demand": 5,
-     "saga": "RAM and GPU prices (cooling, villain move only)",
-     "claude_case_for": "A named villain move (AMD hiking again, partner warning) on hardware people are about to buy; GPU/RAM price is ZS's strongest long-form topic (2.55x median). Only price card in the batch.",
-     "age_h": 10,
-     "tags": {
-      "archetype": "price-data",
-      "stakes": "direct",
-      "topic": "GPU prices",
-      "subject_type": "hardware",
-      "emotion": "anger"
-     }
+     },
+     "rebuttal": "Taking brain's angle: buyer-facing PSA with hedged sourcing ('Reddit users show Driffle's review email...'), the email screenshot itself as the hero, and Trustpilot's own rule as the second receipt (Trustpilot's guidelines ban selectively inviting only happy customers). qwen's 'bureaucratic' point: the image explains itself in one look, 1-2 stars -> private form, 3-5 -> Trustpilot, same as the Amazon empty box was one look. It's a brand vs its own customers story with the crowd 100% on one side, the archetype that just went 2.0x. On freshness: the PSA broke this morning and would be ~30h old at 1:10pm, inside L4."
     }
    ]
   }
