@@ -28,23 +28,30 @@ for res in results:
     for p in res:
         if isinstance(p, tuple): errs.append(p[1]); continue
         posts[p['id']] = p
+import time
 def views(pid):
-    r, e = run_composio_tool('FACEBOOK_GET_POST_INSIGHTS', {'post_id': pid, 'metrics': 'post_media_view'}, account=ACCT)
-    if e: return pid, None
-    try:
-        d = r['data']; d = d.get('data', d)
-        for m in (d if isinstance(d, list) else [d]):
-            if m.get('name') == 'post_media_view':
-                v = m.get('values') or []
-                return pid, (v[-1].get('value') if v else None)
-    except Exception:
-        pass
+    # Retries: on Dec 13 every insights call failed silently and all views exported as 0.
+    for attempt in range(3):
+        r, e = run_composio_tool('FACEBOOK_GET_POST_INSIGHTS', {'post_id': pid, 'metrics': 'post_media_view'}, account=ACCT)
+        if not e:
+            try:
+                d = r['data']; d = d.get('data', d)
+                for m in (d if isinstance(d, list) else [d]):
+                    if m.get('name') == 'post_media_view':
+                        v = m.get('values') or []
+                        if v and v[-1].get('value') is not None:
+                            return pid, v[-1].get('value')
+            except Exception:
+                pass
+        time.sleep(2 * (attempt + 1))
     return pid, None
 fb = []
 photo_ids = [p['id'] for p in posts.values() if p.get('status_type') == 'added_photos']
 with contextlib.redirect_stdout(io.StringIO()):
     with ThreadPoolExecutor(16) as ex:
         vmap = dict(ex.map(views, photo_ids))
+view_fail = sum(1 for v in vmap.values() if v is None)
+if view_fail: errs.append(f'fb views: {view_fail}/{len(vmap)} insights calls failed')
 for p in posts.values():
     fb.append({'id': p['id'], 'created_time': p.get('created_time'), 'status_type': p.get('status_type'),
                'message': (p.get('message') or '')[:300], 'full_picture': p.get('full_picture'),
@@ -83,8 +90,8 @@ old = [p for p in photos if 48 <= age_h(p['created_time']) <= 14 * 24]
 xcards = [t for t in x if any(m['type'] == 'photo' for m in t['media']) and not any(m['type'] in ('video', 'animated_gif') for m in t['media'])]
 xold = [t for t in xcards if age_h(t['created_at']) >= 24]
 med = lambda v: statistics.median(v) if v else None
-base = {'pulled_at': now.strftime('%Y-%m-%dT%H:%MZ'), 'fb_eng_med14': med([eng(p) for p in old]), 'fb_views_med14': med([p['views'] or 0 for p in old]),
-        'fb_n14': len(old), 'x_likes_med7': med([t['likes'] or 0 for t in xold]), 'x_n7': len(xold), 'errors': len(errs)}
+base = {'pulled_at': now.strftime('%Y-%m-%dT%H:%MZ'), 'fb_eng_med14': med([eng(p) for p in old]), 'fb_views_med14': med([p['views'] for p in old if p['views'] is not None]),
+        'fb_n14': len(old), 'x_likes_med7': med([t['likes'] or 0 for t in xold]), 'x_n7': len(xold), 'errors': len(errs), 'fb_views_missing': view_fail}
 lines = [json.dumps(base, separators=(',', ':'))]
 for p in sorted(photos, key=lambda p: p['created_time']):
     if age_h(p['created_time']) <= 5 * 24:
