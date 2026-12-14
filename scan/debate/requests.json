@@ -1004,6 +1004,103 @@
      "rebuttal": "Agree on framing, changing it: headline now 'GTA 6 players say Xbox is chat banning them over Rockstar's own achievement' (attributed to players, not stated as Xbox policy), the 60% line stays off the card and caption, and the caption says Microsoft hasn't commented. It is not a few anecdotes only: MP1st, Sportskeeda, KeenGamer, VGTimes and Wisevoter all ran it Dec 13, and the r/xbox PSA has 1,301 upvotes with first-hand 2-day suspension reports. On qwen: the crowd is plainly against Microsoft, not Rockstar: the top comment (1,128) calls it 'an automated system gone horribly wrong', the second (823) is a player suspended after a troll report. Nobody is defending the ban. Microsoft reviewed and certified the achievement list before launch, so the receipt is 'Xbox approved it, then Xbox banned you for it'. 11:30am is not low traffic: fb-rules (Dec 10 review, n=9) has the 11am hour at about 2.4x the page card median; the Nvidia 10.4K loser lost because it was a repeat chapter of that morning's video, not because of the slot. Receipt on the card: a recreated Xbox achievement toast (name censored) next to a recreated 'communication restricted' notice, labeled with the source."
     }
    ]
+  },
+  {
+   "id": "1214-2156-9858",
+   "round": 1,
+   "status": "open",
+   "created": "2026-12-14T21:56:06+00:00",
+   "dials": "# Daily dials for Mon Dec 14, 2026 (from the 3:35am review)\n\nVoyager scoreboard on time (perfdesk pulled_at 10:18Z matched). Page card median (28d, n=132): $10.41. Lab baseline 80.4K views (FB image cards 48h-16d, Dec 13); the 6-day card median is much lower (31.5K this week), so \"x\" below is vs 80.4K. Dec 13 is 6-20h old, called early; Dec 12 graded at 30-44h.\n\n## Yesterday in 3 lines\n- FB Sun Dec 13: 2 cards of 10 + 4 videos (incl. 1 autoclip) = 6 posts, the fewest since Dec 2. Cards $28.07 / 170K, videos $27.87 at 6-20h. Winner: velocity lane's first card, Amazon resold an empty 990 Pro box, 160K / $27.24 at 14h (2.0x already). Lab #30 Seagate CFO 10.2K / $0.83 at 6h (slowest lab start this month).\n- Dec 12 aged great: Lucia anti-AI speech 362K / $53.76 (4.5x, the week's best card), Vice City phone mod 130K / $16.49 (1.6x). Nvidia-replaced-5090 repeat chapter 15.7K / $2.33 (0.19x, the rule we promoted).\n- X Dec 13: 4 posts (under cap, good), 0 images, 24.9K impr (week low). Best: Seagate sold-out text take 11.4K / 417 likes, beating every video that day.\n\n## Lean into (max 5, each with the evidence)\n1. Velocity lane copies (competitor story already proving itself): Amazon empty-box 990 Pro 2.0x / $27.24 at 14h, n=1. A brand vs one customer with a Reddit receipt, crowd 100% on one side. Let it fill empty 1:10/2:30 slots, up to its 4/day.\n2. Fresh fallout with a real person on the crowd's side: Lucia speech graded 4.5x / $53.76 at 38h (Dec 12 1:10pm, a \"weak\" slot). Story be",
+   "candidates": [
+    {
+     "n": 1,
+     "platform": "fb",
+     "slot": "11:30am",
+     "headline": "Xbox admits it wrongly suspended GTA 6 players just for unlocking a story achievement",
+     "story": "Players were suspended after unlocking GTA 6's profane Chapter 2 achievement ('Tits, Ass, Drug Money'); trolls reported their profiles and automated moderation banned them. Microsoft/Xbox has now admitted the suspensions were a mistake and says they're being reversed (Windows Central update, TrueAchievements, VideoCardz, Vice).",
+     "take": "so the bot banned you for an achievement rockstar put in the game. finally an admission the moderation bots can't read context",
+     "crowd": "Overwhelmingly against Xbox's automated moderation; r/technology 12.4K 'Xbox suspended players for unlocking a GTA VI achievement', Dexerto 'Xbox admits' FB post hit velocity (+634 eng).",
+     "top_comments": [
+      "AI moderation is broken and Microsoft knows it (892)",
+      "Finally an admission that the bots are too dumb to handle sarcasm (654)",
+      "Banned for playing the game as designed"
+     ],
+     "sources": [
+      "https://www.trueachievements.com/news/xbox-admits-it-mistakenly-suspended-gta-6-players-for-unlocking-profane-achievement",
+      "https://videocardz.com/newz/xbox-admits-it-banned-gta-vi-players-for-earning-an-achievement-with-profanity",
+      "https://windowscentral.com/gaming/xbox/xbox-is-banning-users-for-no-reason-this-time-for-a-gta-6-achievement-update"
+     ],
+     "demand": 6,
+     "saga": "GTA 6 (once a day) / company vs players",
+     "claude_case_for": "Chapter two with a real twist (Microsoft admits it): the crowd was angry at chapter one (12.4K Reddit) and is now vindicated. Company-vs-players on the biggest game on earth, today's 11:30 chapter-one card was gate 9.2.",
+     "age_h": 12,
+     "tags": {
+      "archetype": "company-vs-gamers",
+      "stakes": "direct",
+      "topic": "Xbox moderation",
+      "subject_type": "logo",
+      "emotion": "anger"
+     }
+    },
+    {
+     "n": 2,
+     "platform": "fb",
+     "slot": "1:10pm",
+     "headline": "Key seller Driffle's review email sends 1-2 star clicks to a private Google Form and only 3-5 stars to Trustpilot",
+     "story": "A r/pcmasterrace PSA (2.2K upvotes in 9h) shows Driffle's post-purchase review email: clicking 1 or 2 stars opens a private Google Form, clicking 3-5 stars goes straight to the public Trustpilot page. That's review gating, which Trustpilot's own guidelines ban.",
+     "take": "if you're hiding the 1 star reviews in a google form, your 4.5 stars mean nothing. key sites gonna key site",
+     "crowd": "Fully against Driffle; thread is a PSA, top replies call it review rigging and say to stop buying there.",
+     "top_comments": [
+      "Angry at Driffle for fake reviews",
+      "Review gating is literally against Trustpilot's rules",
+      "This is why you never trust key site ratings"
+     ],
+     "sources": [
+      "https://www.reddit.com/r/pcmasterrace/comments/1ykl4jj/",
+      "https://www.trustpilot.com/review/driffle.com"
+     ],
+     "demand": 6,
+     "saga": "brand vs customers",
+     "claude_case_for": "Brand vs its own customers with the receipt built in (the email itself), the archetype that just ran 2.0x (Amazon empty 990 Pro box, velocity lane). Every PC gamer has bought from a key site.",
+     "age_h": 9,
+     "tags": {
+      "archetype": "company-vs-gamers",
+      "stakes": "direct",
+      "topic": "key reseller reviews",
+      "subject_type": "ui-screenshot",
+      "emotion": "anger"
+     }
+    },
+    {
+     "n": 3,
+     "platform": "fb",
+     "slot": "2:30pm",
+     "headline": "AMD is raising Radeon GPU prices again, and Sapphire is already warning buyers",
+     "story": "PC Gamer reports Sapphire appears to be warning PC gamers of another incoming AMD GPU price hike; HotHardware says Radeon prices may spike again next month. Follows AMD's reported ~10% hike on GPU+VRAM bundles to partners (ASUS, XFX, Sapphire) earlier this quarter.",
+     "take": "so the 'buy now before prices go up' advice is just permanent now. every month it's another 10%",
+     "crowd": "Gamers angry at rising GPU prices; RAM/GPU price posts consistently draw anger at AMD/Nvidia/memory makers.",
+     "top_comments": [
+      "Another price hike, great",
+      "PC gaming is becoming a luxury hobby",
+      "Glad I bought last year"
+     ],
+     "sources": [
+      "https://www.pcgamer.com/hardware/graphics-cards/sapphire-seems-to-be-warning-pc-gamers-of-another-incoming-amd-gpu-price-hike/",
+      "https://hothardware.com/news/amd-radeon-gpu-price-spike-q4-2026"
+     ],
+     "demand": 5,
+     "saga": "RAM and GPU prices (cooling, villain move only)",
+     "claude_case_for": "A named villain move (AMD hiking again, partner warning) on hardware people are about to buy; GPU/RAM price is ZS's strongest long-form topic (2.55x median). Only price card in the batch.",
+     "age_h": 10,
+     "tags": {
+      "archetype": "price-data",
+      "stakes": "direct",
+      "topic": "GPU prices",
+      "subject_type": "hardware",
+      "emotion": "anger"
+     }
+    }
+   ]
   }
  ]
 }
