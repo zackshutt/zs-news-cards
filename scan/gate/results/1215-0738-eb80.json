@@ -1,0 +1,40 @@
+{
+ "id": "1215-0738-eb80",
+ "card": "2026-12-15-meta-books-ai-fb.png",
+ "round": 1,
+ "mode": "enforce",
+ "at": "2026-12-15T14:39:28+00:00",
+ "checks": {
+  "story": [
+   3,
+   "Meta as villain is tribal and it's a company-vs-consumers winning kind, not a loser category, but direct stakes for PC builders/gamers are weak (books aren't their hardware or games)."
+  ],
+  "subject": [
+   1,
+   "It's the Meta infinity logo on a gradient—readable and on-brand, but not a known face, real screenshot, or hardware; exactly the logo fallback Zack deprioritized in favor of faces."
+  ],
+  "receipt": [
+   1,
+   "One small internal Meta slide clip proves the angle, but at phone size it's small and there's no second clip to seal the receipt."
+  ],
+  "headline": [
+   2,
+   "Starts with the famous villain name META and states the stakes (20M books, train its AI) in big, readable type."
+  ],
+  "punch": [
+   1,
+   "Blue gradient + white logo + yellow text is cleaner than emoji/clipart but quieter and more homemade than the face/split-screen bangers; it won't stop a half-second scroll."
+  ]
+ },
+ "score": 6.7,
+ "verdict": "maybe",
+ "one_line": "The logo-on-gradient fallback lacks a face or a big readable receipt, so it reads like the deprecated 'workslop' Zack rejected rather than a scroll-stopping banger.",
+ "fixes": [
+  "swap the Meta infinity logo for a real face or courtroom/unsealed-filing image per the face sourcing order",
+  "enlarge the internal Meta slide into one readable receipt clip and add a second clip (the 20M number or court filing)",
+  "sharpen the take into a jab or reference gamers know instead of a safe summary"
+ ],
+ "closest_reference": "most like Reference 1 (Discord logo banger, 1.33M views) but weaker—same giant-logo-on-brand-color layout, minus the boxed number receipt and face energy.",
+ "refs": 7,
+ "secs": 309.6
+}
