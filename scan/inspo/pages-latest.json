@@ -1,6 +1,6 @@
 {
- "at": "2026-12-15T12:22:12+00:00",
- "at_phoenix": "2026-12-15 05:22 MST",
+ "at": "2026-12-15T16:22:12+00:00",
+ "at_phoenix": "2026-12-15 09:22 MST",
  "by": "Voyager-1 webdesk (~/webdesk-src/fbpages.sh)",
  "note": "card_worthy is null: tools/inspo_fb.js has no card-worthy flag of its own; qwen_card_worthy is V1 qwen's call.",
  "pages": [
@@ -8,26 +8,61 @@
    "name": "RammCodes",
    "url": "https://www.facebook.com/rammcodes",
    "posts_read": 22,
-   "median_eng": 462.5,
+   "median_eng": 365.5,
    "login_wall": false,
    "error": null,
    "standouts": [
     {
      "url": "https://www.facebook.com/rammcodes/posts/pfbid0tskdnpJ35PkeFx26NnJoEShkv7jPnTPNQ8Pp2dGQw4S4FV4pd8iWCkCG5DV7ngAil",
      "text_head": "OMG... they cooked a 0.5 MB alternative to AnyDesk & TeamViewer. \n… See more",
-     "eng": 1886,
-     "multiple_vs_median": 4.08,
+     "eng": 1888,
+     "multiple_vs_median": 5.17,
      "card_worthy": null,
      "qwen_card_worthy": true,
-     "qwen_reason": "Tiny remote desktop tool challenges AnyDesk and TeamViewer.",
+     "qwen_reason": "Direct competitor to AnyDesk/TeamViewer, sparks privacy debate.",
      "tags": [
-      "TailRemote",
       "Remote Desktop",
-      "Software"
+      "Open Source",
+      "Privacy"
      ],
-     "story": "TailRemote is a 0.5 MB remote desktop alternative to AnyDesk and TeamViewer.",
+     "story": "New 0.5MB remote desktop tool challenges AnyDesk and TeamViewer.",
      "queued": false,
      "image_url_local_if_any": "file:///desk/fbimg/1c3c00cdc1.jpg"
+    },
+    {
+     "url": "https://www.facebook.com/rammcodes/posts/pfbid0a7aoXS7eoa9XUTDP8wpkEmnEVQLg2zM5wsLT54N1hhx29kVEh7k22JaVsXM1mB6Bl",
+     "text_head": "Holy sh*t... you can now recreate your videos in the styles of popular YouTube channels. \n… See more",
+     "eng": 1131,
+     "multiple_vs_median": 3.09,
+     "card_worthy": null,
+     "qwen_card_worthy": true,
+     "qwen_reason": "AI video tool sparks debate over creator jobs and copyright.",
+     "tags": [
+      "AI",
+      "Video",
+      "YouTube",
+      "Tech"
+     ],
+     "story": "New open-source AI tool recreates viral YouTube video styles in pure code.",
+     "queued": true,
+     "image_url_local_if_any": "file:///desk/fbimg/ac58579ba9.jpg"
+    },
+    {
+     "url": "https://www.facebook.com/rammcodes/posts/pfbid0Y5rYrxWc24JGh9PfMArcjwre1zM7vqFqABCkjqt5wXUvNBSPN9X4CXR21Mgfjy4Al",
+     "text_head": "I can't believe what I'm seeing... they really cooked a Microsoft Teams alternative in Rust. \n… See more",
+     "eng": 1112,
+     "multiple_vs_median": 3.04,
+     "card_worthy": null,
+     "qwen_card_worthy": true,
+     "qwen_reason": "Rust dev replaces Teams, sparks language wars.",
+     "tags": [
+      "Rust",
+      "Microsoft Teams",
+      "Software"
+     ],
+     "story": "A new Rust-based Microsoft Teams client is gaining traction.",
+     "queued": false,
+     "image_url_local_if_any": "file:///desk/fbimg/ad07a80bc4.jpg"
     }
    ]
   },
@@ -35,63 +70,61 @@
    "name": "TweakTown",
    "url": "https://www.facebook.com/TweakTown",
    "posts_read": 26,
-   "median_eng": 42,
+   "median_eng": 30.5,
    "login_wall": false,
    "error": null,
    "standouts": [
     {
-     "url": "https://www.facebook.com/TweakTown#img-935988609_1759781299526698_4100760883216",
-     "text_head": "In Skowron's test, PyTorch steps took 71 ms when a Radeon RX 6800 XT wrote straight to an RTX 3080's memory, versus 88 m",
-     "eng": 360,
-     "multiple_vs_median": 8.57,
+     "url": "https://www.facebook.com/TweakTown#img-937566025_1759741689530659_3207814086126",
+     "text_head": "GTA 6 gave 2.1 million players a reason to leave PS4 for PS5 in 2026, Ampere Analysis estimates. \nR… See more",
+     "eng": 900,
+     "multiple_vs_median": 29.51,
      "card_worthy": null,
      "qwen_card_worthy": true,
-     "qwen_reason": "Cross-brand GPU sharing breaks Nvidia's ecosystem.",
+     "qwen_reason": "GTA 6 drives PS4 to PS5 upgrades, sparking console war debates.",
+     "tags": [
+      "GTA 6",
+      "PS5",
+      "Console Wars"
+     ],
+     "story": "Ampere Analysis estimates GTA 6 caused 2.1 million PS4 players to upgrade to PS5 in 2026.",
+     "queued": false,
+     "image_url_local_if_any": "file:///desk/fbimg/ba643df830.jpg"
+    },
+    {
+     "url": "https://www.facebook.com/TweakTown#img-933598464_1760360026135492_4406336606857",
+     "text_head": "GPT-6.3 Astra made Hollow Wake, a playable sci-fi horror game, from two prompts in less than an hour. \nR… See more",
+     "eng": 527,
+     "multiple_vs_median": 17.28,
+     "card_worthy": null,
+     "qwen_card_worthy": true,
+     "qwen_reason": "AI game dev threatens PC gaming jobs.",
+     "tags": [
+      "AI",
+      "PC Gaming",
+      "News"
+     ],
+     "story": "GPT-6.3 Astra builds a playable sci-fi horror game from two prompts in under an hour.",
+     "queued": true,
+     "image_url_local_if_any": "file:///desk/fbimg/e93f9dd6d4.jpg"
+    },
+    {
+     "url": "https://www.facebook.com/TweakTown#img-935988609_1759781299526698_4100760883216",
+     "text_head": "In Skowron's test, PyTorch steps took 71 ms when a Radeon RX 6800 XT wrote straight to an RTX 3080's memory, versus 88 m",
+     "eng": 415,
+     "multiple_vs_median": 13.61,
+     "card_worthy": null,
+     "qwen_card_worthy": true,
+     "qwen_reason": "Cross-brand GPU VRAM sharing breaks the AMD vs Nvidia rivalry.",
      "tags": [
       "Nvidia",
       "AMD",
       "VRAM",
       "Drivers"
      ],
-     "story": "A hidden Nvidia driver feature allows an AMD GPU to write directly to an Nvidia GPU's VRAM.",
+     "story": "Hidden Nvidia driver feature allows cross-brand GPU VRAM sharing.",
      "queued": false,
      "image_url_local_if_any": "file:///desk/fbimg/9bb531d7da.jpg"
-    },
-    {
-     "url": "https://www.facebook.com/TweakTown#img-937566025_1759741689530659_3207814086126",
-     "text_head": "GTA 6 gave 2.1 million players a reason to leave PS4 for PS5 in 2026, Ampere Analysis estimates. \nR… See more",
-     "eng": 276,
-     "multiple_vs_median": 6.57,
-     "card_worthy": null,
-     "qwen_card_worthy": true,
-     "qwen_reason": "GTA 6 PS5 upgrade data sparks console war debate.",
-     "tags": [
-      "GTA 6",
-      "PS5",
-      "Console Wars",
-      "Hardware"
-     ],
-     "story": "Ampere Analysis estimates 2.1 million PS4 players upgraded to PS5 for GTA 6.",
-     "queued": true,
-     "image_url_local_if_any": "file:///desk/fbimg/ba643df830.jpg"
-    },
-    {
-     "url": "https://www.facebook.com/TweakTown#img-933673490_1759609456210549_8455014072230",
-     "text_head": "Larian will show Divinity live, not in a prerecorded demo, and PAX East attendees get to choose what happens. \n… See mor",
-     "eng": 217,
-     "multiple_vs_median": 5.17,
-     "card_worthy": null,
-     "qwen_card_worthy": true,
-     "qwen_reason": "Live game demo controversy sparks debate on developer control.",
-     "tags": [
-      "Divinity",
-      "Larian",
-      "PAX East",
-      "Gaming News"
-     ],
-     "story": "Larian Studios will let PAX East attendees vote on the outcome of a live Divinity demo.",
-     "queued": true,
-     "image_url_local_if_any": "file:///desk/fbimg/f405c49727.jpg"
     }
    ]
   },
@@ -106,62 +139,44 @@
     {
      "url": "https://www.facebook.com/VideoCardz/posts/pfbid02Yfi7VoDgDsxCVnyzi3eHh9CPmbc6qEXXRLd6Yx97QDmdb2wXpx5uFMgfy3iAmSnpl",
      "text_head": "Sapphire tells gamers not to wait too long to buy Radeon GPUs \nhttps://videocardz.com/.../sapphire-tells-gamers-not-to..",
-     "eng": 269,
-     "multiple_vs_median": 9.61,
+     "eng": 284,
+     "multiple_vs_median": 10.14,
      "card_worthy": null,
      "qwen_card_worthy": true,
-     "qwen_reason": "Sapphire urges buying now, sparking debate on GPU pricing.",
+     "qwen_reason": "Sapphire urges gamers to buy now, sparking debate on timing.",
      "tags": [
       "AMD",
       "GPU Pricing",
-      "Sapphire"
+      "Buying Advice"
      ],
-     "story": "Sapphire advises gamers not to wait too long to buy Radeon GPUs.",
-     "queued": true,
+     "story": "Sapphire advises gamers not to wait too long to purchase Radeon graphics cards.",
+     "queued": false,
      "image_url_local_if_any": "file:///desk/fbimg/74e26e7dac.jpg"
     },
     {
      "url": "https://www.facebook.com/VideoCardz/posts/pfbid02316yyXjKvDsBDRYJ1pFyHKneGb1SXSAdhm8DJm6n5RFWwhTnSRfGZsFXanbLqkKdl",
      "text_head": "Lenovo Legion Go 2 with Intel Arc G3 Extreme processor leaks ahead of CES 2027 \nhttps://videocardz.com/.../lenovo-legion",
-     "eng": 257,
-     "multiple_vs_median": 9.18,
+     "eng": 262,
+     "multiple_vs_median": 9.36,
      "card_worthy": null,
      "qwen_card_worthy": false,
-     "qwen_reason": "Speculative leak, not confirmed real news.",
+     "qwen_reason": "Speculation and leaks are not real news.",
      "tags": [
       "Lenovo",
       "Intel",
       "Leaks"
      ],
-     "story": "Lenovo Legion Go 2 rumored with Intel Arc G3 Extreme for 2027.",
-     "queued": true,
+     "story": "Lenovo Legion Go 2 rumored with Intel Arc G3 Extreme.",
+     "queued": false,
      "image_url_local_if_any": "file:///desk/fbimg/b79486a3a2.jpg"
-    },
-    {
-     "url": "https://www.facebook.com/VideoCardz/posts/pfbid0CwBsjpreVy23YZmB6qEFoJYoUJ6ZvCZwwgQEEnbVnRr3tPUtZuTiETBSiZft3Vbjl",
-     "text_head": "Intel Nova Lake-S motherboard confirms DDR5-8000 support and Q970 chipset \nhttps://videocardz.com/.../intel-nova-lake-s-",
-     "eng": 151,
-     "multiple_vs_median": 5.39,
-     "card_worthy": null,
-     "qwen_card_worthy": true,
-     "qwen_reason": "Intel Nova Lake specs spark DDR5 and chipset debates.",
-     "tags": [
-      "Intel",
-      "Nova Lake",
-      "DDR5",
-      "Q970"
-     ],
-     "story": "Intel Nova Lake-S motherboard leak confirms DDR5-8000 support and Q970 chipset.",
-     "queued": true,
-     "image_url_local_if_any": "file:///desk/fbimg/9f6fd054d0.jpg"
     }
    ]
   },
   {
    "name": "UFD Tech",
    "url": "https://www.facebook.com/UFDTech",
-   "posts_read": 16,
-   "median_eng": 12,
+   "posts_read": 18,
+   "median_eng": 7.5,
    "login_wall": false,
    "error": null,
    "standouts": []
@@ -169,26 +184,26 @@
   {
    "name": "Meme Extreme",
    "url": "https://www.facebook.com/memeextremeofficial",
-   "posts_read": 22,
-   "median_eng": 389.5,
+   "posts_read": 23,
+   "median_eng": 389,
    "login_wall": false,
    "error": null,
    "standouts": [
     {
      "url": "https://www.facebook.com/memeextremeofficial/posts/pfbid0XFuqozBYU1UocV7eW6FPqQ1x6DmMmzVyscbpffc56X48eA5aQnVD9SANN9tPLYktl",
      "text_head": "House House co-founder and Big Walk developer Jake Strasser called on gamers to cancel Game Pass and boycott Xbox games ",
-     "eng": 8177,
-     "multiple_vs_median": 20.99,
+     "eng": 8178,
+     "multiple_vs_median": 21.02,
      "card_worthy": null,
      "qwen_card_worthy": true,
      "qwen_reason": "Xbox boycott call sparks immediate community debate.",
      "tags": [
       "Xbox",
       "Game Pass",
-      "Politics",
-      "Gaming News"
+      "Boycott",
+      "Politics"
      ],
-     "story": "Big Walk creator Jake Strasser calls for Game Pass cancellation and Xbox boycott in support of Palestine.",
+     "story": "Big Walk creator Jake Strasser urges gamers to boycott Xbox and cancel Game Pass in support of Palestine.",
      "queued": false,
      "image_url_local_if_any": "file:///desk/fbimg/2692e21871.jpg"
     },
@@ -196,10 +211,10 @@
      "url": "https://www.facebook.com/memeextremeofficial/posts/pfbid0Ueyzmu91TUjccz2NC1Hdd666oyd5nPCTMCzCCReCej6cfFXfBoHKFpnXRtHkvAn1l",
      "text_head": "Lady Gaga is taking on the role of a vampire villain in The Witcher 4 after the latest trailer revealed her character, A",
      "eng": 7140,
-     "multiple_vs_median": 18.33,
+     "multiple_vs_median": 18.35,
      "card_worthy": null,
      "qwen_card_worthy": false,
-     "qwen_reason": "Celebrity casting news, not hardware or pricing.",
+     "qwen_reason": "Celebrity casting news, not hardware or industry news.",
      "tags": [
       "Witcher 4",
       "Lady Gaga",
@@ -213,16 +228,16 @@
      "url": "https://www.facebook.com/memeextremeofficial/posts/pfbid02yK3vD5Ytt8Unfqv1zjcQ56GuiDkk5VUx6xKMKnyC5DCmjTaDbYqrJ4n1vBAwba72l",
      "text_head": "Rockstar's first victory at The Game Awards 2026 belongs to Manni L. Perez, who won Best Performance for her portrayal o",
      "eng": 5166,
-     "multiple_vs_median": 13.26,
+     "multiple_vs_median": 13.28,
      "card_worthy": null,
      "qwen_card_worthy": false,
-     "qwen_reason": "Fictional future event, not real news.",
+     "qwen_reason": "GTA 6 is not released yet, making this fake news.",
      "tags": [
       "GTA 6",
       "Fake News",
       "Gaming"
      ],
-     "story": "Fictional post about a 2026 Game Awards win.",
+     "story": "False claim that Manni L. Perez won a 2026 award for GTA 6.",
      "queued": false,
      "image_url_local_if_any": "file:///desk/fbimg/c9f86add51.jpg"
     }
@@ -231,8 +246,8 @@
   {
    "name": "eTeknix.com",
    "url": "https://www.facebook.com/eTeknix",
-   "posts_read": 26,
-   "median_eng": 5,
+   "posts_read": 25,
+   "median_eng": 6,
    "login_wall": false,
    "error": null,
    "standouts": []
@@ -240,8 +255,8 @@
   {
    "name": "It's FOSS",
    "url": "https://www.facebook.com/itsfoss",
-   "posts_read": 20,
-   "median_eng": 520,
+   "posts_read": 21,
+   "median_eng": 529,
    "login_wall": false,
    "error": null,
    "standouts": [
@@ -249,17 +264,17 @@
      "url": "https://www.facebook.com/itsfoss/posts/pfbid02y91AzS7dUNNoDtWGRt1XkjDuVuika6irMiCRMrTr8JmBbRuVfVKEh22CxaKBxvELl",
      "text_head": "LibreOffice is gaining serious momentum as Europe looks to reduce its dependence on US tech giants. \n… See more",
      "eng": 6679,
-     "multiple_vs_median": 12.84,
+     "multiple_vs_median": 12.63,
      "card_worthy": null,
      "qwen_card_worthy": true,
-     "qwen_reason": "LibreOffice surge ties to US tech rivalry and EU policy.",
+     "qwen_reason": "LibreOffice surge as Europe pivots from US tech giants.",
      "tags": [
       "LibreOffice",
       "EU",
       "Open Source",
-      "Tech Policy"
+      "Big Tech"
      ],
-     "story": "LibreOffice sees download and donation surge as Europe shifts away from US tech.",
+     "story": "LibreOffice downloads and donations surge as Europe reduces dependence on US tech.",
      "queued": false,
      "image_url_local_if_any": "file:///desk/fbimg/d56e997e56.jpg"
     },
@@ -267,36 +282,36 @@
      "url": "https://www.facebook.com/itsfoss/posts/pfbid02Phm2XfHaR8GyXmyfWaKFNuYTuBAEL4LAUzQTT1VQPK9BhDthxh1f1ZmJqY4cAqDgl",
      "text_head": "Linus Torvalds has finally fixed a Wi-Fi issue that plagued his Dell XPS 13 for years by simply changing a driver settin",
      "eng": 4372,
-     "multiple_vs_median": 8.41,
+     "multiple_vs_median": 8.26,
      "card_worthy": null,
      "qwen_card_worthy": true,
-     "qwen_reason": "Linus vs Dell Wi-Fi driver fix sparks hardware debate.",
+     "qwen_reason": "Linus, Dell, and Linux driver wars spark debate.",
      "tags": [
       "Linus Torvalds",
       "Dell",
       "Linux",
       "Wi-Fi"
      ],
-     "story": "Linus Torvalds fixed his Dell XPS 13 Wi-Fi issues by changing a driver setting from false to true.",
+     "story": "Linus Torvalds fixed his Dell XPS Wi-Fi by changing a driver setting from false to true.",
      "queued": false,
      "image_url_local_if_any": "file:///desk/fbimg/b576009a16.jpg"
     },
     {
      "url": "https://www.facebook.com/itsfoss/posts/pfbid02HvbQhg1FFJ5nU16JjqLx7EgQjE6obPGtNqokzzig6Wyr2WWU9pBtAP38Jtt59tdUl",
      "text_head": "Linus Torvalds has released Linux 7.4-rc7, with the stable Linux 7.4 kernel still on track for a December 20 release.… S",
-     "eng": 2186,
-     "multiple_vs_median": 4.2,
+     "eng": 2293,
+     "multiple_vs_median": 4.33,
      "card_worthy": null,
      "qwen_card_worthy": true,
-     "qwen_reason": "Torvalds' anti-AI stance sparks massive debate among PC enthusiasts.",
+     "qwen_reason": "Torvalds' anti-AI stance sparks immediate debate among tech enthusiasts.",
      "tags": [
       "Linux",
       "Linus Torvalds",
       "AI",
-      "Tech Culture"
+      "Open Source"
      ],
      "story": "Linus Torvalds releases Linux 7.4-rc7 and tells developers to ignore AI noise.",
-     "queued": true,
+     "queued": false,
      "image_url_local_if_any": "file:///desk/fbimg/f8f9a6c7d1.jpg"
     }
    ]
@@ -304,61 +319,60 @@
   {
    "name": "Dexerto",
    "url": "https://www.facebook.com/Dexerto",
-   "posts_read": 26,
-   "median_eng": 203.5,
+   "posts_read": 29,
+   "median_eng": 204,
    "login_wall": false,
    "error": null,
    "standouts": [
     {
-     "url": "https://www.facebook.com/Dexerto#img-936888544_1733685981548873_1429568626275",
-     "text_head": "Ninja has called Epic Games' use of AI in Fortnite \"disgusting\" following the company's mass layoffs… See more",
-     "eng": 2912,
-     "multiple_vs_median": 14.31,
-     "card_worthy": null,
-     "qwen_card_worthy": true,
-     "qwen_reason": "Epic AI controversy and layoffs spark debate.",
-     "tags": [
-      "Epic Games",
-      "Fortnite",
-      "AI",
-      "Ninja"
-     ],
-     "story": "Ninja calls Epic's Fortnite AI 'disgusting' after layoffs.",
-     "queued": false,
-     "image_url_local_if_any": "file:///desk/fbimg/1210f25d11.jpg"
-    },
-    {
      "url": "https://www.facebook.com/Dexerto#img-939721167_1544867400906005_8368267204191",
      "text_head": "A Florida man was arrested for recreating his GTA 6 crimes IRL because he was “tired of being poor” and made money robbi",
-     "eng": 2462,
-     "multiple_vs_median": 12.1,
+     "eng": 2807,
+     "multiple_vs_median": 13.76,
      "card_worthy": null,
-     "qwen_card_worthy": false,
-     "qwen_reason": "Crime story, not PC hardware, gaming news, or big tech.",
+     "qwen_card_worthy": true,
+     "qwen_reason": "GTA 6 IRL crime debate sparks audience engagement.",
      "tags": [
-      "crime",
-      "news"
+      "GTA 6",
+      "IRL Crime",
+      "Video Game News"
      ],
-     "story": "Florida man arrested for robbing banks to fund GTA 6 addiction.",
-     "queued": true,
+     "story": "Florida man arrested for robbing banks IRL to mimic GTA 6 crimes.",
+     "queued": false,
      "image_url_local_if_any": "file:///desk/fbimg/b3cacbae69.jpg"
     },
     {
-     "url": "https://www.facebook.com/Dexerto#img-935607402_1489924249996099_3570903142454",
-     "text_head": "Rockstar boss Rob Nelson has admitted he couldn't do everything he wanted in GTA 6 even after spending over 100 hours in",
-     "eng": 2429,
-     "multiple_vs_median": 11.94,
+     "url": "https://www.facebook.com/Dexerto#img-933079602_1860073051666142_6243090624944",
+     "text_head": "Avenged Sevenfold singer M. Shadows says his band were rejected for GTA 6 by metal radio host Kerry King… See more",
+     "eng": 1874,
+     "multiple_vs_median": 9.19,
      "card_worthy": null,
      "qwen_card_worthy": false,
-     "qwen_reason": "Trailer drop and celebrity news, not a debate.",
+     "qwen_reason": "Celebrity/music news, not PC hardware or gaming.",
      "tags": [
-      "gta 6",
-      "rockstar",
-      "gaming news"
+      "music",
+      "celebrity"
      ],
-     "story": "Rockstar boss admits GTA 6 development constraints after 100+ hours.",
-     "queued": false,
-     "image_url_local_if_any": "file:///desk/fbimg/44552efaf9.jpg"
+     "story": "Avenged Sevenfold singer claims rejection from GTA 6 by Kerry King.",
+     "queued": true,
+     "image_url_local_if_any": "file:///desk/fbimg/205e1b9557.jpg"
+    },
+    {
+     "url": "https://www.facebook.com/Dexerto#img-938433976_1012181868154867_5154785722823",
+     "text_head": "Xbox has admitted to incorrectly banning GTA 6 players for simply completing Chapter 2… See more",
+     "eng": 1391,
+     "multiple_vs_median": 6.82,
+     "card_worthy": null,
+     "qwen_card_worthy": false,
+     "qwen_reason": "GTA 6 is unreleased; this is fake news.",
+     "tags": [
+      "GTA 6",
+      "Fake News",
+      "Xbox"
+     ],
+     "story": "False claim that Xbox banned players for finishing GTA 6 Chapter 2.",
+     "queued": true,
+     "image_url_local_if_any": "file:///desk/fbimg/6e9174695c.jpg"
     }
    ]
   },
@@ -366,120 +380,119 @@
    "name": "IGN",
    "url": "https://www.facebook.com/ign",
    "posts_read": 21,
-   "median_eng": 274,
+   "median_eng": 299,
    "login_wall": false,
    "error": null,
    "standouts": [
     {
-     "url": "https://www.facebook.com/ign#img-938831764_2111404336172802_1306351224546",
-     "text_head": "CD Projekt Red's next big RPG has star power like never before; Lady Gaga tells us all about what it was like to play Au",
-     "eng": 1440,
-     "multiple_vs_median": 5.26,
+     "url": "https://www.facebook.com/ign#img-938170726_1204483252530893_3104767495099",
+     "text_head": "Marvel Studios boss Kevin Feige has said he's open to bringing James Gunn back to direct more Marvel movies after he exi",
+     "eng": 2101,
+     "multiple_vs_median": 7.03,
      "card_worthy": null,
      "qwen_card_worthy": false,
-     "qwen_reason": "Celebrity casting news, not hardware or pricing.",
+     "qwen_reason": "Movie news is explicitly excluded from Zack's lane.",
      "tags": [
-      "Witcher 4",
-      "Lady Gaga",
-      "CDPR"
+      "Marvel",
+      "James Gunn",
+      "Kevin Feige"
      ],
-     "story": "Lady Gaga discusses her role as Aurelia in The Witcher 4.",
+     "story": "Kevin Feige open to James Gunn directing future Marvel films.",
      "queued": true,
-     "image_url_local_if_any": "file:///desk/fbimg/f25e9f5641.jpg"
+     "image_url_local_if_any": "file:///desk/fbimg/6b30fc85ac.jpg"
     },
     {
-     "url": "https://www.facebook.com/ign#img-930019978_1130488053370911_3809864587316",
-     "text_head": "\"We move like a speedboat,\" said Lou Studdert, the associate creative director at developer Toys for Bob, which made Spy",
-     "eng": 1430,
-     "multiple_vs_median": 5.22,
-     "card_worthy": null,
-     "qwen_card_worthy": true,
-     "qwen_reason": "Directly addresses the AI in gaming debate.",
-     "tags": [
-      "AI",
-      "Toys for Bob",
-      "Spyro",
-      "Gaming News"
-     ],
-     "story": "Spyro developer confirms they made the game without using AI tools.",
-     "queued": true,
-     "image_url_local_if_any": "file:///desk/fbimg/cafb36e1f6.jpg"
-    },
-    {
-     "url": "https://www.facebook.com/ign#img-935546134_1969929683969196_8433801973961",
-     "text_head": "Spider-Man’s greatest battle will be for his soul and the fate of everyone he cares about in season 2 of Your Friendly N",
-     "eng": 1382,
-     "multiple_vs_median": 5.04,
+     "url": "https://www.facebook.com/ign#img-937525967_3114898392181881_7856728110158",
+     "text_head": "While it may not try to reinvent the wheel, Warhammer 40,000: Dawn of War 4 isn't just the best game in the series by a ",
+     "eng": 1427,
+     "multiple_vs_median": 4.77,
      "card_worthy": null,
      "qwen_card_worthy": false,
-     "qwen_reason": "TV news and trailer drop, not hardware or tech industry news.",
+     "qwen_reason": "Post is a review, not real news or a controversial event.",
      "tags": [
-      "Spider-Man",
-      "Disney+",
-      "Marvel"
+      "review",
+      "warhammer",
+      "ign"
      ],
-     "story": "New images released for the upcoming season of Your Friendly Neighborhood Spider-Man.",
+     "story": "IGN review of Warhammer 40,000: Dawn of War 4.",
      "queued": true,
-     "image_url_local_if_any": "file:///desk/fbimg/afbaf4d892.jpg"
+     "image_url_local_if_any": "file:///desk/fbimg/f1d5ac6c34.jpg"
+    },
+    {
+     "url": "https://www.facebook.com/ign#img-936334609_2593123354432319_3756637511068",
+     "text_head": "\"No one just wakes up and decides [to be on the] Dark Side.\"… See more",
+     "eng": 1018,
+     "multiple_vs_median": 3.4,
+     "card_worthy": null,
+     "qwen_card_worthy": false,
+     "qwen_reason": "Movie news, not PC hardware or big tech.",
+     "tags": [
+      "Star Wars",
+      "KOTOR",
+      "Remake"
+     ],
+     "story": "KOTOR remake co-director confirms morality meter details.",
+     "queued": true,
+     "image_url_local_if_any": "file:///desk/fbimg/1f9f008d40.jpg"
     }
    ]
   },
   {
    "name": "PC Gamer",
    "url": "https://www.facebook.com/pcgamermagazine",
-   "posts_read": 24,
-   "median_eng": 39,
+   "posts_read": 25,
+   "median_eng": 41,
    "login_wall": false,
    "error": null,
    "standouts": [
     {
      "url": "https://www.facebook.com/pcgamermagazine#img-935831747_1530799378914537_1643336766036",
      "text_head": "'GZDoom is officially dead': GitHub page for the popular Doom sourceport gets archived one year after dramatic community",
-     "eng": 2491,
-     "multiple_vs_median": 63.87,
+     "eng": 2499,
+     "multiple_vs_median": 60.95,
      "card_worthy": null,
      "qwen_card_worthy": true,
-     "qwen_reason": "Community drama over Doom sourceport split sparks debate.",
+     "qwen_reason": "Community drama over Doom sourceport split.",
      "tags": [
+      "GZDoom",
       "Doom",
       "PC Gaming",
-      "Open Source"
+      "Community Drama"
      ],
-     "story": "GZDoom sourceport archived following a dramatic community split.",
+     "story": "Popular Doom sourceport GZDoom archived following a major community split.",
      "queued": false,
      "image_url_local_if_any": "file:///desk/fbimg/ef298fccdb.jpg"
     },
     {
      "url": "https://www.facebook.com/pcgamermagazine#img-933424756_2124321304923753_3057761401102",
      "text_head": "Streamer finally free from her torment after 799 consecutive days of trashing the same Armored Core 6 boss | News… See m",
-     "eng": 1497,
-     "multiple_vs_median": 38.38,
+     "eng": 1503,
+     "multiple_vs_median": 36.66,
      "card_worthy": null,
      "qwen_card_worthy": false,
-     "qwen_reason": "It is a meme, not real news.",
+     "qwen_reason": "Not real news, just a meme about a game boss.",
      "tags": [
       "Armored Core 6",
       "gaming",
       "meme"
      ],
-     "story": "A streamer finally beat a notoriously difficult boss after 799 days.",
+     "story": "A streamer's 799-day rant about an Armored Core 6 boss.",
      "queued": false,
      "image_url_local_if_any": "file:///desk/fbimg/f5442dc30f.jpg"
     },
     {
      "url": "https://www.facebook.com/pcgamermagazine/posts/pfbid02yCpsPXXjxwLnT4PSe63KLzroAXj4ArHuvj6JNFj379RiQwRSBzUpc3Kd5HTeM1z1l",
      "text_head": "Knights of the Old Republic Remake no longer based on D&D mechanics, but 'it's still party-based, it's still tactical' |",
-     "eng": 710,
-     "multiple_vs_median": 18.21,
+     "eng": 797,
+     "multiple_vs_median": 19.44,
      "card_worthy": null,
      "qwen_card_worthy": false,
-     "qwen_reason": "Trailer drop, not news about hardware or pricing.",
+     "qwen_reason": "Trailer drop, not hardware or industry news.",
      "tags": [
-      "Star Wars",
       "KOTOR",
-      "Trailer"
+      "trailer"
      ],
-     "story": "Star Wars: Knights of the Old Republic remake trailer shows new visuals.",
+     "story": "Knights of the Old Republic remake trailer reveals non-D&D mechanics.",
      "queued": false,
      "image_url_local_if_any": "file:///desk/fbimg/dad0372ab5.jpg"
     }
@@ -488,7 +501,7 @@
   {
    "name": "Tom's Hardware",
    "url": "https://www.facebook.com/tomshardware",
-   "posts_read": 25,
+   "posts_read": 26,
    "median_eng": 9,
    "login_wall": false,
    "error": null,
@@ -498,61 +511,61 @@
    "name": "Wccftech",
    "url": "https://www.facebook.com/wccftech",
    "posts_read": 27,
-   "median_eng": 619,
+   "median_eng": 871,
    "login_wall": false,
    "error": null,
    "standouts": [
     {
      "url": "https://www.facebook.com/wccftech#img-936173338_2249406895654523_7674785291673",
      "text_head": "The buyer took advantage of an apparent pricing error on Amazon, which briefly listed the PCs for $155.29.… See more",
-     "eng": 15826,
-     "multiple_vs_median": 25.57,
+     "eng": 15930,
+     "multiple_vs_median": 18.29,
      "card_worthy": null,
      "qwen_card_worthy": false,
-     "qwen_reason": "RTX 5070 does not exist yet. This is fake news.",
+     "qwen_reason": "Story is factually false; RTX 5070 does not exist.",
      "tags": [
       "fake news",
-      "scam",
-      "hardware"
+      "PC hardware",
+      "Amazon"
      ],
-     "story": "Image falsely claims an RTX 5070 ROG NUC pricing glitch on Amazon.",
+     "story": "A fake story about an RTX 5070 ROG NUC pricing error on Amazon.",
      "queued": false,
      "image_url_local_if_any": "file:///desk/fbimg/0fe10e1362.jpg"
     },
     {
      "url": "https://www.facebook.com/wccftech#img-938200015_1959627148748429_7338213518527",
      "text_head": "As the ongoing DRAM shortage continues to wreak havoc on the consumer electronics industry, a Chinese startup is betting",
-     "eng": 11205,
-     "multiple_vs_median": 18.1,
+     "eng": 11206,
+     "multiple_vs_median": 12.87,
      "card_worthy": null,
      "qwen_card_worthy": true,
-     "qwen_reason": "China DRAM tech disrupts Western monopoly, sparks debate.",
+     "qwen_reason": "China tech breakthrough vs Western DRAM monopoly sparks debate.",
      "tags": [
       "DRAM",
       "China",
       "Hardware",
       "Geopolitics"
      ],
-     "story": "Chinese startup claims 2D memory chips could disrupt global DRAM market.",
+     "story": "Chinese startup claims 2D memory chips use 99% less energy, challenging global DRAM market.",
      "queued": false,
      "image_url_local_if_any": "file:///desk/fbimg/c2af95aba6.jpg"
     },
     {
      "url": "https://www.facebook.com/wccftech#img-938189519_2250140545921346_1126254054642",
      "text_head": "Sony has patented two AI-powered technologies that could improve graphics on the PlayStation 6. One aims to make ray-tra",
-     "eng": 9290,
-     "multiple_vs_median": 15.01,
+     "eng": 9761,
+     "multiple_vs_median": 11.21,
      "card_worthy": null,
      "qwen_card_worthy": true,
-     "qwen_reason": "Sony AI tech sparks debate on PS6 graphics and Nvidia rivalry.",
+     "qwen_reason": "Sony AI tech sparks debate on console graphics quality.",
      "tags": [
       "Sony",
-      "PlayStation 6",
+      "PS6",
       "AI",
       "Ray Tracing"
      ],
-     "story": "Sony patents AI ray reconstruction tech for PS6, fueling Nvidia rivalry.",
-     "queued": true,
+     "story": "Sony patents AI ray-tracing tech for PS6, fueling console graphics debates.",
+     "queued": false,
      "image_url_local_if_any": "file:///desk/fbimg/bd41b7447e.jpg"
     }
    ]
@@ -570,7 +583,7 @@
    "name": "The Verge",
    "url": "https://www.facebook.com/verge",
    "posts_read": 24,
-   "median_eng": 11,
+   "median_eng": 7.5,
    "login_wall": false,
    "error": null,
    "standouts": []
@@ -578,59 +591,59 @@
   {
    "name": "Kotaku",
    "url": "https://www.facebook.com/kotaku",
-   "posts_read": 23,
-   "median_eng": 21,
+   "posts_read": 24,
+   "median_eng": 24,
    "login_wall": false,
    "error": null,
    "standouts": [
     {
-     "url": "https://www.facebook.com/kotaku#img-936888582_1514226783912261_9282525707804",
-     "text_head": "KOTOR Remake Will Add New Choices, Expand Romance, And Flesh Out The Dark Side ",
-     "eng": 1439,
-     "multiple_vs_median": 68.52,
-     "card_worthy": null,
-     "qwen_card_worthy": true,
-     "qwen_reason": "PC gaming news with built-in community debate.",
-     "tags": [
-      "PC Gaming",
-      "Star Wars",
-      "Remakes"
-     ],
-     "story": "KOTOR remake adds new choices and romance options.",
-     "queued": false,
-     "image_url_local_if_any": "file:///desk/fbimg/812d33eaa6.jpg"
-    },
-    {
-     "url": "https://www.facebook.com/kotaku#img-935412704_1514243377243935_2057430496480",
-     "text_head": "Matthew Lewis Would Have Played Any Role In The Witcher 4: ‘I’d Have Been A Little Goblin That’s Being Slaughtered In A ",
-     "eng": 441,
-     "multiple_vs_median": 21.0,
+     "url": "https://www.facebook.com/kotaku#img-939671944_1514965600505046_7432703310092",
+     "text_head": "Avengers: Doomsday Is Already Getting Hammered As ‘The Worst Movie In The MCU By A Considerable Margin’ ",
+     "eng": 1266,
+     "multiple_vs_median": 52.75,
      "card_worthy": null,
      "qwen_card_worthy": false,
-     "qwen_reason": "Celebrity interview, not hardware, pricing, or industry news.",
+     "qwen_reason": "Movie news, not PC hardware or tech industry news.",
      "tags": [
-      "Witcher 4",
-      "Matthew Lewis"
+      "movies",
+      "marvel"
      ],
-     "story": "Actor Matthew Lewis jokes about auditioning for a minor role in The Witcher 4.",
+     "story": "Avengers: Doomsday is being called the worst MCU movie.",
      "queued": true,
-     "image_url_local_if_any": "file:///desk/fbimg/84c4031fb3.jpg"
+     "image_url_local_if_any": "file:///desk/fbimg/bc128a6421.jpg"
     },
     {
      "url": "https://www.facebook.com/kotaku/posts/pfbid02KU9SbrtSWj88sJCCWocwpdLFtNob6oWmLtiyJVpiEdkG4aRorKN9wVqgEaJsv1mRl",
      "text_head": "The Witcher 4 Devs Wanted To Ensure That ‘Every Ending Of The Witcher 3 Can Be Honored’ \n https://l.kotaku.com/L66srA",
-     "eng": 310,
-     "multiple_vs_median": 14.76,
+     "eng": 499,
+     "multiple_vs_median": 20.79,
      "card_worthy": null,
      "qwen_card_worthy": false,
      "qwen_reason": "Pure game news, no hardware or big tech angle.",
      "tags": [
       "Witcher 4",
-      "GameDev"
+      "Game Dev"
      ],
-     "story": "Witcher 4 developers promise to honor all previous game endings.",
-     "queued": true,
+     "story": "Witcher 4 devs promise to honor all previous game endings.",
+     "queued": false,
      "image_url_local_if_any": "file:///desk/fbimg/cfe7375aaa.jpg"
+    },
+    {
+     "url": "https://www.facebook.com/kotaku#img-938277090_1514270590574547_8708025653903",
+     "text_head": "The Uncomfortable Kai Cenat Avengers: Doomsday Stream Was The Endgame Of A Larger Problem With Modern Interviewing ",
+     "eng": 262,
+     "multiple_vs_median": 10.92,
+     "card_worthy": null,
+     "qwen_card_worthy": false,
+     "qwen_reason": "Celebrity news, not PC hardware or tech industry news.",
+     "tags": [
+      "streaming",
+      "interviews",
+      "pop culture"
+     ],
+     "story": "Kai Cenat's Avengers: Doomsday stream interview was uncomfortable and highlights modern interviewing issues.",
+     "queued": false,
+     "image_url_local_if_any": "file:///desk/fbimg/d26717efdd.jpg"
     }
    ]
   }
@@ -638,129 +651,84 @@
  "totals": {
   "pages": 15,
   "pages_read": 15,
-  "posts_read": 357,
-  "standouts": 28,
-  "newly_queued": 13,
-  "qwen_card_worthy": 16,
+  "posts_read": 366,
+  "standouts": 29,
+  "newly_queued": 8,
+  "qwen_card_worthy": 15,
   "login_wall": false
  },
  "newly_queued": [
   {
-   "id": "ba643df830",
+   "id": "ac58579ba9",
+   "page": "RammCodes",
+   "url": "https://www.facebook.com/rammcodes/posts/pfbid0a7aoXS7eoa9XUTDP8wpkEmnEVQLg2zM5wsLT54N1hhx29kVEh7k22JaVsXM1mB6Bl",
+   "eng": 1131,
+   "ratio": 3.09,
+   "qwen_card_worthy": true,
+   "story": "New open-source AI tool recreates viral YouTube video styles in pure code."
+  },
+  {
+   "id": "e93f9dd6d4",
    "page": "TweakTown",
-   "url": "https://www.facebook.com/TweakTown#img-937566025_1759741689530659_3207814086126",
-   "eng": 276,
-   "ratio": 6.57,
+   "url": "https://www.facebook.com/TweakTown#img-933598464_1760360026135492_4406336606857",
+   "eng": 527,
+   "ratio": 17.28,
    "qwen_card_worthy": true,
-   "story": "Ampere Analysis estimates 2.1 million PS4 players upgraded to PS5 for GTA 6."
+   "story": "GPT-6.3 Astra builds a playable sci-fi horror game from two prompts in under an hour."
   },
   {
-   "id": "f405c49727",
-   "page": "TweakTown",
-   "url": "https://www.facebook.com/TweakTown#img-933673490_1759609456210549_8455014072230",
-   "eng": 217,
-   "ratio": 5.17,
-   "qwen_card_worthy": true,
-   "story": "Larian Studios will let PAX East attendees vote on the outcome of a live Divinity demo."
-  },
-  {
-   "id": "74e26e7dac",
-   "page": "VideoCardz",
-   "url": "https://www.facebook.com/VideoCardz/posts/pfbid02Yfi7VoDgDsxCVnyzi3eHh9CPmbc6qEXXRLd6Yx97QDmdb2wXpx5uFMgfy3iAmSnpl",
-   "eng": 269,
-   "ratio": 9.61,
-   "qwen_card_worthy": true,
-   "story": "Sapphire advises gamers not to wait too long to buy Radeon GPUs."
-  },
-  {
-   "id": "b79486a3a2",
-   "page": "VideoCardz",
-   "url": "https://www.facebook.com/VideoCardz/posts/pfbid02316yyXjKvDsBDRYJ1pFyHKneGb1SXSAdhm8DJm6n5RFWwhTnSRfGZsFXanbLqkKdl",
-   "eng": 257,
-   "ratio": 9.18,
-   "qwen_card_worthy": false,
-   "story": "Lenovo Legion Go 2 rumored with Intel Arc G3 Extreme for 2027."
-  },
-  {
-   "id": "9f6fd054d0",
-   "page": "VideoCardz",
-   "url": "https://www.facebook.com/VideoCardz/posts/pfbid0CwBsjpreVy23YZmB6qEFoJYoUJ6ZvCZwwgQEEnbVnRr3tPUtZuTiETBSiZft3Vbjl",
-   "eng": 151,
-   "ratio": 5.39,
-   "qwen_card_worthy": true,
-   "story": "Intel Nova Lake-S motherboard leak confirms DDR5-8000 support and Q970 chipset."
-  },
-  {
-   "id": "f8f9a6c7d1",
-   "page": "It's FOSS",
-   "url": "https://www.facebook.com/itsfoss/posts/pfbid02HvbQhg1FFJ5nU16JjqLx7EgQjE6obPGtNqokzzig6Wyr2WWU9pBtAP38Jtt59tdUl",
-   "eng": 2186,
-   "ratio": 4.2,
-   "qwen_card_worthy": true,
-   "story": "Linus Torvalds releases Linux 7.4-rc7 and tells developers to ignore AI noise."
-  },
-  {
-   "id": "b3cacbae69",
+   "id": "205e1b9557",
    "page": "Dexerto",
-   "url": "https://www.facebook.com/Dexerto#img-939721167_1544867400906005_8368267204191",
-   "eng": 2462,
-   "ratio": 12.1,
+   "url": "https://www.facebook.com/Dexerto#img-933079602_1860073051666142_6243090624944",
+   "eng": 1874,
+   "ratio": 9.19,
    "qwen_card_worthy": false,
-   "story": "Florida man arrested for robbing banks to fund GTA 6 addiction."
+   "story": "Avenged Sevenfold singer claims rejection from GTA 6 by Kerry King."
   },
   {
-   "id": "f25e9f5641",
-   "page": "IGN",
-   "url": "https://www.facebook.com/ign#img-938831764_2111404336172802_1306351224546",
-   "eng": 1440,
-   "ratio": 5.26,
+   "id": "6e9174695c",
+   "page": "Dexerto",
+   "url": "https://www.facebook.com/Dexerto#img-938433976_1012181868154867_5154785722823",
+   "eng": 1391,
+   "ratio": 6.82,
    "qwen_card_worthy": false,
-   "story": "Lady Gaga discusses her role as Aurelia in The Witcher 4."
+   "story": "False claim that Xbox banned players for finishing GTA 6 Chapter 2."
   },
   {
-   "id": "cafb36e1f6",
+   "id": "6b30fc85ac",
    "page": "IGN",
-   "url": "https://www.facebook.com/ign#img-930019978_1130488053370911_3809864587316",
-   "eng": 1430,
-   "ratio": 5.22,
-   "qwen_card_worthy": true,
-   "story": "Spyro developer confirms they made the game without using AI tools."
-  },
-  {
-   "id": "afbaf4d892",
-   "page": "IGN",
-   "url": "https://www.facebook.com/ign#img-935546134_1969929683969196_8433801973961",
-   "eng": 1382,
-   "ratio": 5.04,
+   "url": "https://www.facebook.com/ign#img-938170726_1204483252530893_3104767495099",
+   "eng": 2101,
+   "ratio": 7.03,
    "qwen_card_worthy": false,
-   "story": "New images released for the upcoming season of Your Friendly Neighborhood Spider-Man."
+   "story": "Kevin Feige open to James Gunn directing future Marvel films."
   },
   {
-   "id": "bd41b7447e",
-   "page": "Wccftech",
-   "url": "https://www.facebook.com/wccftech#img-938189519_2250140545921346_1126254054642",
-   "eng": 9290,
-   "ratio": 15.01,
-   "qwen_card_worthy": true,
-   "story": "Sony patents AI ray reconstruction tech for PS6, fueling Nvidia rivalry."
+   "id": "f1d5ac6c34",
+   "page": "IGN",
+   "url": "https://www.facebook.com/ign#img-937525967_3114898392181881_7856728110158",
+   "eng": 1427,
+   "ratio": 4.77,
+   "qwen_card_worthy": false,
+   "story": "IGN review of Warhammer 40,000: Dawn of War 4."
   },
   {
-   "id": "84c4031fb3",
+   "id": "1f9f008d40",
+   "page": "IGN",
+   "url": "https://www.facebook.com/ign#img-936334609_2593123354432319_3756637511068",
+   "eng": 1018,
+   "ratio": 3.4,
+   "qwen_card_worthy": false,
+   "story": "KOTOR remake co-director confirms morality meter details."
+  },
+  {
+   "id": "bc128a6421",
    "page": "Kotaku",
-   "url": "https://www.facebook.com/kotaku#img-935412704_1514243377243935_2057430496480",
-   "eng": 441,
-   "ratio": 21.0,
+   "url": "https://www.facebook.com/kotaku#img-939671944_1514965600505046_7432703310092",
+   "eng": 1266,
+   "ratio": 52.75,
    "qwen_card_worthy": false,
-   "story": "Actor Matthew Lewis jokes about auditioning for a minor role in The Witcher 4."
-  },
-  {
-   "id": "cfe7375aaa",
-   "page": "Kotaku",
-   "url": "https://www.facebook.com/kotaku/posts/pfbid02KU9SbrtSWj88sJCCWocwpdLFtNob6oWmLtiyJVpiEdkG4aRorKN9wVqgEaJsv1mRl",
-   "eng": 310,
-   "ratio": 14.76,
-   "qwen_card_worthy": false,
-   "story": "Witcher 4 developers promise to honor all previous game endings."
+   "story": "Avengers: Doomsday is being called the worst MCU movie."
   }
  ]
 }
