@@ -1,0 +1,51 @@
+{
+ "id": "1215-2157-398d",
+ "subject": "AMD Radeon RX 6800 XT graphics card",
+ "rounds": [
+  {
+   "round": 1,
+   "searched": 11,
+   "sources": {
+    "outlet": 1,
+    "commons": 10,
+    "brave_down": "402 CREDIT_EXHAUSTED"
+   },
+   "passed_gate": 4,
+   "scored": 4,
+   "best_score": 9.3,
+   "secs": 6.8,
+   "direction": "Radeon RX 6000 reference card, dramatic dark background, fills the frame",
+   "candidates": [
+    {
+     "file": "assets/req/1215-2157-398d/r1a.jpg",
+     "score": 9.3,
+     "match": 10,
+     "scroll_stop": 9,
+     "clean": 8,
+     "has_people": false,
+     "note": "Shows the correct AMD Radeon RX 6800 XT reference card in a dramatic pose, but the 'RADEON' text on the shroud is baked into the product itself.",
+     "source": "https://wccftech.com/amd-reveals-serious-security-flaws-affecting-radeon-rx-5000-rx-6000-rx-7000-gpus-but-older-cards-wont-receive-fixes/",
+     "url": "https://cdn.wccftech.com/wp-content/uploads/2026/12/AMD-GPUs.jpg",
+     "via": "outlet",
+     "size": "1672x941"
+    },
+    {
+     "file": "assets/req/1215-2157-398d/r1b.jpg",
+     "score": 8.2,
+     "match": 9,
+     "scroll_stop": 7,
+     "clean": 8,
+     "has_people": false,
+     "note": "Shows the AMD Radeon RX 6800 XT reference card backplate clearly, but the background is cluttered with crinkled anti-static bags and a red box edge, reducing the dramatic, clean aesthetic needed for a viral card.",
+     "source": "https://commons.wikimedia.org/wiki/File:Amd-radeon-rx6800xt-from2020year-back.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/f/fc/Amd-radeon-rx6800xt-from2020year-back.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "via": "commons",
+     "size": "1280x963"
+    }
+   ]
+  }
+ ],
+ "round": 1,
+ "status": "answered",
+ "at": "2026-12-15T22:02:56+00:00"
+}
