@@ -1074,6 +1074,296 @@
      "rebuttal": "Taking brain's angle: buyer-facing PSA with hedged sourcing ('Reddit users show Driffle's review email...'), the email screenshot itself as the hero, and Trustpilot's own rule as the second receipt (Trustpilot's guidelines ban selectively inviting only happy customers). qwen's 'bureaucratic' point: the image explains itself in one look, 1-2 stars -> private form, 3-5 -> Trustpilot, same as the Amazon empty box was one look. It's a brand vs its own customers story with the crowd 100% on one side, the archetype that just went 2.0x. On freshness: the PSA broke this morning and would be ~30h old at 1:10pm, inside L4."
     }
    ]
+  },
+  {
+   "id": "1215-2156-eb5b",
+   "round": 1,
+   "status": "open",
+   "created": "2026-12-15T21:56:48+00:00",
+   "dials": "# Daily dials for Tue Dec 15, 2026 (from the 3:18am review)\n\nVoyager scoreboard late, judged from the cloud pull (auto mode blocked this run's push of perf/inbox/latest.json to main, so perfdesk never got the pull; staged on branch claude/project-thread-d2l43u, moved to main at 7:16am with Zack's Dec 15 rule changes applied to the X, auto-post bar and lab sections). Cloud pull 10:18Z: 100 FB posts / 10 days, 39 X posts / 7 days. Page card median (36h+ cards in the pull, Dec 5-13, n=55): 76.5K views, $8.09. Lab baseline stays 80.4K. Dec 14 is 6-16h old, called early; Dec 13 graded at 30-38h.\n\n## Yesterday in 3 lines\n- FB Mon Dec 14: 4 cards of 10 (slate 11:30 GTA Xbox chat bans, morning lab Ninja 12:20, Zack-ask Corsair 2:30, lab #31 8:58) + 4 videos (2 old-LF autoclips) + Zack's META PCs party photo = 9 posts. Cards $26.67 / 170K, videos $44.19 at 6-20h. Best card: Xbox chat bans 96.1K / $16.09 at 16h (already 1.2x). Best post: the same story as a video, 63.9K / $23.60 at 12h.\n- Dec 13 aged well: velocity Amazon empty-box 990 Pro 279K / $46.60 at 38h (3.5x, the lane's first card). Lab #30 Seagate CFO recovered to 90.8K / $12.48 at 30h (1.13x). Nvidia 2021 GPU video final 140K / $45.48.\n- X Dec 14: 3 posts (2 videos + party image), 0 text takes, 0 PSA images. Xbox achievement video 20.3K / 102 bookmarks, dad 1999 PC video 26.8K / 90 bm. Under the 3-4 non-video target for the 2nd day.\n\n## Lean into (max 5, each with the evidence)\n1. Brand wronged one customer, with a Reddit rec",
+   "candidates": [
+    {
+     "n": 1,
+     "platform": "fb",
+     "slot": "11:30am",
+     "headline": "Gigabyte denied a $1,700 RTX 4090 warranty over PCB damage nobody can see on the card",
+     "story": "A r/pcmasterrace owner says Gigabyte rejected the RMA on his RTX 4090 citing PCB damage, even though the card used the anti-sag bracket Gigabyte ships with it and no damage is visible; Wccftech and GameGPU picked it up today.",
+     "take": "if the bracket you sold me can't stop it, that's on you",
+     "crowd": "Gamers side with the customer: Gigabyte sold the anti-sag support and now blames sag; 'never buying Gigabyte again'.",
+     "top_comments": [
+      "(391 post) Gigabyte Refuses to Honor Warranty on $1,700 RTX 4090 Despite Anti-Sag Support - Customer Beware",
+      "Support the customer, Gigabyte is being unreasonable",
+      "Gigabyte has a history of cracked 4090 PCBs (Tom's Hardware 2023)"
+     ],
+     "sources": [
+      "https://wccftech.com/gigabyte-reportedly-rejects-rtx-4090-warranty-claim-over-pcb-damage-no-one-can-actually-see-on-the-card/",
+      "https://en.gamegpu.com/news/zhelezo/prichinoj-otkaza-v-garantii-rtx-4090-ot-gigabyte-nazvali-polomku-tekstolita",
+      "https://www.reddit.com/r/pcmasterrace/comments/1yld7iw/"
+     ],
+     "demand": 7,
+     "saga": "brand wronged one customer",
+     "claude_case_for": "Exactly Lean-into #1 (brand wronged one customer with a Reddit receipt): Amazon empty box 3.5x, Proshop 5090 2.0x. Hardware hero (4090) + Gigabyte badge + the denial line as the receipt.",
+     "age_h": 11,
+     "lab_score": 5,
+     "lab_miss": [
+      "L4"
+     ],
+     "tags": {
+      "archetype": "company-vs-gamers",
+      "stakes": "direct",
+      "topic": "Nvidia",
+      "subject_type": "hardware",
+      "emotion": "anger"
+     }
+    },
+    {
+     "n": 2,
+     "platform": "fb",
+     "slot": "1:10pm",
+     "headline": "AMD found 38 security flaws in Radeon GPUs and won't fix them on RX 5000 or RX 6000",
+     "story": "AMD's new security bulletin lists video BIOS vulnerabilities across RX 5000, 6000 and 7000 cards; only RX 7000 gets a firmware fix, RDNA 1 and RDNA 2 owners are left unpatched (PC Gamer, Wccftech, VideoCardz).",
+     "take": "bought an RX 6800 three years ago, already abandoned",
+     "crowd": "Anger at AMD: several 'AMD is useless' posts today; RX 6000 is still a hugely popular card.",
+     "top_comments": [
+      "(201 post) AMD reveals serious flaws... older cards won't receive fixes",
+      "Frustration that older but still relevant cards are left vulnerable",
+      "TechRadar earlier: AMD ending RX 6000 support is a massive blunder"
+     ],
+     "sources": [
+      "https://www.pcgamer.com/hardware/graphics-cards/generations-of-amd-radeon-gpus-have-a-potentially-nasty-vbios-",
+      "https://wccftech.com/amd-reveals-serious-security-flaws-affecting-radeon-rx-5000-rx-6000-rx-7000-gpus-but-older-cards-wont-receive-fixes/",
+      "https://videocardz.com/newz/amd-finally-details-radeon-rx-7000-bios-security-flaws-leaves-rdna-1-and-rdna-2-unpatched"
+     ],
+     "demand": 6,
+     "saga": "Nvidia/AMD vs gamers",
+     "claude_case_for": "Company takes something from owners of hardware they have NOW (RX 6000 is mass); mirrors the Intel HT no-fix card (811K, best of Dec 6). Hardware-mod exemption covers the product names.",
+     "age_h": 9,
+     "lab_score": 4,
+     "lab_miss": [
+      "L2",
+      "L4"
+     ],
+     "tags": {
+      "archetype": "company-vs-gamers",
+      "stakes": "direct",
+      "topic": "AMD",
+      "subject_type": "hardware",
+      "emotion": "anger"
+     }
+    },
+    {
+     "n": 3,
+     "platform": "fb",
+     "slot": "1:10pm",
+     "headline": "Nintendo is banning copycat games and AI slop from the eShop",
+     "story": "Nintendo updated its eShop publishing guidelines to block clones that copy other games, excessive asset reuse and games imitating popular franchises (Dexerto; r/gaming 4.2K).",
+     "take": "have you SEEN the sale section? about time",
+     "crowd": "Gamers cheer it: top comment (916) 'It's so bad if you look at the sale section'; (378) 'hopefully Steam works on this next'.",
+     "top_comments": [
+      "(916) It's so bad if you look at the sale section",
+      "(378) hopefully it helps... hopefully steam works on this next",
+      "Pirat_Nation post 1.4K likes"
+     ],
+     "sources": [
+      "https://www.dexerto.com/gaming/nintendo-announces-banning-on-copycat-games-on-the-eshop-3436876/",
+      "https://www.reddit.com/r/gaming/comments/1ykrlwr/nintendo_appears_to_update_eshop_guidelines_to/",
+      "https://www.gamesradar.com/games/we-have-to-compete-for-visibility-with-bad-actors-who-are-just-running-a-grift-devs-hope-new-switch-2-eshop-rules-fight-slop-and-worry-good-games-may-get-flagged-but-steam-is-still-miles-ahead-of-nintendo"
+     ],
+     "demand": 6,
+     "saga": "AI in gaming",
+     "claude_case_for": "Proven heat (4.2K Reddit + 1.4K X), crowd 100% on one side, AI slop is a live anti-AI vein (Lucia AI speech 4.9x). Receipt = the eShop sale page full of knockoffs.",
+     "age_h": 22,
+     "lab_score": 5,
+     "lab_miss": [
+      "L2"
+     ],
+     "tags": {
+      "archetype": "gamer-win",
+      "stakes": "indirect",
+      "topic": "Nintendo Switch 2",
+      "subject_type": "screenshot",
+      "emotion": "joy"
+     }
+    },
+    {
+     "n": 4,
+     "platform": "fb",
+     "slot": "2:30pm",
+     "headline": "Roblox is forcing pre-roll video ads into games and devs can't opt out",
+     "story": "Roblox will show pre-roll video ads before experiences load and developers can't turn them off; devs say their games could get taken down for objecting (TechSpot, Dexerto, Kotaku).",
+     "take": "ads before a kids game loads. peak 2026",
+     "crowd": "Devs and players furious: Kotaku quotes a dev 'I don't want this crap'; 'cash grab that hurts the community'.",
+     "top_comments": [
+      "Roblox devs are furious about the forced ads and lack of opt-out",
+      "This is a cash grab that hurts the community experience",
+      "Kotaku dev quote: I don't want this crap"
+     ],
+     "sources": [
+      "https://www.techspot.com/news/114966-roblox-now-show-pre-roll-video-ads-while.html",
+      "https://www.dexerto.com/roblox/roblox-wont-let-developers-opt-out-of-new-ads-that-could-get-their-games-taken-",
+      "https://kotaku.com/roblox-is-forcing-ads-into-mobile-games-and-devs-are-furious-i-dont-want-this-crap-20010093"
+     ],
+     "demand": 5,
+     "saga": "forced ads (Solitaire ads)",
+     "claude_case_for": "Forced-ad villain move, three outlets in 12h, rising. Roblox is the biggest kids platform so parents care too. Risk: Roblox anti-cheat flopped as niche Dec 3.",
+     "age_h": 12,
+     "lab_score": 4,
+     "lab_miss": [
+      "L2",
+      "L4"
+     ],
+     "tags": {
+      "archetype": "company-vs-gamers",
+      "stakes": "indirect",
+      "topic": "Roblox",
+      "subject_type": "screenshot",
+      "emotion": "anger"
+     }
+    },
+    {
+     "n": 5,
+     "platform": "fb",
+     "slot": "2:30pm",
+     "headline": "Elder Scrolls 6 reportedly kills Bethesda's loading screens with Creation Engine 3",
+     "story": "A Wccftech report says Bethesda's Creation Engine 3 aims for seamless loading in The Elder Scrolls VI, fixing Starfield's constant loading screens; Todd Howard confirmed CE3 earlier this year (Windows Central).",
+     "take": "I'll believe it when I open a door in Whiterun",
+     "crowd": "Hopeful but skeptical: 'Finally, a Bethesda game that learns from Starfield's mistakes' (244); fans worry CE3 ships buggy.",
+     "top_comments": [
+      "(244) Finally, a Bethesda game that learns from Starfield's mistakes",
+      "GamesRadar: fans aren't convinced, 'gonna release in an absolute buggy mess'",
+      "r/xbox 516"
+     ],
+     "sources": [
+      "https://wccftech.com/the-elder-scrolls-vi-creation-engine-3-seamless-loading-screens-starfield/",
+      "https://www.windowscentral.com/gaming/zenimax-bethesda/bethesda-confirms-fallout-5-and-the-elder-scrolls-vi-are-built-on-new-creation-engine-3"
+     ],
+     "demand": 5,
+     "saga": "Elder Scrolls VI",
+     "claude_case_for": "Huge franchise, Todd Howard is a known meme face, Starfield loading screens are a shared gripe.",
+     "age_h": 7,
+     "lab_score": 3,
+     "lab_miss": [
+      "L1",
+      "L3",
+      "L4"
+     ],
+     "tags": {
+      "archetype": "leak-rumor",
+      "stakes": "indirect",
+      "topic": "Elder Scrolls",
+      "subject_type": "face-known",
+      "emotion": "curiosity"
+     }
+    },
+    {
+     "n": 6,
+     "platform": "fb",
+     "slot": "2:30pm",
+     "headline": "GTA 6 finally got PS4 holdouts to buy a PS5",
+     "story": "Circana-style data reported by Push Square says GTA 6 converted about 350K PS4 players to PS5, up 70% year over year; TweakTown cites a 2.1M figure (numbers differ by method).",
+     "take": "took a whole Vice City to get them off the PS4",
+     "crowd": "Amusement: PS4 holdouts finally caved for GTA 6; TweakTown FB post hit competitor velocity (2.2K eng, +1.3K in 4h).",
+     "top_comments": [
+      "TweakTown FB 2.2K engagements",
+      "PS4 is still my console lol",
+      "Sony should thank Rockstar"
+     ],
+     "sources": [
+      "https://www.pushsquare.com/news/2026/12/gta-6-converted-350k-ps4-players-to-upgrade-to-ps5-up-70percent-year-over-year",
+      "https://www.levelup.com/en/news/despite-steep-price-hikes-gta-6-sparks-massive-ps4-to-ps5-upgrade-wave/"
+     ],
+     "demand": 4,
+     "saga": "GTA 6",
+     "claude_case_for": "Competitor velocity hit today; GTA 6 once a day is open tomorrow.",
+     "age_h": 20,
+     "lab_score": 2,
+     "lab_miss": [
+      "L1",
+      "L2",
+      "L3",
+      "L5"
+     ],
+     "tags": {
+      "archetype": "industry-business",
+      "stakes": "none",
+      "topic": "GTA 6",
+      "subject_type": "key-art",
+      "emotion": "amusement"
+     }
+    },
+    {
+     "n": 7,
+     "platform": "fb",
+     "slot": "2:30pm",
+     "headline": "Many GPUs now cost twice their launch price",
+     "story": "r/pcmasterrace (736 in 3h) on GPU street prices hitting 2x MSRP; TechSpot's Q4 2026 pricing update and Tom's Hardware show RTX 50 and RX 9000 cards far over launch price due to VRAM costs.",
+     "take": "my GPU is now worth more than my car",
+     "crowd": "Anger at prices, blame AI/VRAM demand.",
+     "top_comments": [
+      "(736 post) Many GPU prices are now 2 times their launch prices",
+      "When I'm asked about building PC here in Canada (694)",
+      "AI ate the GPUs"
+     ],
+     "sources": [
+      "https://techspot.com/article/3192-gpu-pricing-q4-2026",
+      "https://www.tomshardware.com/pc-components/gpus/gpu-prices-for-current-gen-nvidia-and-amd-price-increases-why-have-the-prices-not-dropped-and-can-you-still-buy-a-cheap-gpu"
+     ],
+     "demand": 4,
+     "saga": "RAM/GPU prices (cooling)",
+     "claude_case_for": "Mass pain point with a fresh Reddit spike; the one price card allowed.",
+     "age_h": 3,
+     "lab_score": 2,
+     "lab_miss": [
+      "L1",
+      "L2",
+      "L4",
+      "L6"
+     ],
+     "tags": {
+      "archetype": "price-data",
+      "stakes": "direct",
+      "topic": "Nvidia",
+      "subject_type": "hardware",
+      "emotion": "anger"
+     }
+    },
+    {
+     "n": 8,
+     "platform": "fb",
+     "slot": "1:10pm",
+     "headline": "Xbox adds more games to disc-to-digital, so your discs keep unlocking digital copies",
+     "story": "Xbox VP Jason Ronald posted that more games are now enabled for Disc-to-Digital, the program that turns Xbox discs into digital licenses (r/xbox 735; program covered by Windows Central/Tom's Hardware).",
+     "take": "Xbox is doing the ownership thing better than Sony right now",
+     "crowd": "Xbox fans praise it: (148) 'buy multiplatform games on xbox that support disc to digital... should be celebrated'.",
+     "top_comments": [
+      "(148) please buy multiplatform games on xbox that support disc to digital and playanywhere",
+      "(57) after D2D am like damn, this is actually just as nice as digital",
+      "Sony phasing out discs by 2028"
+     ],
+     "sources": [
+      "https://www.reddit.com/r/xbox/comments/1ykvmcl/",
+      "https://www.windowscentral.com/gaming/xbox/confirmed-over-800-xbox-discs-are-supported-by-the-disc-to-digital-program-and-growing-heres-the-list",
+      "https://www.tomshardware.com/video-games/xbox/xbox-disc-to-digital-feature-rolls-out-to-all-xbox-players-to-enable-playing-disc-free-but-selling-your-media-revokes-access-hybrid-physical-media-plan-lands-as-sony-phases-out-discs-by-2028"
+     ],
+     "demand": 5,
+     "saga": "company vs ownership",
+     "claude_case_for": "Ownership saga is alive; gamer win contrasted with Sony's 2028 disc cutoff.",
+     "age_h": 20,
+     "lab_score": 3,
+     "lab_miss": [
+      "L3",
+      "L4",
+      "L6"
+     ],
+     "tags": {
+      "archetype": "gamer-win",
+      "stakes": "direct",
+      "topic": "Xbox",
+      "subject_type": "logo",
+      "emotion": "joy"
+     }
+    }
+   ]
   }
  ]
 }
