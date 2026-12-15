@@ -162,9 +162,75 @@
      "better_angle": ""
     }
    }
+  },
+  "2": {
+   "1": {
+    "brain": {
+     "verdict": "kill",
+     "survive": 3,
+     "why": "Claude hedges with \"reportedly\" and cites old PCB cracks, but never answers the lack of Gigabyte response, damage photo, or verified claim—still an unproven single-Reddit story.",
+     "case_against_one_line": "Unverified Reddit claim, no Gigabyte response or damage photo."
+    },
+    "qwen": {
+     "verdict": "kill",
+     "survive": 4,
+     "why": "The rebuttal mitigates risk with 'reportedly' but fails to address the core lack of visual proof or Gigabyte's response, leaving it as an unverified single-source complaint.",
+     "case_against_one_line": "No photo or Gigabyte response; unverified single-source complaint remains high risk. "
+    },
+    "survive_avg": 3.5,
+    "kills": 2
+   },
+   "2": {
+    "brain": {
+     "verdict": "kill",
+     "survive": 3,
+     "why": "Claude re-labels RX 6000 as current and cites AMD's bulletin, but doesn't resolve the niche-cap/duplicate-flop or missing-villain-quote objections.",
+     "case_against_one_line": "Still a niche older-hardware patch story with no hero or fix."
+    },
+    "qwen": {
+     "verdict": "keep",
+     "survive": 8,
+     "why": "Claude successfully redefines the 'niche' objection by citing Steam survey data and current market availability, effectively neutralizing the 'old hardware' kill.",
+     "case_against_one_line": "Still lacks a villain quote or immediate fix for mass market anger."
+    },
+    "survive_avg": 5.5,
+    "kills": 1
+   },
+   "3": {
+    "brain": {
+     "verdict": "kill",
+     "survive": 4,
+     "why": "Claude improved the framing and receipt idea but did not fully answer the strongest objection: it remains a niche platform-policy recirc with weak broad viewer stakes and a niche-audience cap.",
+     "case_against_one_line": "Still a niche eShop policy update with weak viewer stake."
+    },
+    "qwen": {
+     "verdict": "keep",
+     "survive": 8,
+     "why": "Claude successfully transforms the vague 'appears to' weakness into a concrete visual receipt and clarifies the universal financial stake for Switch owners.",
+     "case_against_one_line": "Still lacks a formal Nintendo press release as primary source."
+    },
+    "survive_avg": 6.0,
+    "kills": 1
+   },
+   "4": {
+    "brain": {
+     "verdict": "kill",
+     "survive": 3,
+     "why": "Claude reframes to player anger and platform scale but never refutes the niche/core-demographic cap that disqualifies the 2:30pm slot.",
+     "case_against_one_line": "Niche Roblox dev story capped at 4, can't carry afternoon slot."
+    },
+    "qwen": {
+     "verdict": "keep",
+     "survive": 7,
+     "why": "Claude successfully pivots the narrative from a niche dev dispute to a mass-market player experience issue, directly addressing the audience cap objection.",
+     "case_against_one_line": "Roblox remains a niche platform with low general gamer demand."
+    },
+    "survive_avg": 5.0,
+    "kills": 1
+   }
   }
  },
- "round": 1,
- "at": "2026-12-15T22:02:40+00:00",
- "secs": 338.1
+ "round": 2,
+ "at": "2026-12-15T22:04:41+00:00",
+ "secs": 81.0
 }
