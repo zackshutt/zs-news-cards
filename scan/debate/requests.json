@@ -1077,7 +1077,7 @@
   },
   {
    "id": "1215-2156-eb5b",
-   "round": 1,
+   "round": 2,
    "status": "open",
    "created": "2026-12-15T21:56:48+00:00",
    "dials": "# Daily dials for Tue Dec 15, 2026 (from the 3:18am review)\n\nVoyager scoreboard late, judged from the cloud pull (auto mode blocked this run's push of perf/inbox/latest.json to main, so perfdesk never got the pull; staged on branch claude/project-thread-d2l43u, moved to main at 7:16am with Zack's Dec 15 rule changes applied to the X, auto-post bar and lab sections). Cloud pull 10:18Z: 100 FB posts / 10 days, 39 X posts / 7 days. Page card median (36h+ cards in the pull, Dec 5-13, n=55): 76.5K views, $8.09. Lab baseline stays 80.4K. Dec 14 is 6-16h old, called early; Dec 13 graded at 30-38h.\n\n## Yesterday in 3 lines\n- FB Mon Dec 14: 4 cards of 10 (slate 11:30 GTA Xbox chat bans, morning lab Ninja 12:20, Zack-ask Corsair 2:30, lab #31 8:58) + 4 videos (2 old-LF autoclips) + Zack's META PCs party photo = 9 posts. Cards $26.67 / 170K, videos $44.19 at 6-20h. Best card: Xbox chat bans 96.1K / $16.09 at 16h (already 1.2x). Best post: the same story as a video, 63.9K / $23.60 at 12h.\n- Dec 13 aged well: velocity Amazon empty-box 990 Pro 279K / $46.60 at 38h (3.5x, the lane's first card). Lab #30 Seagate CFO recovered to 90.8K / $12.48 at 30h (1.13x). Nvidia 2021 GPU video final 140K / $45.48.\n- X Dec 14: 3 posts (2 videos + party image), 0 text takes, 0 PSA images. Xbox achievement video 20.3K / 102 bookmarks, dad 1999 PC video 26.8K / 90 bm. Under the 3-4 non-video target for the 2nd day.\n\n## Lean into (max 5, each with the evidence)\n1. Brand wronged one customer, with a Reddit rec",
@@ -1114,7 +1114,8 @@
       "topic": "Nvidia",
       "subject_type": "hardware",
       "emotion": "anger"
-     }
+     },
+     "rebuttal": "Taking brain's angle: the bracket contradiction is the hook. Headline becomes 'Gigabyte reportedly denied a $1,700 RTX 4090 warranty over PCB damage, on a card using its own anti-sag bracket' (reportedly, so we don't state the invisibility as fact). Not a one-thread story in a vacuum: Gigabyte's RTX 30/40 PCBs cracking at the PCIe slot is documented by Tom's Hardware and TechSpot (2023) and Gigabyte shipped a revised PCB, so readers already distrust this exact failure. Wccftech ran it with the denial; GameGPU separately. It's the dial's #1 lane (brand wronged one customer: Amazon 3.5x, Proshop 2.0x), and those had exactly one Reddit thread as the receipt too. Receipt on the card = Gigabyte's denial reason recreated, labeled with the outlet."
     },
     {
      "n": 2,
@@ -1149,7 +1150,8 @@
       "topic": "AMD",
       "subject_type": "hardware",
       "emotion": "anger"
-     }
+     },
+     "rebuttal": "Niche cap is for discontinued/old hardware; RX 6000 isn't that: RX 6600/6700 XT are still on shelves and in the Steam survey's top AMD cards, and RX 5000 is only ~6 years old. This is AMD taking protection away from cards people game on today, same shape as Intel HT no-fix (811K, best card Dec 6), not the RX 400/500 driver story. Changing the receipt per brain: AMD's own bulletin line that RDNA1/RDNA2 get no fix, recreated big with the AMD badge, headline name-first: 'AMD won't patch 38 GPU security flaws on RX 5000 and RX 6000 cards'. Three outlets (PC Gamer, Wccftech, VideoCardz) on AMD's own bulletin, so the fact is primary-sourced."
     },
     {
      "n": 3,
@@ -1183,7 +1185,8 @@
       "topic": "Nintendo Switch 2",
       "subject_type": "screenshot",
       "emotion": "joy"
-     }
+     },
+     "rebuttal": "Dexerto's piece is 'Nintendo announces', not 'appears to', and the slop problem is documented by PC Gamer and GamesRadar with devs on record. Heat is proven: 4.2K r/gaming + 1.4K on X in under a day, crowd 100% on one side. Taking both Sparks' angle: show a real knockoff next to the game it copies as the receipt, and the take becomes a statement, not a question: 'the eShop sale section was a crime scene'. Stakes: everyone with a Switch/Switch 2 buys from that store."
     },
     {
      "n": 4,
@@ -1218,150 +1221,8 @@
       "topic": "Roblox",
       "subject_type": "screenshot",
       "emotion": "anger"
-     }
-    },
-    {
-     "n": 5,
-     "platform": "fb",
-     "slot": "2:30pm",
-     "headline": "Elder Scrolls 6 reportedly kills Bethesda's loading screens with Creation Engine 3",
-     "story": "A Wccftech report says Bethesda's Creation Engine 3 aims for seamless loading in The Elder Scrolls VI, fixing Starfield's constant loading screens; Todd Howard confirmed CE3 earlier this year (Windows Central).",
-     "take": "I'll believe it when I open a door in Whiterun",
-     "crowd": "Hopeful but skeptical: 'Finally, a Bethesda game that learns from Starfield's mistakes' (244); fans worry CE3 ships buggy.",
-     "top_comments": [
-      "(244) Finally, a Bethesda game that learns from Starfield's mistakes",
-      "GamesRadar: fans aren't convinced, 'gonna release in an absolute buggy mess'",
-      "r/xbox 516"
-     ],
-     "sources": [
-      "https://wccftech.com/the-elder-scrolls-vi-creation-engine-3-seamless-loading-screens-starfield/",
-      "https://www.windowscentral.com/gaming/zenimax-bethesda/bethesda-confirms-fallout-5-and-the-elder-scrolls-vi-are-built-on-new-creation-engine-3"
-     ],
-     "demand": 5,
-     "saga": "Elder Scrolls VI",
-     "claude_case_for": "Huge franchise, Todd Howard is a known meme face, Starfield loading screens are a shared gripe.",
-     "age_h": 7,
-     "lab_score": 3,
-     "lab_miss": [
-      "L1",
-      "L3",
-      "L4"
-     ],
-     "tags": {
-      "archetype": "leak-rumor",
-      "stakes": "indirect",
-      "topic": "Elder Scrolls",
-      "subject_type": "face-known",
-      "emotion": "curiosity"
-     }
-    },
-    {
-     "n": 6,
-     "platform": "fb",
-     "slot": "2:30pm",
-     "headline": "GTA 6 finally got PS4 holdouts to buy a PS5",
-     "story": "Circana-style data reported by Push Square says GTA 6 converted about 350K PS4 players to PS5, up 70% year over year; TweakTown cites a 2.1M figure (numbers differ by method).",
-     "take": "took a whole Vice City to get them off the PS4",
-     "crowd": "Amusement: PS4 holdouts finally caved for GTA 6; TweakTown FB post hit competitor velocity (2.2K eng, +1.3K in 4h).",
-     "top_comments": [
-      "TweakTown FB 2.2K engagements",
-      "PS4 is still my console lol",
-      "Sony should thank Rockstar"
-     ],
-     "sources": [
-      "https://www.pushsquare.com/news/2026/12/gta-6-converted-350k-ps4-players-to-upgrade-to-ps5-up-70percent-year-over-year",
-      "https://www.levelup.com/en/news/despite-steep-price-hikes-gta-6-sparks-massive-ps4-to-ps5-upgrade-wave/"
-     ],
-     "demand": 4,
-     "saga": "GTA 6",
-     "claude_case_for": "Competitor velocity hit today; GTA 6 once a day is open tomorrow.",
-     "age_h": 20,
-     "lab_score": 2,
-     "lab_miss": [
-      "L1",
-      "L2",
-      "L3",
-      "L5"
-     ],
-     "tags": {
-      "archetype": "industry-business",
-      "stakes": "none",
-      "topic": "GTA 6",
-      "subject_type": "key-art",
-      "emotion": "amusement"
-     }
-    },
-    {
-     "n": 7,
-     "platform": "fb",
-     "slot": "2:30pm",
-     "headline": "Many GPUs now cost twice their launch price",
-     "story": "r/pcmasterrace (736 in 3h) on GPU street prices hitting 2x MSRP; TechSpot's Q4 2026 pricing update and Tom's Hardware show RTX 50 and RX 9000 cards far over launch price due to VRAM costs.",
-     "take": "my GPU is now worth more than my car",
-     "crowd": "Anger at prices, blame AI/VRAM demand.",
-     "top_comments": [
-      "(736 post) Many GPU prices are now 2 times their launch prices",
-      "When I'm asked about building PC here in Canada (694)",
-      "AI ate the GPUs"
-     ],
-     "sources": [
-      "https://techspot.com/article/3192-gpu-pricing-q4-2026",
-      "https://www.tomshardware.com/pc-components/gpus/gpu-prices-for-current-gen-nvidia-and-amd-price-increases-why-have-the-prices-not-dropped-and-can-you-still-buy-a-cheap-gpu"
-     ],
-     "demand": 4,
-     "saga": "RAM/GPU prices (cooling)",
-     "claude_case_for": "Mass pain point with a fresh Reddit spike; the one price card allowed.",
-     "age_h": 3,
-     "lab_score": 2,
-     "lab_miss": [
-      "L1",
-      "L2",
-      "L4",
-      "L6"
-     ],
-     "tags": {
-      "archetype": "price-data",
-      "stakes": "direct",
-      "topic": "Nvidia",
-      "subject_type": "hardware",
-      "emotion": "anger"
-     }
-    },
-    {
-     "n": 8,
-     "platform": "fb",
-     "slot": "1:10pm",
-     "headline": "Xbox adds more games to disc-to-digital, so your discs keep unlocking digital copies",
-     "story": "Xbox VP Jason Ronald posted that more games are now enabled for Disc-to-Digital, the program that turns Xbox discs into digital licenses (r/xbox 735; program covered by Windows Central/Tom's Hardware).",
-     "take": "Xbox is doing the ownership thing better than Sony right now",
-     "crowd": "Xbox fans praise it: (148) 'buy multiplatform games on xbox that support disc to digital... should be celebrated'.",
-     "top_comments": [
-      "(148) please buy multiplatform games on xbox that support disc to digital and playanywhere",
-      "(57) after D2D am like damn, this is actually just as nice as digital",
-      "Sony phasing out discs by 2028"
-     ],
-     "sources": [
-      "https://www.reddit.com/r/xbox/comments/1ykvmcl/",
-      "https://www.windowscentral.com/gaming/xbox/confirmed-over-800-xbox-discs-are-supported-by-the-disc-to-digital-program-and-growing-heres-the-list",
-      "https://www.tomshardware.com/video-games/xbox/xbox-disc-to-digital-feature-rolls-out-to-all-xbox-players-to-enable-playing-disc-free-but-selling-your-media-revokes-access-hybrid-physical-media-plan-lands-as-sony-phases-out-discs-by-2028"
-     ],
-     "demand": 5,
-     "saga": "company vs ownership",
-     "claude_case_for": "Ownership saga is alive; gamer win contrasted with Sony's 2028 disc cutoff.",
-     "age_h": 20,
-     "lab_score": 3,
-     "lab_miss": [
-      "L3",
-      "L4",
-      "L6"
-     ],
-     "tags": {
-      "archetype": "gamer-win",
-      "stakes": "direct",
-      "topic": "Xbox",
-      "subject_type": "logo",
-      "emotion": "joy"
-     }
+     },
+     "rebuttal": "Fair that Roblox anti-cheat flopped as niche. Difference: this is a forced-ad move (Solitaire ads is the closest past card) on a platform with 100M+ daily players, and the crowd is angry, three independent outlets (TechSpot, Dexerto, Kotaku) in 12h. Taking brain's angle: lead with the player experience (an ad before the game you picked even loads), not the dev business fight. If it doesn't gate, it drops."
     }
    ]
   }
