@@ -22,14 +22,20 @@ From a study of every Zack Shutt FB post since Oct 14, 2026 (Voyager tagged each
 The brain's blind "how far will it spread" gut score did NOT predict results. Use the checklist.
 
 ## LAB-PROVEN CHECKLIST (Zack Dec 11 2026: the lab teaches every card)
-BINDING for the 2:53pm slate and the fast lane, on top of STORY DEMAND and the gate. The 9pm lab is the page's most reliable card (it beats the morning slate cards by several x), so every non-lab card must look like a lab winner before it gets built. The 3:17am review grows this list from each lab that grades 2x+ at 36h+ (evidence in Voyager project files voyager/lab/lab-proven.md, private).
+SCORE INPUT, NOT A GATE (Zack OK'd Dec 15 2026, Sparks note: the list is still v1 and card #28 passed all six but finished 0.94x). The slate, the fast lane, the morning lab and the velocity lane score every card on it and use the score to rank; a miss never drops a card by itself. The 9pm lab is the page's most reliable card (it beats the morning slate cards by several x), so every non-lab card must look like a lab winner before it gets built. The 3:17am review grows this list from each lab that grades 2x+ at 36h+ (evidence in Voyager project files voyager/lab/lab-proven.md, private).
 - L1 Clear side: a named company or exec vs players (takes, locks, prices, AI over gamers), a brand vs one customer, or a gamer win over a company. The crowd is plainly on one side.
 - L2 Hero: a face gamers know (Gabe, Jensen, Lisa Su, Nadella level), a character who IS the story, or the real hardware when it IS the story (key part boxed). Plus the brand badge.
 - L3 One big receipt: recreated quote, date, memo or number, key words highlighted, readable at 360px wide.
 - L4 Fresh heat: broke within 36h of the post time AND already proved itself (Reddit 3K+ in one post or across threads, or a brand X post 50K+). A cooler story passes only when L1, L2 and L3 are all strong.
 - L5 One-line take on the crowd's side, lifting the top comment's angle: a line people smash like on or argue with, never a summary.
 - L6 One story, one hero, one receipt. No stamps, vote rows, scoreboards, nostalgia, meme two-panels or A/B comment bait.
-Pass = all six. A fail is dropped (an empty slot beats a dud), or, if it's a do-this-now fix, routed to a video ask or autoclip (see Fix stories). Log it in pending-log as vars.labproven = {"pass": true/false, "miss": ["L4", ...], "v": 1}, and put the miss list in the pitch line. Caption style is NOT on the list yet: the lab is still testing question vs no question (#21, #27), so the Caption rule below stands until the review promotes a result.
+LAB SCORE = checks passed, 0 to 6. 5-6 = prime slots (8:50, 11:30, morning lab). 3-4 = build if STORY DEMAND and the pre-post gate pass. 0-2 = build only at demand 6+ and gate 9+; otherwise the next candidate takes the slot. A do-this-now fix still routes to a video ask or autoclip (see Fix stories). Log it in pending-log as vars.labproven = {"score": 0-6, "pass": score==6, "miss": ["L4", ...], "v": 2}, and put the score and misses in the pitch line. The weekly A/B (T5) now grades by score band (6, 5, 4 and under). Caption style is NOT on the list yet: the lab is still testing question vs no question (#21, #27), so the Caption rule below stands until the review promotes a result.
+
+## Auto-post bar (Zack OK'd Dec 15 2026)
+Replaces the old sure-thing bar (gate 9.0 + demand 6 + crowd + 2 sources + all six lab checks), which produced 0 breaking auto posts in 7 days while the one auto post (velocity) ran 2.0x. A fast-lane or morning-lab card posts under Zack's standing approval when:
+1. Crowd side: the take sides with the clear majority of the top comments, and you can cite the comment.
+2. Two sources: the load-bearing fact is confirmed by 2 independent outlets or the primary source.
+Plus the floor every card already meets: pre-post gate at the normal bar (8), not on the Skip list, not niche (NICHE CAP) or non-gaming privacy, not a dupe or repeat chapter, timing rules (45 min from cards and videos, EVENING GATE, lab window), the FB 12/day cap, and max 3 lane auto posts a day. Gate 9+, demand 6+ and the lab score rank candidates; they are not part of the bar. The velocity lane keeps its own auto path (its prompt). The 3:17am review grades vars.auto posts and may tighten this (pitch only, or back to gate 9) if auto posts trail the card median two days running; it writes the current bar in perf/next-day.md.
 
 ## Running sagas (update every week; a new chapter beats a fresh one-off)
 Re-checked Sun Dec 13 review.

@@ -1,5 +1,7 @@
 # How we post on X (playbook, Dec 3, 2026)
 
+> **Dec 15 2026 (Zack OK'd): text takes are the X default; no image posts unless Zack asks. See "TEXT TAKES ARE THE DEFAULT" near the end. The image sections below are history.**
+
 **Read first (Dec 6, 2026):** zackshutt/voyager `library/INPUTS.md` section 4 (X): the writing pack and `library/comments/latest.md` X rows (which of Zack's takes drew replies and what the replies argued). Run `python3 library/search.py <topic> --comments` before writing a take.
 
 This playbook is based on Zack's last 32 X posts, about 230 recent posts from Pirat_Nation, Dexerto, videocardz, Wario64, NikTek and unusual_whales, media sizes for 100 image posts, and current web reporting on X's ranking. Voyager's two models ran it through 5 rounds: both derived rules, critiqued each other, drafted captions, judged the drafts, and picked formats.
@@ -199,7 +201,7 @@ Shrek 2 looked better 22 years ago.
 
 ## Volume and topic (Dec 4 review)
 Don't mirror every FB card to X. The Dec 3 batch (10 news cards, 2-image format) did a median 1.5K impressions vs 9.7K for the week before. Post 3-4 X image posts a day max: the strongest hardware/PC story plus PSA, tool or "here's how to fix it" posts, which earn the bookmarks X rewards. Skip X for non-PC one-offs (Xerox, Shrek, Twitch exec news).
-- Text takes over weak images (Dec 14 review, n=5 over Dec 6-13): a Zack-voice text take (one flat claim plus his reaction, no image) beats a plain card image on X, about 2x the image median, and the best non-video post of Dec 13 was a text take. The 3 non-video X posts a day go to: a PSA/tool image or a famous-exec quote receipt image when one exists, otherwise a text take. Never fill a non-video slot with a GTA image or a straight news-card mirror.
+- TEXT TAKES ARE THE DEFAULT (Zack OK'd Dec 15 2026, dropping the image exception; 28d images 3.3K median n=28 vs text takes ~7K n=5, and the best non-video post of Dec 13 was a text take): the 3 non-video X posts a day are Zack-voice text takes or QRTs (one flat claim plus his reaction, lowercase, no image). No image posts on X, PSA/tool and exec-quote receipts included: write the PSA as a text take. FB-to-X promotions also go out as a text take. Never a GTA image or a news-card mirror. The two-image format sections above are kept for history and for when Zack asks for an image post himself.
 
 ## Crowd side + cadence (Dec 4, 2026 night)
 - Every take sides with the most popular public sentiment in the top replies/comments (Zack's rule). Lift the angle, never 5+ words in a row from another account.
