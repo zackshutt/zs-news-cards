@@ -1,0 +1,40 @@
+{
+ "id": "1215-0745-18fa",
+ "card": "2026-12-15-meta-books-ai-fb.png",
+ "round": 1,
+ "mode": "enforce",
+ "at": "2026-12-15T14:45:47+00:00",
+ "checks": {
+  "story": [
+   3,
+   "Meta as villain is tribal and it's a company-vs-creators/gamers chapter, not a loser category, but it lacks direct stakes to the viewer's own PC/games/data/money"
+  ],
+  "subject": [
+   0,
+   "Just the Meta logo on a brand field; no known face, real screenshot, or hardware, so it fails the face/screenshot/hardware test at phone size"
+  ],
+  "receipt": [
+   1,
+   "One internal-slide quote clip proves the claim, but it's text-heavy and small at thumbnail scale with no second supporting clip"
+  ],
+  "headline": [
+   2,
+   "Leads with META and the villain stakes (20M books, slice spines, train AI) and is readable"
+  ],
+  "punch": [
+   1,
+   "Logo-plus-text card is quieter and less scroll-stopping than the face/full-bleed reference bangers"
+  ]
+ },
+ "score": 5.8,
+ "verdict": "maybe",
+ "one_line": "The headline and story are solid, but a logo-only subject with no face or strong visual receipt won't stop the scroll like the bangers.",
+ "fixes": [
+  "Replace the Meta logo with a close-up of Mark Zuckerberg's face filling the photo area",
+  "Add a second readable receipt clip showing the unsealed filing or the 20 million number boxed",
+  "Keep the villain-first headline but tighten it to lead with Mark/Meta at phone size"
+ ],
+ "closest_reference": "image 2 (Discord logo banger) — weaker, since that card pairs the logo with a boxed-number UI receipt and CTO admission, while this has only a logo and a small text slide",
+ "refs": 7,
+ "secs": 114.2
+}
