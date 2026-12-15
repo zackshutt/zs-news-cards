@@ -1,0 +1,170 @@
+{
+ "id": "1215-2156-eb5b",
+ "rounds": {
+  "1": {
+   "1": {
+    "brain": {
+     "against": "The card rests on one Reddit user's unverified claim that the PCB damage is \"invisible\" and caused by Gigabyte's own anti-sag bracket, with no Gigabyte response and no photo of the alleged damage, so we'd be stating an unproven denial as fact and risk embarrassment if Gigabyte produces evidence of real damage or improper bracket installation.",
+     "other_risks": [
+      "Wccftech and GameGPU both trace to the same r/pcmasterrace thread, so it's a single-source recirc, not independent confirmation.",
+      "If the bracket was installed incorrectly or the damage is internal/hidden, the \"nobody can see it\" premise collapses and we look gullible."
+     ],
+     "kill": 4,
+     "better_angle": "Lead with a photo of Gigabyte's own anti-sag bracket, headline naming Gigabyte and the bracket contradiction, and note we've asked Gigabyte for comment (no question in the caption)."
+    },
+    "qwen": {
+     "against": "The story is a 'brand vs. customer' dispute with no verified villain quote or definitive proof of PCB damage, making it a low-stakes customer service complaint that lacks the visceral 'receipt' evidence required to trigger the tribal outrage seen in the Amazon empty-box or Xbox ban stories.",
+     "other_risks": [
+      "The source is primarily a single Reddit thread and Wccftech recap without an independent hardware teardown confirming the 'invisible' damage, risking credibility if the bracket was actually misused.",
+      "Gigabyte is a known 'hate brand' among enthusiasts, but without a smoking gun (like a CEO quote or admitted fault), the audience may view this as just another warranty denial rather than a heroic gamer win."
+     ],
+     "kill": 4,
+     "better_angle": "Focus on the 'Anti-Sag Bracket' as the villain: 'Gigabyte’s $50 anti-sag bracket failed to save your $1,700 GPU—here’s why their design is flawed' (shifts from 'customer complaint' to 'product design failure' which is more engaging for builders)."
+    }
+   },
+   "2": {
+    "brain": {
+     "against": "It's a niche older-hardware security bulletin (RX 5000/6000 only) that the niche cap bars from the 1:10pm afternoon slot, and it directly repeats the Dec 6 AMD RX 400/500 \"no fix\" flop (demand 6–7) with no receipt clip and no villain quote, so demand 6 is overstated.",
+     "other_risks": [
+      "All three sources re-report the same AMD bulletin, so it's stale recirc with no exclusive screenshot/receipt to stop the scroll",
+      "Security-bulletin business news with no named villain or gamer-facing fix reads as industry news, not a company-vs-gamers story"
+     ],
+     "kill": 7,
+     "better_angle": "Lead with an RX 6800 owner screenshot plus a villain quote from AMD's bulletin, or drop it for a mass-hardware mod story; if run, move off the afternoon slot and cap spend."
+    },
+    "qwen": {
+     "against": "The story is a 'business/industry' update with no immediate fix or villain quote, and the 'RX 6000 is mass' claim is contradicted by the Dec 7 Niche Cap which explicitly flags older hardware support stories as flops unless they involve a mod or specific hero, which this lacks.",
+     "other_risks": [
+      "The 'won't fix them' headline is technically true but functionally misleading for users who can't do anything about it, leading to low engagement (dud card) rather than anger.",
+      "Top comments show frustration but no actionable 'us vs them' energy; it's a resignation, not a rally."
+     ],
+     "kill": 7,
+     "better_angle": ""
+    }
+   },
+   "3": {
+    "brain": {
+     "against": "It's soft recirculated business news (Nintendo \"appears to\" quietly update eShop guidelines per one Reddit thread, no formal announcement or readable receipt clip), the take is a rhetorical question, and it stakes nothing on the viewer's own PC/money — a checklist dud that risks paying real engagement dollars for low reach.",
+     "other_risks": [
+      "Single-source/stale recirc: Dexerto is amplifying a Reddit observation, not a Nintendo press release, so the load-bearing fact is thin.",
+      "No readable receipt clip: just Reddit comments and a vague \"sale section\" gesture, violating the receipt rule and giving scrollers nothing to react to."
+     ],
+     "kill": 4,
+     "better_angle": "Name an actual copycat/slop game on the eShop next to the game it rips off, screenshot both, headline starts with the clone's name or a developer quote, take as a statement (e.g. \"Nintendo finally pulled [clone] off the eShop\"), not a question."
+    },
+    "qwen": {
+     "against": "The story is a generic policy update with no specific villain or immediate financial stake for the viewer, making it a 'business/industry' card that the Dec 6 review explicitly penalizes with a -1 and caps niche stories at 4 regardless of other strengths.",
+     "other_risks": [
+      "The 'AI slop' angle is stale; the crowd's top comments focus on the eShop sale section (a known pain point) rather than the new policy, meaning the headline misleads the audience about why they should care.",
+      "Nintendo is not a 'villain' in the tribal sense for this demographic; they are the platform owner, and banning low-effort clones is expected baseline hygiene, not a win or a scandal."
+     ],
+     "kill": 7,
+     "better_angle": "Focus on the specific 'copycat' games currently flooding the eShop that are stealing from popular franchises, showing the actual visual evidence of the 'slop' rather than the text of the policy update."
+    }
+   },
+   "4": {
+    "brain": {
+     "against": "It's a Roblox developer/business story, not a viewer's-own-PC-or-money story; Roblox already flopped as niche on this page (Dec 3 anti-cheat), the niche cap holds it to a 4, and a capped story cannot fill the 2:30pm afternoon slot.",
+     "other_risks": [
+      "All three outlets are the same 12h recirc wave, so the 'rising' claim is thin and the load-bearing 'devs can't opt out / game takedown' fact rests on a single Kotaku dev quote.",
+      "Core audience is PC builders/gamers; forced pre-roll ads in a kids' Roblox experience doesn't hit their hardware, data, or wallet, so scroll-past risk is high."
+     ],
+     "kill": 7,
+     "better_angle": "Lead with a specific hit Roblox game players actually know and the real load-time/ad hit, not the dev opt-out business fight; otherwise drop it."
+    },
+    "qwen": {
+     "against": "The story is niche-audience capped at 4 because it targets Roblox developers and parents rather than the core gamer demographic, and the Dec 3 review explicitly flagged Roblox anti-cheat as a flop at demand 6-7.",
+     "other_risks": [
+      "The 'devs can't opt out' angle is a business/industry story that lacks a direct stake for the average PC/console viewer, violating the 'direct stakes' requirement.",
+      "The top comments indicate low engagement intensity ('cash grab'), suggesting the audience is annoyed but not outraged enough to drive the viral velocity needed for a paid slot."
+     ],
+     "kill": 8,
+     "better_angle": ""
+    }
+   },
+   "5": {
+    "brain": {
+     "against": "The take names Whiterun — a Skyrim city — for an Elder Scrolls VI story, a lore error Bethesda fans will instantly catch and roast, and the headline’s “kills loading screens” claim rests on a single Wccftech report while the Windows Central source only confirms Creation Engine 3 exists, so Zack would be pushing an overstated, unverified rumor with a wrong reference.",
+     "other_risks": [
+      "Industry/engine news with no villain and no direct stakes for the viewer’s current PC; demand is overstated (likely 2–3, not 5) for a far-off unreleased game, so scroll-past risk is high.",
+      "Single-source Wccftech rumor recycled as fact; if Bethesda never delivers seamless loading, the card ages badly and looks like clickbait."
+     ],
+     "kill": 7,
+     "better_angle": "Lead with a confirmed Todd Howard/CE3 quote or a Starfield loading-screen PSA/fix with a real screenshot and receipt, not an ES6 rumor built on one outlet."
+    },
+    "qwen": {
+     "against": "The story is stale industry news (Todd Howard confirmed CE3 earlier this year) with no new actionable info, hitting the -1 'industry/business' penalty and failing the 'winning kind' test because it offers no immediate fix or villain for the viewer to engage with.",
+     "other_risks": [
+      "The 'Hopeful but skeptical' crowd sentiment is passive; without a specific bug report or leak, it won't drive the high-engagement arguments needed to justify the slot cost.",
+      "Elder Scrolls VI is a long-term saga story that lacks the 'direct stakes' (PC, console, data, money) required for a mid-day card, making it a niche interest compared to current hardware or game release news."
+     ],
+     "kill": 7,
+     "better_angle": ""
+    }
+   },
+   "6": {
+    "brain": {
+     "against": "The load-bearing stat is shaky—Push Square says ~350K conversions while TweakTown claims 2.1M, so it's conflicting industry/business data with no villain, no readable receipt, and top comments like \"PS4 is still my console lol\" show the crowd isn't on Zack's side, making a scroll-stopping reaction unlikely.",
+     "other_risks": [
+      "Numbers differ by method (350K vs 2.1M) makes the card easy to fact-check and embarrass Zack if either source is wrong or stale",
+      "It's business/upgrade data, not a tribal gamer-vs-company story, and the 2:30pm Zack-ask slot has historically underperformed vs morning/lab cards"
+     ],
+     "kill": 6,
+     "better_angle": "Drop the conversion stat; lead with a PS5 restock/upgrade deal or a \"GTA 6 won't run on PS4\" receipt with a real screenshot, or a Rockstar/Sony villain quote."
+    },
+    "qwen": {
+     "against": "The story is a pure business metric with no villain, no direct stake for the viewer, and no actionable takeaway, violating the 'winning kind' and 'direct stakes' rules while falling squarely into the niche-audience cap.",
+     "other_risks": [
+      "The headline is a passive observation rather than a conflict or quote, failing the 'headline starts with name/quote' rule.",
+      "The 'crowd' sentiment in top comments is indifferent ('PS4 is still my console lol'), indicating low tribal engagement potential."
+     ],
+     "kill": 8,
+     "better_angle": ""
+    }
+   },
+   "7": {
+    "brain": {
+     "against": "It's price/business data with no named villain, the headline doesn't start with a name or quote, and the \"worth more than my car\" take is easily debunked hyperbole that invites comment mockery instead of shares.",
+     "other_risks": [
+      "The Q4 pricing update from TechSpot/Tom's is already recirculated, so the modest Reddit spike is old news by the 2:30pm slot",
+      "A diffuse \"AI/VRAM demand\" villain gives gamers no company or person to direct tribal anger at"
+     ],
+     "kill": 5,
+     "better_angle": "Name one villain — e.g., \"Nvidia's RTX 5070 is $200 over MSRP\" — start with an angry builder quote and pair a readable receipt screenshot of one specific card at 2x launch price."
+    },
+    "qwen": {
+     "against": "The story is a stale, niche industry analysis that violates the 'niche audience' cap because it lacks a specific villain or actionable fix, causing it to score a maximum of 4 regardless of other strengths.",
+     "other_risks": [
+      "The headline 'Many GPUs now cost twice their launch price' is a question-less statement that fails the specific formatting rule requiring headlines to start with a name or quote.",
+      "The topic has been exhausted in the last 72 hours (Dec 13-14), making it 'recirculated' content that offers no new chapter to the saga."
+     ],
+     "kill": 8,
+     "better_angle": ""
+    }
+   },
+   "8": {
+    "brain": {
+     "against": "It is an Xbox-platform-only incremental update to an already-launched program (weak Reddit signal: 735 upvotes, top comment 148) slotted at 1:10pm, an afternoon slot the niche cap bars a capped-4 story from filling, so it will likely underperform the 76.5K card median and waste paid reach.",
+     "other_risks": [
+      "The headline implies discs permanently unlock digital copies, but the Tom's Hardware source notes selling the disc revokes access—a misleading ownership claim that could embarrass Zack.",
+      "Jason Ronald is not a broadly known face and there is no new screenshot/receipt clip, so scrollers have little to stop on."
+     ],
+     "kill": 6,
+     "better_angle": "Flip to the catch/PSA: \"Xbox disc-to-digital has a catch—sell the disc and you lose the digital copy,\" using the Tom's Hardware receipt as the villain/ownership warning instead of a soft feature recirc."
+    },
+    "qwen": {
+     "against": "The story is a corporate PSA praising a feature that is already widely known and functionally identical to PC digital libraries, offering zero new stakes or tribal conflict for the audience.",
+     "other_risks": [
+      "Demand score of 5 is capped by the 'niche-audience' rule (Xbox-specific feature) and 'industry/business' penalty (no villain, just a company update), making it ineligible for high-value slots.",
+      "The take 'Xbox is doing it better than Sony' is speculative and contradicts the immediate reality that Sony is still selling discs while Xbox's program is a legacy compatibility layer, risking credibility if users point out the lack of new physical releases."
+     ],
+     "kill": 7,
+     "better_angle": ""
+    }
+   }
+  }
+ },
+ "round": 1,
+ "at": "2026-12-15T22:02:40+00:00",
+ "secs": 338.1
+}
