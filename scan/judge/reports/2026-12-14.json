@@ -1,0 +1,247 @@
+{
+ "date": "2026-12-14",
+ "base": {
+  "pulled_at": "2026-12-15T05:08Z",
+  "fb_eng_med14": 341.0,
+  "fb_views_med14": 80291.5,
+  "fb_n14": 74,
+  "x_likes_med7": 57.0,
+  "x_n7": 6,
+  "errors": 0,
+  "fb_views_missing": 0
+ },
+ "summary": {
+  "headline": "FB hardware and scene cards stay flat without a known face at half the frame and one boxed receipt",
+  "lessons": [
+   {
+    "text": "FB cards that lead with a hardware shot or a game scene clear the median or stay flat but do not reach hits because they lack a known face at about half the frame and one boxed receipt. lab-seagate-no-ceiling is 1.53x on a static hardware price-data story, amazon-empty-ssd is 1.76x with one receipt but no face, and reflex2-all-rtx is 0.96x on a scene with latency data. Swap the photo for a known face at about half the frame with one boxed receipt number to push them into the hit band.",
+    "cards": [
+     "lab-seagate-no-ceiling",
+     "amazon-empty-ssd",
+     "reflex2-all-rtx"
+    ],
+    "n": 3,
+    "lead": false
+   }
+  ],
+  "photo_sources": "On FB face-lib n=5 median 5.52 beats face-req n=4 median 2.74 and logo n=5 median 0.34.",
+  "watch_next": "Check whether adding a known face at about half the frame and one boxed receipt lifts flat FB hardware and scene cards past the 1.3x hit band."
+ },
+ "table": [
+  {
+   "platform": "fb",
+   "photo_source": "face (source not logged)",
+   "n": 9,
+   "median_ratio": 0.61,
+   "best": 10.94,
+   "worst": 0.1
+  },
+  {
+   "platform": "fb",
+   "photo_source": "face-lib",
+   "n": 5,
+   "median_ratio": 5.52,
+   "best": 13.81,
+   "worst": 0.43
+  },
+  {
+   "platform": "fb",
+   "photo_source": "face-req",
+   "n": 4,
+   "median_ratio": 2.74,
+   "best": 4.26,
+   "worst": 1.56
+  },
+  {
+   "platform": "fb",
+   "photo_source": "hardware",
+   "n": 27,
+   "median_ratio": 1.02,
+   "best": 8.29,
+   "worst": 0.09
+  },
+  {
+   "platform": "fb",
+   "photo_source": "infographic",
+   "n": 7,
+   "median_ratio": 1.01,
+   "best": 3.08,
+   "worst": 0.11
+  },
+  {
+   "platform": "fb",
+   "photo_source": "key-art",
+   "n": 9,
+   "median_ratio": 0.55,
+   "best": 8.98,
+   "worst": 0.06
+  },
+  {
+   "platform": "fb",
+   "photo_source": "logo",
+   "n": 5,
+   "median_ratio": 0.34,
+   "best": 1.02,
+   "worst": 0.17
+  },
+  {
+   "platform": "fb",
+   "photo_source": "meme",
+   "n": 2,
+   "median_ratio": 3.21,
+   "best": 5.91,
+   "worst": 0.52
+  },
+  {
+   "platform": "fb",
+   "photo_source": "scene",
+   "n": 10,
+   "median_ratio": 0.22,
+   "best": 2.67,
+   "worst": 0.07
+  },
+  {
+   "platform": "fb",
+   "photo_source": "text",
+   "n": 2,
+   "median_ratio": 0.43,
+   "best": 0.7,
+   "worst": 0.17
+  },
+  {
+   "platform": "fb",
+   "photo_source": "unknown",
+   "n": 2,
+   "median_ratio": 5.6,
+   "best": 10.98,
+   "worst": 0.22
+  },
+  {
+   "platform": "x",
+   "photo_source": "face-req",
+   "n": 1,
+   "median_ratio": 6.17,
+   "best": 6.17,
+   "worst": 6.17
+  },
+  {
+   "platform": "x",
+   "photo_source": "hardware",
+   "n": 11,
+   "median_ratio": 1.31,
+   "best": 36.35,
+   "worst": 0.17
+  },
+  {
+   "platform": "x",
+   "photo_source": "infographic",
+   "n": 1,
+   "median_ratio": 0.93,
+   "best": 0.93,
+   "worst": 0.93
+  },
+  {
+   "platform": "x",
+   "photo_source": "key-art",
+   "n": 5,
+   "median_ratio": 0.93,
+   "best": 1.89,
+   "worst": 0.31
+  },
+  {
+   "platform": "x",
+   "photo_source": "logo",
+   "n": 6,
+   "median_ratio": 0.88,
+   "best": 1.98,
+   "worst": 0.34
+  },
+  {
+   "platform": "x",
+   "photo_source": "meme",
+   "n": 1,
+   "median_ratio": 0.79,
+   "best": 0.79,
+   "worst": 0.79
+  },
+  {
+   "platform": "x",
+   "photo_source": "scene",
+   "n": 2,
+   "median_ratio": 0.42,
+   "best": 0.49,
+   "worst": 0.35
+  },
+  {
+   "platform": "x",
+   "photo_source": "text",
+   "n": 3,
+   "median_ratio": 0.39,
+   "best": 0.93,
+   "worst": 0.17
+  },
+  {
+   "platform": "x",
+   "photo_source": "unknown",
+   "n": 2,
+   "median_ratio": 1.04,
+   "best": 1.78,
+   "worst": 0.31
+  }
+ ],
+ "cards": {
+  "fb:656551117547269_122210810762913141": {
+   "subject": "hardware",
+   "face_person": null,
+   "subject_fill": "45%",
+   "what_it_shows": "A Seagate Exos 30TB hard drive on the left with two text boxes on the right quoting the CFO about price peaks and showing next year's drives sold out and profit margin rising from 20% to 60%.",
+   "verdict": "above",
+   "why": "The card earned 522 engagement, 1.53x the 14-day FB median of 341, so it cleared the flat band but did not hit the 1K reactions or 100 shares threshold. It relies on a static hardware product shot and business price-data story rather than a famous face, tribal stakes, or a single boxed receipt clip like the bangers, which caps its scroll-stopping power despite the high-contrast yellow highlights.",
+   "design_points": [
+    "The Seagate drive fills about half the frame but is a generic product shot with no recognizable moment or character.",
+    "Two stacked text boxes carry the quote and stats instead of one clean receipt clip with a boxed number.",
+    "Zack Shutt appears only as a small bottom-left circle, so his face does not anchor the card.",
+    "Yellow highlights on black give strong contrast, but the headline is a business price story that the design rules deprioritize."
+   ],
+   "one_change": "Swap the hardware shot for a known face at about half the photo area and reframe the take around direct stakes or a villain admission rather than price data, with one boxed receipt number.",
+   "had_image": true,
+   "judged": "2026-12-14",
+   "ratio_at_judge": 1.53
+  },
+  "fb:656551117547269_122210768150913141": {
+   "subject": "hardware",
+   "face_person": null,
+   "subject_fill": "35%",
+   "what_it_shows": "A Samsung 990 Pro SSD sitting in an empty tray with an Amazon logo, a highlighted order receipt, and a bold headline about an empty tray inside the box.",
+   "verdict": "above",
+   "why": "The card cleared the 1.3x threshold at 1.76x engagement because the empty-SSD scam story has direct stakes and includes one readable receipt clip, but it stayed below hit level because it leads with hardware instead of a known face at about half the frame, which the bangers show drives stronger reactions and shares.",
+   "design_points": [
+    "The SSD is centered and fills only about a third of the photo area, so it does not dominate the scroll the way a face or full-bleed scene would.",
+    "One readable receipt clip with Ships from/Sold by Amazon highlighted plus red empty-tray text gives the take concrete proof.",
+    "The Amazon logo and yellow EMPTY TRAY highlight create high contrast, and the Zack Shutt quote circle is present but tiny at the bottom edge."
+   ],
+   "one_change": "Replace the hardware-led photo with a recognizable face filling about half the frame while keeping the receipt clip, per the face-first rule, to push it from above to hit.",
+   "had_image": true,
+   "judged": "2026-12-14",
+   "ratio_at_judge": 1.76
+  },
+  "fb:656551117547269_122210280926913141": {
+   "subject": "scene",
+   "face_person": null,
+   "subject_fill": "40%",
+   "what_it_shows": "A The Finals game character aiming on the right next to an input-latency chart (50ms / 26ms / 13ms), with a headline about Reflex 2 on every RTX card and a small Zack Shutt quote bubble at the bottom.",
+   "verdict": "flat",
+   "why": "Engagement is 327, which is 0.96x the 14-day FB median of 341, so it is flat despite 263,549 views (3.28x median views). It relies on a game scene and latency data rather than a famous face at half the frame or a giant logo/receipt like the bangers, so it drew views but not reactions, comments, or shares.",
+   "design_points": [
+    "The latency chart acts like a receipt with 13ms highlighted in yellow, which is the strongest element.",
+    "The game character fills about 40% of the frame but is not a recognizable famous face, so it lacks the face-driven stopping power of the top cards.",
+    "Zack's face appears only in a tiny bottom quote bubble, too small to carry the card.",
+    "No giant brand logo or hardware subject, and the story is latency/business data rather than tribal stakes or a saga chapter."
+   ],
+   "one_change": "Replace the game-character scene with a recognizable face (such as Jensen) at about half the photo area next to the 13ms receipt, keeping the headline and Zack quote.",
+   "had_image": true,
+   "judged": "2026-12-14",
+   "ratio_at_judge": 0.96
+  }
+ }
+}
