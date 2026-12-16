@@ -1,0 +1,24 @@
+{
+ "id": "1216-2157-fc5f",
+ "subject": "Windows 11 BIOS UEFI firmware setup screen / legacy boot CSM option",
+ "rounds": [
+  {
+   "round": 1,
+   "searched": 29,
+   "sources": {
+    "outlet": 10,
+    "commons": 19,
+    "brave_down": "402 CREDIT_EXHAUSTED"
+   },
+   "passed_gate": 2,
+   "scored": 2,
+   "best_score": 2.2,
+   "secs": 5.5,
+   "direction": "a real BIOS/UEFI setup screen showing Boot Mode Legacy/CSM vs UEFI, readable, fills the frame",
+   "candidates": []
+  }
+ ],
+ "round": 1,
+ "status": "nothing-good",
+ "at": "2026-12-16T21:57:45+00:00"
+}
