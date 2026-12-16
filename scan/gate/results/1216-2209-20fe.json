@@ -1,0 +1,40 @@
+{
+ "id": "1216-2209-20fe",
+ "card": "2026-12-17-bios-uefi-v2-fb.png",
+ "round": 1,
+ "mode": "enforce",
+ "at": "2026-12-16T22:10:10+00:00",
+ "checks": {
+  "story": [
+   4,
+   "Direct stakes (viewer's own PC won't boot), tribal PC builders vs Microsoft, company-vs-gamers PSA/fix, not a loser category"
+  ],
+  "subject": [
+   1,
+   "Real BIOS screenshot exists but is small top-right; the Windows logo fills the frame like a logo card and Zack's face is a tiny circle, so nothing reads in half a second"
+  ],
+  "receipt": [
+   1,
+   "The Insider blog quote is readable proof, but the BIOS/UEFI clip proving legacy mode is too small and cluttered at phone size"
+  ],
+  "headline": [
+   2,
+   "Microsoft leads, villain and stakes are clear, all-caps and readable"
+  ],
+  "punch": [
+   1,
+   "High contrast/yellow but busier and more homemade than the clean references; not scroll-stopping next to them"
+  ]
+ },
+ "score": 7.5,
+ "verdict": "maybe",
+ "one_line": "The story stakes are strong, but the BIOS receipt is too small and the Windows logo dominates like a generic logo card, so it will scroll past.",
+ "fixes": [
+  "Box and enlarge the 'Boot Mode Select [Legacy]' BIOS line so it reads as a receipt at phone size",
+  "Replace the big Windows logo with a real PC/hardware or full-frame legacy BIOS screen",
+  "Keep the Microsoft-first headline; it already works"
+ ],
+ "closest_reference": "Our Discord RAM banger (giant logo + one boxed receipt); weaker because its receipt is boxed and readable while this BIOS clip is tiny",
+ "refs": 7,
+ "secs": 145.9
+}
