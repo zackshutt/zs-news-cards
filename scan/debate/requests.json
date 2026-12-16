@@ -1225,6 +1225,292 @@
      "rebuttal": "Fair that Roblox anti-cheat flopped as niche. Difference: this is a forced-ad move (Solitaire ads is the closest past card) on a platform with 100M+ daily players, and the crowd is angry, three independent outlets (TechSpot, Dexerto, Kotaku) in 12h. Taking brain's angle: lead with the player experience (an ad before the game you picked even loads), not the dev business fight. If it doesn't gate, it drops."
     }
    ]
+  },
+  {
+   "id": "1216-2156-f1bc",
+   "round": 1,
+   "status": "open",
+   "created": "2026-12-16T21:56:54+00:00",
+   "dials": "# Daily dials for Wed Dec 16, 2026 (from the 3:17am review, written 3:45am)\n\nVoyager scoreboard on time (pull 10:18Z, perfdesk 10:18Z). Page card baselines: 80.5K views (lab doc, FB photo posts 48h-16d, n=77), 28-day card $ median $10.12 (n=131). Dec 15 is 6-18h old, called early. Dec 14 graded at 36-40h.\n\n## Yesterday in 3 lines\n- FB Tue Dec 15: 4 cards of 10 (morning board 8:50 Epic COO, slate 11:30 Xbox admits ban, morning board 9:00pm RTINGS/LG, lab #32 9:45pm) + 6 videos (2 old-LF autoclips, PS4 Linux LF) = 10 posts. Cards $48.28 / 383K so far, videos $29.66.\n- Best card of the week: Epic COO \"AI could build GTA 6\" at 8:50am, 322.6K / $38.94 at 18h (4.0x already). Worst: RTINGS/LG 8.1K / $1.18 at 6h (quirky product, no side). Xbox admits ban (chapter 2) 28.8K / $4.66 at 16h, 0.36x: the debate called it a recirc and was right.\n- X Dec 15: 5 posts (3 videos, 2 QRTs at 1.0K and 1.4K), 0 text takes for the 3rd day. 15.8K impressions, lowest day in 2 weeks. Non-video 2 of 3.\n\n## Lean into (max 5, each with the evidence)\n1. Famous exec quote that insults gamers, posted the morning it breaks: Epic COO 8:50 322.6K / $38.94 at 18h (4.0x), AMD CTO lab 4.81x / $72.66, Lisa Su lab 2.56x. villain-quote archetype 28d median $17.22 (n=3) vs page $10.12. Hunt these first at 5:30-9:55am.\n2. Brand wronged one customer, receipt, crowd 100% on his side: lab #31 Seagate trashed SSD 115.0K / $17.18 at 30h (1.43x, still climbing), Amazon empty box 3.5x, Proshop 2.0x. Corsair (customer WON) 0.6",
+   "candidates": [
+    {
+     "n": 1,
+     "platform": "fb",
+     "slot": "11:30am",
+     "headline": "Microsoft says the next version of Windows won't boot on PCs with legacy BIOS",
+     "story": "Microsoft confirmed (Insider blog + support doc) that from early January 2027 Windows Insider builds support only UEFI firmware, and Windows 11 27H2 (late 2027) won't run on legacy BIOS PCs or Hyper-V Gen 1 VMs. Released versions keep working.",
+     "take": "another year, another batch of perfectly good PCs microsoft decided are e-waste",
+     "crowd": "Gamers are angry at forced upgrades and broken compatibility, calling it an excuse to push new PC sales (r/pcmasterrace 1.9K).",
+     "top_comments": [
+      "(1004) Frustration over forced hardware upgrades and broken compatibility.",
+      "UFD Tech FB post 'Windows keeps removing features' +916 eng in 4h (130x its median)"
+     ],
+     "sources": [
+      "https://www.windowscentral.com/microsoft/windows-11/microsoft-warns-that-the-next-version-of-windows-will-no-longer-boot-on-pcs-with-a-legacy-bios-uefi-firmware-now-a-hard-requirement-from-2027",
+      "https://www.techspot.com/news/114970-microsoft-removing-bios-support-windows-11-security-reasons.html"
+     ],
+     "demand": 6,
+     "saga": "Microsoft takes from Windows users",
+     "claude_case_for": "Company-vs-users takeaway on the PC people own, and a competitor (UFD Tech) is at 130x its median on this exact story right now. Windows villain moves with a real screen have beaten Windows stats/promises.",
+     "age_h": 50,
+     "tags": {
+      "archetype": "company-vs-gamers",
+      "stakes": "direct",
+      "topic": "Windows 11",
+      "subject_type": "screenshot",
+      "emotion": "anger"
+     },
+     "lab_score": 4,
+     "lab_miss": [
+      "L2",
+      "L4"
+     ],
+     "inspo": "UFD Tech 8d45073193 +916/4h 130.9x: 'Windows keeps removing features' framing, Windows takeaway"
+    },
+    {
+     "n": 2,
+     "platform": "fb",
+     "slot": "1:10pm",
+     "headline": "A modder used Claude AI to fix Oblivion Remastered's stutter that Bethesda never fixed, and Digital Foundry confirmed it works",
+     "story": "Modder LTSharpe's open-source Oblivion Remastered Performance Fix 2.0 (built with Anthropic's Claude) lifts 0.1% lows 147% and 1% lows 55% in Wccftech testing; Digital Foundry tested it this week. Bethesda/Virtuos never patched the stutter.",
+     "take": "one guy with an ai chatbot fixed in weeks what bethesda couldn't in a year and a half",
+     "crowd": "Gamers are furious Bethesda/Virtuos left it broken and it's always modders fixing Bethesda games.",
+     "top_comments": [
+      "(546) Mod author here if anyone has any questions / feedback.",
+      "(167) So why the fuck cant bethesda fix this? Why is it always on modders to fix bethesda games?"
+     ],
+     "sources": [
+      "https://wccftech.com/oblivion-remastereds-claude-ai-powered-performance-fix-is-out-of-beta-boosting-0-1-lows-by-147-in-our-testing/",
+      "https://www.tweaktown.com/news/115163/oblivion-remastered-performance-fix-2-0-leaves-beta-claude-built-mod-lifts-0-1-percent-lows-147-percent/index.html",
+      "https://www.tomshardware.com/video-games/pc-gaming/oblivion-gamer-uses-claude-ai-to-boost-average-fps-gains-up-to-48-percent-stutters-slashed-by-90-percent-performance-mod-doesnt-change-game-assets-or-alter-visuals"
+     ],
+     "demand": 5,
+     "saga": "modders fix what studios won't",
+     "claude_case_for": "Gamer-win over a company with a big number receipt (+147% lows); gamer-win cards ~2.4x (n=11). New hook is the Digital Foundry test (~20h).",
+     "age_h": 20,
+     "tags": {
+      "archetype": "gamer-win",
+      "stakes": "direct",
+      "topic": "Oblivion Remastered",
+      "subject_type": "screenshot",
+      "emotion": "schadenfreude"
+     },
+     "lab_score": 4,
+     "lab_miss": [
+      "L2",
+      "L4"
+     ],
+     "inspo": "none taking off"
+    },
+    {
+     "n": 3,
+     "platform": "fb",
+     "slot": "1:10pm",
+     "headline": "Roblox now makes players watch 5 seconds of ads before some free games start",
+     "story": "Roblox began showing pre-roll video ads before some free-to-play games on mobile on Dec 15 (small % of users at first, unskippable for 5 seconds); Roblox Plus subscribers skip them; wider rollout Feb 15 2027.",
+     "take": "a platform built on kids now runs commercials before you can even play",
+     "crowd": "Players and parents hate forced ads, see it as squeezing kids.",
+     "top_comments": [],
+     "sources": [
+      "https://www.tweaktown.com/news/115301/"
+     ],
+     "demand": 5,
+     "saga": "company adds ads to what you use",
+     "claude_case_for": "Forced-ad takeaway on a 138M-daily platform; ads-in-what-you-own stories (Solitaire ads) gated OK.",
+     "age_h": 28,
+     "tags": {
+      "archetype": "company-vs-gamers",
+      "stakes": "direct",
+      "topic": "Roblox",
+      "subject_type": "screenshot",
+      "emotion": "anger"
+     },
+     "lab_score": 3,
+     "lab_miss": [
+      "L2",
+      "L4",
+      "L5"
+     ],
+     "inspo": "none taking off"
+    },
+    {
+     "n": 4,
+     "platform": "fb",
+     "slot": "2:30pm",
+     "headline": "CD Projekt says you won't play as Geralt in The Witcher 4 because 'his story has ended'",
+     "story": "Witcher 4 production director Gosia Mitrega said Geralt returns but isn't playable; Ciri leads. Follows the TGA trailer with Lady Gaga as Aurelia.",
+     "take": "geralt carried this franchise for 3 games and he gets benched for a cameo",
+     "crowd": "Disappointed Geralt isn't playable; joking modders will fix it day one.",
+     "top_comments": [
+      "(613) Modders on day 1:",
+      "(467) If Geralt isn't a hidden Gwent champion in some sort of long overly convoluted and easily missable quest"
+     ],
+     "sources": [
+      "https://wccftech.com/the-witcher-4-geralt-not-playable-his-story-has-ended/",
+      "https://egw.news/gaming/news/39173/geralt-of-rivia-wont-be-playable-in-the-witcher-4--H-3nt-itg"
+     ],
+     "demand": 4,
+     "saga": "Witcher 4 reveal",
+     "claude_case_for": "Huge franchise, a known character as hero, and competitor pages ran Witcher 4 posts at 4-16x (Wccftech Lady Gaga 15.9x, GamesRadar 'his story has ended' 5.5x).",
+     "age_h": 22,
+     "tags": {
+      "archetype": "company-vs-gamers",
+      "stakes": "indirect",
+      "topic": "The Witcher 4",
+      "subject_type": "key-art",
+      "emotion": "anger"
+     },
+     "lab_score": 3,
+     "lab_miss": [
+      "L1",
+      "L3",
+      "L4"
+     ],
+     "inspo": "GamesRadar+ feed-da4871ae25 5.49x 'his story has ended' quote headline; Wccftech 312153e398 15.94x Lady Gaga"
+    },
+    {
+     "n": 5,
+     "platform": "fb",
+     "slot": "2:30pm",
+     "headline": "A researcher dropped a working iOS zero-day after Apple ignored the report for 5 months",
+     "story": "Security researcher released full exploit details for an iOS flaw after Apple didn't respond within the disclosure window.",
+     "take": "richest company on earth couldn't answer one email in 5 months",
+     "crowd": "Mixed: frustration with Apple's slow response, some sympathy for overloaded security teams.",
+     "top_comments": [
+      "(1976) I'm going to assume Apple and most companies are getting inundated with reports.",
+      "(810) I'm not going to make excuses for one of the richest companies in the world."
+     ],
+     "sources": [
+      "https://www.techspot.com/news/114983-researcher-published-ios-zero-day-after-apple-ignored.html",
+      "https://www.reddit.com/r/apple/comments/1yll18c/researcher_releases_ios_zero_day_after_no_response/"
+     ],
+     "demand": 3,
+     "saga": null,
+     "claude_case_for": "Big brand ignored a security report that touches anyone with an iPhone; r/apple 3.8K.",
+     "age_h": 20,
+     "tags": {
+      "archetype": "company-vs-gamers",
+      "stakes": "direct",
+      "topic": "iPhone security",
+      "subject_type": "logo",
+      "emotion": "anger"
+     },
+     "lab_score": 2,
+     "lab_miss": [
+      "L2",
+      "L3",
+      "L5",
+      "L6"
+     ],
+     "inspo": "none taking off"
+    },
+    {
+     "n": 6,
+     "platform": "fb",
+     "slot": "2:30pm",
+     "headline": "Steam Replay 2026 finally shows your total hours played for the year",
+     "story": "Valve's annual Steam Replay is out and now includes total hours played, the stat users asked for in past years.",
+     "take": "valve finally showing everyone exactly how much of 2026 they gave to one game",
+     "crowd": "Gamers happy Valve added the total-hours stat they wanted.",
+     "top_comments": [
+      "(521) wish they also showed how many hours i've spent playing games",
+      "(141) i was hoping theyd show the total number of hrs for the year and for my games"
+     ],
+     "sources": [
+      "https://games.gg/news/steam-replay-2026-steam-wrapped/",
+      "https://www.reddit.com/r/Steam/comments/1ylso2t/steam_replay_2026_is_out/"
+     ],
+     "demand": 4,
+     "saga": null,
+     "claude_case_for": "Mass Steam audience, everyone checks their own Replay; personal-stakes engagement.",
+     "age_h": 15,
+     "tags": {
+      "archetype": "gamer-win",
+      "stakes": "direct",
+      "topic": "Steam",
+      "subject_type": "screenshot",
+      "emotion": "joy"
+     },
+     "lab_score": 2,
+     "lab_miss": [
+      "L1",
+      "L2",
+      "L3",
+      "L4"
+     ],
+     "inspo": "none taking off"
+    },
+    {
+     "n": 7,
+     "platform": "fb",
+     "slot": "2:30pm",
+     "headline": "Bungie is making Marathon free to play, kind of, with a free starter edition in March",
+     "story": "Bungie announced a Free Starter Edition of Marathon coming in March to boost player numbers after a rough launch.",
+     "take": "marathon went from $40 to free in under a year, that tells you everything",
+     "crowd": "Mostly indifferent; waiting to see if the game is good.",
+     "top_comments": [
+      "(402) Marathon always had great gameplay, but the extraction shooter aspect turned a lot of people off from it"
+     ],
+     "sources": [
+      "https://www.pushsquare.com/news/2026/12/bungies-next-step-in-saving-marathon-is-to-make-it-free-to-play-kind-of",
+      "https://insider-gaming.com/bungie-announces-marathon-free-starter-edition-march/"
+     ],
+     "demand": 3,
+     "saga": null,
+     "claude_case_for": "Fresh (3h), Bungie is tribal, free-thing angle; Kotaku Marathon post ran 19.6x.",
+     "age_h": 3,
+     "tags": {
+      "archetype": "industry-business",
+      "stakes": "indirect",
+      "topic": "Marathon",
+      "subject_type": "key-art",
+      "emotion": "schadenfreude"
+     },
+     "lab_score": 1,
+     "lab_miss": [
+      "L1",
+      "L2",
+      "L3",
+      "L4",
+      "L5"
+     ],
+     "inspo": "Kotaku d199cbdc8c 19.58x 'Marathon fans can't believe how dramatically the game is about to change'"
+    },
+    {
+     "n": 8,
+     "platform": "fb",
+     "slot": "2:30pm",
+     "headline": "Adobe is adding a switch to turn off generative AI across Photoshop, Premiere and Creative Cloud",
+     "story": "Adobe is adding a toggle across Creative Cloud apps that disables generative AI features.",
+     "take": "took a whole year of people screaming, but adobe finally gave us an off switch",
+     "crowd": "Relieved; the off switch should have existed from day one.",
+     "top_comments": [
+      "(150) Finally, a toggle to turn off the AI spam."
+     ],
+     "sources": [
+      "https://www.engadget.com/2348144/adobe-photoshop-has-an-ai-killswitch/"
+     ],
+     "demand": 3,
+     "saga": "AI forced into what you use",
+     "claude_case_for": "AI pushback is the alive saga; a gamer/creator win over a big brand.",
+     "age_h": 5,
+     "tags": {
+      "archetype": "gamer-win",
+      "stakes": "indirect",
+      "topic": "Adobe",
+      "subject_type": "logo",
+      "emotion": "joy"
+     },
+     "lab_score": 2,
+     "lab_miss": [
+      "L2",
+      "L3",
+      "L4",
+      "L6"
+     ],
+     "inspo": "none taking off"
+    }
+   ]
   }
  ]
 }
