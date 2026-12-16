@@ -1,0 +1,40 @@
+{
+ "id": "1216-2204-fb05",
+ "card": "2026-12-17-bios-uefi-fb.png",
+ "round": 1,
+ "mode": "enforce",
+ "at": "2026-12-16T22:06:17+00:00",
+ "checks": {
+  "story": [
+   4,
+   "Gamers/PC builders vs Microsoft, direct stakes (their own PC won't boot, forces a new PC), company-vs-gamers PSA/fix winning kind, and not a loser category"
+  ],
+  "subject": [
+   1,
+   "A real BIOS/UEFI screenshot is hardware proof, but it's cluttered and small at phone size with no famous face or iconic logo filling the frame"
+  ],
+  "receipt": [
+   1,
+   "One readable Microsoft quote proves the UEFI-only claim; the BIOS screen is too busy to count as a clean second receipt at thumbnail size"
+  ],
+  "headline": [
+   2,
+   "Starts with Microsoft, names the villain and the stakes (won't boot on legacy BIOS), and is large and readable"
+  ],
+  "punch": [
+   1,
+   "Quieter, busier, and more homemade than the references; the gray BIOS UI lacks the giant-logo/brand-color or famous-face scroll-stop"
+  ]
+ },
+ "score": 7.5,
+ "verdict": "maybe",
+ "one_line": "The story forces PC owners to upgrade (strong demand), but a cluttered BIOS screenshot and weak visual punch make it scroll past rather than stop.",
+ "fixes": [
+  "swap the BIOS screenshot for a giant Microsoft logo on a dark saturated field or a face/PC-builder image filling the frame",
+  "box the 'only UEFI firmware' quote and the Jan 2027 date as two clean, readable receipt clips",
+  "drop the tombstone emoji and raise contrast/saturation to match the bangers"
+ ],
+ "closest_reference": "our Discord '290.2 MB RAM' banger (giant logo on brand color plus one UI receipt) — weaker, because it relies on a busy BIOS screenshot instead of an iconic face or logo",
+ "refs": 7,
+ "secs": 165.3
+}
