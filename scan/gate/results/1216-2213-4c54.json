@@ -1,0 +1,40 @@
+{
+ "id": "1216-2213-4c54",
+ "card": "2026-12-17-bios-uefi-v3-fb.png",
+ "round": 1,
+ "mode": "enforce",
+ "at": "2026-12-16T22:14:06+00:00",
+ "checks": {
+  "story": [
+   4,
+   "Gamers vs Microsoft, direct stakes (their own PC won't boot), company-vs-gamers PSA, none of the loser categories"
+  ],
+  "subject": [
+   1,
+   "Real BIOS/UEFI screenshot and Windows logo, but no famous face and the toggle detail is small at phone size; it fills the frame rather than leaving clean room for receipts"
+  ],
+  "receipt": [
+   2,
+   "Two readable proof clips: the crossed-out Legacy / GONE 2027 toggle and the Microsoft Insider 'only UEFI firmware' quote"
+  ],
+  "headline": [
+   2,
+   "Leads with Microsoft and the stakes ('won't boot on legacy BIOS'), large all-caps readable at thumbnail size"
+  ],
+  "punch": [
+   1,
+   "Busy multi-element collage (BIOS, logo, quote bubble, NEWS pill, Zack bubble, money icon) reads quieter and more homemade than the clean single-subject bangers"
+  ]
+ },
+ "score": 8.3,
+ "verdict": "maybe",
+ "one_line": "Strong legacy-BIOS stakes, but the cluttered BIOS/quote collage won't scroll-stop like the clean single-subject bangers.",
+ "fixes": [
+  "Make one dominant subject (big UEFI-vs-Legacy toggle or a PC/face) instead of a collage, cropped to read at phone size",
+  "Box the Jan 2027 UEFI-only line as a second readable receipt clip like the Discord banger",
+  "Tighten the headline to lead with Microsoft + 'won't boot' and drop the money-emoji icon and extra bubbles"
+ ],
+ "closest_reference": "Our Discord banger (image 2): weaker, because it uses one giant brand mark plus one boxed receipt while the draft is a busy multi-piece collage.",
+ "refs": 7,
+ "secs": 259.8
+}
