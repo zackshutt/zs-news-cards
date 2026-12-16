@@ -1,6 +1,6 @@
 {
- "at": "2026-12-16T12:22:03+00:00",
- "at_phoenix": "2026-12-16 05:22 MST",
+ "at": "2026-12-16T16:22:05+00:00",
+ "at_phoenix": "2026-12-16 09:22 MST",
  "by": "Voyager-1 webdesk (~/webdesk-src/fbpages.sh)",
  "note": "card_worthy is null: tools/inspo_fb.js has no card-worthy flag of its own; qwen_card_worthy is V1 qwen's call.",
  "pages": [
@@ -8,43 +8,61 @@
    "name": "RammCodes",
    "url": "https://www.facebook.com/rammcodes",
    "posts_read": 23,
-   "median_eng": 417,
+   "median_eng": 424,
    "login_wall": false,
    "error": null,
    "standouts": [
     {
      "url": "https://www.facebook.com/rammcodes/posts/pfbid02rM5neeRegXG1Jaf2qEUfUR69DsucGF2LsW84yrpkRfduEcZkQ4sgCxmb9kGdMowfl",
      "text_head": "Crazy... now you can run Android apps directly on Windows without opening a traditional emulator. \n… See more",
-     "eng": 1992,
-     "multiple_vs_median": 4.78,
+     "eng": 2011,
+     "multiple_vs_median": 4.74,
      "card_worthy": null,
      "qwen_card_worthy": false,
-     "qwen_reason": "Open source hobby project, not real industry news.",
+     "qwen_reason": "Obscure GitHub project, not major tech news.",
      "tags": [
-      "Windows",
       "Android",
+      "Windows",
       "Open Source"
      ],
-     "story": "ApkStart is a hobbyist tool to run Android apps on Windows.",
+     "story": "ApkStart is a new open-source tool for running Android apps on Windows.",
      "queued": false,
      "image_url_local_if_any": "file:///desk/fbimg/7c0530aa20.jpg"
     },
     {
      "url": "https://www.facebook.com/rammcodes/posts/pfbid02dV4z9TUGq9o1ictYoNJX63Xbt9T94F6rqzH8NjG4DdgA2RbwmyfcowC2zBfjcd3Ul",
      "text_head": "Holy sh*t... you can now recreate your videos in the styles of popular YouTube channels. \n… See more",
-     "eng": 1292,
-     "multiple_vs_median": 3.1,
+     "eng": 1311,
+     "multiple_vs_median": 3.09,
      "card_worthy": null,
      "qwen_card_worthy": true,
-     "qwen_reason": "AI video tool sparks debate over YouTube creator jobs.",
+     "qwen_reason": "AI video tool sparks debate on creator economy and copyright.",
      "tags": [
       "AI",
       "YouTube",
-      "Creators"
+      "Creators",
+      "Tech"
      ],
-     "story": "Open-source tool lets users clone viral YouTube video styles using AI.",
+     "story": "New open-source tool recreates viral YouTube video styles using AI.",
      "queued": false,
      "image_url_local_if_any": "file:///desk/fbimg/41913ea71d.jpg"
+    },
+    {
+     "url": "https://www.facebook.com/rammcodes/posts/pfbid02odVahRyxtSjuxZayPrVPqfZ2THWgeHp8YTeQHyyWjZFyVyY8WHiBwDezFycRACvRl",
+     "text_head": "WTF... It's not even been 24 hours since OpenAI launched Skydive, and developers have already cooked an open-source alte",
+     "eng": 1181,
+     "multiple_vs_median": 2.79,
+     "card_worthy": null,
+     "qwen_card_worthy": false,
+     "qwen_reason": "Story is a fake meme, not real news.",
+     "tags": [
+      "AI",
+      "OpenAI",
+      "Open Source"
+     ],
+     "story": "Fake image of an open-source alternative to OpenAI's Skydive.",
+     "queued": true,
+     "image_url_local_if_any": "file:///desk/fbimg/fb84429223.jpg"
     }
    ]
   },
@@ -52,33 +70,49 @@
    "name": "TweakTown",
    "url": "https://www.facebook.com/TweakTown",
    "posts_read": 26,
-   "median_eng": 10,
+   "median_eng": 17,
    "login_wall": false,
    "error": null,
    "standouts": [
     {
      "url": "https://www.facebook.com/TweakTown#img-935147326_1761140962724065_7729488043214",
      "text_head": "Even Until Dawn 2 targets 30 FPS on every PS5, including the Pro. The Pro's upgrades go toward sharper visuals and ray t",
-     "eng": 496,
-     "multiple_vs_median": 49.6,
+     "eng": 700,
+     "multiple_vs_median": 41.18,
      "card_worthy": null,
      "qwen_card_worthy": true,
      "qwen_reason": "PS5 Pro performance controversy sparks debate.",
      "tags": [
       "PS5 Pro",
       "Until Dawn 2",
-      "30 FPS",
-      "Sony"
+      "Gaming News"
      ],
-     "story": "Until Dawn 2 caps at 30 FPS on PS5 Pro, prioritizing visuals over framerate.",
-     "queued": true,
+     "story": "Until Dawn 2 caps at 30 FPS on PS5 Pro, prioritizing visuals.",
+     "queued": false,
      "image_url_local_if_any": "file:///desk/fbimg/32d39a6988.jpg"
+    },
+    {
+     "url": "https://www.facebook.com/TweakTown#img-935958452_1761225682715593_5085858461179",
+     "text_head": "Path of Exile 2 had 958,000 players online at the same time across all platforms, Grinding Gear Games says. \nR… See more",
+     "eng": 471,
+     "multiple_vs_median": 27.71,
+     "card_worthy": null,
+     "qwen_card_worthy": true,
+     "qwen_reason": "Massive player numbers spark debate on game quality.",
+     "tags": [
+      "Path of Exile 2",
+      "gaming news",
+      "player count"
+     ],
+     "story": "Path of Exile 2 hits 958,000 concurrent players, doubling previous records.",
+     "queued": false,
+     "image_url_local_if_any": "file:///desk/fbimg/e5284ff396.jpg"
     },
     {
      "url": "https://www.facebook.com/TweakTown#img-932510214_1761259136045581_4585712214341",
      "text_head": "VODKA v0.7.0 ran GTA VI in the low-to-mid 40s FPS at 4K with ray tracing on an RTX 5080, beating LarpCity's roughly 34 -",
-     "eng": 412,
-     "multiple_vs_median": 41.2,
+     "eng": 448,
+     "multiple_vs_median": 26.35,
      "card_worthy": null,
      "qwen_card_worthy": true,
      "qwen_reason": "RTX 5080 benchmarks and GTA VI PC port performance.",
@@ -88,25 +122,8 @@
       "PC Gaming"
      ],
      "story": "Unofficial VODKA port runs GTA VI at 40+ FPS on RTX 5080.",
-     "queued": true,
+     "queued": false,
      "image_url_local_if_any": "file:///desk/fbimg/dc225a3715.jpg"
-    },
-    {
-     "url": "https://www.facebook.com/TweakTown#img-935958452_1761225682715593_5085858461179",
-     "text_head": "Path of Exile 2 had 958,000 players online at the same time across all platforms, Grinding Gear Games says. \nR… See more",
-     "eng": 325,
-     "multiple_vs_median": 32.5,
-     "card_worthy": null,
-     "qwen_card_worthy": true,
-     "qwen_reason": "Massive success fuels debate on game quality vs hype.",
-     "tags": [
-      "Path of Exile 2",
-      "gaming news",
-      "player count"
-     ],
-     "story": "Path of Exile 2 hits 958,000 concurrent players, doubling its early access record.",
-     "queued": true,
-     "image_url_local_if_any": "file:///desk/fbimg/e5284ff396.jpg"
     }
    ]
   },
@@ -114,62 +131,61 @@
    "name": "VideoCardz",
    "url": "https://www.facebook.com/VideoCardz/",
    "posts_read": 29,
-   "median_eng": 39,
+   "median_eng": 41,
    "login_wall": false,
    "error": null,
    "standouts": [
     {
-     "url": "https://www.facebook.com/VideoCardz/posts/pfbid0V84vadbKNbgxKHwzGZFvoRyaraHDQUySEkZqZ1tiv2Nr3y36osH162DLsdrpL12Ll",
-     "text_head": "Sapphire tells gamers not to wait too long to buy Radeon GPUs \nhttps://videocardz.com/.../sapphire-tells-gamers-not-to..",
-     "eng": 309,
-     "multiple_vs_median": 7.92,
-     "card_worthy": null,
-     "qwen_card_worthy": true,
-     "qwen_reason": "Direct advice on buying AMD GPUs sparks buyer timing debates.",
-     "tags": [
-      "AMD",
-      "GPU Pricing",
-      "Sapphire",
-      "Buying Advice"
-     ],
-     "story": "Sapphire urges gamers to buy Radeon GPUs now instead of waiting.",
-     "queued": false,
-     "image_url_local_if_any": "file:///desk/fbimg/6e48598d4d.jpg"
-    },
-    {
      "url": "https://www.facebook.com/VideoCardz/posts/pfbid028a9ZBVWsiTRbNv6M72nvnwGjeFkwupYY6smVH159MoBDjJf7ECVwPyA9tEXiHtvcl",
      "text_head": "NVIDIA SHIELD 2 appears in YouTube code with 4GB RAM and Android 16 \nhttps://videocardz.com/.../nvidia-shield-2-appears-",
-     "eng": 301,
-     "multiple_vs_median": 7.72,
+     "eng": 350,
+     "multiple_vs_median": 8.54,
      "card_worthy": null,
      "qwen_card_worthy": true,
-     "qwen_reason": "Nvidia hardware leak sparks debate on Android TV future.",
+     "qwen_reason": "Nvidia hardware leak sparks console rivalry debate.",
      "tags": [
       "Nvidia",
       "Shield",
       "Android TV",
-      "Leak"
+      "Leaks"
      ],
-     "story": "NVIDIA SHIELD 2 appears in YouTube code with 4GB RAM and Android 16",
+     "story": "Nvidia Shield 2 spotted in code with 4GB RAM and Android 16.",
      "queued": false,
      "image_url_local_if_any": "file:///desk/fbimg/8e6ab48cf3.jpg"
     },
     {
      "url": "https://www.facebook.com/VideoCardz/posts/pfbid036rYhACf9mhzk4fNQffzu3M2qRkpXCAzMyXpY9hkq6xP5eLsWxCEoGYtCqTyGkgFAl",
      "text_head": "Lenovo Legion Go 2 with Intel Arc G3 Extreme processor leaks ahead of CES 2027 \nhttps://videocardz.com/.../lenovo-legion",
-     "eng": 276,
-     "multiple_vs_median": 7.08,
+     "eng": 277,
+     "multiple_vs_median": 6.76,
      "card_worthy": null,
      "qwen_card_worthy": false,
-     "qwen_reason": "Speculation, not real news or confirmed event.",
+     "qwen_reason": "Speculative leak, not confirmed real news.",
      "tags": [
       "Lenovo",
       "Intel Arc",
-      "Rumors"
+      "Leaks"
      ],
-     "story": "Unconfirmed Lenovo Legion Go 2 leaks with Intel Arc G3 Extreme.",
+     "story": "Lenovo Legion Go 2 with Intel Arc G3 Extreme rumored for CES 2027.",
      "queued": false,
      "image_url_local_if_any": "file:///desk/fbimg/b50100f2ad.jpg"
+    },
+    {
+     "url": "https://www.facebook.com/VideoCardz/posts/pfbid0F8xvVRBANdMrLp6AynGYSmmsV6T93TaxX9JRtXzqr3LyqApaGqwsqveXG7J4QZW6l",
+     "text_head": "ASUS confirms “next-generation graphics cards” for CES 2027 ROG event \nhttps://videocardz.com/.../asus-confirms-next-gen",
+     "eng": 174,
+     "multiple_vs_median": 4.24,
+     "card_worthy": null,
+     "qwen_card_worthy": false,
+     "qwen_reason": "It is a teaser, not real news or a specific product reveal.",
+     "tags": [
+      "ASUS",
+      "CES 2027",
+      "Teaser"
+     ],
+     "story": "ASUS confirms a ROG event at CES 2027 but reveals no specific hardware.",
+     "queued": false,
+     "image_url_local_if_any": "file:///desk/fbimg/52910567b7.jpg"
     }
    ]
   },
@@ -177,95 +193,114 @@
    "name": "UFD Tech",
    "url": "https://www.facebook.com/UFDTech",
    "posts_read": 17,
-   "median_eng": 5,
+   "median_eng": 7,
    "login_wall": false,
    "error": null,
-   "standouts": []
+   "standouts": [
+    {
+     "url": "https://www.facebook.com/UFDTech/posts/pfbid0wVSsNnuCG6G7wvPmPmgqCpMrraD88ANrhK4XpsCboigDZbWmM2nYqJWAxXtBEZMFl",
+     "text_head": "Windows keeps removing features.… See more",
+     "eng": 285,
+     "multiple_vs_median": 40.71,
+     "card_worthy": null,
+     "qwen_card_worthy": true,
+     "qwen_reason": "Windows removing legacy BIOS support sparks debate.",
+     "tags": [
+      "Windows",
+      "BIOS",
+      "PC Hardware",
+      "Microsoft"
+     ],
+     "story": "Windows update removes legacy BIOS launcher, forcing UEFI-only boot.",
+     "queued": true,
+     "image_url_local_if_any": "file:///desk/fbimg/8d45073193.jpg"
+    }
+   ]
   },
   {
    "name": "Meme Extreme",
    "url": "https://www.facebook.com/memeextremeofficial",
    "posts_read": 22,
-   "median_eng": 190,
+   "median_eng": 181,
    "login_wall": false,
    "error": null,
    "standouts": [
     {
-     "url": "https://www.facebook.com/memeextremeofficial/posts/pfbid02YWRhxa4qK32vrPBEKLUtCr5AX1ZewS5WtQ2eRwCsei3i96C2zkT3HUW4jX1VxHgPl",
-     "text_head": "Lady Gaga is taking on the role of a vampire villain in The Witcher 4 after the latest trailer revealed her character, A",
-     "eng": 7141,
-     "multiple_vs_median": 37.58,
-     "card_worthy": null,
-     "qwen_card_worthy": false,
-     "qwen_reason": "Celebrity casting news, not hardware or pricing.",
-     "tags": [
-      "witcher 4",
-      "lady gaga",
-      "casting"
-     ],
-     "story": "Lady Gaga cast as vampire villain in The Witcher 4 trailer.",
-     "queued": false,
-     "image_url_local_if_any": "file:///desk/fbimg/c17e1b3fec.jpg"
-    },
-    {
      "url": "https://www.facebook.com/memeextremeofficial/posts/pfbid029xdpsd7g5soDVsfgcfo37kpNBLx8nZmtps6s1b5iUaiGXtB3j5n11J58rqdw6tjQl",
      "text_head": "CD Projekt Red is making changes to its language options in The Witcher 4, removing Russian dubbing and adding full Ukra",
-     "eng": 2231,
-     "multiple_vs_median": 11.74,
+     "eng": 2477,
+     "multiple_vs_median": 13.69,
      "card_worthy": null,
      "qwen_card_worthy": true,
-     "qwen_reason": "Major studio, Russian/Ukraine controversy, high engagement.",
+     "qwen_reason": "Major studio decision sparking political debate.",
      "tags": [
       "Witcher 4",
-      "CDPR",
+      "CD Projekt Red",
       "Geopolitics"
      ],
      "story": "CD Projekt Red removes Russian dubbing and adds Ukrainian voice acting for The Witcher 4.",
-     "queued": true,
+     "queued": false,
      "image_url_local_if_any": "file:///desk/fbimg/96294bd826.jpg"
     },
     {
      "url": "https://www.facebook.com/memeextremeofficial/posts/pfbid035gQBiyLtJvtPoQj2nMbqANwE5QmAYJHcjBPGYEwGzSb2AGx4vNaajmA74dZNLXEvl",
      "text_head": "What Asmongold believes is the forced inclusion of woke ideology in modern video games is making him feel suffocated \n… ",
-     "eng": 2157,
-     "multiple_vs_median": 11.35,
+     "eng": 2402,
+     "multiple_vs_median": 13.27,
      "card_worthy": null,
      "qwen_card_worthy": true,
-     "qwen_reason": "Asmongold's anti-woke stance drives massive PC gaming debate.",
+     "qwen_reason": "Asmongold's anti-woke stance drives high engagement in gaming.",
      "tags": [
       "Asmongold",
-      "gaming culture",
-      "woke"
+      "Gaming Culture",
+      "Woke",
+      "Controversy"
      ],
-     "story": "Asmongold claims forced inclusion of woke ideology in modern video games makes him feel suffocated.",
-     "queued": true,
+     "story": "Asmongold claims forced woke ideology in modern video games makes him feel suffocated.",
+     "queued": false,
      "image_url_local_if_any": "file:///desk/fbimg/145042d4ee.jpg"
+    },
+    {
+     "url": "https://www.facebook.com/memeextremeofficial/posts/pfbid02AD3xqcP2U6LGmyRuPVc54oqBcTMzQws9CCaLCynipq2s48epsUCjJ5RyD8GMqiwxl",
+     "text_head": "Tomb Raider developer Crystal Dynamics is working on a new Lord of the Rings game with Legolas as the main character \n… ",
+     "eng": 2147,
+     "multiple_vs_median": 11.86,
+     "card_worthy": null,
+     "qwen_card_worthy": false,
+     "qwen_reason": "Purely gaming news, no hardware or tech angle.",
+     "tags": [
+      "gaming",
+      "lord of the rings"
+     ],
+     "story": "Crystal Dynamics developing a Legolas-centric Lord of the Rings game.",
+     "queued": true,
+     "image_url_local_if_any": "file:///desk/fbimg/08975455f7.jpg"
     }
    ]
   },
   {
    "name": "eTeknix.com",
    "url": "https://www.facebook.com/eTeknix",
-   "posts_read": 26,
-   "median_eng": 7.5,
+   "posts_read": 24,
+   "median_eng": 8.5,
    "login_wall": false,
    "error": null,
    "standouts": [
     {
      "url": "https://www.facebook.com/eTeknix#img-937525962_1043452894711719_6150325574046",
      "text_head": "Saros Has Sold Fewer Than 600,000 Copies in Eight Months \n… See more",
-     "eng": 175,
-     "multiple_vs_median": 23.33,
+     "eng": 204,
+     "multiple_vs_median": 24.0,
      "card_worthy": null,
      "qwen_card_worthy": true,
-     "qwen_reason": "PC game sales flop sparks debate on pricing and quality.",
+     "qwen_reason": "PC game sales flop sparks debate on pricing.",
      "tags": [
-      "PC Gaming",
-      "Sales Data",
-      "Game Industry"
+      "gaming",
+      "sales",
+      "pc"
      ],
-     "story": "Saros underperformed with <600k sales, fueling price/quality arguments.",
-     "queued": true,
+     "story": "Saros game sales underperform at 600k copies in eight months.",
+     "queued": false,
      "image_url_local_if_any": "file:///desk/fbimg/3c7da1a9a1.jpg"
     }
    ]
@@ -274,7 +309,7 @@
    "name": "It's FOSS",
    "url": "https://www.facebook.com/itsfoss",
    "posts_read": 21,
-   "median_eng": 565,
+   "median_eng": 568,
    "login_wall": false,
    "error": null,
    "standouts": [
@@ -282,16 +317,17 @@
      "url": "https://www.facebook.com/itsfoss/posts/pfbid0u7QTWcv4oZ62AsvrzM1eFGPMCjtc9pyzUhTxAUWzbHYCsgZ5pbKibrEZrvUaFgvzl",
      "text_head": "LibreOffice is gaining serious momentum as Europe looks to reduce its dependence on US tech giants. \n… See more",
      "eng": 6679,
-     "multiple_vs_median": 11.82,
+     "multiple_vs_median": 11.76,
      "card_worthy": null,
      "qwen_card_worthy": true,
-     "qwen_reason": "EU anti-US tech pivot directly impacts PC hardware and software.",
+     "qwen_reason": "LibreOffice surge ties to US tech rivalry and open-source adoption.",
      "tags": [
       "LibreOffice",
-      "EU",
-      "Open Source"
+      "Europe",
+      "Open Source",
+      "US Tech"
      ],
-     "story": "LibreOffice sees surge in downloads and donations as Europe reduces US tech reliance.",
+     "story": "LibreOffice downloads and donations surge as Europe reduces US tech dependence.",
      "queued": false,
      "image_url_local_if_any": "file:///desk/fbimg/26913f2989.jpg"
     },
@@ -299,33 +335,34 @@
      "url": "https://www.facebook.com/itsfoss/posts/pfbid0LA7qcVfDZubX4SeT16CiuLTaQNDgr5h7TiwxGzbU3hobiiDSP5dBRvWK3RU8C9Hhl",
      "text_head": "Linus Torvalds has finally fixed a Wi-Fi issue that plagued his Dell XPS 13 for years by simply changing a driver settin",
      "eng": 4373,
-     "multiple_vs_median": 7.74,
+     "multiple_vs_median": 7.7,
      "card_worthy": null,
      "qwen_card_worthy": true,
-     "qwen_reason": "Linux hardware wars: Torvalds vs Dell Wi-Fi.",
+     "qwen_reason": "Linux hardware driver fix sparks debate.",
      "tags": [
       "Linux",
       "Dell",
-      "Hardware",
-      "Linus Torvalds"
+      "Drivers",
+      "Hardware"
      ],
-     "story": "Linus Torvalds fixed his Dell XPS Wi-Fi by toggling a driver setting.",
+     "story": "Linus Torvalds fixed his Dell XPS Wi-Fi by changing a driver setting.",
      "queued": false,
      "image_url_local_if_any": "file:///desk/fbimg/c8455cb053.jpg"
     },
     {
      "url": "https://www.facebook.com/itsfoss/posts/pfbid0dokC5LRu1n7i7HZEV1V8VfBmeFYjeC7MyK315QXdcadkPzWhZRAJBfbY6iiNzDhTl",
      "text_head": "Is this the beginning of the end for VirtualBox? \n… See more",
-     "eng": 3431,
-     "multiple_vs_median": 6.07,
+     "eng": 3642,
+     "multiple_vs_median": 6.41,
      "card_worthy": null,
      "qwen_card_worthy": false,
      "qwen_reason": "VirtualBox is Linux software, not PC hardware or gaming.",
      "tags": [
       "Linux",
-      "VirtualBox"
+      "VirtualBox",
+      "Open Source"
      ],
-     "story": "VirtualBox development slows as engineers leave, raising doubts about its future.",
+     "story": "VirtualBox development slows and key engineers leave, casting doubt on its future.",
      "queued": false,
      "image_url_local_if_any": "file:///desk/fbimg/eb99655f38.jpg"
     }
@@ -335,15 +372,15 @@
    "name": "Dexerto",
    "url": "https://www.facebook.com/Dexerto",
    "posts_read": 28,
-   "median_eng": 156,
+   "median_eng": 175.5,
    "login_wall": false,
    "error": null,
    "standouts": [
     {
      "url": "https://www.facebook.com/Dexerto/posts/pfbid0zWHuFGENaf4e7AnMidbHYJaVzWui3vB71LKHAJ5366JwfRDWAhN51BDT25Uop4Tel",
      "text_head": "PewDiePie and Marzia's dog Edgar has died aged 16… See more",
-     "eng": 2682,
-     "multiple_vs_median": 17.19,
+     "eng": 19316,
+     "multiple_vs_median": 110.06,
      "card_worthy": null,
      "qwen_card_worthy": false,
      "qwen_reason": "Celebrity news, not PC hardware or tech.",
@@ -351,103 +388,104 @@
       "PewDiePie",
       "Celebrity"
      ],
-     "story": "PewDiePie's dog Edgar has died at age 16.",
-     "queued": true,
+     "story": "PewDiePie's dog Edgar has died.",
+     "queued": false,
      "image_url_local_if_any": "file:///desk/fbimg/614642c95d.jpg"
     },
     {
      "url": "https://www.facebook.com/Dexerto#img-930148821_1472319748402807_9196860623077",
      "text_head": "YouTube is being forced to refund millions to Premium subscribers after hiking prices without users’ permission… See mor",
-     "eng": 1796,
-     "multiple_vs_median": 11.51,
+     "eng": 2034,
+     "multiple_vs_median": 11.59,
      "card_worthy": null,
      "qwen_card_worthy": true,
-     "qwen_reason": "Big tech price hikes spark immediate audience outrage.",
+     "qwen_reason": "Big tech price hike controversy sparks immediate audience debate.",
      "tags": [
-      "Big Tech",
-      "Subscription Prices",
-      "Consumer Rights"
+      "YouTube",
+      "Price Hike",
+      "Refund",
+      "Big Tech"
      ],
-     "story": "YouTube faces refund demands after raising Premium prices without user consent.",
-     "queued": true,
+     "story": "YouTube forced to refund Premium subscribers after unauthorized price hikes.",
+     "queued": false,
      "image_url_local_if_any": "file:///desk/fbimg/650a0190a4.jpg"
     },
     {
-     "url": "https://www.facebook.com/Dexerto#img-936295708_1773968021399561_9368612051961",
-     "text_head": "Banned Smash Bros player Collin ‘Sweets’ Boldizsar has been found guilty of murdering his mother in 2022… See more",
-     "eng": 1340,
-     "multiple_vs_median": 8.59,
+     "url": "https://www.facebook.com/Dexerto#img-938503801_1791498836313251_8413788752256",
+     "text_head": "Tim Sweeney has hit back at a petition demanding his removal as Epic Games CEO… See more",
+     "eng": 1175,
+     "multiple_vs_median": 6.7,
      "card_worthy": null,
-     "qwen_card_worthy": false,
-     "qwen_reason": "Murder is not PC hardware, gaming news, or tech.",
+     "qwen_card_worthy": true,
+     "qwen_reason": "Epic CEO backlash over AI fuels debate.",
      "tags": [
-      "crime",
-      "smash bros",
-      "esports"
+      "Epic Games",
+      "Tim Sweeney",
+      "AI",
+      "Fortnite"
      ],
-     "story": "Smash Bros player Collin Boldizsar convicted of murdering his mother.",
+     "story": "Tim Sweeney responds to 24k+ petition demanding his removal over Fortnite AI backlash.",
      "queued": false,
-     "image_url_local_if_any": "file:///desk/fbimg/b8196fd1a5.jpg"
+     "image_url_local_if_any": "file:///desk/fbimg/df5befab4c.jpg"
     }
    ]
   },
   {
    "name": "IGN",
    "url": "https://www.facebook.com/ign",
-   "posts_read": 23,
-   "median_eng": 367,
+   "posts_read": 26,
+   "median_eng": 396,
    "login_wall": false,
    "error": null,
    "standouts": [
     {
-     "url": "https://www.facebook.com/ign/posts/pfbid024wLShZUZRSwnhsNehWc188L647722hxiPALhBMtfMbgPVwywQF1JZzPmGPmUpUsl",
-     "text_head": "Avengers: Doomsday has debuted at 51% on Rotten Tomatoes, making it the lowest-rated Avengers movie.",
-     "eng": 9155,
-     "multiple_vs_median": 24.95,
+     "url": "https://www.facebook.com/ign#img-935770046_2721460368325838_8519863811459",
+     "text_head": "There's a little Easter Egg tucked away in the credits of the official release of GTA 6's song from the Real Dimez. Lead",
+     "eng": 3685,
+     "multiple_vs_median": 9.31,
      "card_worthy": null,
      "qwen_card_worthy": false,
-     "qwen_reason": "Movie news is explicitly excluded from the allowed topics.",
+     "qwen_reason": "Celebrity news, not hardware or industry news.",
      "tags": [
-      "movies",
-      "marvel"
+      "GTA 6",
+      "Music",
+      "Pop Culture"
      ],
-     "story": "Avengers: Doomsday has a 51% Rotten Tomatoes score.",
-     "queued": false,
-     "image_url_local_if_any": "file:///desk/fbimg/bb52084da8.jpg"
+     "story": "GTA 6 song credits list character Jason Duval as a lyricist.",
+     "queued": true,
+     "image_url_local_if_any": "file:///desk/fbimg/7820d956b9.jpg"
     },
     {
      "url": "https://www.facebook.com/ign#img-939138867_2599693090551232_2982259226020",
      "text_head": "Batman: Knightfall Part 1: Knightfall is easily one of the strongest DC animated movies to come along in years, which ma",
-     "eng": 1439,
-     "multiple_vs_median": 3.92,
+     "eng": 1907,
+     "multiple_vs_median": 4.82,
      "card_worthy": null,
      "qwen_card_worthy": false,
      "qwen_reason": "Movie review, not PC hardware or tech news.",
      "tags": [
-      "Batman",
-      "DC",
-      "Review"
+      "movies",
+      "dc"
      ],
-     "story": "IGN reviews Batman: Knightfall Part 2 with a 6/10 score.",
-     "queued": true,
+     "story": "Batman: Knightfall Part 2 review.",
+     "queued": false,
      "image_url_local_if_any": "file:///desk/fbimg/d2f93db69c.jpg"
     },
     {
-     "url": "https://www.facebook.com/ign#img-929976238_2196756877586735_1866797757029",
-     "text_head": "Marvel Studios boss Kevin Feige has said he's open to bringing James Gunn back to direct more Marvel movies after he exi",
-     "eng": 963,
-     "multiple_vs_median": 2.62,
+     "url": "https://www.facebook.com/ign#img-933671017_939928572447407_78209780002033",
+     "text_head": "Robert Downey Jr. changed his Doctor Doom accent halfway through shooting Avengers: Doomsday after hearing a hotel worke",
+     "eng": 1235,
+     "multiple_vs_median": 3.12,
      "card_worthy": null,
      "qwen_card_worthy": false,
-     "qwen_reason": "Movie news, not PC hardware or tech.",
+     "qwen_reason": "Celebrity and movie news, not PC hardware or tech.",
      "tags": [
-      "Marvel",
-      "James Gunn",
-      "Kevin Feige"
+      "movies",
+      "celebrity"
      ],
-     "story": "Kevin Feige open to James Gunn directing Marvel movies.",
-     "queued": false,
-     "image_url_local_if_any": "file:///desk/fbimg/f5c76b8644.jpg"
+     "story": "Robert Downey Jr. changed his Doctor Doom accent for Avengers: Doomsday.",
+     "queued": true,
+     "image_url_local_if_any": "file:///desk/fbimg/5a3d2e0eca.jpg"
     }
    ]
   },
@@ -455,59 +493,58 @@
    "name": "PC Gamer",
    "url": "https://www.facebook.com/pcgamermagazine",
    "posts_read": 23,
-   "median_eng": 55,
+   "median_eng": 62,
    "login_wall": false,
    "error": null,
    "standouts": [
     {
+     "url": "https://www.facebook.com/pcgamermagazine#img-938076742_5004082883200294_5152476879860",
+     "text_head": "Epic Games exec says GTA 6-style games are 'not out of the reach of AI,' humans are only needed for 'validation of fun' ",
+     "eng": 889,
+     "multiple_vs_median": 14.34,
+     "card_worthy": null,
+     "qwen_card_worthy": true,
+     "qwen_reason": "AI game dev controversy hits PC gaming hard.",
+     "tags": [
+      "AI",
+      "Gaming",
+      "Controversy"
+     ],
+     "story": "Epic exec claims AI can make GTA 6-style games with humans only for validation.",
+     "queued": false,
+     "image_url_local_if_any": "file:///desk/fbimg/7e27ae29f2.jpg"
+    },
+    {
      "url": "https://www.facebook.com/pcgamermagazine/posts/pfbid0uBE9uiLBJ8QNE3qHFUw7wwGUUCUaonYBHiqyzoUXHE5JCLKqK4bfvURG6MMeS9ztl",
      "text_head": "Knights of the Old Republic Remake no longer based on D&D mechanics, but 'it's still party-based, it's still tactical' |",
-     "eng": 873,
-     "multiple_vs_median": 15.87,
+     "eng": 876,
+     "multiple_vs_median": 14.13,
      "card_worthy": null,
      "qwen_card_worthy": false,
-     "qwen_reason": "Pure game news; misses hardware, pricing, and big tech angles.",
+     "qwen_reason": "Pure game news, no hardware or tech angle.",
      "tags": [
       "Star Wars",
       "KOTOR",
-      "Game News"
+      "Remake"
      ],
-     "story": "Knights of the Old Republic remake changes D&D mechanics to tactical combat.",
+     "story": "KOTOR remake shifts from D&D mechanics to tactical party-based combat.",
      "queued": false,
      "image_url_local_if_any": "file:///desk/fbimg/d24683d3d4.jpg"
     },
     {
-     "url": "https://www.facebook.com/pcgamermagazine#img-938076742_5004082883200294_5152476879860",
-     "text_head": "Epic Games exec says GTA 6-style games are 'not out of the reach of AI,' humans are only needed for 'validation of fun' ",
-     "eng": 675,
-     "multiple_vs_median": 12.27,
-     "card_worthy": null,
-     "qwen_card_worthy": true,
-     "qwen_reason": "AI game dev controversy hits PC gaming and tech hard.",
-     "tags": [
-      "AI",
-      "Gaming",
-      "Epic Games",
-      "GTA 6"
-     ],
-     "story": "Epic exec claims AI can make GTA 6-style games, humans only for fun validation.",
-     "queued": true,
-     "image_url_local_if_any": "file:///desk/fbimg/7e27ae29f2.jpg"
-    },
-    {
      "url": "https://www.facebook.com/pcgamermagazine#img-933424688_1583922043457950_1097218829379",
      "text_head": "Larian Studios will reveal the first gameplay footage of Divinity at PAX East in April next year. In the studio's first ",
-     "eng": 604,
-     "multiple_vs_median": 10.98,
+     "eng": 631,
+     "multiple_vs_median": 10.18,
      "card_worthy": null,
      "qwen_card_worthy": false,
-     "qwen_reason": "Pure meme and joke, not real news or industry event.",
+     "qwen_reason": "It is a meme, not real news or a serious event.",
      "tags": [
       "meme",
       "larian",
-      "pax"
+      "divinity"
      ],
-     "story": "Joke post about Larian Studios' PAX East announcement.",
+     "story": "Larian Studios founder Swen Vincke is jokingly sniffing lizard semen before a Divinity announcement.",
      "queued": false,
      "image_url_local_if_any": "file:///desk/fbimg/874c295ff7.jpg"
     }
@@ -517,7 +554,7 @@
    "name": "Tom's Hardware",
    "url": "https://www.facebook.com/tomshardware",
    "posts_read": 27,
-   "median_eng": 10,
+   "median_eng": 8,
    "login_wall": false,
    "error": null,
    "standouts": []
@@ -526,21 +563,21 @@
    "name": "Wccftech",
    "url": "https://www.facebook.com/wccftech",
    "posts_read": 27,
-   "median_eng": 1107,
+   "median_eng": 879,
    "login_wall": false,
    "error": null,
    "standouts": [
     {
      "url": "https://www.facebook.com/wccftech#img-939049120_2997529723913849_8033946659931",
      "text_head": "Lady Gaga has opened up about playing Aurelia Vanderhoof, a Nilfgaardian governor and secret monster, in The Witcher 4. ",
-     "eng": 22515,
-     "multiple_vs_median": 20.34,
+     "eng": 22630,
+     "multiple_vs_median": 25.75,
      "card_worthy": null,
      "qwen_card_worthy": false,
-     "qwen_reason": "Celebrity casting news, not hardware or pricing.",
+     "qwen_reason": "Celebrity casting news, not hardware, pricing, or tech industry conflict.",
      "tags": [
       "Lady Gaga",
-      "Witcher 4",
+      "The Witcher 4",
       "Casting"
      ],
      "story": "Lady Gaga discusses her role as a Nilfgaardian governor in The Witcher 4.",
@@ -550,35 +587,35 @@
     {
      "url": "https://www.facebook.com/wccftech#img-936173338_2249406895654523_7674785291673",
      "text_head": "The buyer took advantage of an apparent pricing error on Amazon, which briefly listed the PCs for $155.29.… See more",
-     "eng": 16037,
-     "multiple_vs_median": 14.49,
+     "eng": 16038,
+     "multiple_vs_median": 18.25,
      "card_worthy": null,
      "qwen_card_worthy": false,
-     "qwen_reason": "RTX 5070 does not exist yet; this is fake news.",
+     "qwen_reason": "Story is factually false; RTX 5070 does not exist.",
      "tags": [
       "fake news",
-      "ASUS",
-      "pricing error"
+      "PC hardware",
+      "Amazon"
      ],
-     "story": "Image claims a pricing glitch sold non-existent RTX 5070 PCs for $155.",
+     "story": "Amazon glitch allegedly sold fake RTX 5070 PCs for $155.",
      "queued": false,
      "image_url_local_if_any": "file:///desk/fbimg/0fe10e1362.jpg"
     },
     {
      "url": "https://www.facebook.com/wccftech#img-938200015_1959627148748429_7338213518527",
      "text_head": "As the ongoing DRAM shortage continues to wreak havoc on the consumer electronics industry, a Chinese startup is betting",
-     "eng": 11207,
-     "multiple_vs_median": 10.12,
+     "eng": 11208,
+     "multiple_vs_median": 12.75,
      "card_worthy": null,
      "qwen_card_worthy": true,
-     "qwen_reason": "Chinese tech dominance and DRAM market disruption sparks debate.",
+     "qwen_reason": "China DRAM tech disrupts Western monopoly.",
      "tags": [
       "DRAM",
       "China",
       "Memory",
-      "Hardware"
+      "Geopolitics"
      ],
-     "story": "Chinese startup claims 2D memory chips could disrupt DRAM market with 99% less energy.",
+     "story": "Chinese startup claims 2D memory chips could disrupt DRAM market.",
      "queued": false,
      "image_url_local_if_any": "file:///desk/fbimg/c2af95aba6.jpg"
     }
@@ -588,7 +625,7 @@
    "name": "Insider Gaming",
    "url": "https://www.facebook.com/InsiderGamingNews",
    "posts_read": 26,
-   "median_eng": 2.5,
+   "median_eng": 3,
    "login_wall": false,
    "error": null,
    "standouts": []
@@ -596,8 +633,8 @@
   {
    "name": "The Verge",
    "url": "https://www.facebook.com/verge",
-   "posts_read": 28,
-   "median_eng": 7,
+   "posts_read": 25,
+   "median_eng": 6,
    "login_wall": false,
    "error": null,
    "standouts": []
@@ -606,33 +643,15 @@
    "name": "Kotaku",
    "url": "https://www.facebook.com/kotaku",
    "posts_read": 25,
-   "median_eng": 19,
+   "median_eng": 21,
    "login_wall": false,
    "error": null,
    "standouts": [
     {
-     "url": "https://www.facebook.com/kotaku/posts/pfbid02QFydtgaC83DbHyksxdBRo9BXwEMFZQoCWoaCeyn35tMcERKiKnyi6VdFYARqwGdSl",
-     "text_head": "Overwatch Says ‘Love Wins’ As Tracer Gets Engaged And A New Hero Comes Out As Queer \n https://l.kotaku.com/pssB7d",
-     "eng": 1581,
-     "multiple_vs_median": 83.21,
-     "card_worthy": null,
-     "qwen_card_worthy": true,
-     "qwen_reason": "Queer representation in Overwatch sparks intense community debate.",
-     "tags": [
-      "Overwatch",
-      "Representation",
-      "Gaming News",
-      "Blizzard"
-     ],
-     "story": "Overwatch announces Tracer's engagement to Lena Oxton and a new queer hero.",
-     "queued": false,
-     "image_url_local_if_any": "file:///desk/fbimg/27db1c98e4.jpg"
-    },
-    {
      "url": "https://www.facebook.com/kotaku/posts/pfbid0KPzrPrPNLvubTNuVExiWg92TFcL7GazSgsoQwfCT2FFAPNFZqYZEE44bWxaaTwyZl",
      "text_head": "Avengers: Doomsday Is The Worst Reviewed Avengers Movie By A Lot \n https://l.kotaku.com/jjfqLn",
-     "eng": 1118,
-     "multiple_vs_median": 58.84,
+     "eng": 1188,
+     "multiple_vs_median": 56.57,
      "card_worthy": null,
      "qwen_card_worthy": false,
      "qwen_reason": "Movie news, not PC hardware or tech industry news.",
@@ -640,26 +659,43 @@
       "movies",
       "marvel"
      ],
-     "story": "Avengers: Doomsday receives negative reviews.",
+     "story": "Avengers: Doomsday receives the worst reviews in the franchise.",
      "queued": false,
      "image_url_local_if_any": "file:///desk/fbimg/467b0fd138.jpg"
     },
     {
-     "url": "https://www.facebook.com/kotaku#img-936088629_1515275273807412_3061121332080",
-     "text_head": "Final Fantasy Brave Exvius Developer Comes Crawling Back To Game Development After $85 Million In Crypto Investing Losse",
-     "eng": 806,
-     "multiple_vs_median": 42.42,
+     "url": "https://www.facebook.com/kotaku#img-934979157_1515934217074851_4569208323977",
+     "text_head": "Nvidia Stock Plummets Even Further After Reports Jensen Huang Had Yet More Affairs \n https://l.kotaku.com/nffdRI",
+     "eng": 224,
+     "multiple_vs_median": 10.67,
      "card_worthy": null,
      "qwen_card_worthy": false,
-     "qwen_reason": "Not PC hardware or big tech company news.",
+     "qwen_reason": "Story is a false rumor/meme, not real news.",
      "tags": [
-      "gaming",
-      "crypto",
-      "mobile"
+      "Nvidia",
+      "Jensen Huang",
+      "Stock"
      ],
-     "story": "Square Enix returns to game dev after losing $85M in crypto.",
-     "queued": false,
-     "image_url_local_if_any": "file:///desk/fbimg/9c4550b56b.jpg"
+     "story": "False report claiming Nvidia stock dropped due to Jensen Huang's affairs.",
+     "queued": true,
+     "image_url_local_if_any": "file:///desk/fbimg/4a28181cea.jpg"
+    },
+    {
+     "url": "https://www.facebook.com/kotaku#img-937401542_1515364567131816_8374806482083",
+     "text_head": "Someone Had To Go Through A Lot Of Pain To Make Drunken Goddess Reflux ",
+     "eng": 195,
+     "multiple_vs_median": 9.29,
+     "card_worthy": null,
+     "qwen_card_worthy": false,
+     "qwen_reason": "Anime art post, not PC hardware or tech news.",
+     "tags": [
+      "anime",
+      "art",
+      "kotaku"
+     ],
+     "story": "Kotaku shares fan art of a character from Drunken Goddess Reflux.",
+     "queued": true,
+     "image_url_local_if_any": "file:///desk/fbimg/5efc28152c.jpg"
     }
    ]
   }
@@ -667,102 +703,75 @@
  "totals": {
   "pages": 15,
   "pages_read": 15,
-  "posts_read": 371,
-  "standouts": 30,
-  "newly_queued": 10,
+  "posts_read": 369,
+  "standouts": 32,
+  "newly_queued": 7,
   "qwen_card_worthy": 15,
   "login_wall": false
  },
  "newly_queued": [
   {
-   "id": "32d39a6988",
-   "page": "TweakTown",
-   "url": "https://www.facebook.com/TweakTown#img-935147326_1761140962724065_7729488043214",
-   "eng": 496,
-   "ratio": 49.6,
-   "qwen_card_worthy": true,
-   "story": "Until Dawn 2 caps at 30 FPS on PS5 Pro, prioritizing visuals over framerate."
-  },
-  {
-   "id": "dc225a3715",
-   "page": "TweakTown",
-   "url": "https://www.facebook.com/TweakTown#img-932510214_1761259136045581_4585712214341",
-   "eng": 412,
-   "ratio": 41.2,
-   "qwen_card_worthy": true,
-   "story": "Unofficial VODKA port runs GTA VI at 40+ FPS on RTX 5080."
-  },
-  {
-   "id": "e5284ff396",
-   "page": "TweakTown",
-   "url": "https://www.facebook.com/TweakTown#img-935958452_1761225682715593_5085858461179",
-   "eng": 325,
-   "ratio": 32.5,
-   "qwen_card_worthy": true,
-   "story": "Path of Exile 2 hits 958,000 concurrent players, doubling its early access record."
-  },
-  {
-   "id": "96294bd826",
-   "page": "Meme Extreme",
-   "url": "https://www.facebook.com/memeextremeofficial/posts/pfbid029xdpsd7g5soDVsfgcfo37kpNBLx8nZmtps6s1b5iUaiGXtB3j5n11J58rqdw6tjQl",
-   "eng": 2231,
-   "ratio": 11.74,
-   "qwen_card_worthy": true,
-   "story": "CD Projekt Red removes Russian dubbing and adds Ukrainian voice acting for The Witcher 4."
-  },
-  {
-   "id": "145042d4ee",
-   "page": "Meme Extreme",
-   "url": "https://www.facebook.com/memeextremeofficial/posts/pfbid035gQBiyLtJvtPoQj2nMbqANwE5QmAYJHcjBPGYEwGzSb2AGx4vNaajmA74dZNLXEvl",
-   "eng": 2157,
-   "ratio": 11.35,
-   "qwen_card_worthy": true,
-   "story": "Asmongold claims forced inclusion of woke ideology in modern video games makes him feel suffocated."
-  },
-  {
-   "id": "3c7da1a9a1",
-   "page": "eTeknix.com",
-   "url": "https://www.facebook.com/eTeknix#img-937525962_1043452894711719_6150325574046",
-   "eng": 175,
-   "ratio": 23.33,
-   "qwen_card_worthy": true,
-   "story": "Saros underperformed with <600k sales, fueling price/quality arguments."
-  },
-  {
-   "id": "614642c95d",
-   "page": "Dexerto",
-   "url": "https://www.facebook.com/Dexerto/posts/pfbid0zWHuFGENaf4e7AnMidbHYJaVzWui3vB71LKHAJ5366JwfRDWAhN51BDT25Uop4Tel",
-   "eng": 2682,
-   "ratio": 17.19,
+   "id": "fb84429223",
+   "page": "RammCodes",
+   "url": "https://www.facebook.com/rammcodes/posts/pfbid02odVahRyxtSjuxZayPrVPqfZ2THWgeHp8YTeQHyyWjZFyVyY8WHiBwDezFycRACvRl",
+   "eng": 1181,
+   "ratio": 2.79,
    "qwen_card_worthy": false,
-   "story": "PewDiePie's dog Edgar has died at age 16."
+   "story": "Fake image of an open-source alternative to OpenAI's Skydive."
   },
   {
-   "id": "650a0190a4",
-   "page": "Dexerto",
-   "url": "https://www.facebook.com/Dexerto#img-930148821_1472319748402807_9196860623077",
-   "eng": 1796,
-   "ratio": 11.51,
+   "id": "8d45073193",
+   "page": "UFD Tech",
+   "url": "https://www.facebook.com/UFDTech/posts/pfbid0wVSsNnuCG6G7wvPmPmgqCpMrraD88ANrhK4XpsCboigDZbWmM2nYqJWAxXtBEZMFl",
+   "eng": 285,
+   "ratio": 40.71,
    "qwen_card_worthy": true,
-   "story": "YouTube faces refund demands after raising Premium prices without user consent."
+   "story": "Windows update removes legacy BIOS launcher, forcing UEFI-only boot."
   },
   {
-   "id": "d2f93db69c",
+   "id": "08975455f7",
+   "page": "Meme Extreme",
+   "url": "https://www.facebook.com/memeextremeofficial/posts/pfbid02AD3xqcP2U6LGmyRuPVc54oqBcTMzQws9CCaLCynipq2s48epsUCjJ5RyD8GMqiwxl",
+   "eng": 2147,
+   "ratio": 11.86,
+   "qwen_card_worthy": false,
+   "story": "Crystal Dynamics developing a Legolas-centric Lord of the Rings game."
+  },
+  {
+   "id": "7820d956b9",
    "page": "IGN",
-   "url": "https://www.facebook.com/ign#img-939138867_2599693090551232_2982259226020",
-   "eng": 1439,
-   "ratio": 3.92,
+   "url": "https://www.facebook.com/ign#img-935770046_2721460368325838_8519863811459",
+   "eng": 3685,
+   "ratio": 9.31,
    "qwen_card_worthy": false,
-   "story": "IGN reviews Batman: Knightfall Part 2 with a 6/10 score."
+   "story": "GTA 6 song credits list character Jason Duval as a lyricist."
   },
   {
-   "id": "7e27ae29f2",
-   "page": "PC Gamer",
-   "url": "https://www.facebook.com/pcgamermagazine#img-938076742_5004082883200294_5152476879860",
-   "eng": 675,
-   "ratio": 12.27,
-   "qwen_card_worthy": true,
-   "story": "Epic exec claims AI can make GTA 6-style games, humans only for fun validation."
+   "id": "5a3d2e0eca",
+   "page": "IGN",
+   "url": "https://www.facebook.com/ign#img-933671017_939928572447407_78209780002033",
+   "eng": 1235,
+   "ratio": 3.12,
+   "qwen_card_worthy": false,
+   "story": "Robert Downey Jr. changed his Doctor Doom accent for Avengers: Doomsday."
+  },
+  {
+   "id": "4a28181cea",
+   "page": "Kotaku",
+   "url": "https://www.facebook.com/kotaku#img-934979157_1515934217074851_4569208323977",
+   "eng": 224,
+   "ratio": 10.67,
+   "qwen_card_worthy": false,
+   "story": "False report claiming Nvidia stock dropped due to Jensen Huang's affairs."
+  },
+  {
+   "id": "5efc28152c",
+   "page": "Kotaku",
+   "url": "https://www.facebook.com/kotaku#img-937401542_1515364567131816_8374806482083",
+   "eng": 195,
+   "ratio": 9.29,
+   "qwen_card_worthy": false,
+   "story": "Kotaku shares fan art of a character from Drunken Goddess Reflux."
   }
  ]
 }
