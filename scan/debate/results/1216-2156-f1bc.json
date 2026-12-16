@@ -1,0 +1,168 @@
+{
+ "id": "1216-2156-f1bc",
+ "rounds": {
+  "1": {
+   "1": {
+    "brain": {
+     "against": "It’s a niche legacy-BIOS/old-hardware business story with no immediate stake—released Windows keeps working and the cutoff is 2027—so the “e-waste” take is overstated and an 11:30am morning slot violates the niche cap.",
+     "other_risks": [
+      "Secondary sources only; Microsoft’s Insider/support detail could be recirc or misread as affecting current PCs",
+      "Legacy BIOS audience is small/old hardware; top-community signal is weak and UFD Tech’s competitor engagement doesn’t transfer to Zack’s page"
+     ],
+     "kill": 7,
+     "better_angle": "PSA/fix card: screenshot the Microsoft support doc and show how to check UEFI vs BIOS now, framed as “your PC is safe unless…” rather than forced e-waste; keep out of morning slots or move to lab/video."
+    },
+    "qwen": {
+     "against": "The story is a stale recirculation of a widely reported policy shift that lacks a specific, immediate 'villain quote' or fresh leak, making it indistinguishable from generic industry news that the Dec 6 review explicitly flagged as a flop.",
+     "other_risks": [
+      "The 'niche' cap applies because the affected audience (legacy BIOS/Gen 1 VM users) is a tiny fraction of the mass gamer base, likely resulting in low engagement despite the high upvotes on Reddit.",
+      "The take 'another year, another batch of e-waste' is predictable and lacks the visceral anger of a specific executive insult or a direct financial loss, reducing its viral potential."
+     ],
+     "kill": 7,
+     "better_angle": ""
+    }
+   },
+   "2": {
+    "brain": {
+     "against": "It is a single-game niche story (Oblivion Remastered players only), so the NICHE CAP hard-caps demand at 4 and it cannot take a morning slot or fill the 1:10pm afternoon slot, making it structurally a flop against the page median regardless of the +147% receipt.",
+     "other_risks": [
+      "Likely recirc: Wccftech/TweakTown/Tom's/Digital Foundry are all covering the same mod from the same week, so scrollers may have already seen it;",
+      "The hero is a software mod for one older game, not the hardware-mod exemption, so it gets no niche pass."
+     ],
+     "kill": 7,
+     "better_angle": "Drop the FB afternoon card and run it as an X/video take, or reframe as a broader 'AI is now fixing broken AAA games that publishers abandoned' consumer PSA with Digital Foundry as the receipt, not an Oblivion-only card."
+    },
+    "qwen": {
+     "against": "The story is a 'niche-audience' trap: Oblivion Remastered is a legacy title with a tiny active player base, and the 'Claude AI' hook is stale news from earlier this week, meaning it lacks the fresh tribal outrage or mass-market hardware stakes required to beat the page median.",
+     "other_risks": [
+      "The 'modder vs Bethesda' saga is over-saturated; the crowd is already fatigued by similar stories, leading to low engagement velocity.",
+      "The slot (1:10pm) is weak for a non-breaking story; without a fresh viral spike, it will likely underperform the 80.5K baseline."
+     ],
+     "kill": 7,
+     "better_angle": ""
+    }
+   },
+   "3": {
+    "brain": {
+     "against": "It is a single-source TweakTown business item about a small initial mobile-only test that most of Zack's PC-builder/gamer audience won't see or care about, so it reads as generic industry news rather than a gamer-vs-villain story and will likely underperform the page median.",
+     "other_risks": [
+      "No readable receipt clip/screenshot beyond the TweakTown article, so the card lacks required visual proof;",
+      "Roblox's core users are kids/parents, off-brand for Zack's PC-hardware crowd, and a 5-second pre-roll for a small % of users feels like too small a direct stake."
+     ],
+     "kill": 5,
+     "better_angle": ""
+    },
+    "qwen": {
+     "against": "Roblox is explicitly categorized as a niche audience under the Dec 6-7 review rules (flopped at demand 6-7, n=5), capping this story's maximum score at 4 regardless of other strengths, making it financially unviable for a paid slot.",
+     "other_risks": [
+      "The 'company vs gamers' angle is weak because Roblox Plus subscribers can skip the ads, removing the universal outrage factor needed for high engagement.",
+      "The rollout is gradual (small % of users first, wider Feb 2027), meaning most viewers won't have the 'receipt' or immediate personal stake to drive comments."
+     ],
+     "kill": 9,
+     "better_angle": ""
+    }
+   },
+   "4": {
+    "brain": {
+     "against": "It's a one-game niche story (Witcher 4) hard-capped at demand 4 that Claude wants in the 2:30pm afternoon slot, which the niche cap explicitly bars, and the crowd is making modder jokes rather than outrage so there's no villain/anger to drive shares.",
+     "other_risks": [
+      "likely stale recirc of post-TGA Ciri/Geralt info already covered by Wccftech and GamesRadar",
+      "no receipt clip, screenshot, or readable evidence—just a quote from a production director gamers don't know"
+     ],
+     "kill": 7,
+     "better_angle": "Lead with the TGA reveal/Lady Gaga as Aurelia angle (Wccftech's version ran 15.9x) using the trailer screenshot as the receipt, not the Geralt-not-playable recirc."
+    },
+    "qwen": {
+     "against": "The story is a stale recirculation of information that has already saturated the feed since the TGA trailer drop, resulting in audience fatigue and a demand score capped at 4 by the niche-audience rule.",
+     "other_risks": [
+      "The 'Modders on day 1' crowd sentiment is positive/nostalgic rather than angry, failing the 'villain/insult' dial required for high engagement.",
+      "Competitor pages have already run this specific 'not playable' angle at 5.5x-15.9x, meaning the unique news value is exhausted."
+     ],
+     "kill": 7,
+     "better_angle": "None viable; the news cycle for this specific fact is closed. Pivot to a hardware-focused Witcher 4 performance benchmark if a PC build guide exists, otherwise drop."
+    }
+   },
+   "5": {
+    "brain": {
+     "against": "It's an off-audience iOS security-disclosure story (demand 3, single TechSpot source, 3.8K Reddit thread) with a mixed crowd whose top comment defends Apple, no readable receipt clip, and an afternoon slot the niche cap bars from filling.",
+     "other_risks": [
+      "Load-bearing 'ignored for 5 months' rests on one outlet and could be stale/recirc; headline doesn't start with a name or quote and take isn't clearly on the crowd's side."
+     ],
+     "kill": 7,
+     "better_angle": ""
+    },
+    "qwen": {
+     "against": "The story is pure business/PR news with zero tribal villainy or direct hardware stakes for gamers, making it a niche audience flop that violates the 'no villain' penalty and the Dec 6 niche cap.",
+     "other_risks": [
+      "The 'richest company' take is weak and contradicted by the top comments which defend Apple's workload, killing the 'winning kind' requirement.",
+      "iOS security is a niche concern for the core gamer/PC builder demographic compared to PC hardware or major game studio conflicts."
+     ],
+     "kill": 8,
+     "better_angle": ""
+    }
+   },
+   "6": {
+    "brain": {
+     "against": "The headline promises a \"total hours\" stat that the top Reddit comments show users still don't have, so the card misframes a soft Valve feature announcement as a win, has no villain or readable receipt, and at demand 4 it's niche-capped and cannot fill the 2:30pm afternoon slot.",
+     "other_risks": [
+      "Stale recirc: Steam Replay 2026 is already being covered by every gaming outlet, so there's no fresh angle or first-to-post advantage.",
+      "The take shames users' playtime instead of siding with the crowd, which is actually asking Valve for a total it hasn't delivered."
+     ],
+     "kill": 6,
+     "better_angle": "Flip it to a Valve-vs-gamers receipt story: \"Steam Replay still won't show your total 2026 hours, and players are calling it out\" — using the Reddit comments as the receipt, which fits the company-vs-gamers archetype."
+    },
+    "qwen": {
+     "against": "The story is a 'data dump' with no villain, no controversy, and no actionable insight, failing the 'winning kind' rule by offering only passive self-reflection rather than a tribal stance or fix.",
+     "other_risks": [
+      "The 'total hours' feature is likely a minor UI tweak or already known via third-party trackers (SteamDB/SteamSpy), making it stale news that feels like a recap of a recap.",
+      "The slot (2:30pm) is low-engagement; without a strong emotional hook (anger/joy/outrage), this 'nice-to-have' feature update will get buried by the daily median."
+     ],
+     "kill": 7,
+     "better_angle": ""
+    }
+   },
+   "7": {
+    "brain": {
+     "against": "It's low-demand (3), one-game niche business news with an indifferent crowd, no villain, no receipt clip, and a vague take that doesn't side with gamers — exactly the kind of afternoon niche story the rules say should never fill a slot.",
+     "other_risks": [
+      "Top comment blames the extraction-shooter design, which the take ignores, so it won't ride the crowd's side; Kotaku already ran the Marathon angle at 19.6x, making this a recirc risk on FB."
+     ],
+     "kill": 6,
+     "better_angle": "Lead with early adopters who paid $40 now getting it free, using angry founder receipts, or drop it for a stronger villain-quote/PSA story."
+    },
+    "qwen": {
+     "against": "The 'Free Starter Edition' is a business retention tactic, not a consumer win or villain moment, and the 'niche cap' rule explicitly limits stories about specific games with low Reddit engagement to a maximum score of 4, making it unviable for a paid slot.",
+     "other_risks": [
+      "The take 'that tells you everything' is vague and doesn't leverage the specific 'extraction shooter' fatigue identified in the top comments.",
+      "Bungie/Marathon lacks the mass-market tribal heat of Epic or Xbox; it's a mid-tier title with a polarized but small audience."
+     ],
+     "kill": 8,
+     "better_angle": ""
+    }
+   },
+   "8": {
+    "brain": {
+     "against": "It’s a single-source Adobe Creative Cloud feature story aimed at creators, not the gamer/PC-builder audience, with demand 3 and no receipt clip, so a 2:30pm afternoon slot violates the niche cap and will likely flop.",
+     "other_risks": [
+      "May overstate a global AI “off switch” when it’s actually per-app/preference settings, risking a correction",
+      "Top comment signal (~150 upvotes) shows a small audience; no villain quote or direct PC/console stakes"
+     ],
+     "kill": 6,
+     "better_angle": ""
+    },
+    "qwen": {
+     "against": "The story is a niche business update for creatives, not gamers, and the 'off switch' is a minor UI tweak that lacks the visceral villainy or direct hardware stakes required to overcome the niche-audience cap.",
+     "other_risks": [
+      "The headline starts with 'Adobe' (a known face to pros, but not a 'villain' to the general gamer crowd like Epic or Xbox), failing the 'headline starts with name or quote' rule for mass appeal.",
+      "The take ('took a whole year...') is reactive nostalgia rather than a new chapter or winning kind, making it feel like recycled commentary rather than breaking news."
+     ],
+     "kill": 8,
+     "better_angle": ""
+    }
+   }
+  }
+ },
+ "round": 1,
+ "at": "2026-12-16T22:02:20+00:00",
+ "secs": 280.8
+}
