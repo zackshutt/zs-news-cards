@@ -1,0 +1,50 @@
+{
+ "id": "1216-2204-543e",
+ "rounds": {
+  "1": {
+   "9": {
+    "brain": {
+     "against": "It is a single-source, unconfirmed Bloomberg report (\"reportedly,\" no Keighley/Saber response, unclear if Saber paid) about one game's trailer (KOTOR remake), so it is niche and demand-capped at 4, barred from morning/afternoon slots, while the 11:30am slot misses the prime 5:30–9:55am villain-quote window and the take is a well-worn TGA-is-ads meme with no readable receipt clip.",
+     "other_risks": [
+      "If Keighley or Saber denies or clarifies, the card looks like a recirc/dud like the Xbox ban chapter-2 post (0.36x).",
+      "No readable receipt clip—just secondary articles—so a scrolling gamer has nothing concrete to react to."
+     ],
+     "kill": 6,
+     "better_angle": ""
+    },
+    "qwen": {
+     "against": "The story is a Bloomberg rumor with no confirmed payment or admission, meaning the 'villain' is unproven and the audience will dismiss it as clickbait speculation rather than a hard-hitting exposé.",
+     "other_risks": [
+      "The 'Game Awards is an ad show' narrative is exhausted; the crowd is already cynical, so this adds no new emotional fuel.",
+      "No direct stake for the viewer (no money lost, no game broken), making it low-engagement gossip compared to hardware or ban news."
+     ],
+     "kill": 7,
+     "better_angle": ""
+    }
+   },
+   "10": {
+    "brain": {
+     "against": "It is niche streaming-box hardware, not a mass GPU/CPU/console, so the NICHE CAP caps demand at 4 and bars it from filling the 1:10pm afternoon slot regardless of the TweakTown multiplier on another page.",
+     "other_risks": [
+      "Spec code leak with no readable receipt clip and no real villain quote, so it reads as industry/price speculation rather than a gamer win; the top Reddit signal is only ~305 upvotes, a thin crowd for a paid FB card.",
+      "The take (4GB RAM disappointment) barely lands for PC builders and risks a recirc/eye-roll since Shield rumors surface repeatedly without shipping."
+     ],
+     "kill": 7,
+     "better_angle": ""
+    },
+    "qwen": {
+     "against": "The story is a niche hardware leak (demand capped at 4) with no villain and no direct stake for the mass audience, making it a low-engagement flop that fails the tribal and winning-kind criteria.",
+     "other_risks": [
+      "The '4GB RAM' spec is already known to be weak for 2026, so the cynical reaction ('AI bloat', 'overpriced') kills the hype rather than driving engagement.",
+      "It recirculates a rumor already covered by VideoCardz and TweakTown, adding no new value or 'chapter' to a running saga."
+     ],
+     "kill": 8,
+     "better_angle": ""
+    }
+   }
+  }
+ },
+ "round": 1,
+ "at": "2026-12-16T22:06:08+00:00",
+ "secs": 101.8
+}
