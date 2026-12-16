@@ -42,9 +42,27 @@
      "better_angle": ""
     }
    }
+  },
+  "2": {
+   "9": {
+    "brain": {
+     "verdict": "kill",
+     "survive": 3,
+     "why": "Claude defends the sourcing but does not confirm the core claim or payment, leaving the strongest objection—an unconfirmed, reportedly-sourced rumor presented as a villain narrative—unanswered.",
+     "case_against_one_line": "Still an unconfirmed Bloomberg rumor with no proof Saber paid."
+    },
+    "qwen": {
+     "verdict": "keep",
+     "survive": 7,
+     "why": "Claude successfully refutes the 'single-source' and 'niche' objections by citing multiple outlets and the show's massive cultural footprint, though the unconfirmed payment remains a validity risk.",
+     "case_against_one_line": "Unconfirmed payment makes the villain narrative speculative, not factual."
+    },
+    "survive_avg": 5.0,
+    "kills": 1
+   }
   }
  },
- "round": 1,
- "at": "2026-12-16T22:06:08+00:00",
- "secs": 101.8
+ "round": 2,
+ "at": "2026-12-16T22:10:00+00:00",
+ "secs": 49.3
 }
