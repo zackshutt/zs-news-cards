@@ -1,0 +1,317 @@
+{
+ "date": "2026-12-15",
+ "base": {
+  "pulled_at": "2026-12-16T05:08Z",
+  "fb_eng_med14": 346,
+  "fb_views_med14": 80600,
+  "fb_n14": 75,
+  "x_likes_med7": 74.0,
+  "x_n7": 6,
+  "errors": 0,
+  "fb_views_missing": 0
+ },
+ "summary": {
+  "headline": "FB hardware-only and generic scene cards stay flat without a face and one boxed receipt",
+  "lessons": [
+   {
+    "text": "On FB a hardware hero with a receipt clip still lands flat: lab-seagate-cyberpunk-trashed at 0.98x (340 vs 346 median) and corsair-wrong-ram at 0.97x (337 vs 346). The product shot fills the frame but no known face owns about half of it, so views do not convert to reactions comments or shares.",
+    "cards": [
+     "lab-seagate-cyberpunk-trashed",
+     "corsair-wrong-ram"
+    ],
+    "n": 2,
+    "lead": true
+   },
+   {
+    "text": "A generic FB party scene misses hard: meta pcs christmas party 2026 at 0.33x (114 engagement vs 346 median, 8461 views vs 80600) with zero shares and six comments. No famous face no readable receipt and no direct stakes headline means it neither stops scrolls nor spreads.",
+    "cards": [
+     "meta pcs christmas party 2026. one hell"
+    ],
+    "n": 1,
+    "lead": true
+   },
+   {
+    "text": "FB face and key-art cards need one clean receipt not a busy box: ninja-epic-ai is flat at 1.26x (435 vs 346) because an oversized right-side quote box competes with Ninja's face, and gta6-xbox-achievement-ban is only above at 1.4x because game key art replaces a known face at half the frame.",
+    "cards": [
+     "ninja-epic-ai",
+     "gta6-xbox-achievement-ban"
+    ],
+    "n": 2,
+    "lead": true
+   }
+  ],
+  "photo_sources": "On FB face-lib n=5 median 5.52 beats face-req n=4 median 2.74 and logo n=5 median 0.34; on X face-req n=1 is not enough face-req cards yet (n=1).",
+  "watch_next": "Check whether adding a known face at about half the frame and one boxed receipt lifts flat FB hardware and scene cards past the 1.3x hit band."
+ },
+ "table": [
+  {
+   "platform": "fb",
+   "photo_source": "face (source not logged)",
+   "n": 9,
+   "median_ratio": 0.61,
+   "best": 10.9,
+   "worst": 0.1
+  },
+  {
+   "platform": "fb",
+   "photo_source": "face-lib",
+   "n": 5,
+   "median_ratio": 5.52,
+   "best": 13.81,
+   "worst": 0.43
+  },
+  {
+   "platform": "fb",
+   "photo_source": "face-req",
+   "n": 4,
+   "median_ratio": 2.74,
+   "best": 4.26,
+   "worst": 1.56
+  },
+  {
+   "platform": "fb",
+   "photo_source": "hardware",
+   "n": 29,
+   "median_ratio": 1.05,
+   "best": 8.29,
+   "worst": 0.09
+  },
+  {
+   "platform": "fb",
+   "photo_source": "infographic",
+   "n": 7,
+   "median_ratio": 1.01,
+   "best": 3.08,
+   "worst": 0.11
+  },
+  {
+   "platform": "fb",
+   "photo_source": "key-art",
+   "n": 9,
+   "median_ratio": 0.55,
+   "best": 8.98,
+   "worst": 0.06
+  },
+  {
+   "platform": "fb",
+   "photo_source": "logo",
+   "n": 5,
+   "median_ratio": 0.34,
+   "best": 1.02,
+   "worst": 0.17
+  },
+  {
+   "platform": "fb",
+   "photo_source": "meme",
+   "n": 2,
+   "median_ratio": 3.21,
+   "best": 5.91,
+   "worst": 0.51
+  },
+  {
+   "platform": "fb",
+   "photo_source": "scene",
+   "n": 10,
+   "median_ratio": 0.22,
+   "best": 2.7,
+   "worst": 0.07
+  },
+  {
+   "platform": "fb",
+   "photo_source": "text",
+   "n": 2,
+   "median_ratio": 0.43,
+   "best": 0.7,
+   "worst": 0.17
+  },
+  {
+   "platform": "fb",
+   "photo_source": "unknown",
+   "n": 2,
+   "median_ratio": 5.6,
+   "best": 10.98,
+   "worst": 0.22
+  },
+  {
+   "platform": "x",
+   "photo_source": "face-req",
+   "n": 1,
+   "median_ratio": 6.17,
+   "best": 6.17,
+   "worst": 6.17
+  },
+  {
+   "platform": "x",
+   "photo_source": "hardware",
+   "n": 11,
+   "median_ratio": 1.31,
+   "best": 36.35,
+   "worst": 0.17
+  },
+  {
+   "platform": "x",
+   "photo_source": "infographic",
+   "n": 1,
+   "median_ratio": 0.93,
+   "best": 0.93,
+   "worst": 0.93
+  },
+  {
+   "platform": "x",
+   "photo_source": "key-art",
+   "n": 5,
+   "median_ratio": 0.72,
+   "best": 1.46,
+   "worst": 0.31
+  },
+  {
+   "platform": "x",
+   "photo_source": "logo",
+   "n": 6,
+   "median_ratio": 0.88,
+   "best": 1.98,
+   "worst": 0.34
+  },
+  {
+   "platform": "x",
+   "photo_source": "meme",
+   "n": 1,
+   "median_ratio": 0.61,
+   "best": 0.61,
+   "worst": 0.61
+  },
+  {
+   "platform": "x",
+   "photo_source": "scene",
+   "n": 3,
+   "median_ratio": 0.49,
+   "best": 1.28,
+   "worst": 0.35
+  },
+  {
+   "platform": "x",
+   "photo_source": "text",
+   "n": 3,
+   "median_ratio": 0.39,
+   "best": 0.93,
+   "worst": 0.17
+  },
+  {
+   "platform": "x",
+   "photo_source": "unknown",
+   "n": 2,
+   "median_ratio": 1.04,
+   "best": 1.78,
+   "worst": 0.31
+  }
+ ],
+ "cards": {
+  "fb:656551117547269_122210976872913141": {
+   "subject": "hardware",
+   "face_person": null,
+   "subject_fill": "45%",
+   "what_it_shows": "A yellow limited-edition Cyberpunk 2077 Seagate SSD inside a yellow border, with a Reddit quote about Seagate trashing the heatsink, a made/paid/replace cost receipt, and a Zack Shutt quote bubble at the bottom.",
+   "verdict": "flat",
+   "why": "It landed at 0.98x of the 14-day median engagement (340 vs 346) because the hardware-only subject and text-heavy Reddit block do not stop a scroll the way a big face, logo, or absurd scene does, even though the cost receipt gives it concrete stakes. The high views (106,826, 1.33x median) did not convert into reactions, comments, or shares, so it sits flat rather than a hit.",
+   "design_points": [
+    "The SSD fills about half the frame and is readable at phone size, which helps the product register quickly.",
+    "The made/paid/to-replace receipt ($300 paid, $1,000+ to replace) gives the brand-vs-customer take a tangible number.",
+    "The Seagate logo and Zack avatar are too small to carry the card, and there is no famous face or dominant brand mark like the bangers use.",
+    "The top Reddit quote block is text-heavy and competes with the hardware image for the first second of attention."
+   ],
+   "one_change": "Replace the product-only shot with a known face or a large brand logo on brand color filling about half the frame, and keep only one readable receipt.",
+   "had_image": true,
+   "judged": "2026-12-15",
+   "ratio_at_judge": 0.98
+  },
+  "x:2132604791687987347": {
+   "subject": "scene",
+   "face_person": null,
+   "subject_fill": "35%",
+   "what_it_shows": "A Meta PCs Christmas Party 2026 projection on a large screen with Christmas trees, gifts, and poinsettias in a brick-walled venue.",
+   "verdict": "flat",
+   "why": "It is an internal event photo with no famous face, brand logo, hardware, or receipt clip, so it lacks the scroll-stopping subject that drives X bangers. At 95 likes it is only 1.28x the 7-day median of 74, landing in the flat band with weak replies and reposts.",
+   "design_points": [
+    "The projector screen and branding occupy about a third of the frame but read as background decor rather than a card subject.",
+    "There is no face, logo, hardware, or receipt clip to anchor a take, and no quote or hook text on the image.",
+    "The wide venue composition is low-contrast and busy at phone size, so the subject does not read in one second.",
+    "The caption is cut off mid-sentence, giving scrollers no clear reason to engage."
+   ],
+   "one_change": "Swap the wide venue shot for a tight screen or branding close-up with a short quote or hook overlaid, matching the X banger pattern of a big recognizable subject as image 1.",
+   "had_image": true,
+   "judged": "2026-12-15",
+   "ratio_at_judge": 1.28
+  },
+  "fb:656551117547269_122210935130913141": {
+   "subject": "scene",
+   "face_person": null,
+   "subject_fill": "unknown",
+   "what_it_shows": "No image was provided, so the visual subject cannot be confirmed; the caption only suggests a Meta PCs Christmas party 2026 post.",
+   "verdict": "miss",
+   "why": "Engagement of 114 is 0.33x the 346-reaction FB median and views of 8461 are 0.1x the 80600 median, with zero shares and only six comments, so it neither stopped scrolls nor earned spread. A generic party caption lacks the direct stakes, famous face, or readable receipt that the binding FB rules and current bangers require.",
+   "design_points": [
+    "No image was available to score subject fill, contrast, or receipt clip against the banger pattern.",
+    "The caption reads as low-stakes business/nostalgia content, which the story-demand checklist tells builders to avoid.",
+    "Zero shares indicates the card gave scrollers nothing worth passing on."
+   ],
+   "one_change": "Rebuild with a recognizable face filling about half the frame plus one readable receipt and a direct-stakes headline per the binding FB rules.",
+   "had_image": false,
+   "judged": "2026-12-15",
+   "ratio_at_judge": 0.33
+  },
+  "fb:656551117547269_122210928218913141": {
+   "subject": "hardware",
+   "face_person": null,
+   "subject_fill": "60%",
+   "what_it_shows": "A hand holds a yellow Corsair Vengeance RGB RAM package with an ordered-vs-got receipt overlay showing $50 ordered versus $658 got, plus a Zack Shutt quote bubble in the corner.",
+   "verdict": "flat",
+   "why": "The card earned 337 engagement (300 reactions, 32 comments, 5 shares) against a 346 FB median, or 0.97x, which lands in the flat band. It follows the product-receipt banger pattern with a clear price-gap clip, but the hardware-only hero lacks the famous face that appears in most top FB cards and the story is a customer mishap rather than tribal stakes, so it did not break out.",
+   "design_points": [
+    "The ordered/got receipt with boxed $50 and $658 prices is readable at phone size and matches the receipt-clip banger formula.",
+    "The bright yellow Corsair packaging fills most of the photo area and reads instantly as the subject.",
+    "No recognizable face in the main frame removes the scroll-stopping power seen in 4 of the 6 FB bangers.",
+    "The lower-third headline and small Zack avatar add text weight without adding a face or scene moment."
+   ],
+   "one_change": "Replace the hardware-only hero with a recognizable face at about half the photo area, keeping the receipt overlay, to match the face-plus-receipt pattern of the top cards.",
+   "had_image": true,
+   "judged": "2026-12-15",
+   "ratio_at_judge": 0.97
+  },
+  "fb:656551117547269_122210900276913141": {
+   "subject": "face",
+   "face_person": "Ninja",
+   "subject_fill": "60%",
+   "what_it_shows": "Ninja with a finger to his lips in a shhh gesture on the left, an Epic Games logo in the corner, and a large white quote box on the right calling Epic's Fortnite AI disgusting after 1,000+ layoffs, with a Zack Shutt endorsement chip at the bottom",
+   "verdict": "flat",
+   "why": "The card earned 435 engagement, which is 1.26x the 14-day median of 346, landing just under the 1.3x threshold for above and short of the 1K reactions or 100 shares needed for a hit. The famous Ninja face gives instant recognition and the villain layoffs/AI story has stakes, but the busy right-side quote box competes with the face and the design is overloaded compared to the clean bangers that pair one big face with a single boxed receipt.",
+   "design_points": [
+    "Ninja's face fills the left side and reads in one glance, which drives the baseline recognition",
+    "The large white quote card on the right covers roughly half the frame and fights the face for attention",
+    "The finger-to-lips gesture fits the leak/villain take but is subtle at phone size",
+    "The Zack Shutt chip adds a judge endorsement but is small and easy to miss"
+   ],
+   "one_change": "Replace the oversized right-side quote box with one small boxed-number receipt so Ninja's face owns the frame and the scroll-stop is cleaner",
+   "had_image": true,
+   "judged": "2026-12-15",
+   "ratio_at_judge": 1.26
+  },
+  "fb:656551117547269_122210790944913141": {
+   "subject": "key-art",
+   "face_person": null,
+   "subject_fill": "40%",
+   "what_it_shows": "A GTA 6 protagonist in promotional art holding a gun, overlaid with an Xbox achievement banner and a fake communication-banned receipt, under a large news headline about Xbox chat bans.",
+   "verdict": "above",
+   "why": "It scored 1.4x the median because the story has direct stakes and includes a readable receipt clip, which the rules say helps. It is not a hit because it uses game key art as the subject instead of a known face at half the frame or a real scene, so it underperforms the banger pattern despite the solid take.",
+   "design_points": [
+    "The recreated 2-day suspension receipt gives the card a concrete, scannable evidence block that matches the take.",
+    "The main subject is GTA 6 key art, which the binding rules say to avoid; it does not read as a face or real scene at phone size.",
+    "The yellow and white headline has high contrast and reads in one second, helping the 1.4x ratio.",
+    "Zack's quote circle is small and the clown emoji weakens the villain framing rather than strengthening it."
+   ],
+   "one_change": "Replace the game key art with a recognizable face filling about half the photo area and keep the receipt, per the face-first sourcing rule.",
+   "had_image": true,
+   "judged": "2026-12-15",
+   "ratio_at_judge": 1.4
+  }
+ }
+}
