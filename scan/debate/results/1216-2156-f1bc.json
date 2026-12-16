@@ -160,9 +160,43 @@
      "better_angle": ""
     }
    }
+  },
+  "2": {
+   "1": {
+    "brain": {
+     "verdict": "kill",
+     "survive": 3,
+     "why": "Claude reframed the headline and cited current engagement, but never resolved the strongest objection: released Windows keeps working and the legacy-BIOS cutoff is 2027, so an 11:30am slot still lacks immediate stake.",
+     "case_against_one_line": "No immediate impact: released Windows works and cutoff is 2027."
+    },
+    "qwen": {
+     "verdict": "keep",
+     "survive": 8,
+     "why": "Claude successfully neutralizes the 'niche' and 'stale' objections by highlighting the massive concurrent engagement from a competitor page, proving the story is currently trending rather than recirculating.",
+     "case_against_one_line": "2027 cutoff remains distant, limiting immediate news value for general audience. "
+    },
+    "survive_avg": 5.5,
+    "kills": 1
+   },
+   "2": {
+    "brain": {
+     "verdict": "kill",
+     "survive": 3,
+     "why": "Claude concedes the prime slot by moving to 2:30 and asserts millions of players without proof, so it dodges the hard niche-cap/page-median objection rather than answering it.",
+     "case_against_one_line": "Single-game niche can't beat page median in a prime afternoon slot."
+    },
+    "qwen": {
+     "verdict": "kill",
+     "survive": 3,
+     "why": "Claude fails to refute the structural niche cap, merely restating the story's limited scope as a feature.",
+     "case_against_one_line": "Oblivion Remastered is a niche legacy title, capping demand regardless of the AI angle. "
+    },
+    "survive_avg": 3.0,
+    "kills": 2
+   }
   }
  },
- "round": 1,
- "at": "2026-12-16T22:02:20+00:00",
- "secs": 280.8
+ "round": 2,
+ "at": "2026-12-16T22:05:30+00:00",
+ "secs": 63.8
 }
