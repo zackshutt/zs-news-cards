@@ -1,0 +1,40 @@
+{
+ "id": "1217-2213-4487",
+ "card": "2026-12-18-secureboot-cert-v2-fb.png",
+ "round": 1,
+ "mode": "enforce",
+ "at": "2026-12-17T22:13:37+00:00",
+ "checks": {
+  "story": [
+   4,
+   "Gamers vs Microsoft villain, direct stakes (your fully supported PC gets blocked), company-vs-gamers winning kind, none of the loser categories"
+  ],
+  "subject": [
+   1,
+   "Real error screenshot and Windows logo, but the screenshot is small and the frame is busy with logo + two boxes; not one big readable subject in half a second"
+  ],
+  "receipt": [
+   2,
+   "Two readable proof clips: the UEFI/Secure Boot error dialog and the KB5132953 quote with the cert boxed"
+  ],
+  "headline": [
+   2,
+   "Starts with Microsoft, names the villain and the stakes (block on fully supported PCs), readable at phone size"
+  ],
+  "punch": [
+   1,
+   "Decent contrast but busier and less scroll-stopping than the banger references; feels a bit homemade next to them"
+  ]
+ },
+ "score": 8.3,
+ "verdict": "maybe",
+ "one_line": "The story is strong (Microsoft vs your own PC), but the cluttered subject and safe take keep it from banger level.",
+ "fixes": [
+  "Make the Secure Boot error screenshot / cert the single big subject filling the frame; drop the busy Windows-logo background",
+  "Replace the safe take with a jab, e.g. \"Your supported PC just got unsupported\"",
+  "Add a second tight receipt clip boxing the Windows UEFI CA 2023 cert requirement"
+ ],
+ "closest_reference": "Our Discord brand-mark bangers (images 2/5); weaker because the subject is a small error screenshot rather than a giant logo and the take is a hedge instead of a jab",
+ "refs": 7,
+ "secs": 179.8
+}
