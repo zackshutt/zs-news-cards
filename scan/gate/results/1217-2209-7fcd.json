@@ -1,0 +1,40 @@
+{
+ "id": "1217-2209-7fcd",
+ "card": "2026-12-18-secureboot-cert-fb.png",
+ "round": 1,
+ "mode": "enforce",
+ "at": "2026-12-17T22:09:27+00:00",
+ "checks": {
+  "story": [
+   4,
+   "Gamers/PC builders vs Microsoft, direct stakes (their own PC won't install future Windows 11), company-vs-gamers PSA/fix, none of the loser types"
+  ],
+  "subject": [
+   1,
+   "Small Windows logo plus a cluttered Setup screenshot; not a known face or hardware big enough to read in half a second"
+  ],
+  "receipt": [
+   1,
+   "One highlighted error-dialog receipt; the fine print about the UEFI CA 2023 certificate is too small to read at phone size and there's no second proof clip"
+  ],
+  "headline": [
+   2,
+   "Leads with Microsoft, names the villain and the stakes (blocked on fully supported PCs), big and readable"
+  ],
+  "punch": [
+   1,
+   "High-contrast yellow-on-black but busier and more homemade than the bangers; lacks a giant face/logo/frame-filling subject to stop the scroll"
+  ]
+ },
+ "score": 7.5,
+ "verdict": "maybe",
+ "one_line": "A strong Microsoft-vs-your-PC story is weakened by a tiny cluttered screenshot and logo instead of a scroll-stopping subject.",
+ "fixes": [
+  "Replace the Windows logo/screenshot with a large hardware subject or a zoomed, legible 'This PC doesn't meet Windows 11 requirements' receipt",
+  "Add a second readable receipt clip proving the Secure Boot certificate / fully-supported PC conflict",
+  "Reword the headline to lead with the viewer's stake: 'YOUR SUPPORTED PC WILL BE BLOCKED FROM FUTURE WINDOWS 11'"
+ ],
+ "closest_reference": "Most like our Discord logo-plus-receipt bangers, but weaker: those used a giant frame-filling brand mark and one boxed number receipt, while this uses a small logo and a small, cluttered screenshot.",
+ "refs": 7,
+ "secs": 166.4
+}
