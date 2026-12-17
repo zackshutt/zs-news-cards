@@ -1,0 +1,38 @@
+{
+ "id": "1217-2157-3e3a",
+ "subject": "Windows 11 setup Secure Boot certificate block message",
+ "rounds": [
+  {
+   "round": 1,
+   "searched": 25,
+   "sources": {
+    "outlet": 1,
+    "commons": 24,
+    "brave_down": "402 CREDIT_EXHAUSTED"
+   },
+   "passed_gate": 3,
+   "scored": 3,
+   "best_score": 8.5,
+   "secs": 6.4,
+   "direction": "the Windows Setup error about the missing 2023 Secure Boot certificate, or a BIOS Secure Boot screen, readable",
+   "candidates": [
+    {
+     "file": "assets/req/1217-2157-3e3a/r1a.jpg",
+     "score": 8.5,
+     "match": 10,
+     "scroll_stop": 9,
+     "clean": 4,
+     "has_people": false,
+     "note": "Perfect subject match for the Windows 11 Secure Boot error, but the large 'SECURE BOOT' text overlay violates the 'no text overlays' direction.",
+     "source": "https://www.windowslatest.com/2026/12/17/microsoft-confirms-itll-block-future-windows-11-versions-on-fully-supported-pcs-missing-one-secure-boot-certificate-and-how-to-check-yours/",
+     "url": "https://www.windowslatest.com/wp-content/uploads/2026/12/Windows-11-system-requirement-error.jpg",
+     "via": "outlet",
+     "size": "1920x1080"
+    }
+   ]
+  }
+ ],
+ "round": 1,
+ "status": "answered",
+ "at": "2026-12-17T21:57:46+00:00"
+}
