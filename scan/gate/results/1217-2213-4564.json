@@ -1,0 +1,40 @@
+{
+ "id": "1217-2213-4564",
+ "card": "2026-12-18-google-signin-v2-fb.png",
+ "round": 1,
+ "mode": "enforce",
+ "at": "2026-12-17T22:13:37+00:00",
+ "checks": {
+  "story": [
+   2,
+   "Google as villain gives tribal +1 and sign-in/data stakes +1, but it is general industry/business news rather than a company-vs-gamers or running-saga story, so it misses the winning-kind and no-losers points"
+  ],
+  "subject": [
+   1,
+   "A giant Google logo owns the top half and leaves room for the UI below, but it is a brand logo, not a known face, real screenshot, or hardware; Zack's face-first sourcing makes this weaker"
+  ],
+  "receipt": [
+   2,
+   "The recreated UI with pages 4-6 crossed out and the yellow sign-in banner is one readable proof clip that shows the paywall past page 3"
+  ],
+  "headline": [
+   2,
+   "Opens with the famous name GOOGLE, names the villain and the stakes, and the big all-caps text reads at phone size"
+  ],
+  "punch": [
+   1,
+   "High-contrast blue/yellow but a generic logo-on-gradient card; next to the face-heavy, real-scene bangers it reads quieter and more homemade"
+  ]
+ },
+ "score": 6.7,
+ "verdict": "maybe",
+ "one_line": "The UI receipt proves the story, but a generic Google logo card about search pagination lacks a face, real gamer stakes, and scroll-stopping punch versus the face-heavy bangers.",
+ "fixes": [
+  "pick a stronger story",
+  "swap the giant Google logo for a known face or a full-frame real incognito/search screenshot to own the photo area",
+  "add a second boxed, readable receipt clip (close-up of the sign-in wall or the r/technology 1.4K reaction) like the Discord banger"
+ ],
+ "closest_reference": "the Discord 1.33M banger (giant brand logo + one UI receipt); weaker because it has no face and a less tribal, less gamer-specific story",
+ "refs": 7,
+ "secs": 172.0
+}
