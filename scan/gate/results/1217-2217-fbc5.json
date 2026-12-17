@@ -1,0 +1,40 @@
+{
+ "id": "1217-2217-fbc5",
+ "card": "2026-12-18-zotac-rma-fb.png",
+ "round": 1,
+ "mode": "enforce",
+ "at": "2026-12-17T22:20:20+00:00",
+ "checks": {
+  "story": [
+   4,
+   "Gamers vs ZOTAC villain story with direct stakes (GPU warranty/money) and a winning company-vs-gamers/PSA type; none of the loser categories."
+  ],
+  "subject": [
+   1,
+   "The ZOTAC logo is large but the actual hardware subject (PCIe gold contacts) is a blurry, illegible background strip, not readable in half a second."
+  ],
+  "receipt": [
+   1,
+   "One readable RMA UI receipt clip proves the denial, but the key wear-mark evidence is missing/illegible, so the scene lacks clear proof."
+  ],
+  "headline": [
+   2,
+   "Leads with the known villain name ZOTAC, states the stakes (RTX 4070 Ti SUPER warranty claim), and is large all-caps readable at phone size."
+  ],
+  "punch": [
+   1,
+   "High-contrast yellow/black pops, but the dark blurry AI-art background and clutter make it busier and less scroll-stopping than the clean references."
+  ]
+ },
+ "score": 7.0,
+ "verdict": "maybe",
+ "one_line": "Strong gamers-vs-ZOTAC villain story, but the PCIe contact proof is a blurry unreadable background so it won't stop the scroll like the bangers.",
+ "fixes": [
+  "Replace the blurry AI background with a clear close-up photo of the actual gold PCIe contacts as the subject area.",
+  "Add a second readable receipt clip showing the worn contacts beside the RMA denial so the proof reads instantly.",
+  "Keep the ZOTAC logo but lead the headline with the quote 'incorrect use' for more jab/punch."
+ ],
+ "closest_reference": "Most like the Discord RAM banger (giant brand logo + one UI receipt), but weaker because the hardware evidence is illegible and there's no famous face.",
+ "refs": 7,
+ "secs": 174.2
+}
