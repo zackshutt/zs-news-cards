@@ -1,0 +1,180 @@
+{
+ "id": "1217-2157-f83d",
+ "rounds": {
+  "1": {
+   "1": {
+    "brain": {
+     "against": "It's the same Google sign-in-wall story already carried by TechSpot, Android Authority, Digital Trends and Kotaku, so it's stale recirc with no exclusive receipt, and it's abstract industry/policy news that barely touches a gamer's own PC, wallet or games—most readers never go past page 1—so it will scroll past as filler instead of provoking a reaction.",
+     "other_risks": [
+      "No readable receipt clip or screenshot, just text articles; headline starts with a company name rather than a quote or known face; 11:30am slot misses the 5:30–9:55am villain-quote prime window."
+     ],
+     "kill": 4,
+     "better_angle": "Lead with a screenshot of the actual sign-in wall and frame it as Google locking game guides/walkthroughs behind a login after page 3, giving gamers direct stakes and a real receipt."
+    },
+    "qwen": {
+     "against": "The story is pure 'business/price' noise with no villain quote, no specific hardware impact, and no 'gamer win,' making it a low-engagement utility update that fails the tribal and direct stakes tests.",
+     "other_risks": [
+      "It recirculates a known trend (forced logins) without a new, explosive angle, risking 'already done' fatigue.",
+      "The 'anti-bot' framing is weak for a gamer audience who don't care about scraper tools, lacking the visceral 'company vs. user' anger of the Epic COO post."
+     ],
+     "kill": 7,
+     "better_angle": ""
+    }
+   },
+   "2": {
+    "brain": {
+     "against": "The load-bearing receipt is dated Dec 18, 2026 — after today's Dec 17 publish — so the story is either stale, misdated, or unverifiable, and it re-runs a Microsoft Windows-update failure angle Zack already posted Dec 15 (45.6K/1.0K reactions), risking egg on his face and audience fatigue.",
+     "other_risks": [
+      "General Windows/IT news, not gamer-or-PC-builder tribal, so weak scroll-stop for Zack's page;",
+      "1:10pm afternoon slot misses the 5:30-9:55am villain-quote window where this format wins."
+     ],
+     "kill": 7,
+     "better_angle": ""
+    },
+    "qwen": {
+     "against": "The story is stale business news (Dec 18 sources) that fails the 'villain quote' rule because Microsoft's response is a technical mitigation, not an insulting executive quote, and the 'reinstall' fix is a standard IT procedure that lacks the visceral 'cheating' anger of the Epic COO card.",
+     "other_risks": [
+      "High niche cap: Only affects Windows 11 users experiencing specific errors, excluding the broader console/gaming hardware audience that drives Zack's median $10.70.",
+      "Risk of embarrassment: If the 'reinstall' fix is actually easy or if the error rate is low, the 'Microsoft broke your PC' angle looks like clickbait fear-mongering rather than a genuine win for gamers."
+     ],
+     "kill": 7,
+     "better_angle": "Drop the technical fix angle; wait for a specific, named executive to blame the failure or for a major game release to be blocked by this update, turning it into a 'Company vs. Gamer' conflict rather than a 'IT Support' story."
+    }
+   },
+   "3": {
+    "brain": {
+     "against": "It’s a same-day repeat of the legacy-BIOS Windows requirement card in an afternoon slot, so it cannibalizes a running saga and offers no new chapter or readable receipt for scrollers.",
+     "other_risks": [
+      "Secure Boot certificate framing is IT/enterprise-flavored rather than a gamer or PC-builder hardware hero, risking niche under-performance despite demand 6.",
+      "All sources are Windows-press recircs with no primary Microsoft link or screenshot, so the block’s scope could be narrower than the take implies."
+     ],
+     "kill": 4,
+     "better_angle": "Narrow it to one mass gaming motherboard/BIOS with an actual PowerShell screenshot and update steps, headline starting with a quote or name, framed as Microsoft blocking a PC that already qualifies; otherwise drop."
+    },
+    "qwen": {
+     "against": "The story is a technical compliance update with zero villainous intent or immediate financial loss, making it a 'business/industry' flop that fails the tribal demand checklist and competes poorly against the high-engagement Epic COO villain narrative.",
+     "other_risks": [
+      "The 'check your cert' hook is a low-stakes PSA that likely triggers passive scrolling rather than the angry engagement needed for the 2:30pm slot.",
+      "The headline is passive and lacks a named human villain or direct quote, violating the 'headline starts with name or quote' rule."
+     ],
+     "kill": 8,
+     "better_angle": ""
+    }
+   },
+   "4": {
+    "brain": {
+     "against": "It rests on a single WCCFTech outlet with no original customer post/receipt yet, so the core claim (ZOTAC actually denied the RMA for contact wear) is unverified, and it’s a one-off anecdote about one specific card in a non-morning slot rather than a villain-quote or systemic company-vs-gamers story, so it likely won’t stop scrollers or justify the spend.",
+     "other_risks": [
+      "Single-source/stale-recirc risk: WCCFTech only, needs the original RMA post as primary before publishing.",
+      "Afternoon 1:10pm slot misses the 5:30-9:55am villain-quote window where this page’s wins cluster; demand 5 is below the morning bar."
+     ],
+     "kill": 5,
+     "better_angle": "Wait for the original customer post with photos of the PCIe contacts and ZOTAC’s denial, then run a morning company-vs-gamers card: \"ZOTAC says installing your RTX 4070 Ti SUPER voids the warranty\" with the receipt screenshot and a no-question headline."
+    },
+    "qwen": {
+     "against": "The story is a single-source anecdote with no independent verification or electrical test results, making it a 'he-said-she-said' RMA dispute that lacks the concrete receipt evidence required for high-demand tribal content.",
+     "other_risks": [
+      "The 'PCIe wear' narrative is a known, recurring complaint that has been covered extensively by hardware reviewers, making it stale and low-urgency.",
+      "Without a video proof or official ZOTAC statement, the audience may view this as a customer error rather than corporate villainy, reducing engagement."
+     ],
+     "kill": 6,
+     "better_angle": ""
+    }
+   },
+   "5": {
+    "brain": {
+     "against": "PhysX is legacy/single-source \"reportedly\" tech with only 162 Reddit upvotes, so it trips the niche cap (max 4, no afternoon slot) and the 2:30pm slot plus unverified WCCFTech claim make a dud card near-certain.",
+     "other_risks": [
+      "The CPU-beats-GPU PhysX claim is unproven and could embarrass Zack if it doesn't replicate on real hardware; old-tech fix already flopped per the AMD RX 400/500 precedent."
+     ],
+     "kill": 7,
+     "better_angle": "If anything, pivot to RTX 50 owners losing 32-bit PhysX with a hands-on receipt video of UnhobbleX actually running an old PhysX game, or drop it."
+    },
+    "qwen": {
+     "against": "The story is a 'niche-audience' trap targeting legacy hardware (PhysX) that has been recirculated by major outlets like WCCFTech, meaning the 'leak/rumor' novelty is gone and the audience is too small to justify the slot.",
+     "other_risks": [
+      "The 'gamer win' angle is weak because the fix is a niche technical workaround for a deprecated API, not a mass-market hardware or game fix.",
+      "The source is a single WCCFTech article with no independent verification or widespread community adoption, making it feel like PR fluff rather than a hard-hitting exposé."
+     ],
+     "kill": 7,
+     "better_angle": ""
+    }
+   },
+   "6": {
+    "brain": null,
+    "qwen": {
+     "against": "The story is a one-off novelty with zero direct financial or hardware impact on the viewer's PC, violating the 'direct stakes' rule and falling into the 'niche/business' penalty category.",
+     "other_risks": [
+      "The 'AI eats GPUs' saga is stale; the audience has already reacted to similar waste-heat narratives, leading to engagement fatigue.",
+      "The take 'gamers can't buy a 4090' is factually weak (4090s are available at inflated prices) and risks looking out-of-touch rather than tribal."
+     ],
+     "kill": 8,
+     "better_angle": ""
+    }
+   },
+   "7": {
+    "brain": {
+     "against": "It's a single-game Tabletop Simulator story in a 1:10pm afternoon slot, which the niche cap bars from afternoon fills and caps demand at 4, so it will likely underperform the 81.2K card baseline and waste a paid slot.",
+     "other_risks": [
+      "Already recirculated by Reddit/PC Gamer with the top-comment joke mined, so there's little new information for scrollers",
+      "The dev's \"zero AI\" claim is unverifiable and could embarrass the page if receipts emerge contradicting it"
+     ],
+     "kill": 7,
+     "better_angle": "Fold it into a morning AI-in-games saga card: \"Devs keep saying “zero AI” while broken updates pile up—here are the receipts,\" using the TTS quote as one example rather than the whole story."
+    },
+    "qwen": {
+     "against": "The story is a stale, niche-specific bug report (Tabletop Simulator) that fails the 'mass hardware' exemption and lacks a direct financial or hardware stake for the general PC building audience, making it a low-engagement flop in the 1:10pm slot.",
+     "other_risks": [
+      "The 'AI slop' angle is already exhausted and the top Reddit comment dismisses the AI theory as obvious, removing the tribal outrage needed for high engagement.",
+      "The source is primarily a Reddit thread with low upvote counts relative to mass-audience hits, indicating the crowd is too small to justify the slot cost."
+     ],
+     "kill": 7,
+     "better_angle": ""
+    }
+   },
+   "8": {
+    "brain": {
+     "against": "Single-source Neowin recirc of an optional Microsoft privacy toggle with no villain quote, no receipt clip, weak gamer/PC-builder stakes, and sub-100 upvote comment signal—exactly the capped business/niche card (demand 4) that the Dec 16 slate already proved dies in the afternoon while FB cards are under 0.5x and cost real money.",
+     "other_risks": [
+      "Stale recirc: Copilot/Edge history access has been reported before, so \"wants to read\" is old news.",
+      "Audience mismatch: top comments push Chrome/Firefox, not Zack's gamer/PC-builder crowd, so engagement will be low and a dud FB card burns paid reach."
+     ],
+     "kill": 7,
+     "better_angle": "Only run if you can pair a screenshot receipt of the toggle actually being on-by-default with a villain headline like \"Microsoft turned Copilot's Edge-history access on by default — turn it off here\"; otherwise drop for a morning villain-quote/PSA card."
+    },
+    "qwen": {
+     "against": "The story lacks a tangible victim or immediate financial loss, making it read like generic corporate privacy boilerplate that gamers have already desensitized to, resulting in low engagement and wasted ad spend.",
+     "other_risks": [
+      "The 'optional' framing is weak because Microsoft has a history of making 'optional' settings hard to find or revert, which may not be new enough to trigger outrage.",
+      "The source (Neowin) is a standard tech news outlet, lacking the exclusive 'receipt' or leak vibe that drives higher engagement on the page."
+     ],
+     "kill": 7,
+     "better_angle": "Focus on the data retention period: 'Microsoft keeps your Edge history for X days even after you delete it, and Copilot reads it.' Specificity creates fear; generality creates boredom."
+    }
+   },
+   "9": {
+    "brain": {
+     "against": "It's a niche Steam Deck-only software fix (demand 4, single Reddit source, ~591-comment thread) with a weak 'Valve good guy' take and no receipt clip, and the niche cap bars a niche story from filling the 2:30pm afternoon slot, so it will likely fall below the 81.2K card baseline and waste paid reach.",
+     "other_risks": [
+      "Single Reddit source may be stale recirculated news with no verifiable receipt screenshot",
+      "Take 'at least they fix it' is tepid and not on the crowd's outrage side; no villain quote or question-free strong headline"
+     ],
+     "kill": 7,
+     "better_angle": "Drop or reframe as a mass Steam client-wide offline outage with a readable receipt screenshot and a villain/PSA headline starting with 'Steam,' aimed at the 5:30–9:55am villain-quote window."
+    },
+    "qwen": {
+     "against": "The story is a stale niche update (Steam Deck offline mode) that violates the 'Niche Cap' rule by targeting a specific hardware subset rather than a mass-market grievance, resulting in a low demand score of 4.",
+     "other_risks": [
+      "The 'Valve good guy' saga angle is weak because the fix is a minor client update, not a major policy reversal or hardware win, making it feel like a chore list item rather than a victory.",
+      "The slot (2:30pm) is suboptimal for a low-engagement niche story when the page's current momentum is driven by high-stakes corporate villainy (Epic COO) and TV hardware reviews."
+     ],
+     "kill": 8,
+     "better_angle": ""
+    }
+   }
+  }
+ },
+ "round": 1,
+ "at": "2026-12-17T22:05:49+00:00",
+ "secs": 489.4
+}
