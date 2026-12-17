@@ -1,57 +1,57 @@
 {
- "at": "2026-12-17T12:22:06+00:00",
- "at_phoenix": "2026-12-17 05:22 MST",
+ "at": "2026-12-17T16:22:00+00:00",
+ "at_phoenix": "2026-12-17 09:22 MST",
  "by": "Voyager-1 webdesk (~/webdesk-src/fbpages.sh)",
  "note": "card_worthy is null: tools/inspo_fb.js has no card-worthy flag of its own; qwen_card_worthy is V1 qwen's call.",
  "pages": [
   {
    "name": "RammCodes",
    "url": "https://www.facebook.com/rammcodes",
-   "posts_read": 23,
-   "median_eng": 225,
+   "posts_read": 22,
+   "median_eng": 307.5,
    "login_wall": false,
    "error": null,
    "standouts": [
     {
      "url": "https://www.facebook.com/rammcodes/posts/pfbid02Ksr2yYaqV8NeZ15UGEkWCgiDgr3urVqbUKvRz2tfSjsnxmSSypfuQarufi1gdgvhl",
      "text_head": "Lmaooooo... We got another alternative to OpenAI's Skydive, and this time it's in... yes, you guessed that right, RUST. ",
-     "eng": 1574,
-     "multiple_vs_median": 7.0,
+     "eng": 1580,
+     "multiple_vs_median": 5.14,
      "card_worthy": null,
      "qwen_card_worthy": true,
-     "qwen_reason": "Open-source AI tool rivalry sparks debate on local vs cloud models.",
+     "qwen_reason": "Open-source AI tool rivals OpenAI, sparking debate.",
      "tags": [
       "AI",
       "Open Source",
-      "Nvidia",
-      "AMD"
+      "Rust",
+      "OpenAI"
      ],
-     "story": "DeskDive is a new open-source Rust alternative to OpenAI's Skydive for local AI model interaction.",
+     "story": "DeskDive is a tiny, open-source Rust alternative to OpenAI's Skydive.",
      "queued": false,
      "image_url_local_if_any": "file:///desk/fbimg/47f63b4535.jpg"
     },
     {
-     "url": "https://www.facebook.com/rammcodes/posts/pfbid02QGxfmk1GKPvNHwmpptvarou4pRM3WUkpA3Yu6TjiNo5hD2Aq4NRqqwjBsPbfPifWl",
+     "url": "https://www.facebook.com/rammcodes/posts/pfbid0LjKUraNuUCyhSBbyCgftmKf6dmD6rcZTyRadsBCsYjJnRcyLzisMxNCXea268tK3l",
      "text_head": "THE INTERNET IS FULL OF CRAZY INVENTORS. \n… See more",
-     "eng": 1288,
-     "multiple_vs_median": 5.72,
+     "eng": 1297,
+     "multiple_vs_median": 4.22,
      "card_worthy": null,
-     "qwen_card_worthy": true,
-     "qwen_reason": "Native desktop apps vs Electron bloat sparks hardware debate.",
+     "qwen_card_worthy": false,
+     "qwen_reason": "Niche open-source project, not mainstream tech news.",
      "tags": [
-      "PC Software",
-      "Performance",
-      "Open Source"
+      "open-source",
+      "software",
+      "youtube"
      ],
-     "story": "Native Rust YouTube Music app challenges Electron bloat with low memory usage.",
-     "queued": true,
-     "image_url_local_if_any": "file:///desk/fbimg/d670373f85.jpg"
+     "story": "A Rust-based native desktop app for YouTube Music.",
+     "queued": false,
+     "image_url_local_if_any": "file:///desk/fbimg/8ae14c6032.jpg"
     },
     {
      "url": "https://www.facebook.com/rammcodes/posts/pfbid0k5rPnGMc3CDnETfbDL3KEPb7u6fQby2FU2wuK9mri9UirByGZS7HKf3dL7Y7NYAAl",
      "text_head": "WTF... It's not even been 24 hours since OpenAI launched Skydive, and developers have already cooked an open-source alte",
-     "eng": 1242,
-     "multiple_vs_median": 5.52,
+     "eng": 1250,
+     "multiple_vs_median": 4.07,
      "card_worthy": null,
      "qwen_card_worthy": true,
      "qwen_reason": "Open-source AI rival to OpenAI sparks debate.",
@@ -60,7 +60,7 @@
       "Open Source",
       "OpenAI"
      ],
-     "story": "Developers released Freefall, an open-source alternative to OpenAI's Skydive.",
+     "story": "Developers released Freefall, an open-source alternative to OpenAI's Skydive, within 24 hours.",
      "queued": false,
      "image_url_local_if_any": "file:///desk/fbimg/842498b305.jpg"
     }
@@ -70,15 +70,33 @@
    "name": "TweakTown",
    "url": "https://www.facebook.com/TweakTown",
    "posts_read": 26,
-   "median_eng": 16,
+   "median_eng": 12.5,
    "login_wall": false,
    "error": null,
    "standouts": [
     {
+     "url": "https://www.facebook.com/TweakTown#img-935065793_1763005582537603_6534525962315",
+     "text_head": "Superheat's prototype uses two GeForce RTX 4090s to heat a 50-gallon tank while running AI workloads at home. \n… See mor",
+     "eng": 368,
+     "multiple_vs_median": 29.44,
+     "card_worthy": null,
+     "qwen_card_worthy": true,
+     "qwen_reason": "Wastes RTX 4090 power heating water instead of gaming.",
+     "tags": [
+      "RTX 4090",
+      "Superheat",
+      "AI",
+      "Waste"
+     ],
+     "story": "Startup Superheat uses dual RTX 4090s to heat home water tanks via AI workloads.",
+     "queued": true,
+     "image_url_local_if_any": "file:///desk/fbimg/c8a4a1f703.jpg"
+    },
+    {
      "url": "https://www.facebook.com/TweakTown#img-938591260_1762024102635751_3731306100423",
      "text_head": "HypeX reports Epic is working on a browser-native Fortnite version that players could launch without an install. \nR… See",
-     "eng": 277,
-     "multiple_vs_median": 17.31,
+     "eng": 279,
+     "multiple_vs_median": 22.32,
      "card_worthy": null,
      "qwen_card_worthy": true,
      "qwen_reason": "Browser gaming sparks hardware debate.",
@@ -88,34 +106,51 @@
       "Epic Games"
      ],
      "story": "Epic Games reportedly developing a browser-native Fortnite version.",
-     "queued": true,
+     "queued": false,
      "image_url_local_if_any": "file:///desk/fbimg/e342ac696e.jpg"
+    },
+    {
+     "url": "https://www.facebook.com/TweakTown#img-933308197_1762747382563423_3214556819485",
+     "text_head": "Squadron 42 has a launch date: June 30, 2027, on Steam and the RSI Launcher. \nR… See more",
+     "eng": 229,
+     "multiple_vs_median": 18.32,
+     "card_worthy": null,
+     "qwen_card_worthy": true,
+     "qwen_reason": "Massive delay fuels price vs quality debate.",
+     "tags": [
+      "Squadron 42",
+      "PC Gaming",
+      "Release Delay"
+     ],
+     "story": "Star Citizen's Squadron 42 confirmed for June 30, 2027.",
+     "queued": true,
+     "image_url_local_if_any": "file:///desk/fbimg/65fb0b567a.jpg"
     }
    ]
   },
   {
    "name": "VideoCardz",
    "url": "https://www.facebook.com/VideoCardz/",
-   "posts_read": 31,
-   "median_eng": 41,
+   "posts_read": 30,
+   "median_eng": 15.5,
    "login_wall": false,
    "error": null,
    "standouts": [
     {
      "url": "https://www.facebook.com/VideoCardz/posts/pfbid052WNGKtWsHM1mtRmrhwgtQRRxXBH9eiVqBLZ57n63ELZG4QXiHwAKvr5Car67MV9l",
      "text_head": "NVIDIA SHIELD 2 appears in YouTube code with 4GB RAM and Android 16 \nhttps://videocardz.com/.../nvidia-shield-2-appears-",
-     "eng": 380,
-     "multiple_vs_median": 9.27,
+     "eng": 382,
+     "multiple_vs_median": 24.65,
      "card_worthy": null,
      "qwen_card_worthy": true,
      "qwen_reason": "Nvidia hardware leak sparks console war debate.",
      "tags": [
       "Nvidia",
-      "Shield",
+      "SHIELD",
       "Android TV",
-      "Console Wars"
+      "Console War"
      ],
-     "story": "Nvidia Shield 2 leaked in code with 4GB RAM and Android 16.",
+     "story": "Nvidia Shield 2 leak suggests Android 16 and 4GB RAM.",
      "queued": false,
      "image_url_local_if_any": "file:///desk/fbimg/95ce9a63ee.jpg"
     }
@@ -124,7 +159,7 @@
   {
    "name": "UFD Tech",
    "url": "https://www.facebook.com/UFDTech",
-   "posts_read": 15,
+   "posts_read": 14,
    "median_eng": 4,
    "login_wall": false,
    "error": null,
@@ -134,24 +169,24 @@
    "name": "Meme Extreme",
    "url": "https://www.facebook.com/memeextremeofficial",
    "posts_read": 22,
-   "median_eng": 188,
+   "median_eng": 179,
    "login_wall": false,
    "error": null,
    "standouts": [
     {
      "url": "https://www.facebook.com/memeextremeofficial/posts/pfbid0228kzooiXTaye5o4djnVgpugxGNXc4ST1RkBiriPWxxqiHdJSgm3CFfsseyc8RwBsl",
      "text_head": "What Asmongold believes is the forced inclusion of woke ideology in modern video games is making him feel suffocated \n… ",
-     "eng": 2695,
-     "multiple_vs_median": 14.34,
+     "eng": 2697,
+     "multiple_vs_median": 15.07,
      "card_worthy": null,
      "qwen_card_worthy": true,
-     "qwen_reason": "Asmongold's gaming commentary drives high engagement.",
+     "qwen_reason": "Asmongold's anti-woke commentary drives high engagement.",
      "tags": [
       "Asmongold",
       "gaming culture",
-      "controversy"
+      "woke"
      ],
-     "story": "Asmongold claims forced 'woke' ideology in modern games makes him feel suffocated.",
+     "story": "Asmongold claims forced inclusion of woke ideology in games makes him feel suffocated.",
      "queued": false,
      "image_url_local_if_any": "file:///desk/fbimg/e32a0fb942.jpg"
     },
@@ -159,10 +194,10 @@
      "url": "https://www.facebook.com/memeextremeofficial/posts/pfbid05w37Pov7Qva5JPE1Cm6TthVZQNSk4XM2yoonc4EHGvRzCQSCePZHAtoxouuqsafjl",
      "text_head": "CD Projekt Red is making changes to its language options in The Witcher 4, removing Russian dubbing and adding full Ukra",
      "eng": 2690,
-     "multiple_vs_median": 14.31,
+     "multiple_vs_median": 15.03,
      "card_worthy": null,
      "qwen_card_worthy": true,
-     "qwen_reason": "Geopolitical gaming news sparks immediate debate.",
+     "qwen_reason": "Major studio decision sparking geopolitical debate.",
      "tags": [
       "Witcher 4",
       "CD Projekt Red",
@@ -175,17 +210,17 @@
     {
      "url": "https://www.facebook.com/memeextremeofficial/posts/pfbid0237YmsCBLDBBzvKn5tUDvgtFN4qB1VMbyfZtviavkhKNXQuYw2YNXUPostwJTkK8vl",
      "text_head": "GTA 6 players have chosen Jason's Key Lento beach house over every other safehouse featured across the game's five chapt",
-     "eng": 1342,
-     "multiple_vs_median": 7.14,
+     "eng": 1653,
+     "multiple_vs_median": 9.23,
      "card_worthy": null,
      "qwen_card_worthy": false,
-     "qwen_reason": "GTA 6 is unreleased; this is fake news.",
+     "qwen_reason": "GTA 6 is unreleased; this is a fake meme.",
      "tags": [
       "gaming",
       "gta 6"
      ],
-     "story": "False claim that GTA 6 players voted on safehouses.",
-     "queued": true,
+     "story": "Fake news claiming GTA 6 players voted for a safehouse.",
+     "queued": false,
      "image_url_local_if_any": "file:///desk/fbimg/dda2db5999.jpg"
     }
    ]
@@ -193,25 +228,25 @@
   {
    "name": "eTeknix.com",
    "url": "https://www.facebook.com/eTeknix",
-   "posts_read": 25,
-   "median_eng": 9,
+   "posts_read": 26,
+   "median_eng": 10,
    "login_wall": false,
    "error": null,
    "standouts": [
     {
      "url": "https://www.facebook.com/eTeknix#img-937525962_1043452894711719_6150325574046",
      "text_head": "Saros Has Sold Fewer Than 600,000 Copies in Eight Months \n… See more",
-     "eng": 227,
-     "multiple_vs_median": 25.22,
+     "eng": 229,
+     "multiple_vs_median": 22.9,
      "card_worthy": null,
      "qwen_card_worthy": true,
-     "qwen_reason": "Low sales spark debate on game quality vs marketing.",
+     "qwen_reason": "Game sales flop sparks debate on pricing and value.",
      "tags": [
       "PC Gaming",
       "Game Sales",
       "Saros"
      ],
-     "story": "Saros game sales underperform at 600k copies in eight months.",
+     "story": "Saros game sales underperform, sparking debate on pricing and value.",
      "queued": false,
      "image_url_local_if_any": "file:///desk/fbimg/3c7da1a9a1.jpg"
     }
@@ -221,24 +256,24 @@
    "name": "It's FOSS",
    "url": "https://www.facebook.com/itsfoss",
    "posts_read": 21,
-   "median_eng": 553,
+   "median_eng": 564,
    "login_wall": false,
    "error": null,
    "standouts": [
     {
      "url": "https://www.facebook.com/itsfoss/posts/pfbid02hfBuG1MisGxW2Pu3pewU1gppLpPygXT9NSDYBEhx1fBuJbphrCjy6PxPsEdbBL27l",
      "text_head": "Is this the beginning of the end for VirtualBox? \n… See more",
-     "eng": 3872,
-     "multiple_vs_median": 7.0,
+     "eng": 3873,
+     "multiple_vs_median": 6.87,
      "card_worthy": null,
-     "qwen_card_worthy": true,
-     "qwen_reason": "VirtualBox is a staple PC tool, and its decline sparks debate.",
+     "qwen_card_worthy": false,
+     "qwen_reason": "VirtualBox is Linux software, not PC hardware or gaming news.",
      "tags": [
       "VirtualBox",
-      "Open Source",
-      "PC Software"
+      "Linux",
+      "Open Source"
      ],
-     "story": "VirtualBox development slows and key engineers leave, raising concerns about its future.",
+     "story": "VirtualBox development slows and key engineers leave, putting its future in doubt.",
      "queued": false,
      "image_url_local_if_any": "file:///desk/fbimg/2d287f8812.jpg"
     },
@@ -246,15 +281,15 @@
      "url": "https://www.facebook.com/itsfoss/posts/pfbid02HkSQQXjWRp2cNTfWSw4m8kCGcja3RJKX2ffiwtKuSoV8AESYDeZHQj2aUtNKHa4yl",
      "text_head": "Linus Torvalds has released Linux 7.4-rc7, with the stable Linux 7.4 kernel still on track for a December 20 release.… S",
      "eng": 2630,
-     "multiple_vs_median": 4.76,
+     "multiple_vs_median": 4.66,
      "card_worthy": null,
      "qwen_card_worthy": true,
-     "qwen_reason": "Torvalds' anti-AI stance sparks intense developer debate.",
+     "qwen_reason": "Torvalds' anti-AI stance sparks massive debate among PC enthusiasts.",
      "tags": [
       "Linux",
       "Linus Torvalds",
       "AI",
-      "Open Source"
+      "Tech Culture"
      ],
      "story": "Linus Torvalds releases Linux 7.4-rc7 and tells developers to ignore AI noise.",
      "queued": false,
@@ -264,16 +299,16 @@
      "url": "https://www.facebook.com/itsfoss/posts/pfbid02AxWyCGmKxiGpy3K7BB2dN3Mo9Hu2VaW4UaoSSiksYezrrYm3wHov2PQfhq543e3Xl",
      "text_head": "It's the right way ",
      "eng": 2062,
-     "multiple_vs_median": 3.73,
+     "multiple_vs_median": 3.66,
      "card_worthy": null,
      "qwen_card_worthy": true,
-     "qwen_reason": "Open source vs big tech debate fits lane and audience.",
+     "qwen_reason": "Open source vs proprietary software debate fits lane.",
      "tags": [
       "open source",
       "privacy",
-      "tech ethics"
+      "software"
      ],
-     "story": "Image comparing proprietary software to ethical open-source alternatives.",
+     "story": "Image advocating for ethical open-source software over big tech.",
      "queued": false,
      "image_url_local_if_any": "file:///desk/fbimg/0038993ccb.jpg"
     }
@@ -282,190 +317,187 @@
   {
    "name": "Dexerto",
    "url": "https://www.facebook.com/Dexerto",
-   "posts_read": 29,
-   "median_eng": 289,
+   "posts_read": 30,
+   "median_eng": 317,
    "login_wall": false,
    "error": null,
    "standouts": [
     {
      "url": "https://www.facebook.com/Dexerto/posts/pfbid034MjcRwACRyWTnrB4ArcGiFHn1EBVbuTqJKKJWcBzkZySRuMLnRUUCpuHomdaaLR6l",
      "text_head": "PewDiePie and Marzia's dog Edgar has died aged 16… See more",
-     "eng": 22055,
-     "multiple_vs_median": 76.31,
+     "eng": 13557,
+     "multiple_vs_median": 42.77,
      "card_worthy": null,
      "qwen_card_worthy": false,
-     "qwen_reason": "Celebrity news, not PC hardware or tech.",
+     "qwen_reason": "Celebrity news, not PC hardware or tech industry.",
      "tags": [
       "PewDiePie",
       "Celebrity"
      ],
-     "story": "PewDiePie's dog Edgar has died at age 16.",
+     "story": "PewDiePie and Marzia's dog Edgar has died aged 16.",
      "queued": false,
      "image_url_local_if_any": "file:///desk/fbimg/c2bf4288a9.jpg"
     },
     {
      "url": "https://www.facebook.com/Dexerto/posts/pfbid0DznQWbojnHPxtCKRBDnNNUTiwo1ecxgtFGG7v724RQCTA79xmGmJbZxL2BjAgmapl",
      "text_head": "Saros star Rahul Kohli has said he may never act in another video game because he doesn’t like the community… See more",
-     "eng": 5184,
-     "multiple_vs_median": 17.94,
+     "eng": 5198,
+     "multiple_vs_median": 16.4,
      "card_worthy": null,
      "qwen_card_worthy": false,
-     "qwen_reason": "Celebrity career news, not hardware or industry news.",
+     "qwen_reason": "Celebrity opinion, not hardware, pricing, or tech news.",
      "tags": [
-      "Rahul Kohli",
-      "Gaming Community"
+      "celebrity",
+      "gaming"
      ],
-     "story": "Actor Rahul Kohli says he may never act in a video game again due to community issues.",
+     "story": "Actor Rahul Kohli says he may never act in a video game again.",
      "queued": false,
      "image_url_local_if_any": "file:///desk/fbimg/2ff34f99c1.jpg"
     },
     {
-     "url": "https://www.facebook.com/Dexerto#img-961467763_2073419480026372_8682116045713",
-     "text_head": "The couple who started a $4,500 Disney World GoFundMe because they “miss” going have deleted it… See more",
-     "eng": 1163,
-     "multiple_vs_median": 4.02,
+     "url": "https://www.facebook.com/Dexerto/posts/pfbid02fux7Q8ieGUYJvcx8WLL9demwTwiKJ7zw2drPPn3zffAkk8xpNxp6C4WEoJb5AjvTl",
+     "text_head": "Oreo has revealed a new logo for 2027",
+     "eng": 1980,
+     "multiple_vs_median": 6.25,
      "card_worthy": null,
      "qwen_card_worthy": false,
-     "qwen_reason": "Not in lane. Disney World is not PC hardware or tech news.",
+     "qwen_reason": "Consumer brand news, not PC hardware or gaming.",
      "tags": [
-      "Disney",
-      "GoFundMe"
+      "branding",
+      "marketing"
      ],
-     "story": "Couple deleted $4,500 Disney World GoFundMe after going viral.",
+     "story": "Oreo revealed a new logo design for 2027.",
      "queued": true,
-     "image_url_local_if_any": "file:///desk/fbimg/08d4879cf2.jpg"
+     "image_url_local_if_any": "file:///desk/fbimg/c10befcd83.jpg"
     }
    ]
   },
   {
    "name": "IGN",
    "url": "https://www.facebook.com/ign",
-   "posts_read": 21,
-   "median_eng": 284,
+   "posts_read": 22,
+   "median_eng": 191,
    "login_wall": false,
    "error": null,
    "standouts": [
     {
-     "url": "https://www.facebook.com/ign#img-935016539_1899251171250082_8487422884559",
-     "text_head": "An ex-Bungie creative lead is returning to the Halo franchise under Activision's new studio, Methodical Games. … See mor",
-     "eng": 1229,
-     "multiple_vs_median": 4.33,
-     "card_worthy": null,
-     "qwen_card_worthy": true,
-     "qwen_reason": "Halo news, Bungie/Activision drama, and developer hiring.",
-     "tags": [
-      "Halo",
-      "Bungie",
-      "Activision",
-      "Gaming"
-     ],
-     "story": "Ex-Bungie lead joins Activision's new Methodical Games studio for Halo.",
-     "queued": true,
-     "image_url_local_if_any": "file:///desk/fbimg/7e7751fe5e.jpg"
-    },
-    {
-     "url": "https://www.facebook.com/ign#img-930664433_2224297375631154_2962540079077",
-     "text_head": "Avengers: Doomsday's negative critical reception has caused one analyst to express concern over how this will impact Mar",
-     "eng": 1046,
-     "multiple_vs_median": 3.68,
+     "url": "https://www.facebook.com/ign#img-939781574_4360900470868098_1145541413237",
+     "text_head": "Avengers: Doomsday co-director Joe Russo has issued a statement to fans amid a disastrous critical response that has see",
+     "eng": 2028,
+     "multiple_vs_median": 10.62,
      "card_worthy": null,
      "qwen_card_worthy": false,
-     "qwen_reason": "Movie news is explicitly excluded from the lane.",
+     "qwen_reason": "Movie news, not PC hardware or tech industry news.",
      "tags": [
-      "movies",
-      "mcu",
-      "box office"
+      "Marvel",
+      "Movies"
      ],
-     "story": "Analysts warn Avengers: Doomsday's reception could hurt future MCU projects.",
+     "story": "Avengers: Doomsday becomes lowest-rated MCU film.",
      "queued": true,
-     "image_url_local_if_any": "file:///desk/fbimg/d9540152bd.jpg"
+     "image_url_local_if_any": "file:///desk/fbimg/fe19e306c4.jpg"
     },
     {
      "url": "https://www.facebook.com/ign#img-958755821_1176551308096962_8286246539884",
      "text_head": "ICYMI: Netflix has released a new trailer for Narnia: The Magician's Nephew, showing how Meryl Streep’s Aslan sings Narn",
-     "eng": 752,
-     "multiple_vs_median": 2.65,
+     "eng": 1211,
+     "multiple_vs_median": 6.34,
      "card_worthy": null,
      "qwen_card_worthy": false,
-     "qwen_reason": "Movie trailer news, not PC hardware or tech industry news.",
+     "qwen_reason": "Movie trailer news is explicitly excluded from the card-worthy criteria.",
      "tags": [
       "Netflix",
       "Narnia",
       "Meryl Streep"
      ],
-     "story": "Netflix released a trailer for Narnia: The Magician's Nephew featuring Meryl Streep as Aslan.",
-     "queued": true,
+     "story": "Netflix releases a trailer for Narnia: The Magician's Nephew featuring Meryl Streep as Aslan.",
+     "queued": false,
      "image_url_local_if_any": "file:///desk/fbimg/9ca33fba56.jpg"
+    },
+    {
+     "url": "https://www.facebook.com/ign#img-972153652_1499658062131110_6822542267585",
+     "text_head": "Dune: Part 3 has Imax exclusivity ahead of Avengers: Doomsday in this week’s box office bonanza, but it sounds like it w",
+     "eng": 645,
+     "multiple_vs_median": 3.38,
+     "card_worthy": null,
+     "qwen_card_worthy": false,
+     "qwen_reason": "Movie news, not PC hardware or tech industry news.",
+     "tags": [
+      "movies",
+      "marvel",
+      "box office"
+     ],
+     "story": "Avengers: Secret Wars reportedly securing IMAX exclusivity ahead of Lord of the Rings: The Hunt for Gollum.",
+     "queued": true,
+     "image_url_local_if_any": "file:///desk/fbimg/088f248b7d.jpg"
     }
    ]
   },
   {
    "name": "PC Gamer",
    "url": "https://www.facebook.com/pcgamermagazine",
-   "posts_read": 25,
-   "median_eng": 84,
+   "posts_read": 26,
+   "median_eng": 86,
    "login_wall": false,
    "error": null,
    "standouts": [
     {
      "url": "https://www.facebook.com/pcgamermagazine#img-961466582_1956662152371897_8516977843013",
      "text_head": "After 92 hours of grinding, Path of Exile 2 player sacrifices level 100 character to become the first martyr of its 1.0 ",
-     "eng": 1567,
-     "multiple_vs_median": 18.65,
+     "eng": 1689,
+     "multiple_vs_median": 19.64,
      "card_worthy": null,
-     "qwen_card_worthy": true,
-     "qwen_reason": "Gamer sacrifice sparks debate on game obsession.",
+     "qwen_card_worthy": false,
+     "qwen_reason": "Story is a meme, not real news.",
      "tags": [
       "Path of Exile 2",
-      "gaming culture",
-      "hardcore gaming"
+      "gaming",
+      "meme"
      ],
-     "story": "Player sacrifices level 100 character to become PoE 2's first martyr.",
-     "queued": true,
+     "story": "Path of Exile 2 player sacrifices level 100 character to become first martyr of 1.0 release",
+     "queued": false,
      "image_url_local_if_any": "file:///desk/fbimg/04a5b22a05.jpg"
     },
     {
      "url": "https://www.facebook.com/pcgamermagazine#img-936396743_1036620315513681_6599865194822",
      "text_head": "\"I'll just say that we are not using D&D as a base, but it's still very much a role playing game with tactics, with stat",
-     "eng": 1235,
-     "multiple_vs_median": 14.7,
+     "eng": 1284,
+     "multiple_vs_median": 14.93,
      "card_worthy": null,
      "qwen_card_worthy": true,
-     "qwen_reason": "D&D mechanics debate sparks strong community opinions.",
+     "qwen_reason": "D&D mechanics debate sparks PC gaming community arguments.",
      "tags": [
+      "KOTOR",
       "RPG",
-      "BioWare",
-      "D&D",
-      "KOTOR"
+      "Game Design"
      ],
-     "story": "Knights of the Old Republic remake drops D&D mechanics for tactical combat.",
+     "story": "Knights of the Old Republic remake removes D&D mechanics, sparking debate.",
      "queued": false,
      "image_url_local_if_any": "file:///desk/fbimg/68af0d548f.jpg"
     },
     {
-     "url": "https://www.facebook.com/pcgamermagazine#img-938076742_5004082883200294_5152476879860",
-     "text_head": "Epic Games exec says GTA 6-style games are 'not out of the reach of AI,' humans are only needed for 'validation of fun' ",
-     "eng": 1094,
-     "multiple_vs_median": 13.02,
+     "url": "https://www.facebook.com/pcgamermagazine#img-937520052_1642478217073346_8850388406441",
+     "text_head": "At The Game Awards 2026, PC Gamer's Tim Clark sat down with Lady Gaga herself to discuss her role in The Witcher 4. Gaga",
+     "eng": 661,
+     "multiple_vs_median": 7.69,
      "card_worthy": null,
-     "qwen_card_worthy": true,
-     "qwen_reason": "AI game dev controversy hits PC gaming and big tech.",
+     "qwen_card_worthy": false,
+     "qwen_reason": "Celebrity casting news, not hardware or tech industry debate.",
      "tags": [
-      "AI",
-      "Gaming",
-      "Epic Games"
+      "Lady Gaga",
+      "The Witcher 4",
+      "Casting"
      ],
-     "story": "Epic Games exec claims AI can create GTA 6-style games with humans only for validation.",
-     "queued": false,
-     "image_url_local_if_any": "file:///desk/fbimg/7e27ae29f2.jpg"
+     "story": "Lady Gaga discusses her performance capture role in The Witcher 4.",
+     "queued": true,
+     "image_url_local_if_any": "file:///desk/fbimg/9486f728e7.jpg"
     }
    ]
   },
   {
    "name": "Tom's Hardware",
    "url": "https://www.facebook.com/tomshardware",
-   "posts_read": 26,
-   "median_eng": 9.5,
+   "posts_read": 27,
+   "median_eng": 10,
    "login_wall": false,
    "error": null,
    "standouts": []
@@ -473,25 +505,25 @@
   {
    "name": "Wccftech",
    "url": "https://www.facebook.com/wccftech",
-   "posts_read": 27,
-   "median_eng": 879,
+   "posts_read": 26,
+   "median_eng": 768,
    "login_wall": false,
    "error": null,
    "standouts": [
     {
      "url": "https://www.facebook.com/wccftech#img-939049120_2997529723913849_8033946659931",
      "text_head": "Lady Gaga has opened up about playing Aurelia Vanderhoof, a Nilfgaardian governor and secret monster, in The Witcher 4. ",
-     "eng": 24636,
-     "multiple_vs_median": 28.03,
+     "eng": 24944,
+     "multiple_vs_median": 32.48,
      "card_worthy": null,
      "qwen_card_worthy": false,
-     "qwen_reason": "Celebrity casting news, not hardware or pricing.",
+     "qwen_reason": "Celebrity casting news, not hardware or industry conflict.",
      "tags": [
       "Lady Gaga",
       "Witcher 4",
       "Casting"
      ],
-     "story": "Lady Gaga discusses her role in The Witcher 4.",
+     "story": "Lady Gaga discusses her role as a monster in The Witcher 4.",
      "queued": false,
      "image_url_local_if_any": "file:///desk/fbimg/312153e398.jpg"
     },
@@ -499,16 +531,16 @@
      "url": "https://www.facebook.com/wccftech#img-936173338_2249406895654523_7674785291673",
      "text_head": "The buyer took advantage of an apparent pricing error on Amazon, which briefly listed the PCs for $155.29.… See more",
      "eng": 16039,
-     "multiple_vs_median": 18.25,
+     "multiple_vs_median": 20.88,
      "card_worthy": null,
      "qwen_card_worthy": false,
-     "qwen_reason": "RTX 5070 does not exist yet, making this fake news.",
+     "qwen_reason": "RTX 5070 does not exist yet; this is fake news.",
      "tags": [
       "fake news",
       "hardware",
       "pricing"
      ],
-     "story": "Fake story about a non-existent RTX 5070 ROG NUC pricing error.",
+     "story": "A fake post claims an RTX 5070 ROG NUC glitched for $155.",
      "queued": false,
      "image_url_local_if_any": "file:///desk/fbimg/0fe10e1362.jpg"
     },
@@ -516,14 +548,14 @@
      "url": "https://www.facebook.com/wccftech#img-938200015_1959627148748429_7338213518527",
      "text_head": "As the ongoing DRAM shortage continues to wreak havoc on the consumer electronics industry, a Chinese startup is betting",
      "eng": 11308,
-     "multiple_vs_median": 12.86,
+     "multiple_vs_median": 14.72,
      "card_worthy": null,
      "qwen_card_worthy": true,
-     "qwen_reason": "China DRAM tech vs global supply chain sparks debate.",
+     "qwen_reason": "China DRAM breakthrough threatens Western tech dominance.",
      "tags": [
       "DRAM",
       "China",
-      "Memory",
+      "Hardware",
       "Geopolitics"
      ],
      "story": "Chinese startup claims 2D memory chips use 99% less energy, challenging global DRAM market.",
@@ -544,25 +576,24 @@
   {
    "name": "The Verge",
    "url": "https://www.facebook.com/verge",
-   "posts_read": 25,
-   "median_eng": 7,
+   "posts_read": 24,
+   "median_eng": 6,
    "login_wall": false,
    "error": null,
    "standouts": [
     {
      "url": "https://www.facebook.com/verge#img-936038754_1553163260006475_7203812002434",
      "text_head": "Marvel clearly intends for Doomsday to both get the MCU back on track and also appeal to audiences with a hyperpotent do",
-     "eng": 1122,
-     "multiple_vs_median": 160.29,
+     "eng": 1200,
+     "multiple_vs_median": 200.0,
      "card_worthy": null,
      "qwen_card_worthy": false,
-     "qwen_reason": "Movie reviews are explicitly excluded from the lane.",
+     "qwen_reason": "Movie review, not PC hardware or tech news.",
      "tags": [
-      "Marvel",
-      "MCU",
-      "Review"
+      "movies",
+      "marvel"
      ],
-     "story": "The Verge review calls Avengers: Doomsday a quintessential Marvel disappointment.",
+     "story": "The Verge reviews Avengers: Doomsday as a disappointment.",
      "queued": false,
      "image_url_local_if_any": "file:///desk/fbimg/14eefe9cbf.jpg"
     }
@@ -572,46 +603,10 @@
    "name": "Kotaku",
    "url": "https://www.facebook.com/kotaku",
    "posts_read": 25,
-   "median_eng": 21,
+   "median_eng": 14,
    "login_wall": false,
    "error": null,
-   "standouts": [
-    {
-     "url": "https://www.facebook.com/kotaku/posts/pfbid031Ad99BF71HNZ5NBYsX8HLCSWFivgJJ1CnFbQgyb3XAbe5iqenG1qweFBC342wHCil",
-     "text_head": "Report: Geoff Keighley Asked Saber To Pay To Keep The KOTOR Remake In The Game Awards After Leak \n https://l.kotaku.com/",
-     "eng": 181,
-     "multiple_vs_median": 8.62,
-     "card_worthy": null,
-     "qwen_card_worthy": true,
-     "qwen_reason": "Geoff Keighley corruption allegations spark massive debate.",
-     "tags": [
-      "Geoff Keighley",
-      "Game Awards",
-      "KOTOR",
-      "Industry Drama"
-     ],
-     "story": "Report claims Geoff Keighley demanded payment from Saber to keep KOTOR Remake in Game Awards after leak.",
-     "queued": false,
-     "image_url_local_if_any": "file:///desk/fbimg/e5ce75fceb.jpg"
-    },
-    {
-     "url": "https://www.facebook.com/kotaku#img-938779555_1516064810395125_3630787780406",
-     "text_head": "MCU Gamblers Are Crashing Out As Avengers: Doomsday Betting Market Collapses: ‘These Odds Are Insane’ ",
-     "eng": 159,
-     "multiple_vs_median": 7.57,
-     "card_worthy": null,
-     "qwen_card_worthy": false,
-     "qwen_reason": "Movie news, not PC hardware or gaming.",
-     "tags": [
-      "MCU",
-      "Marvel",
-      "Avengers"
-     ],
-     "story": "Avengers: Doomsday betting market collapses.",
-     "queued": false,
-     "image_url_local_if_any": "file:///desk/fbimg/8348fd3c40.jpg"
-    }
-   ]
+   "standouts": []
   }
  ],
  "totals": {
@@ -619,82 +614,64 @@
   "pages_read": 15,
   "posts_read": 367,
   "standouts": 27,
-  "newly_queued": 8,
-  "qwen_card_worthy": 17,
+  "newly_queued": 6,
+  "qwen_card_worthy": 13,
   "login_wall": false
  },
  "newly_queued": [
   {
-   "id": "d670373f85",
-   "page": "RammCodes",
-   "url": "https://www.facebook.com/rammcodes/posts/pfbid02QGxfmk1GKPvNHwmpptvarou4pRM3WUkpA3Yu6TjiNo5hD2Aq4NRqqwjBsPbfPifWl",
-   "eng": 1288,
-   "ratio": 5.72,
-   "qwen_card_worthy": true,
-   "story": "Native Rust YouTube Music app challenges Electron bloat with low memory usage."
-  },
-  {
-   "id": "e342ac696e",
+   "id": "c8a4a1f703",
    "page": "TweakTown",
-   "url": "https://www.facebook.com/TweakTown#img-938591260_1762024102635751_3731306100423",
-   "eng": 277,
-   "ratio": 17.31,
+   "url": "https://www.facebook.com/TweakTown#img-935065793_1763005582537603_6534525962315",
+   "eng": 368,
+   "ratio": 29.44,
    "qwen_card_worthy": true,
-   "story": "Epic Games reportedly developing a browser-native Fortnite version."
+   "story": "Startup Superheat uses dual RTX 4090s to heat home water tanks via AI workloads."
   },
   {
-   "id": "dda2db5999",
-   "page": "Meme Extreme",
-   "url": "https://www.facebook.com/memeextremeofficial/posts/pfbid0237YmsCBLDBBzvKn5tUDvgtFN4qB1VMbyfZtviavkhKNXQuYw2YNXUPostwJTkK8vl",
-   "eng": 1342,
-   "ratio": 7.14,
-   "qwen_card_worthy": false,
-   "story": "False claim that GTA 6 players voted on safehouses."
+   "id": "65fb0b567a",
+   "page": "TweakTown",
+   "url": "https://www.facebook.com/TweakTown#img-933308197_1762747382563423_3214556819485",
+   "eng": 229,
+   "ratio": 18.32,
+   "qwen_card_worthy": true,
+   "story": "Star Citizen's Squadron 42 confirmed for June 30, 2027."
   },
   {
-   "id": "08d4879cf2",
+   "id": "c10befcd83",
    "page": "Dexerto",
-   "url": "https://www.facebook.com/Dexerto#img-961467763_2073419480026372_8682116045713",
-   "eng": 1163,
-   "ratio": 4.02,
+   "url": "https://www.facebook.com/Dexerto/posts/pfbid02fux7Q8ieGUYJvcx8WLL9demwTwiKJ7zw2drPPn3zffAkk8xpNxp6C4WEoJb5AjvTl",
+   "eng": 1980,
+   "ratio": 6.25,
    "qwen_card_worthy": false,
-   "story": "Couple deleted $4,500 Disney World GoFundMe after going viral."
+   "story": "Oreo revealed a new logo design for 2027."
   },
   {
-   "id": "7e7751fe5e",
+   "id": "fe19e306c4",
    "page": "IGN",
-   "url": "https://www.facebook.com/ign#img-935016539_1899251171250082_8487422884559",
-   "eng": 1229,
-   "ratio": 4.33,
-   "qwen_card_worthy": true,
-   "story": "Ex-Bungie lead joins Activision's new Methodical Games studio for Halo."
-  },
-  {
-   "id": "d9540152bd",
-   "page": "IGN",
-   "url": "https://www.facebook.com/ign#img-930664433_2224297375631154_2962540079077",
-   "eng": 1046,
-   "ratio": 3.68,
+   "url": "https://www.facebook.com/ign#img-939781574_4360900470868098_1145541413237",
+   "eng": 2028,
+   "ratio": 10.62,
    "qwen_card_worthy": false,
-   "story": "Analysts warn Avengers: Doomsday's reception could hurt future MCU projects."
+   "story": "Avengers: Doomsday becomes lowest-rated MCU film."
   },
   {
-   "id": "9ca33fba56",
+   "id": "088f248b7d",
    "page": "IGN",
-   "url": "https://www.facebook.com/ign#img-958755821_1176551308096962_8286246539884",
-   "eng": 752,
-   "ratio": 2.65,
+   "url": "https://www.facebook.com/ign#img-972153652_1499658062131110_6822542267585",
+   "eng": 645,
+   "ratio": 3.38,
    "qwen_card_worthy": false,
-   "story": "Netflix released a trailer for Narnia: The Magician's Nephew featuring Meryl Streep as Aslan."
+   "story": "Avengers: Secret Wars reportedly securing IMAX exclusivity ahead of Lord of the Rings: The Hunt for Gollum."
   },
   {
-   "id": "04a5b22a05",
+   "id": "9486f728e7",
    "page": "PC Gamer",
-   "url": "https://www.facebook.com/pcgamermagazine#img-961466582_1956662152371897_8516977843013",
-   "eng": 1567,
-   "ratio": 18.65,
-   "qwen_card_worthy": true,
-   "story": "Player sacrifices level 100 character to become PoE 2's first martyr."
+   "url": "https://www.facebook.com/pcgamermagazine#img-937520052_1642478217073346_8850388406441",
+   "eng": 661,
+   "ratio": 7.69,
+   "qwen_card_worthy": false,
+   "story": "Lady Gaga discusses her performance capture role in The Witcher 4."
   }
  ]
 }
