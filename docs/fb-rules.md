@@ -92,3 +92,8 @@ Pulled from perf/posts.jsonl, Nov 23-Dec 6 weekdays (Tue Dec 1: 7:17, 11:13, 3:4
 - FB: no card within 45 min of a video. So 6:32-8:02am, 9:57-11:27am and 2:57-4:27pm are blocked for cards. Current slots 6:25, 8:05, 9:55 already fit.
 - X: no post within 45 min of a video, AND the 3 X videos count toward the X cap of 6/day. That leaves 3 non-video X posts a day (image posts + takes + QRTs + promotions combined).
 - If videos aren't scheduled through the page API, assume these times anyway.
+
+## Clip slots (standing, Zack Dec 17 2026: "post 2-4 clips per day from the latest LF")
+- The clip lane (posted_by "cliplane", prompt project files voyager/clips/cliplane-prompt.md, 9:37am daily) books 2-4 FB Reels cut from the latest public ZS long-form at **12:20pm**, **4:30pm**, **7:35pm** (+ **1:50pm** only when the 2:30pm card slot is empty, else 9:45pm). Weekends: 6 reels total, 12:20/4:30/7:35 Sat + Sun, one per weekday LF + the week's best LF (a recap of the week).
+- Treat booked clip times like video slots: no card within 45 min. Reels don't show in FACEBOOK_GET_SCHEDULED_POSTS; read scan/pending-log.jsonl.
+- Clip-lane reels sit OUTSIDE the FB 12/day cap (max 4 clips/day on top). The 4:07am clip review watches whether card/video results dip on 4-clip days and can lower the clip count.
