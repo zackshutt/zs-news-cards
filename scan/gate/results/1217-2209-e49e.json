@@ -1,0 +1,40 @@
+{
+ "id": "1217-2209-e49e",
+ "card": "2026-12-18-google-signin-fb.png",
+ "round": 1,
+ "mode": "enforce",
+ "at": "2026-12-17T22:09:27+00:00",
+ "checks": {
+  "story": [
+   4,
+   "Google vs users is a clear tribal villain story with direct stakes (your search, your data, your time) and fits the company-vs-gamers winning kind; none of the loser categories apply."
+  ],
+  "subject": [
+   1,
+   "It is a brand logo plus a recreated UI modal, not a known face, real screenshot, or hardware; at phone size it reads as logo-heavy/homemade rather than scroll-stopping."
+  ],
+  "receipt": [
+   1,
+   "One recreated sign-in modal is the only proof clip, and the small body text is borderline unreadable at thumbnail size, so it barely proves the story."
+  ],
+  "headline": [
+   2,
+   "Leads with the famous name GOOGLE, names the villain and the stakes (sign in past page 3), and is large enough to read at phone size."
+  ],
+  "punch": [
+   1,
+   "Dark field with yellow highlight has some contrast, but the crossed-out page numbers, recreated modal, and clown emoji look quieter and more homemade than the face-led banger references."
+  ]
+ },
+ "score": 7.0,
+ "verdict": "maybe",
+ "one_line": "The story is a strong Google-vs-users villain hook, but the logo-plus-recreated-UI subject and clown emoji read as homemade next to face-led bangers.",
+ "fixes": [
+  "Replace the Google logo/subject with a real frustrated user face close-up or a real screenshot of the sign-in wall filling the frame.",
+  "Make the sign-in modal a single crisp, large readable receipt clip and drop the clown emoji.",
+  "Raise contrast/saturation to match the Discord/blurple banger references so it does not look quieter in the feed."
+ ],
+ "closest_reference": "Most like the Discord RAM banger (giant brand logo + one UI receipt), but weaker because it uses a recreated UI and clown emoji instead of a real face/screenshot.",
+ "refs": 7,
+ "secs": 179.5
+}
