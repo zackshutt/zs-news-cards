@@ -1349,6 +1349,323 @@
      "rebuttal": "Not single-source: it's Bloomberg (Jason Schreier, the most trusted reporter in games) and it's been picked up by Kotaku, InvenGlobal, This Week in Videogames, EGW and more today; the headline keeps 'reportedly' and the caption says it's unclear whether Saber paid, so a later denial doesn't make it wrong. Not one game's niche: it's about The Game Awards, the biggest show in gaming that every gamer watched last week, and Keighley is a face gamers know and meme every year (L2). Receipt: the reported ask recreated big and labeled Bloomberg. Stake: it's the show gamers treat as news, and the crowd already believes it's paid ads, so the card sides with that belief instead of inventing one (Kotaku's post on it is at 19.75x its median today). 11:30am is the prime built-ahead slot; the morning window is reserved for same-morning breaks by rule, so this can't go earlier."
     }
    ]
+  },
+  {
+   "id": "1217-2157-f83d",
+   "round": 1,
+   "status": "open",
+   "created": "2026-12-17T21:57:04+00:00",
+   "dials": "# Daily dials for Thu Dec 17, 2026 (from the 3:17am review, written 3:50am)\n\nVoyager scoreboard on time (pull 10:18Z, perfdesk 10:18Z). Page card baseline: 81.2K views (lab doc, FB photo posts 48h-16d, n=80, Dec 16). 28-day card $ median $10.70 (n=127). Dec 16 cards are 6-16h old, called early. Dec 15 graded at 30-42h.\n\n## Yesterday in 3 lines\n- FB Wed Dec 16: 4 cards of 10 (slate 11:30 AMD RX 6000 no fix, slate 1:10 Nintendo eShop slop, morning lab 2:30 Until Dawn 2 30 FPS, lab #33 8:58 Outlook) + 4 videos = 8 posts. 5th day running under 6 cards. Cards $15.34 / 100K so far (lowest day in the log), videos $166.38.\n- The money was the TV long-form: \"Your TV Is Cheating On Its Review\" FB upload 6:33am 137.6K / $155.31 at 21h, best post of the week. Dec 15's Epic COO card is now 608.5K / $76.46 (7.5x at 42h). Every Dec 16 card is under 0.5x at 13-16h (AMD 0.27x, Nintendo 0.48x, Until Dawn 0.22x); no card went out 5:30-9:55am.\n- X Dec 16: 6 posts (4 videos, 1 text take 1.1K, 1 QRT 1.2K), 14.0K impressions, lowest day in the log. Three X posts stacked on the same RTINGS story (2.1K, 2.5K, 1.1K) while the Corsair fake-RAM video alone did 5.6K. Non-video 2 of 3.\n\n## Lean into (max 5, each with the evidence)\n1. Famous exec quote that insults gamers, morning of: Epic COO 8:50am Dec 15 608.5K / $76.46 (7.5x at 42h, best card of 2 weeks). villain-quote 28d median $22.90 (n=4) vs page $10.70. Hunt these first for 5:30-9:55am.\n2. Company caught cheating its customers, with the receipt (R",
+   "candidates": [
+    {
+     "n": 1,
+     "platform": "fb",
+     "slot": "11:30am",
+     "headline": "Google now makes you sign in to see more than 3 pages of Search results",
+     "story": "Google Search now shows a sign-in wall to signed-out users who go past page 3 (about 30 results). Google frames it as anti-bot protection; it also breaks scraper and privacy-search tools.",
+     "take": "google wants you logged in so bad it broke its own search",
+     "crowd": "r/technology 1.4K + 202 upvotes, users furious about forced accounts on a free search engine",
+     "top_comments": [
+      "Google Search now forces you to log in after 3 pages of results (1366)",
+      "Users annoyed by forced account creation and privacy concerns",
+      "Kotaku: Google breaks even more of the internet by forcing users to sign in"
+     ],
+     "sources": [
+      "https://www.techspot.com/news/115012-google-search-now-requires-you-sign-see-more.html",
+      "https://www.androidauthority.com/google-search-require-login-3747502/",
+      "https://www.digitaltrends.com/computing/google-search-now-treats-you-like-a-bot-if-you-dig-too-deep-while-signed-out/",
+      "https://kotaku.com/google-search-breaks-more-of-the-internet-forcing-users-to-sign-in-2001010284"
+     ],
+     "demand": 6,
+     "saga": "forced sign-ins",
+     "claude_case_for": "Company vs every reader who uses Search: a lock on something they used freely yesterday, same shape as the Poland/YouTube lab (2.68x) and lean-into #2. Biggest Reddit heat on the list today (1.6K across threads).",
+     "age_h": 12,
+     "lab_score": 5,
+     "lab_miss": [
+      "L4"
+     ],
+     "tags": {
+      "archetype": "company-vs-gamers",
+      "stakes": "direct",
+      "topic": "Google Search",
+      "subject_type": "screenshot",
+      "emotion": "anger"
+     },
+     "inspo": "no competitor winner on this story yet; nearest move: TweakTown 110x and Wccftech 25x both lead with one clean real object filling ~65% of frame and one huge highlighted number/phrase. Copy: real Google sign-in wall screenshot as hero, '3 pages' highlighted."
+    },
+    {
+     "n": 2,
+     "platform": "fb",
+     "slot": "1:10pm",
+     "headline": "Microsoft says some Windows 11 PCs that can't install updates may need a full reinstall",
+     "story": "Microsoft acknowledged December Windows 11 update failures (KB5135566, errors like 0x800f081f) and says affected users may need to reinstall Windows / do an in-place repair to get security updates again.",
+     "take": "microsoft broke the update and your fix is wiping your pc",
+     "crowd": "Windows users fed up with broken updates; r/technology thread 'every update is making it harder to defend' 850-upvote top comment: 'Microsoft used to care about quality'",
+     "top_comments": [
+      "Microsoft used to care about quality, now they just push updates and hope for the best. (850)",
+      "My PC has been unstable since the last 24H2 patch (620)",
+      "It's not just you, Windows updates getting to 99% and failing (PC Gamer)"
+     ],
+     "sources": [
+      "https://www.bleepingcomputer.com/news/microsoft/microsoft-warns-update-failures-may-require-a-windows-reinstall/",
+      "https://www.neowin.net/news/microsoft-offers-mitigation-for-windows-11-update-install-failures/",
+      "https://www.windowslatest.com/2026/12/18/microsoft-warns-users-to-reinstall-windows-11-after-an-update-bug-accidentally-blocks-security-updates-since-december/"
+     ],
+     "demand": 6,
+     "saga": "Windows Update failures",
+     "claude_case_for": "Villain move that hits the reader's own PC with Microsoft's own words as the receipt. Microsoft's 'update broke your update' video did 45.6K/1.0K reactions Dec 15, so the audience is there.",
+     "age_h": 10,
+     "lab_score": 4,
+     "lab_miss": [
+      "L2",
+      "L4"
+     ],
+     "tags": {
+      "archetype": "company-vs-gamers",
+      "stakes": "direct",
+      "topic": "Windows 11",
+      "subject_type": "screenshot",
+      "emotion": "anger"
+     },
+     "inspo": "no competitor winner on this story; copy Wccftech 25x money-card shape: one real object (Windows Update error screen) big, one huge phrase highlighted ('reinstall Windows')."
+    },
+    {
+     "n": 3,
+     "platform": "fb",
+     "slot": "2:30pm",
+     "headline": "Microsoft will block future Windows 11 versions on PCs missing one Secure Boot certificate",
+     "story": "Microsoft confirmed future Windows 11 feature updates will refuse to install on otherwise supported PCs that lack the Windows UEFI CA 2023 Secure Boot certificate; the old 2011 certificates expire in 2026. Check with a PowerShell command, fix with a BIOS/firmware update.",
+     "take": "your pc meets every requirement and microsoft still found a way to lock it out",
+     "crowd": "'Microsoft locking users out of their own hardware is insane' (950); 'Check your Secure Boot cert before it's too late' (820)",
+     "top_comments": [
+      "Microsoft locking users out of their own hardware is insane (950)",
+      "Check your Secure Boot cert before it's too late (820)"
+     ],
+     "sources": [
+      "https://www.windowslatest.com/2026/12/17/microsoft-confirms-itll-block-future-windows-11-versions-on-fully-supported-pcs-missing-one-secure-boot-certificate-and-how-to-check-yours/",
+      "https://9to5windows.com/microsoft-blocks-windows-11-missing-secure-boot-cert/",
+      "https://thewincentral.com/windows-11-future-upgrades-secure-boot-certificate/"
+     ],
+     "demand": 6,
+     "saga": "Windows 11 hardware requirements",
+     "claude_case_for": "A lock on hardware the reader owns, with a check-yours hook. Risk: overlaps the legacy-BIOS card slated Dec 17, so it may count as a repeat chapter.",
+     "age_h": 12,
+     "lab_score": 4,
+     "lab_miss": [
+      "L2",
+      "L4"
+     ],
+     "tags": {
+      "archetype": "company-vs-gamers",
+      "stakes": "direct",
+      "topic": "Windows 11",
+      "subject_type": "screenshot",
+      "emotion": "fear"
+     },
+     "inspo": "none taking off"
+    },
+    {
+     "n": 4,
+     "platform": "fb",
+     "slot": "1:10pm",
+     "headline": "ZOTAC denied a gamer's RTX 4070 Ti SUPER warranty claim over 'normal' PCIe contact wear, without testing the card",
+     "story": "An RTX 4070 Ti SUPER owner says ZOTAC rejected their RMA citing wear on the PCIe gold contacts (normal from installing it) and closed the case without electrical testing or proving a hardware fault.",
+     "take": "every gpu ever installed has contact wear. that's not damage, that's using it",
+     "crowd": "PC builders side with the owner; warranty denial over normal use",
+     "top_comments": [
+      "ZOTAC denies RMA for normal wear, no testing",
+      "Heartbreaking experience for PC builders"
+     ],
+     "sources": [
+      "https://wccftech.com/zotac-rejects-rtx-4070-ti-super-rma-normal-pcie-contact-wear/"
+     ],
+     "demand": 5,
+     "saga": "brand vs one customer",
+     "claude_case_for": "Brand wronged one customer, lean-into #3 (Seagate lab 1.65x, Amazon empty box 3.5x, Proshop 2.0x); hardware-mod exemption covers the product name. Weak spot: one outlet so far, needs the original post as primary.",
+     "age_h": 1,
+     "lab_score": 4,
+     "lab_miss": [
+      "L2",
+      "L4"
+     ],
+     "tags": {
+      "archetype": "company-vs-gamers",
+      "stakes": "direct",
+      "topic": "ZOTAC RMA",
+      "subject_type": "hardware",
+      "emotion": "anger"
+     },
+     "inspo": "Wccftech 25x Amazon ROG NUC: real hardware photo ~65% of frame, money/number headline. Copy: the card's gold PCIe contacts close-up as hero, 'NORMAL WEAR' highlighted."
+    },
+    {
+     "n": 5,
+     "platform": "fb",
+     "slot": "2:30pm",
+     "headline": "A solo dev fixed Nvidia PhysX's old single-core bottleneck, and his CPU version can beat GPU PhysX",
+     "story": "An independent developer released UnhobbleX, an open-source fix that spreads CPU PhysX across cores in older PhysX games, reportedly beating GPU-accelerated PhysX in some cases.",
+     "take": "one guy fixed in his spare time what nvidia left broken for a decade",
+     "crowd": "r/pcgaming 162 'Fixing the single core problem in PhysX'",
+     "top_comments": [
+      "Fixing the single core problem in PhysX (162)"
+     ],
+     "sources": [
+      "https://wccftech.com/developer-fixes-nvidia-physxs-longstanding-single-core-cpu-bottleneck-delivering-performance-that-can-even-surpass-gpu-accelerated-physx/",
+      "https://www.reddit.com/r/pcgaming/"
+     ],
+     "demand": 5,
+     "saga": "modder beats the company",
+     "claude_case_for": "Gamer win over Nvidia (gamer-win cards ~2.4x per fb-rules; Reflex 2 modder video). Also gives RTX 50 owners who lost 32-bit PhysX something.",
+     "age_h": 3,
+     "lab_score": 4,
+     "lab_miss": [
+      "L3",
+      "L4"
+     ],
+     "tags": {
+      "archetype": "gamer-win",
+      "stakes": "direct",
+      "topic": "Nvidia",
+      "subject_type": "screenshot",
+      "emotion": "joy"
+     },
+     "inspo": "none taking off"
+    },
+    {
+     "n": 6,
+     "platform": "fb",
+     "slot": "2:30pm",
+     "headline": "A startup's home water heater runs on two RTX 4090s doing AI work",
+     "story": "Superheat showed a prototype home water heater that uses two GeForce RTX 4090s running AI compute workloads, with the waste heat warming a 50-gallon tank.",
+     "take": "gamers can't buy a 4090 and it's in a water heater now",
+     "crowd": "TweakTown's post ran 110x their median today; crowd split between 'genius' and 'AI waste'",
+     "top_comments": [
+      "(competitor comments not pulled)"
+     ],
+     "sources": [
+      "https://www.tweaktown.com/"
+     ],
+     "demand": 4,
+     "saga": "GPU prices / AI eats hardware",
+     "claude_case_for": "The biggest competitor multiple of the day (TweakTown 110x), a real hardware hero, and it plays the 'AI eats gamers' GPUs' saga.",
+     "age_h": 8,
+     "lab_score": 3,
+     "lab_miss": [
+      "L1",
+      "L3",
+      "L4"
+     ],
+     "tags": {
+      "archetype": "absurd-funny",
+      "stakes": "indirect",
+      "topic": "RTX 4090",
+      "subject_type": "hardware",
+      "emotion": "amusement"
+     },
+     "inspo": "TweakTown 110x c8a4a1f703: moody single product shot ~65% fill, two-line headline with 'two GeForce RTX 4090s' colored. Copy all of it in our own image + words."
+    },
+    {
+     "n": 7,
+     "platform": "fb",
+     "slot": "1:10pm",
+     "headline": "Tabletop Simulator's dev says its broken 2.0 update uses 'zero AI assets' as players call it AI slop",
+     "story": "Tabletop Simulator shipped a big engine overhaul that broke the game; players blamed AI-written code, and the creator publicly said the game uses zero AI assets.",
+     "take": "when your update is so broken people assume a robot made it",
+     "crowd": "r/gaming 1.9K; top comment (1.7K): 'Clearly the devs forgot the most important prompt text: Make no mistakes.'",
+     "top_comments": [
+      "Clearly the devs forgot the most important prompt text: Make no mistakes. (1698)",
+      "It was a major overhaul on the engine. It was expected to break. (511)"
+     ],
+     "sources": [
+      "https://www.reddit.com/r/gaming/comments/1ymq1rr/tabletop_simulators_buggy_new_build_fuels_fears/",
+      "https://www.pcgamer.com/"
+     ],
+     "demand": 4,
+     "saga": "AI in games",
+     "claude_case_for": "Big Reddit heat (1.9K) and the alive AI-in-games saga; PC Gamer ran it 8.4x.",
+     "age_h": 20,
+     "lab_score": 3,
+     "lab_miss": [
+      "L2",
+      "L3",
+      "L4"
+     ],
+     "tags": {
+      "archetype": "company-vs-gamers",
+      "stakes": "direct",
+      "topic": "AI in games",
+      "subject_type": "screenshot",
+      "emotion": "amusement"
+     },
+     "inspo": "PC Gamer 8.4x c1cc5ea105 on same story"
+    },
+    {
+     "n": 8,
+     "platform": "fb",
+     "slot": "2:30pm",
+     "headline": "Microsoft wants Copilot to read your Edge browsing history",
+     "story": "Microsoft is adding an optional setting that gives Copilot access to your Edge browsing history to personalize answers.",
+     "take": "'optional' until it's on by default",
+     "crowd": "'Optional usually means they nudge you into it' (32)",
+     "top_comments": [
+      "Another reason to stick to Chrome or Firefox. (45)",
+      "'Optional' usually means they nudge you into it. (32)"
+     ],
+     "sources": [
+      "https://www.neowin.net/news/microsoft-is-giving-copilot-optional-access-to-your-browsing-history-in-edge/"
+     ],
+     "demand": 4,
+     "saga": "Microsoft AI everywhere",
+     "claude_case_for": "Microsoft AI creep is a reliable anger line; weak on stakes and it's privacy.",
+     "age_h": 2,
+     "lab_score": 3,
+     "lab_miss": [
+      "L2",
+      "L3",
+      "L4"
+     ],
+     "tags": {
+      "archetype": "company-vs-gamers",
+      "stakes": "indirect",
+      "topic": "Microsoft",
+      "subject_type": "logo",
+      "emotion": "anger"
+     },
+     "inspo": "none taking off"
+    },
+    {
+     "n": 9,
+     "platform": "fb",
+     "slot": "2:30pm",
+     "headline": "Steam Deck update finally fixes the offline mode problem players have had since 2022",
+     "story": "A new Steam client / Steam Deck update fixes a long-standing offline mode limitation dating back to the Deck's 2022 launch.",
+     "take": "valve takes 4 years but at least they fix it",
+     "crowd": "r/SteamDeck 591 + crossposts; reddit-hot score 2360",
+     "top_comments": [
+      "Steam Deck update fixes a frustrating offline mode limitation dating back to 2022 (591)"
+     ],
+     "sources": [
+      "https://www.reddit.com/r/SteamDeck/comments/1yn31vm/"
+     ],
+     "demand": 4,
+     "saga": "Valve good guy",
+     "claude_case_for": "Mass Steam audience, gamer win.",
+     "age_h": 8,
+     "lab_score": 3,
+     "lab_miss": [
+      "L1",
+      "L3",
+      "L4"
+     ],
+     "tags": {
+      "archetype": "gamer-win",
+      "stakes": "direct",
+      "topic": "Steam",
+      "subject_type": "hardware",
+      "emotion": "joy"
+     },
+     "inspo": "none taking off"
+    }
+   ]
   }
  ]
 }
