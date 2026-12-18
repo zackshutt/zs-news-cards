@@ -1,0 +1,209 @@
+{
+ "id": "1218-2156-8202",
+ "rounds": {
+  "1": {
+   "1": {
+    "brain": {
+     "against": "It is same-day corporate business news (VideoCardz already ran it today) built on a neutral, non-insulting Totoki quote, so the \"villain quote / Sony is milking you\" framing misrepresents the source and will read as stale industry news rather than a gamer stake story.",
+     "other_risks": [
+      "11:30am slot misses the 5:30–9:55am villain-quote window",
+      "top comments show a split, nuanced crowd rather than unified outrage, so the take will not land"
+     ],
+     "kill": 6,
+     "better_angle": "Lead with the receipt: Sony hit 100M PS5s sold with no price cut, and Totoki says PS6 waits until parts get cheaper—frame it as what the price hikes bought Sony, not an insult to buyers."
+    },
+    "qwen": {
+     "against": "The story is stale business recirculation that misreads the crowd's sentiment, as the top comments interpret the CEO's quote as a validation of the PS5's longevity rather than a villainous insult, stripping the tribal anger needed for high engagement.",
+     "other_risks": [
+      "The 'price hike' narrative is exhausted and lacks a new receipt or specific consumer harm beyond general inflation, making it feel like generic industry news.",
+      "The slot (11:30am) is suboptimal for this type of passive commentary compared to the morning villain-quote window, and it competes with the page's recent underperformance on similar corporate topics."
+     ],
+     "kill": 7,
+     "better_angle": "Focus on the '100M without a price cut' stat as a rare hardware win for consumers, but only if paired with a specific, tangible benefit (e.g., 'Sony's 100M PS5s are the only consoles that didn't nickel-and-dime you'), otherwise drop it for the Epic COO villain quote."
+    }
+   },
+   "2": {
+    "brain": {
+     "against": "It is a niche/industry exec story about a Twitch CEO gamers largely do not know, matches the documented Twitch-CEO flop pattern, has weak engagement signals (top comments 150/90 upvotes), and sits in the wrong 1:10pm slot instead of the morning villain-quote window, so demand is capped at 4 and it will likely underperform the page median.",
+     "other_risks": [
+      "Single-source/recirculated clip already amplified by Dexerto and others, so little exclusivity or new receipts for Zack’s audience.",
+      "Mocking an incoming executive for not knowing a platform feature is mean-spirited business news with no direct PC/gamer stakes and risks looking like inside-baseball rather than a consumer win."
+     ],
+     "kill": 7,
+     "better_angle": ""
+    },
+    "qwen": {
+     "against": "The 'villain' is a corporate executive (Stephen Gillett) rather than a brand or game studio, making this business news that fails the 'tribal' gamer identity test and triggers the niche-audience cap.",
+     "other_risks": [
+      "The 'gifted subs' mechanic is known to the core audience, so the 'out-of-touch' angle lacks the visceral anger required for high engagement compared to a direct company betrayal.",
+      "The story is already 14 days old (announced Dec 3), meaning the 'freshness' hook is dead and the clip has likely been recycled by larger aggregators without the Zack Shutt personalization."
+     ],
+     "kill": 8,
+     "better_angle": ""
+    }
+   },
+   "3": {
+    "brain": {
+     "against": "It is a niche, single-source recirc about an exec most PC/gamer viewers don't know for one JRPG studio, so demand is capped at 4 and it cannot fill the 11:30am morning slot against an 81.2K baseline, making a paid FB card likely to flop.",
+     "other_risks": [
+      "The quote may be mistranslated or out of context from ABEMA Prime with no primary receipt clip, risking a correction or embarrassment.",
+      "High r/Games comment counts do not transfer to Zack's Facebook PC-builder audience, so top-comment energy is not a reliable proxy for card performance."
+     ],
+     "kill": 7,
+     "better_angle": "Skip the 11:30 FB card; if used at all, run later as an X QRT/text post with Yokoyama's exact quote plus a screenshot, headlined \"Masayoshi Yokoyama: 'it's fine if they all leave'—but he doesn't want sales to drop,\" only after verifying the primary source."
+    },
+    "qwen": {
+     "against": "The headline relies on a fabricated quote ('it's fine if they all leave') that misrepresents the source material, creating a 'fake villain' narrative that will trigger immediate backlash from the community for bad faith reporting rather than genuine outrage.",
+     "other_risks": [
+      "The 'female players' angle is a known niche trigger that often results in low-quality engagement (trolls) rather than the high-value tribal engagement Zack needs, risking the 'niche audience' penalty.",
+      "The source (The Nerd Stash) is a low-authority aggregator; using it as the primary anchor for a serious accusation against a major studio head invites credibility questions if the original ABEMA Prime video is not directly linked or verified."
+     ],
+     "kill": 8,
+     "better_angle": "Drop the fake quote entirely. Run a 'Data vs. Dogma' angle: 'RGG Studio admits 40% of players are women, but the boss refuses to change game design. Is the studio ignoring its biggest customer base?' This focuses on the business failure/insight rather than the fabricated insult."
+    }
+   },
+   "4": {
+    "brain": {
+     "against": "It's regional utility regulation (PJM, one grid), not a gamer/PC story—no direct stake to the viewer's rig, no villain quote/receipt/hardware, the \"AI raised your bill\" take overreaches a reliability auction, and a 1:10pm afternoon slot is where every Dec 16 card died under 0.5x.",
+     "other_risks": [
+      "One-region niche cap forces demand to 4 max, so listed demand 5 already breaks the rule",
+      "Take claims AI raised consumer bills but sources only describe a grid reliability proposal/auction—misleading and embarrassing if corrected"
+     ],
+     "kill": 7,
+     "better_angle": "Only works if re-angled to a named PC part/brand (e.g., PSU/GPU cost from AI data-center demand); otherwise drop."
+    },
+    "qwen": {
+     "against": "The story is pure macro-economics with zero direct hardware impact, violating the 'niche audience' cap because it targets general consumers rather than PC builders, making it a low-engagement business story.",
+     "other_risks": [
+      "The 'AI ate your stuff' saga is stale; the audience has already reacted to similar AI power narratives, leading to fatigue rather than outrage.",
+      "The take is politically charged (energy policy) without a clear 'villain' quote or screenshot, risking low interaction and potential shadow-banning for political content."
+     ],
+     "kill": 8,
+     "better_angle": ""
+    }
+   },
+   "5": {
+    "brain": {
+     "against": "The core claim is already remediated (server-side fix pushed) and rests on a single Register recirc of old PCWorld/TechRadar behavior, so a gamer scrolling FB gets no active villain, no new receipt, and little reason to react—exactly the low-engagement, business-utility story that costs a slot.",
+     "other_risks": [
+      "Top comments have 0 upvotes, signaling the crowd is too small/indifferent for a paid FB card",
+      "Microsoft/Browser default-search outrage has been repeated so often it reads as stale tech news rather than a Zack Shutt exclusive"
+     ],
+     "kill": 6,
+     "better_angle": "If a real receipt exists, pivot to a hands-on PC angle: how to stop Bing Wallpaper from hijacking Chrome and remove it, with screenshots of the dialog and fix steps—utility/PSA for mass Windows gamers, not a business recirc."
+    },
+    "qwen": {
+     "against": "The story is already stale by the time it airs (source dated Dec 18, current date Dec 17), meaning the 'breaking' angle is dead and the audience has likely already seen the coverage, making it a low-value recirculation.",
+     "other_risks": [
+      "Low tribal stakes: Browser hijacking is a general PC user annoyance, not a specific gamer grievance like GPU pricing or anti-cheat, leading to low engagement from the core audience.",
+      "Source credibility: The Register is a niche tech blog; without a major mainstream outlet or a viral Reddit thread (top comment upvotes <100), it lacks the mass-market punch needed for a paid card."
+     ],
+     "kill": 7,
+     "better_angle": ""
+    }
+   },
+   "6": {
+    "brain": {
+     "against": "It rests on a single TechSpot story dated Dec 18 (after today, Dec 17) with no Valve/Steam receipt or screenshot, so the load-bearing fix is unverified and may be stale, limited to Big Picture/Deck, or already partly true, making a morning card likely to underperform or embarrass Zack if it changes or never lands.",
+     "other_risks": [
+      "No villain quote, no readable receipt clip, headline doesn't start with a name/quote, and demand is only 5; offline-mode news is a feature update with weak direct stakes for most scrollers.",
+      "Steam Deck/Big Picture is specific hardware, not mass PC, so the niche cap likely holds it to 4 and bars morning/afternoon slots."
+     ],
+     "kill": 6,
+     "better_angle": ""
+    },
+    "qwen": {
+     "against": "The story is a functional bug fix for a niche hardware subset (Steam Deck/Big Picture) rather than a tribal win or villain exposure, making it a low-demand 'industry' update that fails the 'known face/quote' rule and likely underperforms the page median.",
+     "other_risks": [
+      "The headline starts with 'Steam' (a brand) rather than a specific villain quote or person, violating the binding headline rule.",
+      "The 'crowd' reaction is mild relief/jokes, lacking the high-arousal anger or victory needed for the 2:30pm slot where attention is fragmented."
+     ],
+     "kill": 7,
+     "better_angle": ""
+    }
+   },
+   "7": {
+    "brain": {
+     "against": "It is a niche PhysX/older-Nvidia software-mod story capped at demand 4 under the NICHE CAP, so it cannot fill the 2:30pm afternoon slot, and it rests on a single VideoCardz/X source with no readable receipt clip while the \"CPU beats GPU PhysX\" premise is stale and easily misleading (CPU PhysX is old, and the GPU win is a narrow edge case).",
+     "other_risks": [
+      "Single-source recirc with no clip risks embarrassment if the multithreaded claim doesn't hold in real games; the take muddles 32-bit PhysX on 50-series with a CPU fix that gamers won't verify or share."
+     ],
+     "kill": 7,
+     "better_angle": "Drop it; if running, reframe as a named-hardware villain story: \"Nvidia killed PhysX on RTX 50 — old games break, here's the receipt\" with a clear exec/quote villain and a readable screenshot, morning only."
+    },
+    "qwen": {
+     "against": "The story is a technical niche (CPU-based physics bypass) that fails the 'direct stakes' test for the mass audience, as it requires specific hardware knowledge and offers no immediate benefit to the average gamer, making it a low-engagement 'industry' card rather than a tribal win.",
+     "other_risks": [
+      "The headline 'beats the GPU version' is likely an exaggeration or context-dependent (e.g., specific CPU-heavy scenes), risking credibility if the 'receipt' (VideoCardz article) doesn't clearly show universal superiority.",
+      "VideoCardz is a secondary source; without a primary modder quote or a direct Nvidia response, it lacks the 'villain quote' or 'company vs gamer' dynamic that drove yesterday's top performers."
+     ],
+     "kill": 6,
+     "better_angle": ""
+    }
+   },
+   "8": {
+    "brain": {
+     "against": "Destiny 2 is a single-game niche audience (demand 4, capped at 4, barred from afternoon slots) and the villain angle collapses because the projects themselves say they shut down \"of our own volition,\" so a 2:30pm card would mislead readers and flop.",
+     "other_risks": [
+      "80.lv looks like a recirc of the same PC Gamer report, so it's effectively single-source with no new receipt.",
+      "Top comments show only 12 and 8 upvotes, signaling the scrolling crowd is too small to drive FB engagement."
+     ],
+     "kill": 8,
+     "better_angle": ""
+    },
+    "qwen": {
+     "against": "The 'volition' framing is a PR spin that the comments section already rejects, turning the story into a niche, low-energy complaint about Destiny 2 preservation rather than a mass-market villain moment.",
+     "other_risks": [
+      "Demand score of 4 caps earnings regardless of other strengths, making it financially unviable for a paid slot.",
+      "Destiny 2 is a specific game audience; without a broader industry implication (like a lawsuit or policy change), it lacks the tribal 'us vs. them' energy needed for high engagement."
+     ],
+     "kill": 7,
+     "better_angle": ""
+    }
+   },
+   "9": {
+    "brain": {
+     "against": "It's niche creative-software business news for a gamer/PC-builder audience with no villain, no hardware hero, and no direct stake in the viewer's own PC or games; demand 4 hits the niche cap, so it cannot fill the 2:30pm afternoon slot and will likely flop against the 81.2K baseline.",
+     "other_risks": [
+      "Single TechSpot source with no readable receipt clip/screenshot to stop the scroll",
+      "The 'forced AI' saga is Paradox/gaming, not Adobe Creative Cloud, so the saga transfer is weak and the crowd side is unproven"
+     ],
+     "kill": 7,
+     "better_angle": "Reframe as a creator-vs-Adobe receipt story (Adobe training AI on user work / subscription bait) with a screenshot of the toggle, or drop it for a PC-hardware hero story."
+    },
+    "qwen": {
+     "against": "The story is a business/industry update with zero tribal villainy or direct hardware stakes, making it a 'niche-audience' flop that will score under 4 and fail to engage the gamer/PC builder core.",
+     "other_risks": [
+      "The source (TechSpot) is a single outlet with no viral 'receipt' or screenshot to anchor the card, violating the 'readable receipt clip' rule.",
+      "The 'off switch' is a feature, not a win or a leak, lacking the 'winning kind' energy required for high engagement."
+     ],
+     "kill": 8,
+     "better_angle": ""
+    }
+   },
+   "10": {
+    "brain": {
+     "against": "It rests on a single unverified RammCodes Facebook post with no screenshot, download link, or receipt clip, and it is a niche Razer/Logitech mouse-software story scored at demand 4, which under the niche cap cannot take a morning slot or fill the 2:30pm afternoon slot.",
+     "other_risks": [
+      "No villain/exec quote or readable receipt, so it reads as business/software news rather than a gamer win; if the Claude-built tool is buggy or vaporware, Zack looks like he amplified AI slop.",
+      "Top comment is just hype with no proof, and the headline does not start with a name or quote, costing demand-line points."
+     ],
+     "kill": 7,
+     "better_angle": "Only run if the dev posts a working download/screenshot; then reframe as a named-tool gamer win with the dev quote and bloatware as the villain, moved to a morning villain-quote slot."
+    },
+    "qwen": {
+     "against": "The story is a niche developer tool (RammCodes) rather than a mass-market hardware or major vendor scandal, and the 'AI built it' angle is stale news that fails the 'known face or hardware' binding rule, capping demand at 4.",
+     "other_risks": [
+      "The source is a single Facebook post from a mid-tier page (RammCodes), lacking the 'readable receipt clip' or official corporate statement needed for high engagement.",
+      "The slot (2:30pm) is weak for this type of content; the audience is currently primed for villain quotes or major brand failures, not utility software alternatives."
+     ],
+     "kill": 8,
+     "better_angle": ""
+    }
+   }
+  }
+ },
+ "round": 1,
+ "at": "2026-12-18T22:03:37+00:00",
+ "secs": 422.1
+}
