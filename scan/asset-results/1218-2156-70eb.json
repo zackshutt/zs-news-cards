@@ -1,0 +1,37 @@
+{
+ "id": "1218-2156-70eb",
+ "subject": "Bing Wallpaper app interfering with Chrome default search dialog",
+ "rounds": [
+  {
+   "round": 1,
+   "searched": 4,
+   "sources": {
+    "outlet": 4,
+    "brave_down": "402 CREDIT_EXHAUSTED"
+   },
+   "passed_gate": 1,
+   "scored": 1,
+   "best_score": 9.2,
+   "secs": 3.9,
+   "direction": "screenshot of Chrome 'make Google your default' or search engine dialog with Bing Wallpaper popup, readable",
+   "candidates": [
+    {
+     "file": "assets/req/1218-2156-70eb/r1a.jpg",
+     "score": 9.2,
+     "match": 10,
+     "scroll_stop": 8,
+     "clean": 9,
+     "has_people": false,
+     "note": "Shows Chrome’s default search dialog overlaid by Microsoft’s ‘Keep it’ popup — exactly the interference described, but the dark background and small text reduce scroll-stopping punch at phone size.",
+     "source": "https://www.theregister.com/personal-tech/2026/12/18/bing-wallpaper-caught-interfering-with-chrome-default-search-dialog/5317556",
+     "url": "https://image.theregister.com/5317562.jpg?imageId=5317562&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683",
+     "via": "outlet",
+     "size": "1200x683"
+    }
+   ]
+  }
+ ],
+ "round": 1,
+ "status": "answered",
+ "at": "2026-12-18T22:03:51+00:00"
+}
