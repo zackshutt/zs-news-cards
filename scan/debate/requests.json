@@ -1499,6 +1499,308 @@
      "rebuttal": "Stake is real: RTX 50 cards dropped 32-bit PhysX, so owners of the newest Nvidia cards lost GPU PhysX in old games; a free fix that runs it fast on the CPU is a gamer win over Nvidia. Keep only as 4th/backup at 2:30; agree niche risk."
     }
    ]
+  },
+  {
+   "id": "1218-2156-8202",
+   "round": 1,
+   "status": "open",
+   "created": "2026-12-18T21:56:21+00:00",
+   "dials": "# Daily dials for Thu Dec 17, 2026 (from the 3:17am review, written 3:50am)\n\nVoyager scoreboard on time (pull 10:18Z, perfdesk 10:18Z). Page card baseline: 81.2K views (lab doc, FB photo posts 48h-16d, n=80, Dec 16). 28-day card $ median $10.70 (n=127). Dec 16 cards are 6-16h old, called early. Dec 15 graded at 30-42h.\n\n## Yesterday in 3 lines\n- FB Wed Dec 16: 4 cards of 10 (slate 11:30 AMD RX 6000 no fix, slate 1:10 Nintendo eShop slop, morning lab 2:30 Until Dawn 2 30 FPS, lab #33 8:58 Outlook) + 4 videos = 8 posts. 5th day running under 6 cards. Cards $15.34 / 100K so far (lowest day in the log), videos $166.38.\n- The money was the TV long-form: \"Your TV Is Cheating On Its Review\" FB upload 6:33am 137.6K / $155.31 at 21h, best post of the week. Dec 15's Epic COO card is now 608.5K / $76.46 (7.5x at 42h). Every Dec 16 card is under 0.5x at 13-16h (AMD 0.27x, Nintendo 0.48x, Until Dawn 0.22x); no card went out 5:30-9:55am.\n- X Dec 16: 6 posts (4 videos, 1 text take 1.1K, 1 QRT 1.2K), 14.0K impressions, lowest day in the log. Three X posts stacked on the same RTINGS story (2.1K, 2.5K, 1.1K) while the Corsair fake-RAM video alone did 5.6K. Non-video 2 of 3.\n\n## Lean into (max 5, each with the evidence)\n1. Famous exec quote that insults gamers, morning of: Epic COO 8:50am Dec 15 608.5K / $76.46 (7.5x at 42h, best card of 2 weeks). villain-quote 28d median $22.90 (n=4) vs page $10.70. Hunt these first for 5:30-9:55am.\n2. Company caught cheating its customers, with the receipt (R",
+   "candidates": [
+    {
+     "n": 1,
+     "slot": "11:30am",
+     "headline": "Sony's CEO says there's no rush on PS6 because people kept buying the PS5 even after the price hikes",
+     "story": "Dec 17: Sony CEO Hiroki Totoki told Mizuho Securities PS5 is at 100M sold, 'customers have continued to buy it even after past price increases', and Sony isn't in a situation where it needs to push a generational transition aggressively. First Sony console to hit 100M without a price cut.",
+     "take": "translation: you paid more for a 6 year old console so why would they give you a new one",
+     "crowd": "Gamers read it as Sony milking PS5 price hikes and waiting out the RAM crisis",
+     "sources": [
+      "https://www.gamesradar.com/games/sony-ceo-says-theres-no-rush-on-ps6-because-ps5-is-selling-very-well-despite-price-increases/",
+      "https://insider-gaming.com/sony-in-no-rush-to-push-next-gen-playstation-6-ceo-says/",
+      "https://www.gamedeveloper.com/business/sony-ceo-says-the-company-is-not-rushing-to-next-generation"
+     ],
+     "demand": 6,
+     "saga": "console price hikes",
+     "age_h": 26,
+     "claude_case_for": "Famous exec quote that insults buyers (Lean into 1: villain-quote 28d median 2x page) with a price-hike receipt; VideoCardz ran it at 8.84x its median today.",
+     "tags": {
+      "archetype": "villain-quote",
+      "stakes": "direct",
+      "topic": "PS5",
+      "subject_type": "face-known",
+      "emotion": "anger",
+      "actor": ""
+     },
+     "platform": "fb",
+     "story_id": "sd248d0bd",
+     "top_comments": [
+      "(928) Based on leaks/rumors I get the impression they were very much gearing up to push a PS6 until the component price explosion.",
+      "(416) Yeah this is Sony marketing speak for ‘we are waiting as long as we possibly can until either the hardware prices come down again or it becomes literally impossible for us not to release a new console because of so"
+     ]
+    },
+    {
+     "n": 2,
+     "slot": "1:10pm",
+     "headline": "Twitch's incoming CEO found out on stream that viewers can gift subs",
+     "story": "Stephen Gillett, announced Dec 3 as Twitch's next CEO (takes over Jan 2027), learned during his own stream from Lacy that viewers can gift subs, Twitch's core money feature; he then posted he's a 'noob still on streaming'. Clip spread Dec 17-18.",
+     "take": "gifted subs are like half of how twitch makes money and the guy running it just found out",
+     "crowd": "Mocking the CEO for being out of touch with the platform's main money maker",
+     "sources": [
+      "https://earlygame.com/news/entertainment/incoming-twitch-ceo-unfamiliar-with-gifted-subs",
+      "https://deltiasgaming.com/noob-still-on-streaming-incoming-twitch-ceo-stephen-gillett-responds-after-clip-shows-him-learning-about-gifted-subs/",
+      "https://x.com/Dexerto/status/2133562888463769985"
+     ],
+     "demand": 6,
+     "saga": "Twitch CEO",
+     "age_h": 24,
+     "claude_case_for": "Out-of-touch exec on the platform gamers use daily; Dexerto's version is 11.63x its median right now, freshest heat on the list.",
+     "tags": {
+      "archetype": "villain-quote",
+      "stakes": "indirect",
+      "topic": "Twitch",
+      "subject_type": "face-unknown",
+      "emotion": "amusement",
+      "actor": ""
+     },
+     "platform": "fb",
+     "story_id": "s0de8a14b",
+     "top_comments": [
+      "(150) Imagine running the biggest streaming platform and not knowing how the subs work.",
+      "(90) This is why we can't have nice things."
+     ]
+    },
+    {
+     "n": 3,
+     "slot": "11:30am",
+     "headline": "Like a Dragon's studio boss says women are now almost 40% of players and 'it's fine if they all leave'",
+     "story": "RGG Studio head Masayoshi Yokoyama on ABEMA Prime: female players went from ~1% to nearly 40%; 'I don't pander to them... it's fine if they all leave... I'd hate it if the sales figures drop.' Reported Dec 16 (The Nerd Stash via Gamestalk).",
+     "take": "40% of your buyers can leave but please dont let sales drop. pick one",
+     "crowd": "Gamers call it insane: insulting 40% of buyers while worrying about sales",
+     "sources": [
+      "https://thenerdstash.com/like-a-dragons-female-player-base-skyrocketed-to-nearly-40-but-rgg-boss-wont-cater-to-them-its-fine-if-they-all-leave/",
+      "https://www.reddit.com/r/Games/comments/1yn8en5/like_a_dragons_female_player_base_skyrocketed_to/"
+     ],
+     "demand": 5,
+     "saga": "none",
+     "age_h": 50,
+     "claude_case_for": "Exec quote that insults part of his own audience, top comment 1,036 points does the joke for us.",
+     "tags": {
+      "archetype": "villain-quote",
+      "stakes": "none",
+      "topic": "Like a Dragon",
+      "subject_type": "face-unknown",
+      "emotion": "anger",
+      "actor": ""
+     },
+     "platform": "fb",
+     "story_id": "s269818ce",
+     "top_comments": [
+      "(1036) very weird, if they're 40% of the base now then ofc them leaving would make the sales figures drop so that part makes no sense??",
+      "(579) lol. “Almost half of our player base is female, they can leave tho, I don’t care if they do. … i hope the sales don’t drop tho “ What an insane thing to say."
+     ]
+    },
+    {
+     "n": 4,
+     "slot": "1:10pm",
+     "headline": "America's biggest power grid says it may cut data centers first to stop blackouts next summer",
+     "story": "PJM (65M people) says cutting power to data centers may be the only way to prevent rolling outages on the hottest days of summer 2027; consumer advocates say the latest auction adds $5-10B to regular bills. AP Dec 16.",
+     "take": "ai data centers raised your power bill and now theyre the reason you might lose power. cut them first",
+     "crowd": "Shed the data centers first, they have generators, regular people don't",
+     "sources": [
+      "https://ktar.com/national-news/cutting-power-to-data-centers-may-be-only-way-to-prevent-rolling-outages-in-summer-grid-agency-says",
+      "https://www.networkworld.com/article/4202800/ai-data-centers-in-the-us-may-face-power-cuts-under-pjm-reliability-proposal.html"
+     ],
+     "demand": 5,
+     "saga": "AI ate your stuff",
+     "age_h": 50,
+     "claude_case_for": "AI vs your wallet/home, Reddit 4.7K top post, crowd fully on one side; RAM-price AI saga is the page's best price lane.",
+     "tags": {
+      "archetype": "company-vs-gamers",
+      "stakes": "direct",
+      "topic": "AI data centers",
+      "subject_type": "scene",
+      "emotion": "anger",
+      "actor": ""
+     },
+     "platform": "fb",
+     "story_id": "sa27df3ba",
+     "top_comments": [
+      "(1049) Easy. Shed the data centers first. Pass some laws you lazy state legislators",
+      "(754) Rolling blackouts should target data centers. They have backup generators; most people don’t."
+     ]
+    },
+    {
+     "n": 5,
+     "slot": "2:30pm",
+     "headline": "Microsoft's Bing Wallpaper app was caught hijacking Chrome's default search popup to keep you on Bing",
+     "story": "The Register Dec 18: Bing Wallpaper interfered with Chrome's set-default-search dialog; Microsoft pushed a server-side fix. History: PCWorld/TechRadar caught the app diverting clicks to Bing before.",
+     "take": "you installed a wallpaper app and it fought you over your search engine",
+     "crowd": "Microsoft can't stop messing with our browsers",
+     "sources": [
+      "https://www.theregister.com/personal-tech/2026/12/18/bing-wallpaper-caught-interfering-with-chrome-default-search-dialog/5317556",
+      "https://www.pcworld.com/article/2953458/microsofts-free-wallpaper-app-sneakily-diverts-your-clicks-to-bing.html"
+     ],
+     "demand": 5,
+     "saga": "Microsoft forced Bing/Edge",
+     "age_h": 10,
+     "claude_case_for": "Windows villain move against users (fb-rules allows lock/forced ad/takeaway); real screen receipt possible.",
+     "tags": {
+      "archetype": "company-vs-gamers",
+      "stakes": "direct",
+      "topic": "Windows",
+      "subject_type": "screenshot",
+      "emotion": "anger",
+      "actor": ""
+     },
+     "platform": "fb",
+     "story_id": "s680a0ee9",
+     "top_comments": [
+      "(0) Microsoft can't stop messing with our browsers.",
+      "(0) Another day, another Microsoft privacy invasion."
+     ]
+    },
+    {
+     "n": 6,
+     "slot": "2:30pm",
+     "headline": "Steam finally lets you go offline when you have no internet",
+     "story": "Steam client update lets users switch to Offline Mode with no connection, previously disabled in Big Picture/Steam Deck since 2022. TechSpot Dec 18; Pirat_Nation post 8.4K likes.",
+     "take": "took 4 years to let the offline button work when youre offline",
+     "crowd": "Relief, finally, mixed with jokes it took this long",
+     "sources": [
+      "https://www.techspot.com/news/115031-steam-finally-players-switch-offline-mode-without-internet.html",
+      "https://x.com/Pirat_Nation/status/2133864129966252216"
+     ],
+     "demand": 5,
+     "saga": "none",
+     "age_h": 14,
+     "claude_case_for": "Steam Deck owners, a thing millions own, 8.4K likes on X.",
+     "tags": {
+      "archetype": "gamer-win",
+      "stakes": "direct",
+      "topic": "Steam",
+      "subject_type": "hardware",
+      "emotion": "joy",
+      "actor": ""
+     },
+     "platform": "fb",
+     "story_id": "s95716f2e",
+     "top_comments": [
+      "(8389) Steam latest update lets users switch to Offline Mode even when they have no internet connection, this feature was previously disabled in Big Picture Mode, including on Steam Deck."
+     ]
+    },
+    {
+     "n": 7,
+     "slot": "2:30pm",
+     "headline": "A modder made Nvidia's PhysX run on your CPU, and it can beat the GPU version",
+     "story": "Community PhysX mod adds multithreaded CPU support, in some tests beats GPU-accelerated PhysX. VideoCardz Dec 18 (6.79x its median on FB).",
+     "take": "nvidia dropped 32 bit physx on 50 series and a modder fixed it with your cpu",
+     "crowd": "Excited for free performance bypassing Nvidia",
+     "sources": [
+      "https://x.com/VideoCardz/status/2133853220178976921"
+     ],
+     "demand": 5,
+     "saga": "modder beats Nvidia",
+     "age_h": 12,
+     "claude_case_for": "Gamer win over Nvidia; 'A Modder Beat Nvidia' video Dec 15 did fine; VideoCardz 6.79x.",
+     "tags": {
+      "archetype": "gamer-win",
+      "stakes": "indirect",
+      "topic": "Nvidia",
+      "subject_type": "screenshot",
+      "emotion": "joy",
+      "actor": ""
+     },
+     "platform": "fb",
+     "story_id": "se7929905",
+     "top_comments": [
+      "(426) NVIDIA PhysX mod adds multithreaded CPU support, can outperform GPU acceleration"
+     ]
+    },
+    {
+     "n": 8,
+     "slot": "2:30pm",
+     "headline": "Bungie met with the Destiny 2 fan restoration projects and now they're shutting down",
+     "story": "Three Destiny preservation/restoration fan projects ceased development after a meeting with Bungie; one said it was 'the best possible outcome' and done of its own volition. PC Gamer, 80.lv.",
+     "take": "'of our own volition' after a meeting with the lawyers. sure",
+     "crowd": "'Best outcome' for who?",
+     "sources": [
+      "https://www.pcgamer.com/games/fps/destiny-2-restoration-projects-cease-development-after-meeting-with-bungie-to-discuss-the-games-future-this-is-something-we-have-chosen-to-do-out-of-our-own-volition/",
+      "https://80.lv/articles/3-major-destiny-preservation-projects-shut-down-after-meeting-with-bungie"
+     ],
+     "demand": 4,
+     "saga": "Destiny 2 end",
+     "age_h": 12,
+     "claude_case_for": "Company kills fan preservation, Sony/Bungie villain.",
+     "tags": {
+      "archetype": "company-vs-gamers",
+      "stakes": "indirect",
+      "topic": "Destiny 2",
+      "subject_type": "key-art",
+      "emotion": "anger",
+      "actor": ""
+     },
+     "platform": "fb",
+     "story_id": "s123f6290",
+     "top_comments": [
+      "(12) 'Best outcome' for who? Sounds like they're just giving up on the content players actually want.",
+      "(8) Another promise broken. The Restoration projects were the only thing keeping this game alive for me."
+     ]
+    },
+    {
+     "n": 9,
+     "slot": "2:30pm",
+     "headline": "Adobe added one switch that turns off every AI feature in Photoshop, Premiere and After Effects",
+     "story": "Adobe added a single Preferences toggle to disable generative AI features across Creative Cloud apps. TechSpot Dec 18.",
+     "take": "the off switch is the feature",
+     "crowd": "Finally an opt-out",
+     "sources": [
+      "https://www.techspot.com/news/115003-photoshop-now-you-switch-off-every-generative-ai.html"
+     ],
+     "demand": 4,
+     "saga": "AI forced on users",
+     "age_h": 14,
+     "claude_case_for": "Anti-forced-AI is a live saga (Paradox card today).",
+     "tags": {
+      "archetype": "gamer-win",
+      "stakes": "indirect",
+      "topic": "Adobe",
+      "subject_type": "screenshot",
+      "emotion": "joy",
+      "actor": ""
+     },
+     "platform": "fb",
+     "story_id": "s2fe25a07",
+     "top_comments": []
+    },
+    {
+     "n": 10,
+     "slot": "2:30pm",
+     "headline": "Someone used AI to build a free replacement for Razer Synapse and Logitech G Hub",
+     "story": "A developer built a lightweight free alternative to Razer Synapse/Logitech G Hub mouse software using Claude. RammCodes FB 2.98x.",
+     "take": "the bloatware tax is over",
+     "crowd": "Excited to ditch bloatware",
+     "sources": [
+      "https://www.facebook.com/rammcodes/posts/pfbid0df7s92j1C6MZC5SE5iM1qdtHXLgKnt7JbqWBgFEjewzuRbxszBJRT5ZvXnEzvBGEl"
+     ],
+     "demand": 4,
+     "saga": "none",
+     "age_h": 20,
+     "claude_case_for": "Gamer win over bloatware, RammCodes 2.98x.",
+     "tags": {
+      "archetype": "gamer-win",
+      "stakes": "direct",
+      "topic": "Razer",
+      "subject_type": "screenshot",
+      "emotion": "joy",
+      "actor": ""
+     },
+     "platform": "fb",
+     "story_id": "s1a4e6f3b",
+     "top_comments": [
+      "(555) Bruh... someone used Claude to cook a free alternative to Razer Synapse and Logitech G Hub for mouse customization."
+     ]
+    }
+   ]
   }
  ]
 }
