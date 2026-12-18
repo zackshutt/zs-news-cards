@@ -1,69 +1,68 @@
 {
- "at": "2026-12-18T12:22:10+00:00",
- "at_phoenix": "2026-12-18 05:22 MST",
+ "at": "2026-12-18T16:22:09+00:00",
+ "at_phoenix": "2026-12-18 09:22 MST",
  "by": "Voyager-1 webdesk (~/webdesk-src/fbpages.sh)",
  "note": "card_worthy is null: tools/inspo_fb.js has no card-worthy flag of its own; qwen_card_worthy is V1 qwen's call.",
  "pages": [
   {
    "name": "RammCodes",
    "url": "https://www.facebook.com/rammcodes",
-   "posts_read": 22,
-   "median_eng": 225.5,
+   "posts_read": 21,
+   "median_eng": 226,
    "login_wall": false,
    "error": null,
    "standouts": [
     {
-     "url": "https://www.facebook.com/rammcodes/posts/pfbid02JqzvdidSaeEELGHYmV9DrmU2mKX4QZQxQjXghCXPZM8y5CqoWmzvzRn74EMbbWVgl",
-     "text_head": "WE'RE WITNESSING THE IMPOSSIBLE. \n… See more",
-     "eng": 1122,
-     "multiple_vs_median": 4.98,
-     "card_worthy": null,
-     "qwen_card_worthy": true,
-     "qwen_reason": "AI model popularity fuels hardware debate.",
-     "tags": [
-      "AI",
-      "Nvidia",
-      "AMD",
-      "Open Source"
-     ],
-     "story": "Qwen 35B model hits 211k downloads, sparking AI hardware debate.",
-     "queued": false,
-     "image_url_local_if_any": "file:///desk/fbimg/b94c8331e8.jpg"
-    },
-    {
-     "url": "https://www.facebook.com/rammcodes/posts/pfbid02vdR49c2ogeon9ecBwvkakSocze44U6SxN1R4zyCKY2S6gCBN1MAKkQMDF1sKQs7l",
+     "url": "https://www.facebook.com/rammcodes/posts/pfbid026J7bgAxeqTYsGPgDozgvwwttUns9jYSAkgsBoDJUawzrj3LoQ64rhoxEaR6YAw56l",
      "text_head": "OpenCode Desktop finally RUSTified... ",
-     "eng": 733,
-     "multiple_vs_median": 3.25,
+     "eng": 744,
+     "multiple_vs_median": 3.29,
      "card_worthy": null,
-     "qwen_card_worthy": true,
-     "qwen_reason": "Rust rewrite sparks dev community debate.",
+     "qwen_card_worthy": false,
+     "qwen_reason": "Niche dev tool, not PC hardware or major tech news.",
      "tags": [
-      "Rust",
-      "OpenCode",
-      "Software"
+      "rust",
+      "opencode",
+      "devtools"
      ],
-     "story": "OpenCode Desktop v2.6.0 released as a native desktop app rebuilt in Rust.",
-     "queued": true,
-     "image_url_local_if_any": "file:///desk/fbimg/11b5357650.jpg"
+     "story": "OpenCode Desktop v2.6.0 released, rebuilt in Rust.",
+     "queued": false,
+     "image_url_local_if_any": "file:///desk/fbimg/4ad866f64b.jpg"
     },
     {
      "url": "https://www.facebook.com/rammcodes#img-937652657_1026666493251006_3365163706814",
      "text_head": "They shut down Anna's Archive \n… See more",
-     "eng": 671,
-     "multiple_vs_median": 2.98,
+     "eng": 699,
+     "multiple_vs_median": 3.09,
      "card_worthy": null,
      "qwen_card_worthy": true,
-     "qwen_reason": "Z-Library piracy tool trending on GitHub sparks debate.",
+     "qwen_reason": "Z-Library shutdown sparks piracy debate.",
      "tags": [
       "Z-Library",
-      "GitHub",
       "Piracy",
-      "AI"
+      "Copyright"
      ],
-     "story": "A Z-Library CLI tool for AI agents hit #1 trending on GitHub.",
-     "queued": true,
+     "story": "Z-Library is shut down, reigniting piracy debates.",
+     "queued": false,
      "image_url_local_if_any": "file:///desk/fbimg/a5abb02a71.jpg"
+    },
+    {
+     "url": "https://www.facebook.com/rammcodes/posts/pfbid0bTEWSUHpENzbiChH6oSNdjqsXZVSsyaxbJuppAMyqrXtpSqMBiRgD3v1QzZub8ail",
+     "text_head": "Chinese AI never disappoints. \nDe… See more",
+     "eng": 662,
+     "multiple_vs_median": 2.93,
+     "card_worthy": null,
+     "qwen_card_worthy": true,
+     "qwen_reason": "Chinese AI beats US models, sparking nationalism.",
+     "tags": [
+      "AI",
+      "DeepSeek",
+      "China",
+      "Tech War"
+     ],
+     "story": "DeepSeek's new OCR model demonstrates advanced visual capabilities, fueling the US-China AI rivalry.",
+     "queued": true,
+     "image_url_local_if_any": "file:///desk/fbimg/5291e5d7c2.jpg"
     }
    ]
   },
@@ -71,63 +70,63 @@
    "name": "TweakTown",
    "url": "https://www.facebook.com/TweakTown",
    "posts_read": 26,
-   "median_eng": 18,
+   "median_eng": 18.5,
    "login_wall": false,
    "error": null,
    "standouts": [
     {
      "url": "https://www.facebook.com/TweakTown#img-935065793_1763005582537603_6534525962315",
      "text_head": "Superheat's prototype uses two GeForce RTX 4090s to heat a 50-gallon tank while running AI workloads at home. \n… See mor",
-     "eng": 1619,
-     "multiple_vs_median": 89.94,
+     "eng": 1621,
+     "multiple_vs_median": 87.62,
      "card_worthy": null,
      "qwen_card_worthy": true,
-     "qwen_reason": "Wastes RTX 4090s to heat water. AI is a scam.",
+     "qwen_reason": "Wasteful AI hardware use sparks debate on efficiency.",
      "tags": [
       "RTX 4090",
       "AI",
       "Superheat",
-      "Energy"
+      "Waste"
      ],
-     "story": "Startup Superheat uses dual RTX 4090s to heat home water tanks while running AI workloads.",
+     "story": "Superheat prototype uses dual RTX 4090s to heat water.",
      "queued": false,
      "image_url_local_if_any": "file:///desk/fbimg/c8a4a1f703.jpg"
     },
     {
      "url": "https://www.facebook.com/TweakTown#img-935180647_1763131439191684_8794201549731",
      "text_head": "Adrenalin 26.12.1 fixes a kernel memory leak that could occur during repeated app launches and closes on Radeon RX 5000-",
-     "eng": 377,
-     "multiple_vs_median": 20.94,
+     "eng": 385,
+     "multiple_vs_median": 20.81,
      "card_worthy": null,
      "qwen_card_worthy": true,
-     "qwen_reason": "AMD driver update with AI features sparks debate.",
+     "qwen_reason": "AMD driver update sparks debate over DirectX AI and performance.",
      "tags": [
       "AMD",
       "Drivers",
-      "AI",
-      "Gaming"
+      "DirectX AI",
+      "PC Gaming"
      ],
-     "story": "AMD Adrenalin 26.12.1 adds DirectX AI support and fixes bugs.",
+     "story": "AMD Adrenalin 26.12.1 adds DirectX AI support and fixes a kernel memory leak.",
      "queued": false,
      "image_url_local_if_any": "file:///desk/fbimg/1a09b2e90d.jpg"
     },
     {
-     "url": "https://www.facebook.com/TweakTown#img-935118072_1762815642556597_4609319569316",
-     "text_head": "Google has updated Antigravity to address excessive background disk activity. Its CLI now updates background logs increm",
-     "eng": 304,
-     "multiple_vs_median": 16.89,
+     "url": "https://www.facebook.com/TweakTown#img-936939648_1763385272499634_7798409162331",
+     "text_head": "Marathon is getting a free Starter Edition in March 2027, alongside its Evolved update. Players can try the game and joi",
+     "eng": 227,
+     "multiple_vs_median": 12.27,
      "card_worthy": null,
      "qwen_card_worthy": true,
-     "qwen_reason": "Google Antigravity bug destroys SSDs, sparking debate.",
+     "qwen_reason": "Free-to-play model sparks debate on game quality and monetization.",
      "tags": [
-      "Google",
-      "SSD",
-      "Antigravity",
-      "PC Hardware"
+      "Marathon",
+      "Bungie",
+      "Free-to-Play",
+      "Gaming News"
      ],
-     "story": "Google patched Antigravity after a 25MB log caused 287GB of excessive SSD writes.",
+     "story": "Bungie announces a free Starter Edition for Marathon in March 2027 to attract players.",
      "queued": true,
-     "image_url_local_if_any": "file:///desk/fbimg/78dfff27b0.jpg"
+     "image_url_local_if_any": "file:///desk/fbimg/2591038d76.jpg"
     }
    ]
   },
@@ -135,44 +134,61 @@
    "name": "VideoCardz",
    "url": "https://www.facebook.com/VideoCardz/",
    "posts_read": 29,
-   "median_eng": 27,
+   "median_eng": 29,
    "login_wall": false,
    "error": null,
    "standouts": [
     {
-     "url": "https://www.facebook.com/VideoCardz/posts/pfbid0EWi2GbtBqDPFHSma4WpCiDTTFXHXziFNqhwMhoWChKsXRqZXgfhhTny8VFuCLGBql",
+     "url": "https://www.facebook.com/VideoCardz/posts/pfbid02JN9jTGp1gddzQNxPGsrmiP1GozErhGdujbcKp2z6msFGRsEEaPL8yLnFroTk7KUNl",
      "text_head": "Sony CEO says there is no need to rush PlayStation 6 launch \nhttps://videocardz.com/.../sony-ceo-says-there-is-no-need..",
-     "eng": 1064,
-     "multiple_vs_median": 39.41,
+     "eng": 1295,
+     "multiple_vs_median": 44.66,
      "card_worthy": null,
      "qwen_card_worthy": true,
-     "qwen_reason": "Sony CEO delays PS6, fans argue about console cycles.",
+     "qwen_reason": "Sony CEO confirms PS6 timeline, sparking console war debates.",
      "tags": [
       "PlayStation 6",
       "Sony",
-      "Gaming News"
+      "Console News"
      ],
-     "story": "Sony CEO Hiroki Totoki says there is no need to rush the PlayStation 6 launch.",
+     "story": "Sony CEO Hiroki Totoki states there is no rush to launch the PlayStation 6.",
      "queued": false,
-     "image_url_local_if_any": "file:///desk/fbimg/e6970adae6.jpg"
+     "image_url_local_if_any": "file:///desk/fbimg/c34401ad21.jpg"
     },
     {
      "url": "https://www.facebook.com/VideoCardz/posts/pfbid02RFeAKPzVpeAoZpUsedueVACxJPWht9g3hrZE7nRNmpxqLig9ocz2fJMoqoVyxUPNl",
      "text_head": "GTA VI is now playable on PC with a 10-year-old GeForce GTX 1060 \nhttps://videocardz.com/.../gta-vi-is-now-playable-on-p",
-     "eng": 285,
-     "multiple_vs_median": 10.56,
+     "eng": 617,
+     "multiple_vs_median": 21.28,
      "card_worthy": null,
-     "qwen_card_worthy": true,
-     "qwen_reason": "GTA VI PC port on old hardware sparks debate on optimization.",
+     "qwen_card_worthy": false,
+     "qwen_reason": "Fake news. GTA VI is not released yet.",
      "tags": [
       "GTA VI",
-      "Nvidia",
-      "PC Gaming",
-      "Optimization"
+      "Fake News",
+      "PC Gaming"
      ],
-     "story": "GTA VI is playable on a 10-year-old GTX 1060, fueling optimization debates.",
-     "queued": true,
+     "story": "False claim that GTA VI is playable on a GTX 1060.",
+     "queued": false,
      "image_url_local_if_any": "file:///desk/fbimg/d86c785bfc.jpg"
+    },
+    {
+     "url": "https://www.facebook.com/VideoCardz/posts/pfbid02x9T9zZvoahbM7DMBBXA5uvMDQSuVepG6pTAxQN17FtHQabNeptaeESAYMEvB8p3fl",
+     "text_head": "NVIDIA PhysX mod adds multithreaded CPU support, can outperform GPU acceleration \nhttps://videocardz.com/.../nvidia-phys",
+     "eng": 197,
+     "multiple_vs_median": 6.79,
+     "card_worthy": null,
+     "qwen_card_worthy": true,
+     "qwen_reason": "Nvidia PhysX CPU mod beats GPU, sparks debate.",
+     "tags": [
+      "Nvidia",
+      "PhysX",
+      "PC Gaming",
+      "Hardware"
+     ],
+     "story": "Mod enables multithreaded CPU support for Nvidia PhysX, outperforming GPU acceleration.",
+     "queued": true,
+     "image_url_local_if_any": "file:///desk/fbimg/c1372eed65.jpg"
     }
    ]
   },
@@ -180,7 +196,7 @@
    "name": "UFD Tech",
    "url": "https://www.facebook.com/UFDTech",
    "posts_read": 17,
-   "median_eng": 3,
+   "median_eng": 7,
    "login_wall": false,
    "error": null,
    "standouts": []
@@ -189,24 +205,24 @@
    "name": "Meme Extreme",
    "url": "https://www.facebook.com/memeextremeofficial",
    "posts_read": 21,
-   "median_eng": 192,
+   "median_eng": 172,
    "login_wall": false,
    "error": null,
    "standouts": [
     {
      "url": "https://www.facebook.com/memeextremeofficial/posts/pfbid0P79FPaVaur5nhvxbQ3RaiVq7wLxF3duKx6W95fD6fRm3v5UnJiAvRh59d5LK23uLl",
      "text_head": "Cheryl Stern has played through the GTA 6 mission featuring her character Peggy and ended up stealing her own mobility s",
-     "eng": 11871,
-     "multiple_vs_median": 61.83,
+     "eng": 62057,
+     "multiple_vs_median": 360.8,
      "card_worthy": null,
      "qwen_card_worthy": true,
-     "qwen_reason": "GTA 6 news, real event, funny player behavior.",
+     "qwen_reason": "GTA 6 news with a funny, relatable player moment.",
      "tags": [
       "GTA 6",
-      "Rockstar",
-      "Gaming News"
+      "Gaming News",
+      "Rockstar"
      ],
-     "story": "GTA 6 actress steals her character's mobility scooter in-game.",
+     "story": "Actress Cheryl Stern plays her own GTA 6 mission and steals her character's mobility scooter.",
      "queued": false,
      "image_url_local_if_any": "file:///desk/fbimg/92a85d98f6.jpg"
     },
@@ -214,42 +230,43 @@
      "url": "https://www.facebook.com/memeextremeofficial/posts/pfbid029nUpaUqwGNDv6CV3BYjzYS8HCWkAFHMgKXPLUSBLRmjFs9UnN14gkzkYQt5NynK5l",
      "text_head": "CD Projekt Red is making changes to its language options in The Witcher 4, removing Russian dubbing and adding full Ukra",
      "eng": 2696,
-     "multiple_vs_median": 14.04,
+     "multiple_vs_median": 15.67,
      "card_worthy": null,
      "qwen_card_worthy": true,
-     "qwen_reason": "Major studio, language politics, and regional conflict.",
+     "qwen_reason": "Major studio political stance sparks immediate debate.",
      "tags": [
       "Witcher 4",
-      "CDPR",
-      "Language Politics",
+      "CD Projekt Red",
       "Gaming News"
      ],
-     "story": "CD Projekt Red removes Russian dubbing and adds Ukrainian voice acting for The Witcher 4.",
+     "story": "CD Projekt Red removing Russian dubbing and adding Ukrainian voice acting for The Witcher 4.",
      "queued": false,
      "image_url_local_if_any": "file:///desk/fbimg/abda9dcb68.jpg"
     },
     {
-     "url": "https://www.facebook.com/memeextremeofficial/posts/pfbid036V2xVDXxErwX1TrAVEc7ArPKMazhJZYzVYxZHETjJNzzVwSCkkkdYbjJNtwjh7N3l",
-     "text_head": "GTA 6 players have chosen Jason's Key Lento beach house over every other safehouse featured across the game's five chapt",
-     "eng": 2072,
-     "multiple_vs_median": 10.79,
+     "url": "https://www.facebook.com/memeextremeofficial/posts/pfbid0Rt7qeJyPL5nWxvYx2NxE4S9TRAG8SEP4bj123c81EeGCehDVNm2kX9aYkxB8uG22l",
+     "text_head": "GTA 6 actress Manni L. Perez called out the use of AI in gaming during her winning speech at The Game Awards \n… See more",
+     "eng": 2099,
+     "multiple_vs_median": 12.2,
      "card_worthy": null,
-     "qwen_card_worthy": false,
-     "qwen_reason": "GTA 6 is not released yet, so this is fake news.",
+     "qwen_card_worthy": true,
+     "qwen_reason": "AI in gaming controversy hits all key topics.",
      "tags": [
-      "gaming",
-      "gta 6"
+      "GTA 6",
+      "AI",
+      "Gaming Industry",
+      "Controversy"
      ],
-     "story": "False claim that GTA 6 players voted on safehouses.",
-     "queued": false,
-     "image_url_local_if_any": "file:///desk/fbimg/41ea3fe9c3.jpg"
+     "story": "GTA 6 actress criticizes AI use while Epic exec claims AI could make similar games quickly.",
+     "queued": true,
+     "image_url_local_if_any": "file:///desk/fbimg/cbf2bfc251.jpg"
     }
    ]
   },
   {
    "name": "eTeknix.com",
    "url": "https://www.facebook.com/eTeknix",
-   "posts_read": 27,
+   "posts_read": 25,
    "median_eng": 10,
    "login_wall": false,
    "error": null,
@@ -261,13 +278,13 @@
      "multiple_vs_median": 23.0,
      "card_worthy": null,
      "qwen_card_worthy": true,
-     "qwen_reason": "PC game sales flop sparks debate on pricing and value.",
+     "qwen_reason": "PC game sales flop sparks debate on pricing.",
      "tags": [
       "PC Gaming",
-      "Game Sales",
+      "Sales",
       "Saros"
      ],
-     "story": "Saros sold under 600k copies in eight months, sparking debate on game pricing.",
+     "story": "Saros game sales underperform at 600k copies in eight months.",
      "queued": false,
      "image_url_local_if_any": "file:///desk/fbimg/3c7da1a9a1.jpg"
     }
@@ -277,25 +294,24 @@
    "name": "It's FOSS",
    "url": "https://www.facebook.com/itsfoss",
    "posts_read": 20,
-   "median_eng": 576.5,
+   "median_eng": 577,
    "login_wall": false,
    "error": null,
    "standouts": [
     {
      "url": "https://www.facebook.com/itsfoss/posts/pfbid0e7YiLqjN1uoznY1DkSEUtEe6oovstDFgrs6kKwUDrzyaWybo9j4aPsHsBxW3eNo3l",
      "text_head": "Is this the beginning of the end for VirtualBox? \n… See more",
-     "eng": 3877,
-     "multiple_vs_median": 6.73,
+     "eng": 3878,
+     "multiple_vs_median": 6.72,
      "card_worthy": null,
-     "qwen_card_worthy": true,
-     "qwen_reason": "VirtualBox decline sparks Linux vs Windows debate.",
+     "qwen_card_worthy": false,
+     "qwen_reason": "VirtualBox is Linux software, not PC hardware or gaming news.",
      "tags": [
       "VirtualBox",
       "Linux",
-      "Open Source",
-      "Oracle"
+      "Software"
      ],
-     "story": "VirtualBox development slows as engineers leave, raising questions about its future.",
+     "story": "VirtualBox development slows as key engineers leave, raising doubts about its future.",
      "queued": false,
      "image_url_local_if_any": "file:///desk/fbimg/abe4c28211.jpg"
     },
@@ -303,10 +319,10 @@
      "url": "https://www.facebook.com/itsfoss/posts/pfbid0ECoDVN79ajFCxRdfmq6TKRUD2w91sNwqNFvoYtp7TAmTjaZwehUWHpGAZPNVWCyQl",
      "text_head": "Linus Torvalds has released Linux 7.4-rc7, with the stable Linux 7.4 kernel still on track for a December 20 release.… S",
      "eng": 2634,
-     "multiple_vs_median": 4.57,
+     "multiple_vs_median": 4.56,
      "card_worthy": null,
      "qwen_card_worthy": true,
-     "qwen_reason": "Torvalds' anti-AI stance sparks massive debate among tech enthusiasts.",
+     "qwen_reason": "Torvalds' anti-AI stance sparks immediate dev community debate.",
      "tags": [
       "Linux",
       "Linus Torvalds",
@@ -318,140 +334,140 @@
      "image_url_local_if_any": "file:///desk/fbimg/6aff11c32a.jpg"
     },
     {
-     "url": "https://www.facebook.com/itsfoss/posts/pfbid06vvFiTZmHoDb4ciQnJcjHHxEVRbfwL4P3w2jbDtP8FSYky8q6yb14w3Yy8rqjeRRl",
-     "text_head": "It's the right way ",
-     "eng": 2063,
-     "multiple_vs_median": 3.58,
+     "url": "https://www.facebook.com/itsfoss/posts/pfbid0ma8RdcEfHew4dY8VJPQNajGNuwZU9YFS8Jx4E9XLX8TfEXFMdewpiFjWW99nMvzrl",
+     "text_head": "X11 is not dead... not just yet.… See more",
+     "eng": 2217,
+     "multiple_vs_median": 3.84,
      "card_worthy": null,
      "qwen_card_worthy": false,
-     "qwen_reason": "It's an opinion meme, not real news or a specific event.",
+     "qwen_reason": "Linux desktop news, not PC hardware or gaming.",
      "tags": [
-      "open-source",
-      "proprietary-software",
-      "opinion"
+      "linux",
+      "x11",
+      "open-source"
      ],
-     "story": "A meme contrasting proprietary software with open-source alternatives.",
-     "queued": false,
-     "image_url_local_if_any": "file:///desk/fbimg/1dc6823434.jpg"
+     "story": "X.Org Server 26.1 release removes legacy code and retires Xwayland.",
+     "queued": true,
+     "image_url_local_if_any": "file:///desk/fbimg/a44bb1c1a5.jpg"
     }
    ]
   },
   {
    "name": "Dexerto",
    "url": "https://www.facebook.com/Dexerto",
-   "posts_read": 32,
-   "median_eng": 197.5,
+   "posts_read": 30,
+   "median_eng": 191.5,
    "login_wall": false,
    "error": null,
    "standouts": [
     {
      "url": "https://www.facebook.com/Dexerto#img-971117560_1713517437224571_2530918817429",
      "text_head": "Marques Brownlee has named the iPhone Duo his Phone of the Year, despite admitting it isn’t the best smartphone of 2026…",
-     "eng": 5760,
-     "multiple_vs_median": 29.16,
+     "eng": 5770,
+     "multiple_vs_median": 30.13,
      "card_worthy": null,
      "qwen_card_worthy": false,
-     "qwen_reason": "iPhone news is outside Zack's PC and gaming lane.",
+     "qwen_reason": "iPhone is not PC hardware or gaming news.",
      "tags": [
-      "Apple",
-      "Smartphones"
+      "mobile",
+      "reviews"
      ],
-     "story": "MKBHD named the iPhone Duo his 2026 Phone of the Year.",
+     "story": "MKBHD names iPhone Duo Phone of the Year.",
      "queued": false,
      "image_url_local_if_any": "file:///desk/fbimg/2830cd1cc2.jpg"
     },
     {
-     "url": "https://www.facebook.com/Dexerto/posts/pfbid0cNJvUy6HRKextKc4xjRY8TNDMdqrP4DLHkivMkZ3BWSKfp3gPU6bSsSxtnQxzfNFl",
-     "text_head": "Oreo has revealed a new logo for 2027",
-     "eng": 2924,
-     "multiple_vs_median": 14.81,
-     "card_worthy": null,
-     "qwen_card_worthy": false,
-     "qwen_reason": "Not in lane. Food brand news does not fit PC hardware or gaming.",
-     "tags": [
-      "food",
-      "branding"
-     ],
-     "story": "Oreo revealed a new logo for 2027.",
-     "queued": false,
-     "image_url_local_if_any": "file:///desk/fbimg/f668a1a106.jpg"
-    },
-    {
      "url": "https://www.facebook.com/Dexerto#img-972154485_1917195199440355_9272386689482",
      "text_head": "New Twitch CEO Stephen Gillett had no idea you can gift subs to streamers… See more",
-     "eng": 1973,
-     "multiple_vs_median": 9.99,
+     "eng": 1977,
+     "multiple_vs_median": 10.32,
      "card_worthy": null,
      "qwen_card_worthy": true,
-     "qwen_reason": "Twitch CEO ignorance sparks massive community backlash.",
+     "qwen_reason": "Twitch CEO incompetence fuels massive community frustration.",
      "tags": [
       "Twitch",
       "Gaming",
-      "Controversy"
+      "Business"
      ],
-     "story": "New Twitch CEO admits he didn't know about gifting subscriptions.",
+     "story": "New Twitch CEO Stephen Gillett admits he didn't know how to gift subscriptions.",
      "queued": false,
      "image_url_local_if_any": "file:///desk/fbimg/84e8810c24.jpg"
+    },
+    {
+     "url": "https://www.facebook.com/Dexerto#img-941123395_1701607364972636_6130352443850",
+     "text_head": "Tom Hardy is apparently delaying filming for MobLand because he can’t stop playing GTA 6, according to reports… See more",
+     "eng": 1701,
+     "multiple_vs_median": 8.88,
+     "card_worthy": null,
+     "qwen_card_worthy": false,
+     "qwen_reason": "Celebrity news, not PC hardware or gaming industry news.",
+     "tags": [
+      "Tom Hardy",
+      "GTA 6",
+      "MobLand"
+     ],
+     "story": "Tom Hardy delays filming due to playing GTA 6.",
+     "queued": false,
+     "image_url_local_if_any": "file:///desk/fbimg/723e90b4a9.jpg"
     }
    ]
   },
   {
    "name": "IGN",
    "url": "https://www.facebook.com/ign",
-   "posts_read": 24,
-   "median_eng": 333,
+   "posts_read": 25,
+   "median_eng": 273,
    "login_wall": false,
    "error": null,
    "standouts": [
     {
-     "url": "https://www.facebook.com/ign/posts/pfbid02Mv1ec4r5pdFkNNThX3r1kgME6hqwjzUQGDsAkvjGPXxqPg7bViMWBju5tMJVmps4l",
-     "text_head": "Have you reached the end of GTA 6's story or are you taking your time exploring Leonida? Let us know your completion per",
-     "eng": 2421,
-     "multiple_vs_median": 7.27,
-     "card_worthy": null,
-     "qwen_card_worthy": false,
-     "qwen_reason": "GTA 6 is not released yet; post is speculative.",
-     "tags": [
-      "GTA 6",
-      "Rockstar",
-      "Speculation"
-     ],
-     "story": "IGN asks fans what chapter they are on in the unreleased GTA 6.",
-     "queued": true,
-     "image_url_local_if_any": "file:///desk/fbimg/dbe2b46792.jpg"
-    },
-    {
      "url": "https://www.facebook.com/ign#img-939742872_1521432909910306_4228907226315",
      "text_head": "Coyote vs. Acme is now streaming on Paramount+!… See more",
-     "eng": 2286,
-     "multiple_vs_median": 6.86,
+     "eng": 5080,
+     "multiple_vs_median": 18.61,
      "card_worthy": null,
      "qwen_card_worthy": false,
-     "qwen_reason": "Movie review, not PC hardware or tech industry news.",
+     "qwen_reason": "Movie review, not PC hardware or tech news.",
      "tags": [
       "movies",
-      "looney tunes"
+      "entertainment"
      ],
-     "story": "Review of the new Coyote vs. Acme movie on Paramount+.",
-     "queued": true,
+     "story": "Coyote vs. Acme movie review on Paramount+.",
+     "queued": false,
      "image_url_local_if_any": "file:///desk/fbimg/7102bb8cca.jpg"
     },
     {
      "url": "https://www.facebook.com/ign#img-939744929_1505467311561977_6422577681917",
      "text_head": "Need a refresher on what happened between Avengers: Endgame and Doomsday? We’ve got you covered. Here’s everything that’",
-     "eng": 1389,
-     "multiple_vs_median": 4.17,
+     "eng": 2303,
+     "multiple_vs_median": 8.44,
      "card_worthy": null,
      "qwen_card_worthy": false,
      "qwen_reason": "Movie news, not PC hardware or tech company news.",
      "tags": [
-      "movies",
-      "mcu",
-      "marvel"
+      "Marvel",
+      "MCU",
+      "Movies"
      ],
      "story": "Recap of Marvel Cinematic Universe plot points between Endgame and Doomsday.",
      "queued": false,
      "image_url_local_if_any": "file:///desk/fbimg/f65749e993.jpg"
+    },
+    {
+     "url": "https://www.facebook.com/ign#img-939708938_1183608550729635_2150180481766",
+     "text_head": "Avengers: Doomsday's negative critical reception has caused one analyst to express concern over how this will impact Mar",
+     "eng": 1516,
+     "multiple_vs_median": 5.55,
+     "card_worthy": null,
+     "qwen_card_worthy": false,
+     "qwen_reason": "Movie news, not PC hardware or tech.",
+     "tags": [
+      "movies",
+      "marvel"
+     ],
+     "story": "Analysts warn Avengers: Doomsday's reception may hurt future MCU projects.",
+     "queued": false,
+     "image_url_local_if_any": "file:///desk/fbimg/641deac90c.jpg"
     }
    ]
   },
@@ -459,67 +475,68 @@
    "name": "PC Gamer",
    "url": "https://www.facebook.com/pcgamermagazine",
    "posts_read": 29,
-   "median_eng": 169,
+   "median_eng": 112,
    "login_wall": false,
    "error": null,
    "standouts": [
     {
      "url": "https://www.facebook.com/pcgamermagazine/posts/pfbid031id7B2fGhNwyDfyYB2bbF8dCoL1n5gStapgmDhhU3Fo1n8BJcUsTrgzBxSVek6hEl",
      "text_head": "Last chance. You don't want to miss out on this baby.… See more",
-     "eng": 3883,
-     "multiple_vs_median": 22.98,
+     "eng": 4402,
+     "multiple_vs_median": 39.3,
      "card_worthy": null,
      "qwen_card_worthy": false,
-     "qwen_reason": "Giveaway post, not real news or debate.",
+     "qwen_reason": "Explicit giveaway, excluded by strict rules.",
      "tags": [
       "giveaway",
       "custom pc",
       "warhammer 40k"
      ],
-     "story": "PC Gamer is giving away a Warhammer 40k themed custom PC.",
+     "story": "PC Gamer is giving away a custom Warhammer 40k themed PC.",
      "queued": false,
      "image_url_local_if_any": "file:///desk/fbimg/d09152a7a1.jpg"
     },
     {
-     "url": "https://www.facebook.com/pcgamermagazine#img-961466582_1956662152371897_8516977843013",
-     "text_head": "After 92 hours of grinding, Path of Exile 2 player sacrifices level 100 character to become the first martyr of its 1.0 ",
-     "eng": 2010,
-     "multiple_vs_median": 11.89,
-     "card_worthy": null,
-     "qwen_card_worthy": false,
-     "qwen_reason": "Story is a player meme, not real news or event.",
-     "tags": [
-      "Path of Exile 2",
-      "gaming"
-     ],
-     "story": "Path of Exile 2 player sacrifices level 100 character to become the first martyr of its 1.0 release",
-     "queued": false,
-     "image_url_local_if_any": "file:///desk/fbimg/04a5b22a05.jpg"
-    },
-    {
      "url": "https://www.facebook.com/pcgamermagazine#img-961466183_1182389654653758_5293103865995",
      "text_head": "Paradox employees told to embrace AI or else: 'Be ready to show where AI is part of your work and to explain where it is",
-     "eng": 1942,
-     "multiple_vs_median": 11.49,
+     "eng": 2557,
+     "multiple_vs_median": 22.83,
      "card_worthy": null,
      "qwen_card_worthy": true,
-     "qwen_reason": "AI in gaming sparks intense community debate.",
+     "qwen_reason": "Paradox AI mandate sparks developer backlash.",
      "tags": [
       "AI",
-      "Paradox",
-      "Gaming News"
+      "Gaming",
+      "Paradox"
      ],
-     "story": "Paradox Interactive mandates employees integrate AI into their work.",
-     "queued": true,
+     "story": "Paradox Interactive mandates AI integration or face consequences.",
+     "queued": false,
      "image_url_local_if_any": "file:///desk/fbimg/413c860ca1.jpg"
+    },
+    {
+     "url": "https://www.facebook.com/pcgamermagazine#img-961466582_1956662152371897_8516977843013",
+     "text_head": "After 92 hours of grinding, Path of Exile 2 player sacrifices level 100 character to become the first martyr of its 1.0 ",
+     "eng": 2011,
+     "multiple_vs_median": 17.96,
+     "card_worthy": null,
+     "qwen_card_worthy": true,
+     "qwen_reason": "Path of Exile 2 1.0 launch controversy and player sacrifice.",
+     "tags": [
+      "Path of Exile 2",
+      "gaming news",
+      "player sacrifice"
+     ],
+     "story": "A Path of Exile 2 player sacrificed their level 100 character to become the first martyr of the game's 1.0 release.",
+     "queued": false,
+     "image_url_local_if_any": "file:///desk/fbimg/04a5b22a05.jpg"
     }
    ]
   },
   {
    "name": "Tom's Hardware",
    "url": "https://www.facebook.com/tomshardware",
-   "posts_read": 26,
-   "median_eng": 9,
+   "posts_read": 27,
+   "median_eng": 5,
    "login_wall": false,
    "error": null,
    "standouts": []
@@ -528,18 +545,18 @@
    "name": "Wccftech",
    "url": "https://www.facebook.com/wccftech",
    "posts_read": 26,
-   "median_eng": 785.5,
+   "median_eng": 697.5,
    "login_wall": false,
    "error": null,
    "standouts": [
     {
      "url": "https://www.facebook.com/wccftech#img-939049120_2997529723913849_8033946659931",
      "text_head": "Lady Gaga has opened up about playing Aurelia Vanderhoof, a Nilfgaardian governor and secret monster, in The Witcher 4. ",
-     "eng": 25050,
-     "multiple_vs_median": 31.89,
+     "eng": 25051,
+     "multiple_vs_median": 35.92,
      "card_worthy": null,
      "qwen_card_worthy": false,
-     "qwen_reason": "Celebrity casting news, not hardware or industry policy.",
+     "qwen_reason": "Celebrity casting news, not hardware, pricing, or tech industry conflict.",
      "tags": [
       "Lady Gaga",
       "The Witcher 4",
@@ -550,40 +567,39 @@
      "image_url_local_if_any": "file:///desk/fbimg/312153e398.jpg"
     },
     {
-     "url": "https://www.facebook.com/wccftech#img-938189519_2250140545921346_1126254054642",
-     "text_head": "Sony has patented two AI-powered technologies that could improve graphics on the PlayStation 6. One aims to make ray-tra",
-     "eng": 10699,
-     "multiple_vs_median": 13.62,
-     "card_worthy": null,
-     "qwen_card_worthy": true,
-     "qwen_reason": "Sony AI tech fuels PS6 hype and Nvidia rivalry.",
-     "tags": [
-      "Sony",
-      "PS6",
-      "Nvidia",
-      "AI"
-     ],
-     "story": "Sony patents AI ray-tracing tech for PS6, challenging Nvidia dominance.",
-     "queued": false,
-     "image_url_local_if_any": "file:///desk/fbimg/bd41b7447e.jpg"
-    },
-    {
      "url": "https://www.facebook.com/wccftech#img-934408096_1647824440694405_6870860486119",
      "text_head": "Seagate is facing backlash after discarding a customer's limited-edition FireCuda 520 Cyberpunk 2077 SSD and its custom ",
-     "eng": 6006,
-     "multiple_vs_median": 7.65,
+     "eng": 6007,
+     "multiple_vs_median": 8.61,
      "card_worthy": null,
      "qwen_card_worthy": true,
-     "qwen_reason": "Seagate destroying limited edition hardware sparks outrage.",
+     "qwen_reason": "Seagate destroying collector SSD sparks warranty debate.",
      "tags": [
       "Seagate",
-      "SSD",
+      "PC Hardware",
       "Warranty",
-      "Customer Service"
+      "Consumer Rights"
      ],
-     "story": "Seagate discards customer's limited edition Cyberpunk 2077 SSD during warranty claim.",
+     "story": "Seagate discards limited edition Cyberpunk 2077 SSD during warranty claim.",
      "queued": false,
      "image_url_local_if_any": "file:///desk/fbimg/4733054284.jpg"
+    },
+    {
+     "url": "https://www.facebook.com/wccftech#img-957314839_1189435203431171_3391621733735",
+     "text_head": "Anthropic CEO Dario Amodei has an unusual way of thinking through major decisions: he talks them over with his horse, Ca",
+     "eng": 5835,
+     "multiple_vs_median": 8.37,
+     "card_worthy": null,
+     "qwen_card_worthy": false,
+     "qwen_reason": "Pure lifestyle gossip, zero relevance to PC hardware or tech industry.",
+     "tags": [
+      "Anthropic",
+      "AI",
+      "Lifestyle"
+     ],
+     "story": "Anthropic CEO Dario Amodei consults his horse for major life decisions.",
+     "queued": true,
+     "image_url_local_if_any": "file:///desk/fbimg/9d61bfb98d.jpg"
     }
    ]
   },
@@ -599,8 +615,8 @@
   {
    "name": "The Verge",
    "url": "https://www.facebook.com/verge",
-   "posts_read": 24,
-   "median_eng": 10,
+   "posts_read": 26,
+   "median_eng": 6.5,
    "login_wall": false,
    "error": null,
    "standouts": []
@@ -609,61 +625,44 @@
    "name": "Kotaku",
    "url": "https://www.facebook.com/kotaku",
    "posts_read": 25,
-   "median_eng": 24,
+   "median_eng": 12,
    "login_wall": false,
    "error": null,
    "standouts": [
     {
-     "url": "https://www.facebook.com/kotaku/posts/pfbid02gqns83oXxDF98GVrtNEZFCB9a49ewNgewX2VrLWkKHXwkCxuN7VkxrFDQLo5y5FEl",
+     "url": "https://www.facebook.com/kotaku/posts/pfbid0cpC9eEbyHQ5LxTYLxVhx8i1NAQZMb28EWVEcDp2xZP1AwoY6v4cJvHJkjhk2hwXil",
      "text_head": "Sony Says PS5 Is Doing So Well It Doesn’t Need To ‘Aggressively’ Push A ‘Generational Transition’ Ahead Of PS6 \n https:/",
-     "eng": 7123,
-     "multiple_vs_median": 296.79,
+     "eng": 9177,
+     "multiple_vs_median": 764.75,
      "card_worthy": null,
      "qwen_card_worthy": true,
-     "qwen_reason": "Sony delaying PS6 sparks console war debate.",
+     "qwen_reason": "PS5 longevity sparks debate on console upgrade cycles.",
      "tags": [
       "PS5",
-      "PS6",
       "Sony",
-      "Console Wars"
+      "Console Wars",
+      "PS6"
      ],
-     "story": "Sony claims PS5 success means no aggressive push for PS6.",
+     "story": "Sony claims PS5 sales are strong enough to delay an aggressive next-gen transition.",
      "queued": false,
-     "image_url_local_if_any": "file:///desk/fbimg/69b5c538b7.jpg"
+     "image_url_local_if_any": "file:///desk/fbimg/ae92a2e567.jpg"
     },
     {
-     "url": "https://www.facebook.com/kotaku#img-935112782_1517184776949795_2849380778017",
-     "text_head": "Clutch Devs Say No Generative AI Was Used To Make The Game: ‘I Think That The Human-Made Stuff Is Better’ ",
-     "eng": 849,
-     "multiple_vs_median": 35.38,
+     "url": "https://www.facebook.com/kotaku#img-936059690_1517328900268716_2078345877021",
+     "text_head": "Report: Crusader Kings Publisher Tells Employees That Using AI Is No Longer A ‘Personal Choice’ And That ‘Refusing Has C",
+     "eng": 196,
+     "multiple_vs_median": 16.33,
      "card_worthy": null,
      "qwen_card_worthy": true,
-     "qwen_reason": "AI in game dev sparks massive community debate.",
+     "qwen_reason": "AI mandate in gaming sparks massive debate.",
      "tags": [
       "AI",
-      "Game Dev",
-      "Gaming News"
+      "Gaming",
+      "Industry News"
      ],
-     "story": "Clutch Games developers deny using generative AI for Celeste: Farewell.",
-     "queued": false,
-     "image_url_local_if_any": "file:///desk/fbimg/88e8e22bfb.jpg"
-    },
-    {
-     "url": "https://www.facebook.com/kotaku#img-936059681_1517210210280585_3332259484057",
-     "text_head": "The Head Of The Like A Dragon Series Is Totally Cool If All Us Women Left The Fandom, As Long As Men Replaced Us ",
-     "eng": 252,
-     "multiple_vs_median": 10.5,
-     "card_worthy": null,
-     "qwen_card_worthy": true,
-     "qwen_reason": "Gaming industry controversy fits lane and audience.",
-     "tags": [
-      "Like a Dragon",
-      "Industry Drama",
-      "Gaming News"
-     ],
-     "story": "Series producer claims women leaving the fandom is fine if men replace them.",
-     "queued": false,
-     "image_url_local_if_any": "file:///desk/fbimg/a7797d6d45.jpg"
+     "story": "Paradox Interactive mandates AI use for employees, threatening consequences for refusal.",
+     "queued": true,
+     "image_url_local_if_any": "file:///desk/fbimg/4caadf883d.jpg"
     }
    ]
   }
@@ -671,75 +670,75 @@
  "totals": {
   "pages": 15,
   "pages_read": 15,
-  "posts_read": 374,
+  "posts_read": 373,
   "standouts": 30,
   "newly_queued": 7,
-  "qwen_card_worthy": 20,
+  "qwen_card_worthy": 18,
   "login_wall": false
  },
  "newly_queued": [
   {
-   "id": "11b5357650",
+   "id": "5291e5d7c2",
    "page": "RammCodes",
-   "url": "https://www.facebook.com/rammcodes/posts/pfbid02vdR49c2ogeon9ecBwvkakSocze44U6SxN1R4zyCKY2S6gCBN1MAKkQMDF1sKQs7l",
-   "eng": 733,
-   "ratio": 3.25,
+   "url": "https://www.facebook.com/rammcodes/posts/pfbid0bTEWSUHpENzbiChH6oSNdjqsXZVSsyaxbJuppAMyqrXtpSqMBiRgD3v1QzZub8ail",
+   "eng": 662,
+   "ratio": 2.93,
    "qwen_card_worthy": true,
-   "story": "OpenCode Desktop v2.6.0 released as a native desktop app rebuilt in Rust."
+   "story": "DeepSeek's new OCR model demonstrates advanced visual capabilities, fueling the US-China AI rivalry."
   },
   {
-   "id": "a5abb02a71",
-   "page": "RammCodes",
-   "url": "https://www.facebook.com/rammcodes#img-937652657_1026666493251006_3365163706814",
-   "eng": 671,
-   "ratio": 2.98,
-   "qwen_card_worthy": true,
-   "story": "A Z-Library CLI tool for AI agents hit #1 trending on GitHub."
-  },
-  {
-   "id": "78dfff27b0",
+   "id": "2591038d76",
    "page": "TweakTown",
-   "url": "https://www.facebook.com/TweakTown#img-935118072_1762815642556597_4609319569316",
-   "eng": 304,
-   "ratio": 16.89,
+   "url": "https://www.facebook.com/TweakTown#img-936939648_1763385272499634_7798409162331",
+   "eng": 227,
+   "ratio": 12.27,
    "qwen_card_worthy": true,
-   "story": "Google patched Antigravity after a 25MB log caused 287GB of excessive SSD writes."
+   "story": "Bungie announces a free Starter Edition for Marathon in March 2027 to attract players."
   },
   {
-   "id": "d86c785bfc",
+   "id": "c1372eed65",
    "page": "VideoCardz",
-   "url": "https://www.facebook.com/VideoCardz/posts/pfbid02RFeAKPzVpeAoZpUsedueVACxJPWht9g3hrZE7nRNmpxqLig9ocz2fJMoqoVyxUPNl",
-   "eng": 285,
-   "ratio": 10.56,
+   "url": "https://www.facebook.com/VideoCardz/posts/pfbid02x9T9zZvoahbM7DMBBXA5uvMDQSuVepG6pTAxQN17FtHQabNeptaeESAYMEvB8p3fl",
+   "eng": 197,
+   "ratio": 6.79,
    "qwen_card_worthy": true,
-   "story": "GTA VI is playable on a 10-year-old GTX 1060, fueling optimization debates."
+   "story": "Mod enables multithreaded CPU support for Nvidia PhysX, outperforming GPU acceleration."
   },
   {
-   "id": "dbe2b46792",
-   "page": "IGN",
-   "url": "https://www.facebook.com/ign/posts/pfbid02Mv1ec4r5pdFkNNThX3r1kgME6hqwjzUQGDsAkvjGPXxqPg7bViMWBju5tMJVmps4l",
-   "eng": 2421,
-   "ratio": 7.27,
-   "qwen_card_worthy": false,
-   "story": "IGN asks fans what chapter they are on in the unreleased GTA 6."
-  },
-  {
-   "id": "7102bb8cca",
-   "page": "IGN",
-   "url": "https://www.facebook.com/ign#img-939742872_1521432909910306_4228907226315",
-   "eng": 2286,
-   "ratio": 6.86,
-   "qwen_card_worthy": false,
-   "story": "Review of the new Coyote vs. Acme movie on Paramount+."
-  },
-  {
-   "id": "413c860ca1",
-   "page": "PC Gamer",
-   "url": "https://www.facebook.com/pcgamermagazine#img-961466183_1182389654653758_5293103865995",
-   "eng": 1942,
-   "ratio": 11.49,
+   "id": "cbf2bfc251",
+   "page": "Meme Extreme",
+   "url": "https://www.facebook.com/memeextremeofficial/posts/pfbid0Rt7qeJyPL5nWxvYx2NxE4S9TRAG8SEP4bj123c81EeGCehDVNm2kX9aYkxB8uG22l",
+   "eng": 2099,
+   "ratio": 12.2,
    "qwen_card_worthy": true,
-   "story": "Paradox Interactive mandates employees integrate AI into their work."
+   "story": "GTA 6 actress criticizes AI use while Epic exec claims AI could make similar games quickly."
+  },
+  {
+   "id": "a44bb1c1a5",
+   "page": "It's FOSS",
+   "url": "https://www.facebook.com/itsfoss/posts/pfbid0ma8RdcEfHew4dY8VJPQNajGNuwZU9YFS8Jx4E9XLX8TfEXFMdewpiFjWW99nMvzrl",
+   "eng": 2217,
+   "ratio": 3.84,
+   "qwen_card_worthy": false,
+   "story": "X.Org Server 26.1 release removes legacy code and retires Xwayland."
+  },
+  {
+   "id": "9d61bfb98d",
+   "page": "Wccftech",
+   "url": "https://www.facebook.com/wccftech#img-957314839_1189435203431171_3391621733735",
+   "eng": 5835,
+   "ratio": 8.37,
+   "qwen_card_worthy": false,
+   "story": "Anthropic CEO Dario Amodei consults his horse for major life decisions."
+  },
+  {
+   "id": "4caadf883d",
+   "page": "Kotaku",
+   "url": "https://www.facebook.com/kotaku#img-936059690_1517328900268716_2078345877021",
+   "eng": 196,
+   "ratio": 16.33,
+   "qwen_card_worthy": true,
+   "story": "Paradox Interactive mandates AI use for employees, threatening consequences for refusal."
   }
  ]
 }
