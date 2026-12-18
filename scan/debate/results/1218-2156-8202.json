@@ -201,9 +201,75 @@
      "better_angle": ""
     }
    }
+  },
+  "2": {
+   "1": {
+    "brain": {
+     "verdict": "kill",
+     "survive": 3,
+     "why": "Claude reasserts the verbatim quote and sub-72h freshness but never answers that VideoCardz already ran it same-day or that top comments read the line as PS5 longevity validation rather than a villain/milking insult, so the strongest objections stand.",
+     "case_against_one_line": "Already covered by VideoCardz; crowd sees longevity, not a villain quote."
+    },
+    "qwen": {
+     "verdict": "kill",
+     "survive": 3,
+     "why": "Claude fails to address the core engagement risk that the audience interprets the quote as validation of longevity rather than villainy, leaving the 'stale business news' objection unrefuted.",
+     "case_against_one_line": "Stale corporate news misframed as tribal anger, likely low engagement."
+    },
+    "survive_avg": 3.0,
+    "kills": 2
+   },
+   "2": {
+    "brain": {
+     "verdict": "kill",
+     "survive": 3,
+     "why": "Claude fixed the timeline and cited a quote-receipt lab finding, but never answered the weak 150/90 upvote engagement or the 1:10pm slot/tribal-executive cap, so the strongest objection stands.",
+     "case_against_one_line": "Weak engagement and wrong slot cap an unknown exec story."
+    },
+    "qwen": {
+     "verdict": "kill",
+     "survive": 3,
+     "why": "Claude's rebuttal relies on flawed logic by conflating the article's publication date with the event date, failing to address the core objection that the subject is an unknown executive lacking tribal resonance.",
+     "case_against_one_line": "Unknown exec lacks tribal identity and engagement signals remain weak. "
+    },
+    "survive_avg": 3.0,
+    "kills": 2
+   },
+   "5": {
+    "brain": {
+     "verdict": "kill",
+     "survive": 3,
+     "why": "Claude dodges the date/staleness objection by simply asserting today is Dec 18 despite the given Dec 17 current date, and does not answer that the server fix already removed the active villain.",
+     "case_against_one_line": "Already fixed, stale/future-dated recirc; no active villain or new receipt."
+    },
+    "qwen": {
+     "verdict": "kill",
+     "survive": 4,
+     "why": "Claude fails to refute the core objection that the story is stale and lacks a new visual hook, merely restating the facts without addressing the engagement deficit.",
+     "case_against_one_line": "Stale story with no new visual evidence or active villain for current audience."
+    },
+    "survive_avg": 3.5,
+    "kills": 2
+   },
+   "6": {
+    "brain": {
+     "verdict": "kill",
+     "survive": 3,
+     "why": "Claude corrected the date but dodged the core objection: a single unverified TechSpot story with no Valve receipt, niche Deck/Big Picture scope, and embarrassment risk if it changes or never lands.",
+     "case_against_one_line": "Single unverified TechSpot source, niche Deck fix, no Valve confirmation."
+    },
+    "qwen": {
+     "verdict": "keep",
+     "survive": 8,
+     "why": "Claude successfully neutralized the date objection by correcting the timeline to Dec 18 and verifying the feature via the Steam beta source.",
+     "case_against_one_line": "Still a niche bug fix lacking major tribal appeal or verified primary sources."
+    },
+    "survive_avg": 5.5,
+    "kills": 1
+   }
   }
  },
- "round": 1,
- "at": "2026-12-18T22:03:37+00:00",
- "secs": 422.1
+ "round": 2,
+ "at": "2026-12-18T22:11:00+00:00",
+ "secs": 93.2
 }
