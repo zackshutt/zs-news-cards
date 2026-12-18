@@ -1,0 +1,281 @@
+{
+ "date": "2026-12-17",
+ "base": {
+  "pulled_at": "2026-12-18T05:08Z",
+  "fb_eng_med14": 358,
+  "fb_views_med14": 80624,
+  "fb_n14": 71,
+  "x_likes_med7": 76.0,
+  "x_n7": 4,
+  "errors": 0,
+  "fb_views_missing": 0
+ },
+ "summary": {
+  "headline": "A known face at half the frame with one boxed receipt drives hits; hardware and game characters stay flat.",
+  "lessons": [
+   {
+    "text": "A known face filling about half the frame with one readable receipt and a direct-stakes headline hit: lab-classic-outlook-2035 reached 16.48x the FB median with 5899 engagement.",
+    "cards": [
+     "lab-classic-outlook-2035"
+    ],
+    "n": 1,
+    "lead": true
+   },
+   {
+    "text": "A game character close-up instead of a known real face stays flat even with a boxed receipt and direct stakes: until-dawn-2-30fps scored 1.18x with 424 engagement.",
+    "cards": [
+     "until-dawn-2-30fps"
+    ],
+    "n": 1,
+    "lead": true
+   },
+   {
+    "text": "Hardware with a stamp but no known face and no single boxed receipt does not break out: nintendo-eshop-slop is only 1.75x and the AMD BIOS disclosure card is 0.58x.",
+    "cards": [
+     "nintendo-eshop-slop",
+     "AMD just disclosed serious video BIOS se"
+    ],
+    "n": 2,
+    "lead": false
+   }
+  ],
+  "photo_sources": "On FB face-lib n=5 median 5.52 beats face-req n=4 median 2.74 and logo n=6 median 0.67.",
+  "watch_next": "Check whether adding a known face at about half the frame and one boxed receipt lifts flat FB hardware and scene cards past the 1.3x hit band."
+ },
+ "table": [
+  {
+   "platform": "fb",
+   "photo_source": "face (source not logged)",
+   "n": 12,
+   "median_ratio": 0.78,
+   "best": 20.45,
+   "worst": 0.1
+  },
+  {
+   "platform": "fb",
+   "photo_source": "face-lib",
+   "n": 5,
+   "median_ratio": 5.52,
+   "best": 13.81,
+   "worst": 0.43
+  },
+  {
+   "platform": "fb",
+   "photo_source": "face-req",
+   "n": 4,
+   "median_ratio": 2.74,
+   "best": 4.26,
+   "worst": 1.56
+  },
+  {
+   "platform": "fb",
+   "photo_source": "hardware",
+   "n": 31,
+   "median_ratio": 1.06,
+   "best": 8.29,
+   "worst": 0.09
+  },
+  {
+   "platform": "fb",
+   "photo_source": "infographic",
+   "n": 7,
+   "median_ratio": 1.01,
+   "best": 3.08,
+   "worst": 0.11
+  },
+  {
+   "platform": "fb",
+   "photo_source": "key-art",
+   "n": 10,
+   "median_ratio": 0.82,
+   "best": 8.98,
+   "worst": 0.06
+  },
+  {
+   "platform": "fb",
+   "photo_source": "logo",
+   "n": 6,
+   "median_ratio": 0.67,
+   "best": 5.53,
+   "worst": 0.17
+  },
+  {
+   "platform": "fb",
+   "photo_source": "meme",
+   "n": 2,
+   "median_ratio": 3.21,
+   "best": 5.91,
+   "worst": 0.51
+  },
+  {
+   "platform": "fb",
+   "photo_source": "scene",
+   "n": 12,
+   "median_ratio": 0.29,
+   "best": 2.61,
+   "worst": 0.07
+  },
+  {
+   "platform": "fb",
+   "photo_source": "text",
+   "n": 2,
+   "median_ratio": 0.43,
+   "best": 0.7,
+   "worst": 0.17
+  },
+  {
+   "platform": "fb",
+   "photo_source": "unknown",
+   "n": 2,
+   "median_ratio": 5.6,
+   "best": 10.98,
+   "worst": 0.22
+  },
+  {
+   "platform": "x",
+   "photo_source": "face-req",
+   "n": 1,
+   "median_ratio": 6.17,
+   "best": 6.17,
+   "worst": 6.17
+  },
+  {
+   "platform": "x",
+   "photo_source": "hardware",
+   "n": 11,
+   "median_ratio": 1.31,
+   "best": 36.35,
+   "worst": 0.17
+  },
+  {
+   "platform": "x",
+   "photo_source": "infographic",
+   "n": 1,
+   "median_ratio": 0.93,
+   "best": 0.93,
+   "worst": 0.93
+  },
+  {
+   "platform": "x",
+   "photo_source": "key-art",
+   "n": 5,
+   "median_ratio": 0.72,
+   "best": 2.04,
+   "worst": 0.31
+  },
+  {
+   "platform": "x",
+   "photo_source": "logo",
+   "n": 6,
+   "median_ratio": 0.88,
+   "best": 1.98,
+   "worst": 0.34
+  },
+  {
+   "platform": "x",
+   "photo_source": "meme",
+   "n": 1,
+   "median_ratio": 0.61,
+   "best": 0.61,
+   "worst": 0.61
+  },
+  {
+   "platform": "x",
+   "photo_source": "scene",
+   "n": 3,
+   "median_ratio": 0.49,
+   "best": 1.3,
+   "worst": 0.35
+  },
+  {
+   "platform": "x",
+   "photo_source": "text",
+   "n": 3,
+   "median_ratio": 0.39,
+   "best": 0.93,
+   "worst": 0.17
+  },
+  {
+   "platform": "x",
+   "photo_source": "unknown",
+   "n": 2,
+   "median_ratio": 1.04,
+   "best": 1.78,
+   "worst": 0.31
+  }
+ ],
+ "cards": {
+  "fb:656551117547269_122211410606913141": {
+   "subject": "face",
+   "face_person": "Satya Nadella",
+   "subject_fill": "45%",
+   "what_it_shows": "Satya Nadella close-up next to a Microsoft admin alert box with the 2035 extension highlighted, plus a news headline and Zack quote chip at the bottom.",
+   "verdict": "hit",
+   "why": "The card hit 5899 engagement, 16.48x the median, because it pairs a known face filling nearly half the frame with a direct stake for Windows users and a readable receipt clip showing the policy reversal. The villain framing in the headline and Zack's quote chip give commenters something to argue about, matching the banger pattern of famous face plus one receipt.",
+   "design_points": [
+    "Nadella's face is large and clean, reading emotion in one glance against a dark background.",
+    "The alert receipt uses yellow highlights to box the 2035 date and the no-longer-switching quote, making the story legible at phone size.",
+    "The Zack quote chip at the bottom adds a personality take that drives comments without cluttering the photo area.",
+    "The Microsoft logo in the corner is small and does not compete with the face or the receipt."
+   ],
+   "one_change": null,
+   "had_image": true,
+   "judged": "2026-12-17",
+   "ratio_at_judge": 16.48
+  },
+  "fb:656551117547269_122211305708913141": {
+   "subject": "face",
+   "face_person": null,
+   "subject_fill": "65%",
+   "what_it_shows": "A close-up of a sweaty, concerned Until Dawn 2 character face with a PS badge and a boxed PlayStation FAQ receipt stating 30 FPS on all PS5 consoles including PS5 Pro.",
+   "verdict": "flat",
+   "why": "The card earned 424 engagement, which is 1.18x the 14-day FB median of 358, placing it in the flat band (0.7x to 1.3x), and its views were only 0.42x median at 33,490. It borrows banger elements like a large emotional face and a boxed receipt number, but it uses a game character close-up rather than a known real face, so it misses the proven face-story boost that drives the top cards.",
+   "design_points": [
+    "The character face fills about two-thirds of the frame and reads its emotion in one glance, which helps scroll-stopping.",
+    "The receipt clip boxes 30 FPS in high-contrast red on white, matching the banger pattern of a single highlighted number.",
+    "The PS logo badge is small and in the corner, adding brand cue without competing with the face.",
+    "It is essentially game key art as the subject, which the design corrections discourage, and face_person is null so the known-face rule does not apply."
+   ],
+   "one_change": "Replace the game-character close-up with a known real face sized to about half the photo area, keeping the boxed 30 FPS receipt and the direct-stakes PS5 Pro headline.",
+   "had_image": true,
+   "judged": "2026-12-17",
+   "ratio_at_judge": 1.18
+  },
+  "fb:656551117547269_122211131144913141": {
+   "subject": "hardware",
+   "face_person": null,
+   "subject_fill": "65%",
+   "what_it_shows": "A Nintendo Switch 2 console fills the frame with a red SLOP BANNED stamp across it, plus two policy text boxes at top and a Zack Shutt quote chip at bottom.",
+   "verdict": "above",
+   "why": "It earned 1.75x the median engagement (625 vs 358) from the recognizable hardware, high-contrast red stamp, and clear policy stakes, but it did not cross the hit line of 1K reactions or 100 shares because it lacks a famous face and a single boxed receipt number like the bangers.",
+   "design_points": [
+    "The Switch 2 fills most of the photo area and reads instantly as hardware.",
+    "The red SLOP BANNED banner creates strong contrast and a clear take.",
+    "Two text boxes split attention instead of one readable receipt with a boxed number.",
+    "Zack's face is a small circle chip rather than a large known face at about half the frame."
+   ],
+   "one_change": "Replace the two policy boxes with one readable receipt that boxes the key consequence number and add a large recognizable face or keep the hardware but make the stamp the only overlay.",
+   "had_image": true,
+   "judged": "2026-12-17",
+   "ratio_at_judge": 1.75
+  },
+  "fb:656551117547269_122211131168913141": {
+   "subject": "hardware",
+   "face_person": null,
+   "subject_fill": null,
+   "what_it_shows": "No image available; judging from the caption only, a scroller would see an AMD Radeon GPU video BIOS security disclosure framed as business news.",
+   "verdict": "below",
+   "why": "It earned 208 engagement, 0.58x the 14-day median of 358, landing in the below band of 0.4 to 0.7x. The dry security-disclosure caption lacks tribal stakes, a saga chapter, a known face, or a boxed receipt number, which the current bangers rely on.",
+   "design_points": [
+    "No recognizable face in the photo area, missing the face rule that 4 of 6 FB bangers share.",
+    "No receipt clip with a boxed number, unlike the top-performing Discord and Nvidia cards.",
+    "Caption leads with a business security disclosure rather than direct stakes or a villain take.",
+    "No image was available to verify subject fill, layout, or contrast."
+   ],
+   "one_change": "Rebuild with a known AMD face such as Lisa Su at about half the frame plus one receipt showing the flaw impact with the number boxed, and retitle the caption around direct stakes instead of disclosure.",
+   "had_image": false,
+   "judged": "2026-12-17",
+   "ratio_at_judge": 0.58
+  }
+ }
+}
