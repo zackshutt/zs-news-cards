@@ -3329,6 +3329,21 @@
    "status": "open",
    "mode": "enforce",
    "created": "2026-12-18T22:15:03+00:00"
+  },
+  {
+   "id": "1218-2215-4de4",
+   "platform": "fb",
+   "card": "2026-12-19-bing-wallpaper-chrome-fb.png",
+   "slug": "bing-wallpaper-chrome",
+   "headline": "Microsoft's Bing Wallpaper app got caught popping up over Chrome to stop you switching back to Google",
+   "take": "It's a wallpaper app. Why is it touching my browser?",
+   "story": "Chromium bug report: Bing Wallpaper drew an overlay over Chrome's 'Change back to Google Search?' dialog telling users to click Keep it, and slowed Chrome 20-25%; Microsoft disabled it server-side Dec 17 (The Register Dec 18)",
+   "bg_source": "face-lib",
+   "lane": "",
+   "round": 1,
+   "status": "open",
+   "mode": "enforce",
+   "created": "2026-12-18T22:15:05+00:00"
   }
  ]
 }
