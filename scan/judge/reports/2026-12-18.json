@@ -1,0 +1,210 @@
+{
+ "date": "2026-12-18",
+ "base": {
+  "pulled_at": "2026-12-19T05:08Z",
+  "fb_eng_med14": 369,
+  "fb_views_med14": 80636,
+  "fb_n14": 69,
+  "x_likes_med7": 103.5,
+  "x_n7": 2,
+  "errors": 0,
+  "fb_views_missing": 0
+ },
+ "summary": {
+  "headline": "A logo-only dry fine card stays flat at 0.91x with no face or receipt to stop the scroll",
+  "lessons": [
+   {
+    "text": "The EU TikTok fine card used a logo subject on a dry regulatory story and scored 0.91x the FB median with 334 engagement and only 29,045 views (0.36x), so it neither stopped scrolls nor spread; per the binding Dec 4 rules it needs a known face at about half the frame, one readable receipt boxing the $1.91 billion fine, and a direct-stakes headline with no caption question.",
+    "cards": [
+     "eu-tiktok-1-91-billion-fine"
+    ],
+    "n": 1,
+    "lead": true
+   }
+  ],
+  "photo_sources": "On FB face-lib n=5 median 5.52 beats face-req n=4 median 2.74 and logo n=6 median 0.67.",
+  "watch_next": "Check whether adding a known face at about half the frame and one boxed receipt lifts flat FB logo cards past the 1.3x hit band."
+ },
+ "table": [
+  {
+   "platform": "fb",
+   "photo_source": "face (source not logged)",
+   "n": 14,
+   "median_ratio": 0.89,
+   "best": 19.89,
+   "worst": 0.1
+  },
+  {
+   "platform": "fb",
+   "photo_source": "face-lib",
+   "n": 5,
+   "median_ratio": 5.52,
+   "best": 13.81,
+   "worst": 0.43
+  },
+  {
+   "platform": "fb",
+   "photo_source": "face-req",
+   "n": 4,
+   "median_ratio": 2.74,
+   "best": 4.26,
+   "worst": 1.56
+  },
+  {
+   "platform": "fb",
+   "photo_source": "hardware",
+   "n": 33,
+   "median_ratio": 1.05,
+   "best": 8.29,
+   "worst": 0.09
+  },
+  {
+   "platform": "fb",
+   "photo_source": "infographic",
+   "n": 7,
+   "median_ratio": 1.01,
+   "best": 3.08,
+   "worst": 0.11
+  },
+  {
+   "platform": "fb",
+   "photo_source": "key-art",
+   "n": 10,
+   "median_ratio": 0.82,
+   "best": 8.98,
+   "worst": 0.06
+  },
+  {
+   "platform": "fb",
+   "photo_source": "logo",
+   "n": 6,
+   "median_ratio": 0.67,
+   "best": 5.49,
+   "worst": 0.17
+  },
+  {
+   "platform": "fb",
+   "photo_source": "meme",
+   "n": 2,
+   "median_ratio": 3.21,
+   "best": 5.91,
+   "worst": 0.51
+  },
+  {
+   "platform": "fb",
+   "photo_source": "scene",
+   "n": 12,
+   "median_ratio": 0.29,
+   "best": 2.61,
+   "worst": 0.07
+  },
+  {
+   "platform": "fb",
+   "photo_source": "text",
+   "n": 2,
+   "median_ratio": 0.43,
+   "best": 0.7,
+   "worst": 0.17
+  },
+  {
+   "platform": "fb",
+   "photo_source": "unknown",
+   "n": 2,
+   "median_ratio": 5.6,
+   "best": 10.98,
+   "worst": 0.22
+  },
+  {
+   "platform": "x",
+   "photo_source": "face-req",
+   "n": 1,
+   "median_ratio": 6.17,
+   "best": 6.17,
+   "worst": 6.17
+  },
+  {
+   "platform": "x",
+   "photo_source": "hardware",
+   "n": 11,
+   "median_ratio": 1.31,
+   "best": 36.35,
+   "worst": 0.17
+  },
+  {
+   "platform": "x",
+   "photo_source": "infographic",
+   "n": 1,
+   "median_ratio": 0.93,
+   "best": 0.93,
+   "worst": 0.93
+  },
+  {
+   "platform": "x",
+   "photo_source": "key-art",
+   "n": 5,
+   "median_ratio": 0.72,
+   "best": 2.04,
+   "worst": 0.31
+  },
+  {
+   "platform": "x",
+   "photo_source": "logo",
+   "n": 6,
+   "median_ratio": 0.88,
+   "best": 1.98,
+   "worst": 0.34
+  },
+  {
+   "platform": "x",
+   "photo_source": "meme",
+   "n": 1,
+   "median_ratio": 0.61,
+   "best": 0.61,
+   "worst": 0.61
+  },
+  {
+   "platform": "x",
+   "photo_source": "scene",
+   "n": 3,
+   "median_ratio": 0.49,
+   "best": 0.96,
+   "worst": 0.35
+  },
+  {
+   "platform": "x",
+   "photo_source": "text",
+   "n": 3,
+   "median_ratio": 0.39,
+   "best": 0.93,
+   "worst": 0.17
+  },
+  {
+   "platform": "x",
+   "photo_source": "unknown",
+   "n": 2,
+   "median_ratio": 1.04,
+   "best": 1.78,
+   "worst": 0.31
+  }
+ ],
+ "cards": {
+  "fb:656551117547269_122211590918913141": {
+   "subject": "logo",
+   "face_person": null,
+   "subject_fill": "unknown",
+   "what_it_shows": "No image available; caption only reads that the EU fined TikTok about $1.91 billion for its addictive design.",
+   "verdict": "flat",
+   "why": "Engagement of 334 is 0.91x the 14-day FB median of 369, which is flat, and views are only 0.36x of median at 29,045, so the card reached few people. The story is a dry regulatory fine, which the binding Dec 4 rules flag as low story demand, and with no famous face, readable receipt, or scroll-stopping subject visible, it lacks the face-plus-receipt formula that drives the bangers.",
+   "design_points": [
+    "No image is available to judge subject, frame fill, contrast, or any receipt clip.",
+    "The caption is a business/regulatory fine, which the Dec 4 story-demand checklist deprioritizes.",
+    "It complies with the no-question caption rule but offers no boxed-number receipt or known face to anchor the take.",
+    "Low views at 0.36x of median suggest the subject did not stop the scroll."
+   ],
+   "one_change": "Replace the subject with a TikTok logo or recognizable face at about half the frame and add one readable receipt boxing the $1.91 billion fine, with a direct-stakes headline per the binding FB rules.",
+   "had_image": false,
+   "judged": "2026-12-18",
+   "ratio_at_judge": 0.91
+  }
+ }
+}
