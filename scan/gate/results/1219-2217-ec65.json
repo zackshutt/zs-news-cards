@@ -1,0 +1,40 @@
+{
+ "id": "1219-2217-ec65",
+ "card": "2026-12-20-eff-ai-overviews-v2-fb.png",
+ "round": 1,
+ "mode": "enforce",
+ "at": "2026-12-19T22:18:04+00:00",
+ "checks": {
+  "story": [
+   4,
+   "Gamers vs Google/Bing villain, direct stakes on their search results/PC, and a company-vs-users fix story—all winning categories, no loser traits"
+  ],
+  "subject": [
+   0,
+   "Cartoon cat clip-art logo plus tiny Google/Bing circles and an unrelated cooking screenshot with a red glue circle; no known face, real extension screenshot, or hardware, and Zack bans clip-art subjects"
+  ],
+  "receipt": [
+   0,
+   "No readable receipt clip proving the extension works; the circled cooking text is irrelevant and the actual Just the Links UI isn't shown"
+  ],
+  "headline": [
+   1,
+   "Names the villains (Google/Bing) and the fix, but opens with a generic statement rather than a famous name or quote, and competes with cluttered art at phone size"
+  ],
+  "punch": [
+   0,
+   "Busy, low-contrast, homemade-looking composite with unrelated sauce/glue screenshot; quieter and more cluttered than the clean brand-logo-plus-receipt references"
+  ]
+ },
+ "score": 4.2,
+ "verdict": "miss",
+ "one_line": "The story is solid, but the card uses a clip-art cat and an unrelated cooking screenshot instead of a real face/UI receipt, so it scrolls past unnoticed.",
+ "fixes": [
+  "Replace the cat logo and cooking screenshot with a large real screenshot of Just the Links removing an AI Overview (or a before/after of Google/Bing results)",
+  "Add one readable receipt clip showing the extension toggle or cleaned search page to prove the fix",
+  "Rewrite the headline to lead with the villain/stakes in bigger, higher-contrast type that reads at thumbnail size"
+ ],
+ "closest_reference": "Our Discord RAM banger (image 2)—giant brand mark on brand color with one boxed UI receipt; this draft is weaker because its subject is clip art and its receipt is missing/unrelated.",
+ "refs": 7,
+ "secs": 104.8
+}
