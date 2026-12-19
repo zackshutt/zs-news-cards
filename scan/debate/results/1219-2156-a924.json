@@ -162,9 +162,91 @@
      "better_angle": ""
     }
    }
+  },
+  "2": {
+   "1": {
+    "brain": {
+     "verdict": "kill",
+     "survive": 3,
+     "why": "Claude fixes the verification angle with photos/refund but still does not overcome that this is one RMA anecdote recycled by two outlets with narrow direct stakes for most scrollers.",
+     "case_against_one_line": "Single-customer RMA anecdote, stale prebuilt-vs-custom frame, limited audience stakes."
+    },
+    "qwen": {
+     "verdict": "keep",
+     "survive": 8,
+     "why": "Claude successfully counters the 'unverified' objection by citing photographic evidence and the refund outcome, transforming the story from a stale anecdote into a concrete fraud case.",
+     "case_against_one_line": "Single customer anecdote still lacks broad industry impact or systemic proof. "
+    },
+    "survive_avg": 5.5,
+    "kills": 1
+   },
+   "2": {
+    "brain": {
+     "verdict": "kill",
+     "survive": 3,
+     "why": "Claude verified the quote and engagement but still did not answer the core objection that it is a low-stakes, single-source opinion with no viewer stake, actionable fix, or corporate villain to drive scroll-stopping action.",
+     "case_against_one_line": "Still just a creator soundbite with no direct gamer impact or fix."
+    },
+    "qwen": {
+     "verdict": "keep",
+     "survive": 7,
+     "why": "Claude successfully reframes the 'stale quote' objection by anchoring it to the active 'AI replaces devs' saga and leveraging the massive IGN engagement metric to prove audience interest.",
+     "case_against_one_line": "Still lacks a concrete corporate villain or actionable fix for the reader."
+    },
+    "survive_avg": 5.0,
+    "kills": 1
+   },
+   "3": {
+    "brain": {
+     "verdict": "kill",
+     "survive": 4,
+     "why": "Claude adds an EFF primary source and asserts AI Overviews touch PC-build queries, but never proves a general browser extension stops a gamer/PC-builder scroll or clears the free-tool mass exemption.",
+     "case_against_one_line": "General browser extension, not PC hardware/gaming; low stakes for Zack's mass audience."
+    },
+    "qwen": {
+     "verdict": "keep",
+     "survive": 8,
+     "why": "Claude successfully neutralized the single-source objection by identifying the EFF as the primary source and citing multiple outlets, while also addressing the relevance objection by linking the tool's utility directly to the target audience's daily search habits.",
+     "case_against_one_line": "AI fatigue may still limit mass appeal despite valid sources."
+    },
+    "survive_avg": 6.0,
+    "kills": 1
+   },
+   "4": {
+    "brain": {
+     "verdict": "kill",
+     "survive": 3,
+     "why": "Claude reframes the piracy line as a quote and asserts freshness, but does not honestly rebut the staleness or single-source/platform-risk objections, and the conditional drop-if-no-second-source is a hedge, not an answer.",
+     "case_against_one_line": "Stale single-source piracy hook still risks Zack's page for a niche indie."
+    },
+    "qwen": {
+     "verdict": "kill",
+     "survive": 4,
+     "why": "Claude fails to address the stale news objection or the platform's policy risk regarding piracy encouragement.",
+     "case_against_one_line": "Stale news with copyright risk and low audience appeal."
+    },
+    "survive_avg": 3.5,
+    "kills": 2
+   },
+   "5": {
+    "brain": {
+     "verdict": "kill",
+     "survive": 3,
+     "why": "Claude fixes the 'watches your screen' overclaim but dodges the demand cap, 2:30pm slot bar, niche audience, and thin receipt clip, conceding it is the weakest of five.",
+     "case_against_one_line": "Niche premium monitor, capped demand, wrong slot, thin receipts."
+    },
+    "qwen": {
+     "verdict": "kill",
+     "survive": 2,
+     "why": "Claude conceded the demand cap and niche audience issues, failing to refute the core reason for the kill.",
+     "case_against_one_line": "Low demand, niche audience, and stale privacy complaint."
+    },
+    "survive_avg": 2.5,
+    "kills": 2
+   }
   }
  },
- "round": 1,
- "at": "2026-12-19T22:03:33+00:00",
- "secs": 385.1
+ "round": 2,
+ "at": "2026-12-19T22:07:26+00:00",
+ "secs": 182.9
 }
