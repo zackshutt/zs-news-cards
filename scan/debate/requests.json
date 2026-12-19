@@ -1636,7 +1636,7 @@
   },
   {
    "id": "1219-2156-a924",
-   "round": 1,
+   "round": 2,
    "status": "open",
    "created": "2026-12-19T21:56:45+00:00",
    "dials": "# Daily dials for Sat Dec 19, 2026 (from the 3:17am review, written ~3:45am)\n\nVoyager scoreboard on time (pull 10:19Z, perfdesk 10:19Z). Card baseline 82.5K views (lab doc, FB photo posts 48h-10.5d). 28-day card $ median $9.93 (n=124). Dec 18 cards are 6-18h old, called early. Dec 17 graded at 30-44h. Note: yesterday's (Dec 18) dials never reached main (auto mode blocked that push), so the lanes ran on the Dec 17 dials on Dec 18. This file replaces both.\n\n## Yesterday in 3 lines\n- FB Fri Dec 18: 5 cards of 10 (morning lab 8:50 Paradox AI mandate, slate 11:30 Google sign-in wall, 1:10 ZOTAC RMA, 2:30 Windows 11 old-hardware block, lab #35 8:58 Win11 reinstall) + 7 videos = 12 posts. Cards $23.00 / 169K so far, videos $44.35. Fast lane 0, velocity 0 again.\n- Bright spot: lab #35 Win11 reinstall is 75.8K / $9.21 at 6h, 3.5x the pace of #33 Outlook at the same age (21.7K). All 4 day cards are under 0.5x at 13-18h (Paradox 37.0K, Windows 2:30 21.8K, Google 18.3K, ZOTAC 16.6K).\n- Finals: #33 Outlook 1.36M / $254.39 at 54h (16.5x, lab record, Evidence row added). TV LF video now $339.06. Dec 17 had 1 card (lab #34 TikTok, 31.1K / $3.53 at 30h, 0.38x). X Dec 18: 4 posts, 11.7K impressions (lowest day in the log), 1 text take.\n\n## Lean into (max 5, each with the evidence)\n1. Company backs down or is forced to undo something users hate, product's own UI as the receipt, known face + badge + question caption: #33 Outlook 16.5x / $254.39 final; #35 Win11 reinstall (support-page bullets + ",
@@ -1671,7 +1671,8 @@
       "topic": "NZXT",
       "subject_type": "hardware",
       "emotion": "anger"
-     }
+     },
+     "rebuttal": "Two outlets (Tom's Hardware, Wccftech) reported it with the buyer's own photos of the used parts, and it ended with NZXT moving to a refund, so it is not he-said/she-said. ZOTAC ran 0.20x because the hero was a cropped PCIe contact photo and the take was neutral; this one has a dollar figure ($3,000), a mass brand most gamers have seen in every Best Buy, and a one-line villain move (used parts sold as warranty-new). I'll make the hero the NZXT prebuilt itself with a big 'USED' receipt on the RAM/SSD and frame it as 'you paid new, warranty sent used' so it hits anyone who owns or is shopping a prebuilt."
     },
     {
      "n": 2,
@@ -1701,7 +1702,8 @@
       "topic": "AI in games",
       "subject_type": "face-known",
       "emotion": "joy"
-     }
+     },
+     "rebuttal": "Verified: IGN interview, also carried by EGW News, Kantan and others: Levine says Judas uses AI to hunt bugs but AI 'has no f**king idea what fun is.' I'll keep his exact words as the receipt and make the take match that nuance (AI for bugs, humans for fun), so nobody can call it out of context. It's a chapter of the alive AI-in-games saga, but this time a creator gamers love says what the crowd already thinks, and IGN's post hit 7.9K likes in 17h. IGN's Ken Levine BioShock post ran 13x its median Dec 12, so this audience shows up for him. Hero = Levine's face + BioShock-style badge."
     },
     {
      "n": 3,
@@ -1732,7 +1734,8 @@
       "topic": "Google",
       "subject_type": "screenshot",
       "emotion": "joy"
-     }
+     },
+     "rebuttal": "Second source: it's the EFF's own 'Just the Links' extension (eff.org/jtl), covered by Betanews, CyberInsider, Tom's Guide. EFF is the nonprofit, so the source is primary. Stakes are direct: every reader sees AI Overviews daily, including on game guides and PC build searches. Dexerto's post is at 4.9x velocity and a velocity hit today, so the competitor already proved demand. I'll take brain's angle: frame it as Google and Bing forcing AI answers on top of the real results, with the real AI Overview box as the receipt and both logos big (copying Dexerto's two-logo hook)."
     },
     {
      "n": 4,
@@ -1764,7 +1767,8 @@
       "topic": "Megabonk",
       "subject_type": "face-known",
       "emotion": "joy"
-     }
+     },
+     "rebuttal": "I'll take brain's angle: lead with the reveal (Dani, the YouTuber behind Karlson and Muck, secretly made Megabonk, the indie that pulled out of The Game Awards), and keep the pirate line as his quote, attributed and framed as 'if you can't afford it', not as us telling people to pirate. Dexerto dated it today, 7h ago. Megabonk sold millions and was a TGA nominee, Dani has millions of subs, so it is not a one-game niche crowd. If the source check can't find a second outlet I'll drop it."
     },
     {
      "n": 5,
@@ -1797,103 +1801,8 @@
       "topic": "LG",
       "subject_type": "hardware",
       "emotion": "anger"
-     }
-    },
-    {
-     "n": 6,
-     "platform": "fb",
-     "slot": "2:30pm",
-     "headline": "Nvidia RTX 5090 shipments reportedly [jump 10x] in North America. Prices?",
-     "story": "Reports say Nvidia is ramping North American RTX 5090 shipments about 10x after China AI export changes freed GB202 chips; r/pcmasterrace thread at 1.9K, top comment asks if prices drop 10x.",
-     "take": "10x the cards. Watch the price not move.",
-     "crowd": "Skeptical: more supply won't fix the price.",
-     "top_comments": [
-      "(858) So we should see a 10x decrease in price?",
-      "(112) So prices should drop because there's so much more supply? Right guys?"
-     ],
-     "sources": [
-      "https://www.reddit.com/r/pcmasterrace/comments/1ynw2gy/rtx_5090_shipments_reportedly_jump_10x_in_north/"
-     ],
-     "demand": 4,
-     "saga": "RTX 5090 price",
-     "claude_case_for": "GPU price is a top topic (RTX 5080 $999 -> $2,200 video won X), crowd joke is strong.",
-     "age_h": 23,
-     "lab_score": 3,
-     "lab_miss": [
-      "L1",
-      "L3",
-      "L4"
-     ],
-     "tags": {
-      "archetype": "price-data",
-      "stakes": "direct",
-      "topic": "RTX 5090",
-      "subject_type": "hardware",
-      "emotion": "curiosity"
-     }
-    },
-    {
-     "n": 7,
-     "platform": "fb",
-     "slot": "2:30pm",
-     "headline": "That 'used RTX 4090' on eBay might be a [worn-out AI farm card]. One buyer caught it with a flashlight",
-     "story": "Wccftech: a buyer spotted that a second-hand RTX 4090 was a repurposed compute-farm card using a flashlight inspection and a short memory stress test, saving about $2,000.",
-     "take": "Check before you pay. Every time.",
-     "crowd": "Angry at sellers flipping mining/AI farm cards as gamer-owned; love the simple test.",
-     "top_comments": [
-      "(150) Just use a flashlight and look at the dust.",
-      "(90) This is why I never buy used flagship cards anymore."
-     ],
-     "sources": [
-      "https://wccftech.com/used-rtx-4090-furmark-trap-memtest-vulkan/"
-     ],
-     "demand": 5,
-     "saga": "GPU prices / used market",
-     "claude_case_for": "PSA on hardware people are buying used now that new GPUs are expensive; hardware hero is the 4090 itself.",
-     "age_h": 13,
-     "lab_score": 3,
-     "lab_miss": [
-      "L1",
-      "L4",
-      "L6"
-     ],
-     "tags": {
-      "archetype": "psa-fix",
-      "stakes": "direct",
-      "topic": "RTX 4090",
-      "subject_type": "hardware",
-      "emotion": "fear"
-     }
-    },
-    {
-     "n": 8,
-     "platform": "fb",
-     "slot": "2:30pm",
-     "headline": "Free GitHub tool fixes [Nvidia laptops stuck at 210 MHz]",
-     "story": "Tom's Hardware: an open-source utility bypasses false power-limit readings that throttle some GeForce laptop GPUs to 210 MHz, restoring full speed.",
-     "take": "Community fixed it before Nvidia did.",
-     "crowd": "Frustrated owners rely on a community tool to get the performance they paid for.",
-     "top_comments": [],
-     "sources": [
-      "https://www.tomshardware.com/pc-components/gpus/free-open-source-tool-revives-nvidia-gaming-laptops-stuck-at-2"
-     ],
-     "demand": 4,
-     "saga": "free fixes for the PC you own",
-     "claude_case_for": "Free fix for hardware people own, Nvidia as the implied villain.",
-     "age_h": 11,
-     "lab_score": 3,
-     "lab_miss": [
-      "L2",
-      "L3",
-      "L4"
-     ],
-     "tags": {
-      "archetype": "psa-fix",
-      "stakes": "direct",
-      "topic": "Nvidia",
-      "subject_type": "screenshot",
-      "emotion": "curiosity"
-     }
+     },
+     "rebuttal": "Fair on the overclaim: I'll cut 'watches your screen' and the price placeholder. Primary source is LG's own press release (UltraGear evo, AIbyME assistant), plus Engadget, Gizmodo and Wccftech. New headline: LG is putting an AI assistant inside its new UltraGear gaming monitor, with brain's angle of tying it to the same LG whose TVs were caught tuning for RTINGS. Take stays crowd side (nobody asked for AI in a monitor). I accept it's the weakest of the five and slot it last."
     }
    ]
   }
