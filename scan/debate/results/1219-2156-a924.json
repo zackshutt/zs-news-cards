@@ -1,0 +1,170 @@
+{
+ "id": "1219-2156-a924",
+ "rounds": {
+  "1": {
+   "1": {
+    "brain": {
+     "against": "It's a single-customer RMA anecdote recycled by Tom's Hardware and Wccftech from the same ordeal, so the \"used parts\" claim is unverified he-said/she-said with no new receipt, and most scrollers don't own an NZXT workstation so it lacks direct stakes and feels like stale recirc rather than a mass hardware scandal.",
+     "other_risks": [
+      "NZXT can dispute the claim and leave Zack looking like he amplified an unsubstantiated one-off",
+      "Warranty-swap stories (Corsair wrong-RAM, Seagate) have already run this shape, so the audience is fatigued and the card will likely underperform the 82.5K baseline"
+     ],
+     "kill": 5,
+     "better_angle": "Only run if Zack can show the actual used-parts photo/receipt or multiple NZXT customers; otherwise reframe as an \"NZXT warranty used-parts pattern\" versus one customer, or drop it for a mass-hardware story with a readable receipt clip."
+    },
+    "qwen": {
+     "against": "This is a rehashed 'prebuilt vs custom' narrative that has been exhausted by the 'Corsair wrong-RAM' and 'ZOTAC RMA' cards earlier this week, making it stale industry news rather than a fresh tribal win.",
+     "other_risks": [
+      "The 'used parts' angle is a known, low-surprise risk for prebuilts, lacking the 'villain quote' or 'company backs down' shock value that drove the #33 Outlook card.",
+      "Sources are third-party reports (Tom's Hardware/Wccftech) rather than a direct, readable receipt clip from the brand, reducing the 'evidence' score."
+     ],
+     "kill": 7,
+     "better_angle": ""
+    }
+   },
+   "2": {
+    "brain": {
+     "against": "It’s a single-source IGN interview quote with no primary receipt/screenshot and no direct stake in the viewer’s own PC, games, data or money, so it reads as industry commentary rather than a gamer win, PSA, or running-saga chapter and likely won’t stop scrollers.",
+     "other_risks": [
+      "Only one IGN post as receipt; if the quote is paraphrased, older, or lacks context, the card could be corrected or embarrass Zack.",
+      "11:30am morning slot follows Dec 18 morning cards that all underperformed (fast lane 0, velocity 0, day cards under 0.5x)."
+     ],
+     "kill": 4,
+     "better_angle": "Turn it into a company-vs-gamers saga chapter with a readable receipt: headline starts with Levine’s quote, pair it with a screenshot of the Epic/Paradox AI mandate, and frame it as human creativity vs AI slop rather than a one-off opinion."
+    },
+    "qwen": {
+     "against": "Ken Levine’s quote is a stale, single-source soundbite that fails the 'winning kind' test because it offers no actionable fix or villainous corporate action, making it a low-stakes opinion piece that competes poorly against the high-engagement 'company backs down' narratives dominating the feed.",
+     "other_risks": [
+      "The 'AI in games' saga is fatigued; without a specific studio being forced to reverse a decision (like the Paradox/Outlook wins), it reads as generic industry commentary rather than a tribal win.",
+      "The source is an IGN repost of an interview, lacking the 'receipt' quality of a direct studio mandate or UI change, reducing perceived immediacy and trust."
+     ],
+     "kill": 7,
+     "better_angle": "None; the story lacks the 'villain gets caught' or 'user wins' structure required for top-tier engagement. If forced, pivot to a comparison: 'Ken Levine vs. Paradox: Who’s right about AI?' but this dilutes the tribal clarity."
+    }
+   },
+   "3": {
+    "brain": {
+     "against": "It's a single-source Dexerto recirc about a general browser extension, not PC hardware or a specific game, so it likely won't stop Zack's gamer/PC-builder scroll and the free-tool 'mass' exemption doesn't apply.",
+     "other_risks": [
+      "Single source with no independent receipt/screenshot to anchor the card",
+      "AI-summary blocker has been widely recirculated already, so velocity may be baked in"
+     ],
+     "kill": 3,
+     "better_angle": "Frame it as AI summaries burying game guides and PC build specs, with a screenshot receipt showing the AI answer pushing real results down, and lead with a gamer quote rather than the companies."
+    },
+    "qwen": {
+     "against": "The story is a 'business/industry' update about a browser extension rather than a direct hardware or gaming win, and the 'villain' (Google/Bing AI) is already fatigued from daily coverage, making it a low-stakes niche tool story that fails the 'direct stakes' and 'winning kind' checks for a mass audience.",
+     "other_risks": [
+      "The source (Dexerto) is entertainment-focused, not a primary tech/gaming authority, which may reduce credibility for a hardcore PC builder audience.",
+      "The 'crowd' reaction cited is from Dexerto's own comments, not Zack's community, so the 'tribal' alignment is unverified and potentially weak."
+     ],
+     "kill": 7,
+     "better_angle": ""
+    }
+   },
+   "4": {
+    "brain": {
+     "against": "It is a single-source Dexerto item about a niche indie (Megabonk) whose \"dev says pirate it\" hook both trips the niche cap (max 4, barred from the 1:10pm afternoon slot) and puts Zack's page on record encouraging piracy—a copyright/platform-risk embarrassment with too small an audience to justify paid reach.",
+     "other_risks": [
+      "Dexerto-only sourcing leaves the \"Vedinad = Dani\" reveal and piracy quote unverified and possibly stale/recirculated;",
+      "Framing the card as \"go ahead and pirate it\" invites copyright takedown or page-restriction risk even if the developer consented."
+     ],
+     "kill": 5,
+     "better_angle": "Drop the piracy headline and lead with the saga: Dani breaks a four-year silence, reveals he made Megabonk, and explains why it was pulled from the Game Awards."
+    },
+    "qwen": {
+     "against": "The story is effectively stale news (Dani's return and alias reveal were major beats in early December 2026, not breaking news for Dec 19), meaning the 'mystery' angle is dead and the 'pirate permission' quote is a known fact that will not drive the tribal outrage or curiosity needed for a 1:10pm slot.",
+     "other_risks": [
+      "The 'pirate' angle is a legal liability for a monetized page and risks demonetization or removal by Facebook's automated systems, regardless of the creator's permission.",
+      "The demand score of 6 is misleading; the niche cap applies because 'Megabonk' is a specific indie title, not a mass-market franchise, limiting the potential audience to a fraction of the page's median."
+     ],
+     "kill": 8,
+     "better_angle": ""
+    }
+   },
+   "5": {
+    "brain": {
+     "against": "The load-bearing “watches your screen” claim overstates an on-demand AI assistant, making the surveillance take easy to debunk in comments, while the story is a premium/niche 45-inch 5K2K OLED with demand 5 (capped at 4 and barred from the 2:30pm afternoon slot) and no readable receipt clip beyond two trade articles.",
+     "other_risks": [
+      "Price is listed as $? so direct stakes/money angle is weak; top Reddit comments are only ~321/205 upvotes, signaling a small crowd rather than mass reaction.",
+      "AI-into-hardware is already a running saga, so this risks feeling like a recirc unless tied to LG’s RTINGS cheating receipt."
+     ],
+     "kill": 6,
+     "better_angle": "Lead with LG’s RTINGS tuning scandal as the receipt and frame the AIbyME monitor as unasked-for bloat/data harvesting on hardware gamers already don’t trust, with a screenshot of the AI settings/permissions as the clip and a how-to-turn-it-off take."
+    },
+    "qwen": {
+     "against": "The story scores a 4/7 demand cap because it targets a niche audience (high-end PC modders/enthusiasts) rather than the mass gamer base, and the 'AI watching' angle is a stale, low-energy complaint that lacks the visceral 'company backs down' payoff seen in yesterday's winners.",
+     "other_risks": [
+      "The 'RTINGS saga' reference is weak evidence of tribal villainy; LG is not a hated brand like Microsoft or Valve, so the 'creeped out' reaction is likely low-engagement annoyance rather than rage-clicking.",
+      "The slot (2:30pm) is historically weak for hardware specs without a massive price drop or scandal; this is a 'nice-to-have' feature announcement, not a crisis."
+     ],
+     "kill": 7,
+     "better_angle": ""
+    }
+   },
+   "6": {
+    "brain": {
+     "against": "It’s a single-Reddit-source, 10x-shipment rumor about a high-end halo GPU framed as a question, which the niche cap bars from an afternoon FB slot and the skeptical top comments show won’t move the crowd.",
+     "other_risks": [
+      "Unverified export-change/GB202 claim could age badly if Nvidia or retailers contradict it",
+      "Headline ends in “Prices?” and reads as business/price news with no villain, a proven flop pattern"
+     ],
+     "kill": 9,
+     "better_angle": "Drop the FB afternoon card; if run at all, use X text with a no-question headline like “RTX 5090 shipments up 10x, prices still stuck” and only if you have a readable listing/screenshot receipt."
+    },
+    "qwen": {
+     "against": "The story is a pure business/industry update with no villain and no direct consumer action, triggering the mandatory -1 industry score and capping the demand at 4, which violates the niche cap rule for afternoon slots.",
+     "other_risks": [
+      "The '10x' claim is speculative rumor based on a single Reddit thread, lacking the 'readable receipt' or official source required for high-trust engagement.",
+      "The top comments are skeptical/negative ('prices won't drop'), meaning the crowd is already past the initial hype and unlikely to engage positively."
+     ],
+     "kill": 7,
+     "better_angle": ""
+    }
+   },
+   "7": {
+    "brain": {
+     "against": "It’s a single-source Wccftech recirc with no receipts, and its “flashlight + short stress test” advice is too thin to prove a card isn’t a worn farm unit, so Zack would be pushing an incomplete PSA that the top comments already undercut and could mislead used-GPU buyers.",
+     "other_risks": [
+      "High-end RTX 4090 used market is narrow/afternoon-slot risky under the niche cap; no screenshot or receipt clip weakens verification.",
+      "Promoting a flashlight/dust check as detection can embarrass Zack if a buyer follows it and still gets a refurbished farm card."
+     ],
+     "kill": 6,
+     "better_angle": "Make it a verified buyer-vs-seller receipts story: name the buyer, show GPU-Z/thermal/vRAM artifact screenshots and actual eBay listing red flags, with a “don’t buy unless…” checklist, in a morning slot."
+    },
+    "qwen": {
+     "against": "The story relies on a single, unverified anecdote from one buyer rather than a systemic industry pattern, making it a 'one-off' PSA that lacks the tribal villainy or direct stake required to overcome the niche-audience cap for specific high-end hardware.",
+     "other_risks": [
+      "The 'flashlight test' is already common knowledge among used GPU buyers, rendering the 'leak/rumor' angle stale and the headline clickbait without substance.",
+      "Wccftech is a secondary source for a primary event that likely occurred on Reddit/Twitter weeks ago, risking 'stale recirc' penalties if the original viral moment has passed."
+     ],
+     "kill": 7,
+     "better_angle": "Focus on the 'AI Farm' villainy: 'NVIDIA’s AI boom is flooding eBay with used 4090s—here’s how to spot a compute-farm card before you buy' (shifts blame to the market force, not just one seller)."
+    }
+   },
+   "8": {
+    "brain": {
+     "against": "It’s a niche, single-source fix for some Nvidia laptop GPUs in a 2:30pm afternoon slot, which the niche cap bars from afternoon and likely won’t scroll-stop beyond a small affected-owner group.",
+     "other_risks": [
+      "Only Tom’s Hardware as source, no readable receipt clip or Nvidia response, so the implied villain angle can mislead or embarrass if the issue is limited/already patched.",
+      "The 210 MHz detail is technical and reaction-poor, so Facebook engagement and paid cost will likely underperform the card baseline."
+     ],
+     "kill": 7,
+     "better_angle": "If run, retarget to mass RTX 20/30/40 laptop owners, headline with the GPU name or an owner quote, include a 210 MHz vs boost-clock screenshot receipt, and move to morning or drop the afternoon slot."
+    },
+    "qwen": {
+     "against": "The story is already stale news (Tom's Hardware article is not breaking) and lacks a specific, named victim or immediate financial loss for the viewer, making it a generic 'tech tip' rather than a tribal 'us vs. them' conflict.",
+     "other_risks": [
+      "Niche hardware issue: Only affects a small subset of laptop GPU owners, failing the mass-audience test.",
+      "No clear villain quote or company admission of fault, reducing the 'winning kind' score."
+     ],
+     "kill": 7,
+     "better_angle": ""
+    }
+   }
+  }
+ },
+ "round": 1,
+ "at": "2026-12-19T22:03:33+00:00",
+ "secs": 385.1
+}
