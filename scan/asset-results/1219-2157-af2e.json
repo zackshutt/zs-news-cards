@@ -1,0 +1,63 @@
+{
+ "id": "1219-2157-af2e",
+ "subject": "Google search AI Overview box in results",
+ "rounds": [
+  {
+   "round": 1,
+   "searched": 24,
+   "sources": {
+    "commons": 24,
+    "brave_down": "402 CREDIT_EXHAUSTED"
+   },
+   "passed_gate": 12,
+   "scored": 12,
+   "best_score": 9.2,
+   "secs": 31.1,
+   "direction": "Google search results page showing the AI Overview box at the top, readable, desktop",
+   "candidates": [
+    {
+     "file": "assets/req/1219-2157-af2e/r1a.jpg",
+     "score": 9.2,
+     "match": 10,
+     "scroll_stop": 8,
+     "clean": 9,
+     "has_people": false,
+     "note": "Perfect match for the requested Google AI Overview screenshot, but the large red circle annotation is a baked-in UI overlay that slightly reduces its 'clean' score.",
+     "source": "https://commons.wikimedia.org/wiki/File:AI_Overviews_result_for_%22cheese_not_sticking_to_pizza%22,_May_24,_2024.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/a/a7/AI_Overviews_result_for_%22cheese_not_sticking_to_pizza%22%2C_May_24%2C_2024.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "via": "commons",
+     "size": "929x857"
+    },
+    {
+     "file": "assets/req/1219-2157-af2e/r1b.jpg",
+     "score": 8.4,
+     "match": 10,
+     "scroll_stop": 6,
+     "clean": 8,
+     "has_people": false,
+     "note": "Exact match for the requested Google AI Overview screenshot, but the white background and low contrast make it weak as a scroll-stopping background image.",
+     "source": "https://commons.wikimedia.org/wiki/File:AI_Overviews_result_for_%22Who_is_the_longest-serving_prime_minister_in_Malaysia%3F%22,_November_14,_2025.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/a/a6/AI_Overviews_result_for_%22Who_is_the_longest-serving_prime_minister_in_Malaysia%3F%22%2C_November_14%2C_2025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "via": "commons",
+     "size": "1220x1171"
+    },
+    {
+     "file": "assets/req/1219-2157-af2e/r1c.jpg",
+     "score": 7.9,
+     "match": 9,
+     "scroll_stop": 6,
+     "clean": 8,
+     "has_people": false,
+     "note": "Screenshot of Google’s AI Overview box answering ‘Joaquin Correa brother’ — clean, readable, and on-topic, but lacks visual drama or human subject to stop scrollers on mobile.",
+     "source": "https://commons.wikimedia.org/wiki/File:AI_Overviews_result_for_Joaquin_Correa_brother,_10_August_2025.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/3/3f/AI_Overviews_result_for_Joaquin_Correa_brother%2C_10_August_2025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "via": "commons",
+     "size": "1080x1635"
+    }
+   ]
+  }
+ ],
+ "round": 1,
+ "status": "answered",
+ "at": "2026-12-19T22:04:14+00:00"
+}
