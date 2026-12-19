@@ -1633,6 +1633,269 @@
      "rebuttal": "Date check: today is Dec 18, TechSpot dated Dec 18 is current. Second source: the change shipped from a November Steam beta (Mixed News) to stable now. Crowd is big: Pirat_Nation's post 8.4K likes. Steam is #2 on the page's heat list and millions own a Deck. Framed as a gamer win with a 4-years-late jab (offline mode was blocked when offline in Big Picture since 2022)."
     }
    ]
+  },
+  {
+   "id": "1219-2156-a924",
+   "round": 1,
+   "status": "open",
+   "created": "2026-12-19T21:56:45+00:00",
+   "dials": "# Daily dials for Sat Dec 19, 2026 (from the 3:17am review, written ~3:45am)\n\nVoyager scoreboard on time (pull 10:19Z, perfdesk 10:19Z). Card baseline 82.5K views (lab doc, FB photo posts 48h-10.5d). 28-day card $ median $9.93 (n=124). Dec 18 cards are 6-18h old, called early. Dec 17 graded at 30-44h. Note: yesterday's (Dec 18) dials never reached main (auto mode blocked that push), so the lanes ran on the Dec 17 dials on Dec 18. This file replaces both.\n\n## Yesterday in 3 lines\n- FB Fri Dec 18: 5 cards of 10 (morning lab 8:50 Paradox AI mandate, slate 11:30 Google sign-in wall, 1:10 ZOTAC RMA, 2:30 Windows 11 old-hardware block, lab #35 8:58 Win11 reinstall) + 7 videos = 12 posts. Cards $23.00 / 169K so far, videos $44.35. Fast lane 0, velocity 0 again.\n- Bright spot: lab #35 Win11 reinstall is 75.8K / $9.21 at 6h, 3.5x the pace of #33 Outlook at the same age (21.7K). All 4 day cards are under 0.5x at 13-18h (Paradox 37.0K, Windows 2:30 21.8K, Google 18.3K, ZOTAC 16.6K).\n- Finals: #33 Outlook 1.36M / $254.39 at 54h (16.5x, lab record, Evidence row added). TV LF video now $339.06. Dec 17 had 1 card (lab #34 TikTok, 31.1K / $3.53 at 30h, 0.38x). X Dec 18: 4 posts, 11.7K impressions (lowest day in the log), 1 text take.\n\n## Lean into (max 5, each with the evidence)\n1. Company backs down or is forced to undo something users hate, product's own UI as the receipt, known face + badge + question caption: #33 Outlook 16.5x / $254.39 final; #35 Win11 reinstall (support-page bullets + ",
+   "candidates": [
+    {
+     "n": 1,
+     "platform": "fb",
+     "slot": "11:30am",
+     "headline": "NZXT sent a customer's $3,000 workstation back from warranty with [used RAM and SSDs] inside",
+     "story": "A buyer whose NZXT prebuilt workstation (96GB DDR5) failed for months got a warranty replacement that turned out to contain used memory and drives instead of new parts; Tom's Hardware and Wccftech reported the RMA ordeal, which ended in a refund push.",
+     "take": "Paid new. Got someone else's leftovers.",
+     "crowd": "Gamers side with the buyer: used parts in a warranty swap is fraud, and another reason not to trust prebuilts.",
+     "top_comments": [
+      "(120) They literally sent him used parts? That's fraud, not a warranty swap.",
+      "(150) This is exactly why I never buy prebuilts from big box stores anymore."
+     ],
+     "sources": [
+      "https://www.tomshardware.com/desktops/gaming-pcs/nzxt-warranty-swap-sent-a-customer-used-ram-and-ssds-in-place",
+      "https://wccftech.com/nzxt-rma-ordeal-96gb-ddr5-workstation-used-hardware-refund/"
+     ],
+     "demand": 6,
+     "saga": "brand vs one customer (warranty)",
+     "claude_case_for": "Brand-vs-one-customer with a dollar figure and a used-parts receipt, the same shape as the Corsair wrong-RAM card and the Seagate warranty lab; hardware people own and a prebuilt brand everyone knows.",
+     "age_h": 8,
+     "lab_score": 5,
+     "lab_miss": [
+      "L4"
+     ],
+     "tags": {
+      "archetype": "company-vs-gamers",
+      "stakes": "direct",
+      "topic": "NZXT",
+      "subject_type": "hardware",
+      "emotion": "anger"
+     }
+    },
+    {
+     "n": 2,
+     "platform": "fb",
+     "slot": "11:30am",
+     "headline": "BioShock creator Ken Levine: AI [has no f**king idea what fun is]",
+     "story": "Ken Levine, creator of BioShock and director of the upcoming Judas, said in a new interview reported by IGN that generative AI has no idea what fun is, as studios like Epic and Paradox push AI into game development.",
+     "take": "The guy who made BioShock gets it. The suits don't.",
+     "crowd": "Gamers side with Levine: human creativity over AI slop, and a jab at execs pushing AI.",
+     "top_comments": [
+      "(7934) Judas director and Bioshock creator Ken Levine says AI \"has no f**king idea what fun is.\" (IGN post)"
+     ],
+     "sources": [
+      "https://x.com/IGN/status/2134151996701643035"
+     ],
+     "demand": 6,
+     "saga": "exec says AI replaces devs (Epic COO, Paradox mandate)",
+     "claude_case_for": "Famous-creator quote in the alive AI-in-games saga, but on the crowd's side this time; IGN's post is at 7.9K likes in 17h. Dials say the saga works better as a famous person's quote than a staff memo.",
+     "age_h": 17,
+     "lab_score": 5,
+     "lab_miss": [
+      "L4"
+     ],
+     "tags": {
+      "archetype": "villain-quote",
+      "stakes": "indirect",
+      "topic": "AI in games",
+      "subject_type": "face-known",
+      "emotion": "joy"
+     }
+    },
+    {
+     "n": 3,
+     "platform": "fb",
+     "slot": "1:10pm",
+     "headline": "Google and Bing keep forcing [AI summaries]. A free extension now deletes them",
+     "story": "A digital rights nonprofit released a free browser extension that removes AI-generated summaries from Google and Bing search results entirely (Dexerto). Dexerto's FB post on it is running 5.49x its page median.",
+     "take": "Nobody asked for the AI answer. Nobody.",
+     "crowd": "People hate AI fluff in search and cheer anything that kills it.",
+     "top_comments": [
+      "(500) Finally, a tool that actually fights back against the AI spam.",
+      "(300) This is exactly what we needed for Bing and Google."
+     ],
+     "sources": [
+      "https://www.dexerto.com/entertainment/free-browser-extension-completely-removes-ai-summaries-from-google-and-b"
+     ],
+     "demand": 6,
+     "saga": "AI shoved into products",
+     "claude_case_for": "Competitor already proved it (Dexerto 5.49x, velocity hit). Free tool against a forced AI feature everyone sees daily, villain is Google/Microsoft, so it's a fix with a villain (fb-rules allows the card).",
+     "age_h": 9,
+     "lab_score": 5,
+     "lab_miss": [
+      "L2"
+     ],
+     "tags": {
+      "archetype": "psa-fix",
+      "stakes": "direct",
+      "topic": "Google",
+      "subject_type": "screenshot",
+      "emotion": "joy"
+     }
+    },
+    {
+     "n": 4,
+     "platform": "fb",
+     "slot": "1:10pm",
+     "headline": "Megabonk's secret creator was YouTuber Dani all along, and he says [go ahead and pirate it]",
+     "story": "YouTuber Dani returned after about four years, confirmed he made the hit Megabonk under the alias Vedinad, and told fans they have his full permission to pirate it if they can't afford it (Dexerto).",
+     "take": "A dev who actually likes his players. Rare.",
+     "crowd": "Gamers celebrate Dani's anti-corporate move and his return.",
+     "top_comments": [
+      "(150) Finally a dev with a heart, pirate away!",
+      "(120) This is why we love Dani, not corporate shills."
+     ],
+     "sources": [
+      "https://www.dexerto.com/gaming/youtuber-dani-returns-after-four-years-to-reveal-he-made-megabonk-and-encourage"
+     ],
+     "demand": 6,
+     "saga": "Megabonk TGA withdrawal mystery",
+     "claude_case_for": "Gamer win with a face gamers know (Dani has millions of subs) and a quote receipt; Megabonk was a Game Awards story, so the mystery reveal has built-in curiosity.",
+     "age_h": 7,
+     "lab_score": 4,
+     "lab_miss": [
+      "L1",
+      "L4"
+     ],
+     "tags": {
+      "archetype": "gamer-win",
+      "stakes": "none",
+      "topic": "Megabonk",
+      "subject_type": "face-known",
+      "emotion": "joy"
+     }
+    },
+    {
+     "n": 5,
+     "platform": "fb",
+     "slot": "2:30pm",
+     "headline": "LG's new $? 45-inch OLED gaming monitor has an [AI that watches your screen]",
+     "story": "LG announced the UltraGear evo 45GX950C 5K2K OLED monitor ahead of CES 2027 with a built-in on-demand AI assistant (AIbyME) that can see what's on screen and give tips; Reddit and commenters call it surveillance on a gaming monitor. Same LG whose TVs were caught tuning for RTINGS.",
+     "take": "My monitor doesn't need to watch me play.",
+     "crowd": "Gamers are creeped out: AI watching your screen on a premium monitor is data harvesting nobody asked for.",
+     "top_comments": [
+      "(321) love my LG G5 but it'll be the last LG product I buy and never connect it to the internet.",
+      "(205) More mass surveillance and data harvesting"
+     ],
+     "sources": [
+      "https://www.engadget.com/2349248/lg-45-inch-5k2k-oled-gaming-monitor-has-an-ai-assistant-for-some-reason",
+      "https://www.techspot.com/news/115033-lg-bringing-ai-chatbots-ultragear-gaming-monitors.html"
+     ],
+     "demand": 5,
+     "saga": "LG cheating / AI shoved into products",
+     "claude_case_for": "AI shoved into gaming hardware the reader would buy, from the brand already in the RTINGS saga that ran 1.84x; crowd is one-sided.",
+     "age_h": 40,
+     "lab_score": 4,
+     "lab_miss": [
+      "L2",
+      "L4"
+     ],
+     "tags": {
+      "archetype": "company-vs-gamers",
+      "stakes": "indirect",
+      "topic": "LG",
+      "subject_type": "hardware",
+      "emotion": "anger"
+     }
+    },
+    {
+     "n": 6,
+     "platform": "fb",
+     "slot": "2:30pm",
+     "headline": "Nvidia RTX 5090 shipments reportedly [jump 10x] in North America. Prices?",
+     "story": "Reports say Nvidia is ramping North American RTX 5090 shipments about 10x after China AI export changes freed GB202 chips; r/pcmasterrace thread at 1.9K, top comment asks if prices drop 10x.",
+     "take": "10x the cards. Watch the price not move.",
+     "crowd": "Skeptical: more supply won't fix the price.",
+     "top_comments": [
+      "(858) So we should see a 10x decrease in price?",
+      "(112) So prices should drop because there's so much more supply? Right guys?"
+     ],
+     "sources": [
+      "https://www.reddit.com/r/pcmasterrace/comments/1ynw2gy/rtx_5090_shipments_reportedly_jump_10x_in_north/"
+     ],
+     "demand": 4,
+     "saga": "RTX 5090 price",
+     "claude_case_for": "GPU price is a top topic (RTX 5080 $999 -> $2,200 video won X), crowd joke is strong.",
+     "age_h": 23,
+     "lab_score": 3,
+     "lab_miss": [
+      "L1",
+      "L3",
+      "L4"
+     ],
+     "tags": {
+      "archetype": "price-data",
+      "stakes": "direct",
+      "topic": "RTX 5090",
+      "subject_type": "hardware",
+      "emotion": "curiosity"
+     }
+    },
+    {
+     "n": 7,
+     "platform": "fb",
+     "slot": "2:30pm",
+     "headline": "That 'used RTX 4090' on eBay might be a [worn-out AI farm card]. One buyer caught it with a flashlight",
+     "story": "Wccftech: a buyer spotted that a second-hand RTX 4090 was a repurposed compute-farm card using a flashlight inspection and a short memory stress test, saving about $2,000.",
+     "take": "Check before you pay. Every time.",
+     "crowd": "Angry at sellers flipping mining/AI farm cards as gamer-owned; love the simple test.",
+     "top_comments": [
+      "(150) Just use a flashlight and look at the dust.",
+      "(90) This is why I never buy used flagship cards anymore."
+     ],
+     "sources": [
+      "https://wccftech.com/used-rtx-4090-furmark-trap-memtest-vulkan/"
+     ],
+     "demand": 5,
+     "saga": "GPU prices / used market",
+     "claude_case_for": "PSA on hardware people are buying used now that new GPUs are expensive; hardware hero is the 4090 itself.",
+     "age_h": 13,
+     "lab_score": 3,
+     "lab_miss": [
+      "L1",
+      "L4",
+      "L6"
+     ],
+     "tags": {
+      "archetype": "psa-fix",
+      "stakes": "direct",
+      "topic": "RTX 4090",
+      "subject_type": "hardware",
+      "emotion": "fear"
+     }
+    },
+    {
+     "n": 8,
+     "platform": "fb",
+     "slot": "2:30pm",
+     "headline": "Free GitHub tool fixes [Nvidia laptops stuck at 210 MHz]",
+     "story": "Tom's Hardware: an open-source utility bypasses false power-limit readings that throttle some GeForce laptop GPUs to 210 MHz, restoring full speed.",
+     "take": "Community fixed it before Nvidia did.",
+     "crowd": "Frustrated owners rely on a community tool to get the performance they paid for.",
+     "top_comments": [],
+     "sources": [
+      "https://www.tomshardware.com/pc-components/gpus/free-open-source-tool-revives-nvidia-gaming-laptops-stuck-at-2"
+     ],
+     "demand": 4,
+     "saga": "free fixes for the PC you own",
+     "claude_case_for": "Free fix for hardware people own, Nvidia as the implied villain.",
+     "age_h": 11,
+     "lab_score": 3,
+     "lab_miss": [
+      "L2",
+      "L3",
+      "L4"
+     ],
+     "tags": {
+      "archetype": "psa-fix",
+      "stakes": "direct",
+      "topic": "Nvidia",
+      "subject_type": "screenshot",
+      "emotion": "curiosity"
+     }
+    }
+   ]
   }
  ]
 }
