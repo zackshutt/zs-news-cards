@@ -1,0 +1,149 @@
+{
+ "id": "1220-2157-de84",
+ "rounds": {
+  "1": {
+   "1": {
+    "brain": {
+     "against": "The terms change is future-dated (effective Jan 21, 2027) and recirculated through two secondary outlets, so it delivers no current wallet hit and reads as abstract industry/legal business news that scrollers will skip, while the \"can't sue together\" arbitration claim is legally nuanced and easy to misstate and embarrass Zack.",
+     "other_risks": [
+      "Single-source preview (OutputLag and Dexerto echo the same Dec 13 terms draft), not a primary receipt",
+      "Top comments show the Epic-kids-purchases narrative is already a done-to-death recirc, not a new chapter"
+     ],
+     "kill": 6,
+     "better_angle": "Lead with the $245M FTC fine and make it a fix/PSA: \"Epic paid $245M for tricking kids into purchases—remove your card and set a purchase PIN before the new terms hit Jan 21.\""
+    },
+    "qwen": {
+     "against": "The 'parent liability' angle is a legal compliance update, not a gamer win or villain takedown, and the 'Batched Cases' arbitration clause is too complex and niche for the mass audience to care about, resulting in low engagement.",
+     "other_risks": [
+      "The story is already stale (dated Dec 13, effective Jan 21), making it feel like old news rather than breaking news.",
+      "The take 'you eat the bill' is a negative, fear-based message that doesn't offer a solution or a 'win' for the viewer, reducing shareability."
+     ],
+     "kill": 7,
+     "better_angle": "Focus on the 'Opt-out by mailed letter' requirement as a bureaucratic nightmare, or pivot to a 'How to protect your account' PSA if a clear technical fix exists, but the current legal angle is too dry for the main feed."
+    }
+   },
+   "2": {
+    "brain": {
+     "against": "The load-bearing claim looks unverified or false: Palworld is a Steam/Xbox title, not an Epic Games Store game, and “Depresso” is a Palworld Pal, not a Fortnite skin, so Zack would be reporting a refund/free-copy giveaway that may never happened.",
+     "other_risks": [
+      "Palworld is now a niche/older title rather than a mass audience, so a 1:10pm card likely underperforms",
+      "Promising a free/refunded game from single-source outlets risks misleading readers if Epic or Pocketpair denies it"
+     ],
+     "kill": 7,
+     "better_angle": "Only run if Epic or Pocketpair officially confirm; reframe as “Palworld free after Epic store pull” with an official receipt, or drop for a verified freebie."
+    },
+    "qwen": {
+     "against": "The story is stale news from Dec 15 being recycled on Dec 20, meaning the 'gamer win' novelty has expired and the audience has already seen the refund/keep angle, resulting in low engagement.",
+     "other_risks": [
+      "The 'Depresso' skin cancellation is a minor Fortnite detail that alienates the broader PC/gaming audience who don't play Fortnite.",
+      "The headline implies a permanent free gift, but the refund is the primary action; if users click expecting a 'free forever' key and find a refund process, it triggers negative comments about Epic's reliability."
+     ],
+     "kill": 7,
+     "better_angle": "Focus on the 'Epic vs Steam' rivalry: 'Epic just gave away Palworld for free because they messed up—Steam users are laughing.' This leverages the tribal 'gamer win' and 'company vs gamers' dynamics more effectively than the niche skin detail."
+    }
+   },
+   "3": {
+    "brain": {
+     "against": "It’s an unreleased, no-games-ship industry spec with no direct stake or actionable fix, so scrollers get nothing to react to and the price-crisis take mismatches the top comments.",
+     "other_risks": [
+      "Demand is overstated: niche/industry hardware news, not a tribal gamer win; under the niche cap it can’t fill an afternoon slot.",
+      "Single-source/recirc GitHub announcement with no receipt clip or screenshot, so it reads like business news and risks a dud card costing real spend."
+     ],
+     "kill": 7,
+     "better_angle": "Wait until a game actually ships TSNC, or pivot to an actionable VRAM fix for 8GB cards now; headline should name the game/hardware, not Intel’s unreleased spec."
+    },
+    "qwen": {
+     "against": "The story is a 'business/industry' update with no immediate player utility (no games ship it yet), making it a low-stakes tech rumor that fails the 'direct stakes' and 'gamer win' checks required for high engagement.",
+     "other_risks": [
+      "The 'Cynical' crowd reaction is weak (1012 upvotes) and the take relies on a generic price complaint rather than a specific villain or actionable fix, risking a 'nostalgia/data' penalty.",
+      "Intel is not a 'known face' villain for gamers in the same vein as Nvidia/AMD/Steam; the audience is neutral-to-positive toward Intel, reducing tribal engagement."
+     ],
+     "kill": 7,
+     "better_angle": ""
+    }
+   },
+   "4": {
+    "brain": {
+     "against": "It rests on a single Dexerto/X report with no named developer, game, screenshot, or verifiable receipt, so the card lacks a known face and readable proof and risks flopping or embarrassing Zack if the \"20-minute ChatGPT clone\" claim is stale, exaggerated, or debunked.",
+     "other_risks": [
+      "Amplifying an unverified AI-outrage anecdote with no direct stake to the viewer’s own PC, games, data, or money",
+      "Headline doesn’t start with a name or quote and the crowd-side take is generic, so scroll-stop and comment velocity will likely be weak"
+     ],
+     "kill": 6,
+     "better_angle": "Only run if the dev/game are identified and a side-by-side or receipt clip exists; then lead with the dev’s name and proof, e.g. \"[Dev] quits after ChatGPT clone of [Game] appeared in 20 minutes—here’s the proof.\" Otherwise drop."
+    },
+    "qwen": {
+     "against": "The story is a stale, single-source anecdote that failed to gain traction when it first broke, making it a low-velocity 'business news' item rather than a tribal gamer win, and the '20 minutes' claim is unverifiable clickbait that invites immediate skepticism rather than engagement.",
+     "other_risks": [
+      "The 'AI vs Devs' saga is fatigued; without a specific, recognizable game title or a concrete financial loss, it reads as abstract industry whining rather than a direct stake for the viewer.",
+      "The slot (2:30pm) is weak for a non-breaking story, and the lack of a named 'villain' (just 'someone') prevents the tribal 'us vs them' dynamic required for high engagement."
+     ],
+     "kill": 7,
+     "better_angle": ""
+    }
+   },
+   "5": {
+    "brain": {
+     "against": "It’s a niche, off-brand tech-business/CEO-interview story with no direct PC/gamer stakes, and at demand 4 it hits the niche cap and cannot fill the 2:30pm afternoon slot, so it projects far below the 85K card baseline like the other sub-median niche cards.",
+     "other_risks": [
+      "Single Reddit source risks stale/recirculated commentary with weak receipt evidence.",
+      "Apple/MKBHD interview gossip is unlikely to trigger the gamer-vs-company tribal reaction that drives FB engagement."
+     ],
+     "kill": 8,
+     "better_angle": ""
+    },
+    "qwen": {
+     "against": "The story is a recirculated opinion piece about a non-gamer tech reviewer's podcast stance, lacking any direct stake for the PC gaming audience or a new factual development.",
+     "other_risks": [
+      "The 'villain quote' format is saturated; this specific MKBHD/Tim Cook narrative has been exhausted across all tech media in the last 72 hours, making it stale content.",
+      "The crowd sentiment is already settled and passive; there is no active anger or 'win' condition for the gamer tribe, resulting in low engagement velocity."
+     ],
+     "kill": 8,
+     "better_angle": ""
+    }
+   },
+   "6": {
+    "brain": {
+     "against": "It’s a same-day single-source Microsoft marketing/price story about generic 8GB laptops with no gamer win, specific hardware hero, screenshot or receipt clip, and at demand 4 it violates the niche cap by filling the 2:30pm afternoon slot, so it will likely underperform and waste a paid FB slot.",
+     "other_risks": [
+      "WindowsLatest is the only source and the “users aren’t buying it” claim is sentiment, not a verifiable receipt",
+      "Headline leads with Microsoft rather than a quote/known face and the take is generic anti-8GB commentary Zack’s audience has seen before"
+     ],
+     "kill": 7,
+     "better_angle": "\"8GB with Windows 11 is barely usable\"—here’s the $40 RAM-stick fix for a named gaming laptop, with task-manager screenshot and upgrade receipt"
+    },
+    "qwen": {
+     "against": "The story is a generic industry complaint about RAM shortages that lacks a specific, actionable 'gamer win' or villain quote, making it a low-engagement business update rather than a tribal rallying cry.",
+     "other_risks": [
+      "The 'up to 40% faster' claim is a standard marketing metric that users will likely dismiss as obvious spin without a concrete benchmark receipt, reducing the 'receipt clip' value.",
+      "With RAM prices being a known saga, this feels like recirculated frustration rather than a new chapter, risking the 'nostalgia/industry' penalty."
+     ],
+     "kill": 7,
+     "better_angle": ""
+    }
+   },
+   "7": {
+    "brain": {
+     "against": "It rests on one 1.5K-upvote Reddit post about a $200 third-party cable — a thin, single-source recirc of the already-exhausted 12VHPWR melting saga that targets RTX 4090 owners, a high-end niche, and reads like a WireBalance plug rather than a mass hardware-hero story.",
+     "other_risks": [
+      "The crowd's actual anger is at Nvidia's connector standard (1717 upvotes), not the cable fix, so the take misses the real villain; RTX 4090 is premium hardware, not mass, so it falls under the niche cap and can't take a morning or fill an afternoon slot."
+     ],
+     "kill": 6,
+     "better_angle": "Lead with Nvidia as the villain: \"Nvidia's 12VHPWR connector is so bad gamers are buying $200 'insurance' cables\" — company vs gamers, headline starts with the name, receipt is the connector standard itself, not a single Reddit post."
+    },
+    "qwen": {
+     "against": "The 12VHPWR melting saga is stale news that peaked months ago, and the specific 'WireBalance' cable is a niche accessory rather than a mass-market fix, triggering the niche-audience cap and failing the 'new chapter' requirement.",
+     "other_risks": [
+      "The 'insurance' take is factually weak since the connector is a standard component, not an add-on insurance policy, which may confuse the audience rather than anger them.",
+      "The Reddit source (1.5K upvotes) is below the threshold for mass virality, indicating the crowd is already saturated with this topic."
+     ],
+     "kill": 8,
+     "better_angle": ""
+    }
+   }
+  }
+ },
+ "round": 1,
+ "at": "2026-12-20T22:06:02+00:00",
+ "secs": 445.3
+}
