@@ -1,0 +1,300 @@
+{
+ "date": "2026-12-19",
+ "base": {
+  "pulled_at": "2026-12-20T05:08Z",
+  "fb_eng_med14": 375.5,
+  "fb_views_med14": 65184.0,
+  "fb_n14": 64,
+  "x_likes_med7": 99,
+  "x_n7": 1,
+  "errors": 0,
+  "fb_views_missing": 0
+ },
+ "summary": {
+  "headline": "Known face at half the frame with one boxed receipt still leads; expression must match the take",
+  "lessons": [
+   {
+    "text": "google-signin kept a known face at about half the frame and a readable sign-in receipt but stayed flat at 0.75x (281 vs 375.5) because the smiling expression clashed with the villain bad-news take and a busy multi-clip layout diluted the hook.",
+    "cards": [
+     "google-signin"
+    ],
+    "n": 1,
+    "lead": true
+   },
+   {
+    "text": "zotac-rma missed at 0.27x (100 engagement), secureboot-cert fell below at 0.59x (220), and paradox-ai-mandatory stayed flat at 0.77x (291); all three are dry non-tribal stories with no known face at about half the frame and no single boxed receipt, so generic hardware, screenshot stacks, and small game scenes do not stop the scroll.",
+    "cards": [
+     "zotac-rma",
+     "secureboot-cert",
+     "paradox-ai-mandatory"
+    ],
+    "n": 3,
+    "lead": false
+   },
+   {
+    "text": "The Microsoft Windows 11 card hit at 4.79x with 1268 reactions and 193 shares using only a logo, showing a strong headline and timing can carry a business story even without a face or receipt.",
+    "cards": [
+     "Microsoft says some Windows 11 PCs can't"
+    ],
+    "n": 1,
+    "lead": true
+   }
+  ],
+  "photo_sources": "On FB face-lib n=5 median 5.52 beats face-req n=4 median 2.74 and logo n=7 median 1.0.",
+  "watch_next": "Check whether adding a known face at about half the frame and one boxed receipt lifts flat FB scene, infographic, and hardware cards past the 1.3x hit band."
+ },
+ "table": [
+  {
+   "platform": "fb",
+   "photo_source": "face (source not logged)",
+   "n": 14,
+   "median_ratio": 0.89,
+   "best": 19.55,
+   "worst": 0.1
+  },
+  {
+   "platform": "fb",
+   "photo_source": "face-lib",
+   "n": 5,
+   "median_ratio": 5.52,
+   "best": 13.81,
+   "worst": 0.43
+  },
+  {
+   "platform": "fb",
+   "photo_source": "face-req",
+   "n": 4,
+   "median_ratio": 2.74,
+   "best": 4.26,
+   "worst": 1.56
+  },
+  {
+   "platform": "fb",
+   "photo_source": "hardware",
+   "n": 33,
+   "median_ratio": 1.05,
+   "best": 8.29,
+   "worst": 0.09
+  },
+  {
+   "platform": "fb",
+   "photo_source": "infographic",
+   "n": 7,
+   "median_ratio": 1.01,
+   "best": 3.08,
+   "worst": 0.11
+  },
+  {
+   "platform": "fb",
+   "photo_source": "key-art",
+   "n": 10,
+   "median_ratio": 0.82,
+   "best": 8.98,
+   "worst": 0.06
+  },
+  {
+   "platform": "fb",
+   "photo_source": "logo",
+   "n": 7,
+   "median_ratio": 1.0,
+   "best": 5.43,
+   "worst": 0.17
+  },
+  {
+   "platform": "fb",
+   "photo_source": "meme",
+   "n": 2,
+   "median_ratio": 3.21,
+   "best": 5.91,
+   "worst": 0.51
+  },
+  {
+   "platform": "fb",
+   "photo_source": "scene",
+   "n": 12,
+   "median_ratio": 0.29,
+   "best": 2.61,
+   "worst": 0.07
+  },
+  {
+   "platform": "fb",
+   "photo_source": "text",
+   "n": 2,
+   "median_ratio": 0.43,
+   "best": 0.7,
+   "worst": 0.17
+  },
+  {
+   "platform": "fb",
+   "photo_source": "unknown",
+   "n": 2,
+   "median_ratio": 5.6,
+   "best": 10.98,
+   "worst": 0.22
+  },
+  {
+   "platform": "x",
+   "photo_source": "face-req",
+   "n": 1,
+   "median_ratio": 6.17,
+   "best": 6.17,
+   "worst": 6.17
+  },
+  {
+   "platform": "x",
+   "photo_source": "hardware",
+   "n": 11,
+   "median_ratio": 1.31,
+   "best": 36.35,
+   "worst": 0.17
+  },
+  {
+   "platform": "x",
+   "photo_source": "infographic",
+   "n": 1,
+   "median_ratio": 0.93,
+   "best": 0.93,
+   "worst": 0.93
+  },
+  {
+   "platform": "x",
+   "photo_source": "key-art",
+   "n": 5,
+   "median_ratio": 0.72,
+   "best": 2.04,
+   "worst": 0.31
+  },
+  {
+   "platform": "x",
+   "photo_source": "logo",
+   "n": 6,
+   "median_ratio": 0.88,
+   "best": 1.98,
+   "worst": 0.34
+  },
+  {
+   "platform": "x",
+   "photo_source": "meme",
+   "n": 1,
+   "median_ratio": 0.61,
+   "best": 0.61,
+   "worst": 0.61
+  },
+  {
+   "platform": "x",
+   "photo_source": "scene",
+   "n": 3,
+   "median_ratio": 0.49,
+   "best": 0.96,
+   "worst": 0.35
+  },
+  {
+   "platform": "x",
+   "photo_source": "text",
+   "n": 3,
+   "median_ratio": 0.39,
+   "best": 0.93,
+   "worst": 0.17
+  },
+  {
+   "platform": "x",
+   "photo_source": "unknown",
+   "n": 2,
+   "median_ratio": 1.04,
+   "best": 1.78,
+   "worst": 0.31
+  }
+ ],
+ "cards": {
+  "fb:656551117547269_122211834992913141": {
+   "subject": "logo",
+   "face_person": null,
+   "subject_fill": "unknown (no image available)",
+   "what_it_shows": "No image available; caption is a Microsoft Windows 11 December security-update install-block story.",
+   "verdict": "hit",
+   "why": "It cleared the hit bar with 1268 reactions and 193 shares and ran 4.79x the 14-day median engagement, so the take and timing carried a business/security story that the Dec 4 rules would normally score low on story demand. Without an image there is no receipt clip, face, or contrast to credit; the numbers show reach came from the headline and 5.58x median views rather than a standout visual.",
+   "design_points": [
+    "No image available to judge subject fill, contrast, or any receipt clip.",
+    "1268 reactions and 193 shares both clear the hit thresholds (1K reactions / 100 shares).",
+    "4.79x median engagement and 5.58x median views show strong reach for a security-update story.",
+    "Caption is truncated, so the hook and whether a number was boxed cannot be verified."
+   ],
+   "one_change": null,
+   "had_image": false,
+   "judged": "2026-12-19",
+   "ratio_at_judge": 4.79
+  },
+  "fb:656551117547269_122211547604913141": {
+   "subject": "infographic",
+   "face_person": null,
+   "subject_fill": "60%",
+   "what_it_shows": "A Windows 11 \"doesn't meet system requirements\" error dialog over a Windows logo, plus a Microsoft Support KB quote about the UEFI CA 2023 certificate and a small Zack Shutt circle at the bottom.",
+   "verdict": "below",
+   "why": "The card earned 220 engagement, 0.59x the FB 14-day median of 375.5, landing in the below band because it is a text-heavy screenshot stack rather than a scroll-stopping face or scene like the bangers. Its story is a dry Secure Boot policy change with no tribal stakes, saga chapter, or known face filling about half the frame, which matches the story-demand failures Zack flagged.",
+   "design_points": [
+    "The error dialog and Windows logo fill most of the frame but read as an outlet screenshot, not a face, logo, or absurd scene that stops a scroll.",
+    "Zack's face is a small bottom-left circle, far below the known-face-at-about-half-the-frame pattern of the FB bangers, so it adds little recognition lift.",
+    "Two receipt-style boxes (error dialog and KB quote) compete for attention instead of the one boxed-number receipt that works on top cards.",
+    "The long all-caps headline with mixed yellow highlights is hard to read in one glance at phone size."
+   ],
+   "one_change": "Replace the screenshot stack with a recognizable close-up face at about half the photo area and keep a single boxed receipt, since faces drive the FB bangers.",
+   "had_image": true,
+   "judged": "2026-12-19",
+   "ratio_at_judge": 0.59
+  },
+  "fb:656551117547269_122211547628913141": {
+   "subject": "hardware",
+   "face_person": null,
+   "subject_fill": "about 60%",
+   "what_it_shows": "A ZOTAC RMA support reply receipt with highlighted denial reasons over a blurred GPU PCIE contact photo, plus a big red DENIED stamp and a small Zack Shutt quote circle.",
+   "verdict": "miss",
+   "why": "Engagement of 100 is 0.27x the 14-day median card, below the miss threshold of 0.4x, and views are only 0.37x median. It uses a readable receipt clip and Zack quote, but the story is a routine warranty denial rather than a tribal or saga moment, and the photo area is generic hardware instead of a known face at about half the frame like the FB bangers.",
+   "design_points": [
+    "The highlighted receipt and red DENIED stamp give high contrast and a clear one-second takeaway.",
+    "Zack's face is only a small bottom-left circle, so it does not carry the card the way famous-face bangers do.",
+    "The background is generic PCIE contacts rather than a recognizable person or scene, missing the face rule that wins on FB.",
+    "The headline is a complaint framing with no strong villain or saga hook to drive shares."
+   ],
+   "one_change": "Swap the generic hardware background for a large recognizable face filling about half the photo area with a villain/saga headline, keeping the receipt as the supporting clip.",
+   "had_image": true,
+   "judged": "2026-12-19",
+   "ratio_at_judge": 0.27
+  },
+  "fb:656551117547269_122211547658913141": {
+   "subject": "face",
+   "face_person": "Sundar Pichai",
+   "subject_fill": "45%",
+   "what_it_shows": "Sundar Pichai smiling beside a Google sign-in popup, with a Reddit post receipt and a Zack Shutt quote card below",
+   "verdict": "flat",
+   "why": "The card earned 281 engagement, which is 0.75x the 14-day Facebook median of 375.5, placing it in the flat band. It follows the binding face rule with a known face at about half the frame and includes a readable sign-in receipt, but the smiling expression clashes with the villain bad-news take and the busy multi-clip layout dilutes the single hook.",
+   "design_points": [
+    "Sundar Pichai face fills roughly half the photo area, matching the binding face rule",
+    "The sign-in popup is a clear, readable receipt that supports the direct-stakes story",
+    "The smiling mood mismatches the villain/bad-news framing, which calls for a serious expression",
+    "Multiple overlays (logo, popup, Reddit clip, quote) compete for attention instead of one clean hook"
+   ],
+   "one_change": "Replace the smiling Sundar photo with a serious or annoyed expression to match the villain take",
+   "had_image": true,
+   "judged": "2026-12-19",
+   "ratio_at_judge": 0.75
+  },
+  "fb:656551117547269_122211723668913141": {
+   "subject": "scene",
+   "face_person": null,
+   "subject_fill": "75%",
+   "what_it_shows": "A Crusader Kings 3 town-hall scene with three in-game characters, overlaid by a Paradox AI slide quote, a CK3 director \"This is my fault\" quote, and a Zack Shutt comment card.",
+   "verdict": "flat",
+   "why": "It scored 0.77x the median engagement (291 vs 375.5), so it is flat rather than a hit. The CK3 AI-mandate story has tribal stakes but the card uses a small game scene with heavy text layers and no face, logo, or boxed receipt, so it does not stop a scroll like the bangers.",
+   "design_points": [
+    "The Crusader Kings scene fills the frame but no single face or character reads at a glance.",
+    "Too many text layers compete: slide quote, director quote, Zack comment card, and a long headline.",
+    "No receipt clip or boxed number, unlike the top bangers that use one clear receipt.",
+    "No famous face or giant brand logo; it relies on game IP recognition alone."
+   ],
+   "one_change": "Replace the full game scene with a recognizable face at about half the photo area and add one boxed receipt number.",
+   "had_image": true,
+   "judged": "2026-12-19",
+   "ratio_at_judge": 0.77
+  }
+ }
+}
