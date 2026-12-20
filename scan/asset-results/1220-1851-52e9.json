@@ -1,0 +1,38 @@
+{
+ "id": "1220-1851-52e9",
+ "subject": "Google Search results page with an AI Overview box at the top",
+ "rounds": [
+  {
+   "round": 1,
+   "searched": 37,
+   "sources": {
+    "outlet": 10,
+    "commons": 27,
+    "brave_down": "402 CREDIT_EXHAUSTED"
+   },
+   "passed_gate": 7,
+   "scored": 7,
+   "best_score": 8.2,
+   "secs": 7.5,
+   "direction": "a real screenshot of Google Search showing the AI Overview panel at the top of results, large and readable, dark mode preferred, fills the frame",
+   "candidates": [
+    {
+     "file": "assets/req/1220-1851-52e9/r1a.jpg",
+     "score": 8.2,
+     "match": 9,
+     "scroll_stop": 7,
+     "clean": 8,
+     "has_people": true,
+     "note": "Screenshot of Google Search AI Overview about Joaquin Correa’s brother, but includes a small photo of a person in the Wikipedia card, which slightly violates the 'no people' rule.",
+     "source": "https://commons.wikimedia.org/wiki/File:AI_Overviews_result_for_Joaquin_Correa_brother,_10_August_2025.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/3/3f/AI_Overviews_result_for_Joaquin_Correa_brother%2C_10_August_2025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "via": "commons",
+     "size": "1080x1635"
+    }
+   ]
+  }
+ ],
+ "round": 1,
+ "status": "answered",
+ "at": "2026-12-20T18:52:47+00:00"
+}
