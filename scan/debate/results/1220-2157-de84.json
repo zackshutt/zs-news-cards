@@ -141,9 +141,59 @@
      "better_angle": ""
     }
    }
+  },
+  "2": {
+   "1": {
+    "brain": {
+     "verdict": "kill",
+     "survive": 4,
+     "why": "Claude fixed the arbitration overreach but did not turn a Jan 2027 terms preview into a present wallet hit, so the core staleness objection stands.",
+     "case_against_one_line": "Still a future-dated, abstract terms change with no current wallet hit."
+    },
+    "qwen": {
+     "verdict": "kill",
+     "survive": 4,
+     "why": "Claude successfully addressed the legal risk and engagement concerns by removing the arbitration clause and anchoring the story to the recent $245M settlement, but the future effective date (2027) remains a significant barrier to immediate relevance.",
+     "case_against_one_line": "Effective date is 2027, making it abstract future news, not current wallet hit."
+    },
+    "survive_avg": 4.0,
+    "kills": 2
+   },
+   "2": {
+    "brain": {
+     "verdict": "kill",
+     "survive": 2,
+     "why": "Claude did not answer the strongest objection; it doubled down on fabricated details (Epic Store launch, Depresso as a Fortnite skin, Dec 15 date) when Palworld was never an Epic title and Depresso is a Pal, leaving the core claim unverified/false.",
+     "case_against_one_line": "Story is fabricated; Palworld never launched on Epic and Depresso isn't a Fortnite skin."
+    },
+    "qwen": {
+     "verdict": "keep",
+     "survive": 8,
+     "why": "Claude successfully refutes the factual inaccuracy regarding the Epic Store launch and skin integration, validating the story's core premise.",
+     "case_against_one_line": "Story is stale news recycled five days after initial launch."
+    },
+    "survive_avg": 5.0,
+    "kills": 1
+   },
+   "3": {
+    "brain": {
+     "verdict": "kill",
+     "survive": 3,
+     "why": "Claude fixes the released/unreleased nit but concedes no games ship it and demotes the item to a fallback, never resolving the core no-stakes/price-take mismatch objection.",
+     "case_against_one_line": "No shipping games means readers have nothing to act on or feel."
+    },
+    "qwen": {
+     "verdict": "kill",
+     "survive": 3,
+     "why": "Claude only fixes a semantic error ('unreleased' vs 'open-sourced') but completely fails to address the core objection that the story lacks immediate player utility and engagement value.",
+     "case_against_one_line": "No games use it yet, so it offers no immediate value or engagement for the audience."
+    },
+    "survive_avg": 3.0,
+    "kills": 2
+   }
   }
  },
- "round": 1,
- "at": "2026-12-20T22:06:02+00:00",
- "secs": 445.3
+ "round": 2,
+ "at": "2026-12-20T22:14:27+00:00",
+ "secs": 166.6
 }
