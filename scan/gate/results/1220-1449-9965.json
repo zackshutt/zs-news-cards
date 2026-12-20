@@ -1,0 +1,40 @@
+{
+ "id": "1220-1449-9965",
+ "card": "2026-12-20-nvidia-210mhz-fix-v2-fb.png",
+ "round": 1,
+ "mode": "enforce",
+ "at": "2026-12-20T14:49:52+00:00",
+ "checks": {
+  "story": [
+   4,
+   "Gamers vs Nvidia (tribal), hits the viewer's own laptop/PC (direct stakes), it's a fix/company-vs-gamers gamer-win kind, and none of the loser categories"
+  ],
+  "subject": [
+   2,
+   "Jensen Huang known face fills the right half and the real GPU-clock screenshot fills the left; 210 MHz and 752 W are huge and readable in half a second while leaving receipt room"
+  ],
+  "receipt": [
+   2,
+   "Two readable proof clips in the screenshot: the 210 MHz GPU clock and the impossible 752 W power reading"
+  ],
+  "headline": [
+   2,
+   "NVIDIA leads with the famous villain name, states the stakes (laptops stuck), and is large and readable at phone size"
+  ],
+  "punch": [
+   2,
+   "Dark field with saturated yellow number boxes and Jensen's face matches the reference cards' contrast and scroll-stop; not quieter or homemade"
+  ]
+ },
+ "score": 10.0,
+ "verdict": "banger",
+ "one_line": "Jensen's face plus the giant 210 MHz / 752 W bug numbers make a gamer-vs-Nvidia fix story that reads instantly.",
+ "fixes": [
+  "punch up the take into a jab or reply-line instead of a plain statement",
+  "keep the 210 MHz and 752 W as two separated receipt clips so both numbers stay readable",
+  "name the GitHub dev/tool in the body for credibility"
+ ],
+ "closest_reference": "image 5 (Jensen face + hardware screenshot + driver-number receipt); this draft is about equal, arguably stronger because 210 MHz/752 W is more visceral than 621.40",
+ "refs": 7,
+ "secs": 39.6
+}
