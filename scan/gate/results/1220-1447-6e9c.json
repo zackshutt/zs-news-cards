@@ -1,0 +1,40 @@
+{
+ "id": "1220-1447-6e9c",
+ "card": "2026-12-20-nvidia-210mhz-fix-fb.png",
+ "round": 1,
+ "mode": "enforce",
+ "at": "2026-12-20T14:48:06+00:00",
+ "checks": {
+  "story": [
+   4,
+   "Gamers vs Nvidia, hits the viewer's own laptop/GPU, it's a fix/gamer-win against a company bug, and none of the loser categories apply."
+  ],
+  "subject": [
+   2,
+   "Jensen Huang is a known face filling half the frame next to the real GPU stats screenshot; both are large enough to read at phone size."
+  ],
+  "receipt": [
+   2,
+   "The 210 MHz clock and impossible 752 W power reading are readable receipt clips that prove the bug and the fix."
+  ],
+  "headline": [
+   1,
+   "Readable and stakes are clear, but it opens with 'A FREE TOOL FROM ONE DEV' instead of the famous name or a quote up front."
+  ],
+  "punch": [
+   2,
+   "High-contrast dark field, saturated yellow highlights, big face and big numbers; matches the reference energy rather than looking quieter or homemade."
+  ]
+ },
+ "score": 9.2,
+ "verdict": "banger",
+ "one_line": "A strong Nvidia-vs-gamers fix story with a known face and readable receipts, held back only by a headline that buries the name/quote.",
+ "fixes": [
+  "Lead the headline with 'NVIDIA' or a quote so the villain/stakes hit in the first words at phone size.",
+  "Make the 210 MHz / 752 W receipt panel larger and higher-contrast so the impossible numbers read instantly.",
+  "Keep the Jensen face but ensure it doesn't crowd the stats receipt; about half the photo area each."
+ ],
+ "closest_reference": "Most like the Jensen/dead-laptop driver banger (image 5): same Nvidia face-plus-hardware-receipt structure. It is slightly weaker because the headline doesn't open with the name/quote and the receipt is a stats panel rather than a dramatic dead screen.",
+ "refs": 7,
+ "secs": 35.9
+}
