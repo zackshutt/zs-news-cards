@@ -1,0 +1,40 @@
+{
+ "id": "1220-1847-20f6",
+ "card": "2026-12-20-google-ai-off-switch-fb.png",
+ "round": 1,
+ "mode": "enforce",
+ "at": "2026-12-20T18:47:26+00:00",
+ "checks": {
+  "story": [
+   4,
+   "tribal users vs Google; direct stakes over your own search/AI; winning PSA/fix company-vs-users lane; not a loser category"
+  ],
+  "subject": [
+   1,
+   "Google logo plus a toggle screenshot is readable but there is no face or hardware, and the subject doubles as the receipt leaving little clean room"
+  ],
+  "receipt": [
+   2,
+   "the YES/NO toggle proves the two-tier switch and the EFF 'Just the Links' bar proves the fix; both are legible"
+  ],
+  "headline": [
+   2,
+   "opens with the famous name 'Google,' names the villain and the stakes, big all-caps readable at phone size"
+  ],
+  "punch": [
+   1,
+   "dark UI/receipt with yellow pops has okay contrast but is quieter and less vital than the face-led, full-bleed bangers"
+  ]
+ },
+ "score": 8.3,
+ "verdict": "maybe",
+ "one_line": "It proves the story with a clear toggle, but with no face and a receipt-as-subject it lacks the scroll-stopping vitality of the face-led bangers.",
+ "fixes": [
+  "swap the UI card for a known face (EFF figure or aggrieved user) filling the frame per Zack's face-first sourcing",
+  "make the adult 'NO' the hero receipt clip with a big red X so the 'just not for us' jab reads instantly",
+  "keep the Google logo but push the toggle and EFF proof into two small readable receipt clips below the face"
+ ],
+ "closest_reference": "image 4 (Epic's Daniel Vogel AI quote) — same AI plus company-vs-users lane, but weaker because it uses a logo/receipt instead of a known exec face",
+ "refs": 7,
+ "secs": 94.5
+}
