@@ -1,0 +1,40 @@
+{
+ "id": "1220-2216-c568",
+ "card": "2026-12-21-intel-tsnc-v2-fb.png",
+ "round": 1,
+ "mode": "enforce",
+ "at": "2026-12-20T22:16:55+00:00",
+ "checks": {
+  "story": [
+   3,
+   "Direct stakes (VRAM/texture memory on the viewer's own GPU) plus a gamer-win lane and not a loser category; tribal is weak because Intel is framed as the helper, not a hated villain"
+  ],
+  "subject": [
+   1,
+   "The Intel Arc B580 is real hardware and fills much of the frame, but it is not a famous face and the proof numbers sit in separate overlay boxes rather than inside the photo"
+  ],
+  "receipt": [
+   2,
+   "Two readable proof clips: 192 MB → 10.6 MB and tested on GeForce RTX 40/50 plus Radeon RX 9000, with Free/MIT license"
+  ],
+  "headline": [
+   1,
+   "Opens with Intel, a known name, and states the stakes, but there is no villain or quote in the first words and 'Free from Intel' frames Intel as the giver"
+  ],
+  "punch": [
+   1,
+   "Yellow-on-dark contrast is scroll-stopping enough, but the layout reads like a templated card and is quieter than the face/split-screen banger references"
+  ]
+ },
+ "score": 6.7,
+ "verdict": "maybe",
+ "one_line": "It proves the saving with clear receipts and hits PC-gamer stakes, but it lacks a famous face or villain jab and reads as a template, so it will not stop the scroll like the face bangers.",
+ "fixes": [
+  "pick a stronger story with a villain (Nvidia/AMD VRAM pricing) or a known face",
+  "put the 192 MB → 10.6 MB receipt inside a second readable clip over the hardware",
+  "swap the generic Intel logo for real TSNC hero art or a known GPU figure on a dark saturated field"
+ ],
+ "closest_reference": "most like the Nvidia SSD-driver banger (hardware plus number receipt), but weaker: no Jensen-level face, Intel Arc is less iconic, and the take is a mild observation rather than a jab",
+ "refs": 7,
+ "secs": 189.6
+}
