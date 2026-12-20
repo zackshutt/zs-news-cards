@@ -1,6 +1,6 @@
 {
- "at": "2026-12-20T12:22:05+00:00",
- "at_phoenix": "2026-12-20 05:22 MST",
+ "at": "2026-12-20T16:22:06+00:00",
+ "at_phoenix": "2026-12-20 09:22 MST",
  "by": "Voyager-1 webdesk (~/webdesk-src/fbpages.sh)",
  "note": "card_worthy is null: tools/inspo_fb.js has no card-worthy flag of its own; qwen_card_worthy is V1 qwen's call.",
  "pages": [
@@ -8,103 +8,105 @@
    "name": "RammCodes",
    "url": "https://www.facebook.com/rammcodes",
    "posts_read": 22,
-   "median_eng": 312,
+   "median_eng": 239.5,
    "login_wall": false,
    "error": null,
    "standouts": [
     {
      "url": "https://www.facebook.com/rammcodes/posts/pfbid02hQEDZBX13AGts4nMtkL4UW2ZogYnTDPE5arJvem2t7d1AT3xfUSJjx8fXJ5UCwBWl",
      "text_head": "Bruh... mfs are really cooking an entire OS from scratch. \n… See more",
-     "eng": 2425,
-     "multiple_vs_median": 7.77,
+     "eng": 2534,
+     "multiple_vs_median": 10.58,
      "card_worthy": null,
      "qwen_card_worthy": true,
-     "qwen_reason": "Scratch-built OS rivals Windows 11 UI.",
+     "qwen_reason": "Scratch-built OS with Win32 API sparks debate on feasibility.",
      "tags": [
       "OS",
       "Windows",
-      "Open Source"
+      "Linux",
+      "Dev"
      ],
-     "story": "Impossible OS is a 64-bit operating system built from scratch for modern x86-64 hardware.",
+     "story": "Impossible OS is a 64-bit OS built from scratch with a native Win32 API and no Linux kernel.",
      "queued": false,
      "image_url_local_if_any": "file:///desk/fbimg/5f09d4f52a.jpg"
     },
     {
      "url": "https://www.facebook.com/rammcodes/posts/pfbid02cGxZZX8U1tbxQj2UsYufJkQus65taWhpyDV5ahRLDjBH1UzNFCBL31s87FWvLEDZl",
      "text_head": "WAIT, WHAT??... Now you can turn your PC, laptop, tablet, and phone into ONE giant desk? \n… See more",
-     "eng": 1196,
-     "multiple_vs_median": 3.83,
+     "eng": 1469,
+     "multiple_vs_median": 6.13,
      "card_worthy": null,
      "qwen_card_worthy": true,
-     "qwen_reason": "Cross-device control sparks debate over privacy and ecosystem wars.",
+     "qwen_reason": "Cross-device control sparks debate on ecosystem lock-in.",
      "tags": [
       "PC hardware",
       "software",
-      "tech debate"
+      "ecosystem"
      ],
-     "story": "TwinDesk lets users unify PC, Mac, and Android devices into one desktop workspace.",
-     "queued": true,
+     "story": "TwinDesk lets users control Mac, Windows, Linux, and Android devices from one unified interface.",
+     "queued": false,
      "image_url_local_if_any": "file:///desk/fbimg/1806add5d7.jpg"
     },
     {
-     "url": "https://www.facebook.com/rammcodes/posts/pfbid0FhQGvYtdTNefJmKgjiyhfBfpTVf3YkVAQVyJg2hLV9bsnFzQtidryoLLVvdEWEcBl",
+     "url": "https://www.facebook.com/rammcodes/posts/pfbid02KYqz7DpTJrVkrGTFK7J6qLTbMwBVK4pwgxXLqwWJ8VEvi7hwsRtEoYHpNNvHdgkFl",
      "text_head": "What in the actual F*ck??... Someone already cooked a TradingView alternative using Anthropic's new programming language",
-     "eng": 1104,
-     "multiple_vs_median": 3.54,
+     "eng": 1270,
+     "multiple_vs_median": 5.3,
      "card_worthy": null,
      "qwen_card_worthy": false,
-     "qwen_reason": "Trading/finance niche, not PC hardware or gaming.",
+     "qwen_reason": "Trading software is not PC hardware or gaming news.",
      "tags": [
+      "software",
       "trading",
-      "rattle",
       "open-source"
      ],
-     "story": "OpenTick: a lightweight TradingView alternative written in Anthropic's Rattle language.",
-     "queued": true,
-     "image_url_local_if_any": "file:///desk/fbimg/00e4a17de2.jpg"
+     "story": "OpenTick is a lightweight, open-source TradingView alternative written in Anthropic's Rattle language.",
+     "queued": false,
+     "image_url_local_if_any": "file:///desk/fbimg/17f0f8d52e.jpg"
     }
    ]
   },
   {
    "name": "TweakTown",
    "url": "https://www.facebook.com/TweakTown",
-   "posts_read": 26,
-   "median_eng": 33,
+   "posts_read": 27,
+   "median_eng": 25,
    "login_wall": false,
    "error": null,
    "standouts": [
     {
      "url": "https://www.facebook.com/TweakTown#img-936787868_1764195829085245_1904716491241",
      "text_head": "A leaked render points to a Nova Lake-S chip with 28 cores and 144MB of L3 cache. The cache appears integrated into its ",
-     "eng": 410,
-     "multiple_vs_median": 12.42,
+     "eng": 412,
+     "multiple_vs_median": 16.48,
      "card_worthy": null,
      "qwen_card_worthy": true,
-     "qwen_reason": "Intel Nova Lake-S leak sparks cache architecture debate.",
+     "qwen_reason": "Intel Nova Lake-S leak sparks debate on architecture.",
      "tags": [
       "Intel",
       "Nova Lake-S",
       "CPU Leaks",
       "PC Hardware"
      ],
-     "story": "Leaked die shot reveals Intel's 28-core Nova Lake-S processor with 144MB of L3 cache.",
+     "story": "Leaked die image reveals Intel's 28-core Nova Lake-S with 144MB L3 cache.",
      "queued": false,
      "image_url_local_if_any": "file:///desk/fbimg/aa690c9af1.jpg"
     },
     {
      "url": "https://www.facebook.com/TweakTown#img-935727738_1765350242303137_5075402827404",
      "text_head": "StarDeck can switch Stream Deck controls between on-foot, flight, mining and salvage modes as a Star Citizen player's si",
-     "eng": 384,
-     "multiple_vs_median": 11.64,
+     "eng": 397,
+     "multiple_vs_median": 15.88,
      "card_worthy": null,
-     "qwen_card_worthy": false,
-     "qwen_reason": "Niche game plugin, no hardware price or big tech controversy.",
+     "qwen_card_worthy": true,
+     "qwen_reason": "Elgato hardware integration sparks debate over Stream Deck utility.",
      "tags": [
       "Elgato",
       "Star Citizen",
-      "Stream Deck"
+      "Stream Deck",
+      "PC Gaming"
      ],
-     "story": "Elgato releases a Star Citizen plugin for Stream Deck.",
+     "story": "Elgato releases a Star Citizen plugin to display ship telemetry and controls on Stream Deck.",
      "queued": false,
      "image_url_local_if_any": "file:///desk/fbimg/f30b075394.jpg"
     },
@@ -112,13 +114,13 @@
      "url": "https://www.facebook.com/TweakTown#img-937461492_1765547588950069_5789786401631",
      "text_head": "Amazon Prime members can now stream 007 First Light on Luna at no extra cost. The You Only Live Once update is included.",
      "eng": 324,
-     "multiple_vs_median": 9.82,
+     "multiple_vs_median": 12.96,
      "card_worthy": null,
      "qwen_card_worthy": false,
      "qwen_reason": "Movie news, not PC hardware or gaming industry news.",
      "tags": [
       "Amazon Luna",
-      "007 First Light",
+      "007",
       "Streaming"
      ],
      "story": "Amazon Prime members can stream the new James Bond movie on Luna for free.",
@@ -130,62 +132,62 @@
   {
    "name": "VideoCardz",
    "url": "https://www.facebook.com/VideoCardz/",
-   "posts_read": 29,
-   "median_eng": 28,
+   "posts_read": 30,
+   "median_eng": 25.5,
    "login_wall": false,
    "error": null,
    "standouts": [
     {
-     "url": "https://www.facebook.com/VideoCardz/posts/pfbid0EpWYY7BeqaL1QUuhHA14ynqXALKpJmiBTnZ68DfQj8LkQi7gU1GjNNt4SW8ri7t2l",
-     "text_head": "Sony CEO says there is no need to rush PlayStation 6 launch \nhttps://videocardz.com/.../sony-ceo-says-there-is-no-need..",
-     "eng": 1349,
-     "multiple_vs_median": 48.18,
-     "card_worthy": null,
-     "qwen_card_worthy": true,
-     "qwen_reason": "Sony delays PS6, sparking console war debates.",
-     "tags": [
-      "PS6",
-      "Sony",
-      "Console Wars"
-     ],
-     "story": "Sony CEO Hiroki Totoki says no rush for PlayStation 6 launch.",
-     "queued": false,
-     "image_url_local_if_any": "file:///desk/fbimg/a024fd35e2.jpg"
-    },
-    {
      "url": "https://www.facebook.com/VideoCardz/posts/pfbid02wyJ9hRf4mC7TeUdJfeLQdRBj8oQ9ShAuYSyYC5PDu3h7DuG8fnhDh8arKUWSeobgl",
      "text_head": "NVIDIA PhysX mod adds multithreaded CPU support, can outperform GPU acceleration \nhttps://videocardz.com/.../nvidia-phys",
-     "eng": 342,
-     "multiple_vs_median": 12.21,
+     "eng": 344,
+     "multiple_vs_median": 13.49,
      "card_worthy": null,
      "qwen_card_worthy": true,
-     "qwen_reason": "Modder beats Nvidia PhysX with CPU, sparks debate.",
+     "qwen_reason": "AMD fans will argue CPU physics beats Nvidia GPU reliance.",
      "tags": [
       "Nvidia",
+      "AMD",
       "PhysX",
-      "PC Gaming",
-      "Modding"
+      "PC Gaming"
      ],
-     "story": "UnhobbleX mod bypasses Nvidia PhysX, achieving 200 FPS on CPU vs 15 FPS on GPU.",
+     "story": "Mod enables multithreaded CPU physics, outperforming Nvidia GPU acceleration.",
      "queued": false,
      "image_url_local_if_any": "file:///desk/fbimg/d4f755cff8.jpg"
     },
     {
+     "url": "https://www.facebook.com/VideoCardz/posts/pfbid02zjWQGjrSgK1Qfh9TsaHJm4yd9R5Xb7nGi2euLCA1ExcBWDqi4Hqr1mZrWBRqpbYPl",
+     "text_head": "Japanese retailer responds to rumored January Radeon RX 9000 price hikes by slashing prices, RX 9060 XT 16GB for just $2",
+     "eng": 311,
+     "multiple_vs_median": 12.2,
+     "card_worthy": null,
+     "qwen_card_worthy": false,
+     "qwen_reason": "RX 9000 series does not exist; story is fake news.",
+     "tags": [
+      "fake news",
+      "AMD",
+      "PC hardware"
+     ],
+     "story": "A Japanese retailer is selling non-existent 'RX 9000' graphics cards.",
+     "queued": true,
+     "image_url_local_if_any": "file:///desk/fbimg/fae6ac7aec.jpg"
+    },
+    {
      "url": "https://www.facebook.com/VideoCardz/posts/pfbid02McsFoxGmaypDW1VwURei94asYHCFYSpFEYkrLzkGFm11UNJCH2xPv4NJCZ9NuZLrl",
      "text_head": "Gigabyte officially relaunches GeForce RTX 3070 Ti Gaming OC with GA102 GPU \nhttps://videocardz.com/.../gigabyte-officia",
-     "eng": 193,
-     "multiple_vs_median": 6.89,
+     "eng": 208,
+     "multiple_vs_median": 8.16,
      "card_worthy": null,
      "qwen_card_worthy": true,
-     "qwen_reason": "GA102 GPU in 3070 Ti sparks massive community outrage.",
+     "qwen_reason": "GA102 RTX 3070 Ti is a massive, controversial rebrand.",
      "tags": [
-      "Gigabyte",
       "RTX 3070 Ti",
       "GA102",
+      "Gigabyte",
       "PC Hardware"
      ],
-     "story": "Gigabyte relaunches RTX 3070 Ti Gaming OC with a GA102 chip.",
-     "queued": true,
+     "story": "Gigabyte releases an RTX 3070 Ti with the flagship GA102 chip.",
+     "queued": false,
      "image_url_local_if_any": "file:///desk/fbimg/6d6b0d2bbf.jpg"
     }
    ]
@@ -193,27 +195,27 @@
   {
    "name": "UFD Tech",
    "url": "https://www.facebook.com/UFDTech",
-   "posts_read": 6,
-   "median_eng": 5.5,
+   "posts_read": 4,
+   "median_eng": 6,
    "login_wall": false,
    "error": null,
    "standouts": [
     {
-     "url": "https://www.facebook.com/UFDTech/posts/pfbid0yhSdmG1TfoF7RmLiaVC5qTjQNft1ZhjmX746HXcEtzsiV6E4fSiScr51m6KWL17ol",
+     "url": "https://www.facebook.com/UFDTech/posts/pfbid033YtLwvwHXArgMHE1oXf5ixNhakz3P8G83CbVXY2CkgpWWQDhPc7CxBqTyz6vztQvl",
      "text_head": "The biggest tech reviewer has picked his winner. What do you think?… See more",
-     "eng": 155,
-     "multiple_vs_median": 28.18,
+     "eng": 158,
+     "multiple_vs_median": 26.33,
      "card_worthy": null,
      "qwen_card_worthy": false,
-     "qwen_reason": "Mobile phone news, not PC hardware or gaming.",
+     "qwen_reason": "Mobile phone reviews fall outside PC hardware and gaming lane.",
      "tags": [
-      "mobile",
       "MKBHD",
-      "Apple"
+      "Apple",
+      "Mobile"
      ],
-     "story": "MKBHD named the iPhone Duo his top phone of 2026.",
-     "queued": true,
-     "image_url_local_if_any": "file:///desk/fbimg/d079e731f1.jpg"
+     "story": "Marques Brownridge names iPhone Duo his top phone of 2026.",
+     "queued": false,
+     "image_url_local_if_any": "file:///desk/fbimg/76251e9155.jpg"
     }
    ]
   },
@@ -221,15 +223,15 @@
    "name": "Meme Extreme",
    "url": "https://www.facebook.com/memeextremeofficial",
    "posts_read": 21,
-   "median_eng": 245,
+   "median_eng": 246,
    "login_wall": false,
    "error": null,
    "standouts": [
     {
      "url": "https://www.facebook.com/memeextremeofficial/posts/pfbid0NvzF6SDr6NCQES8Aew3PktToieSV78xKBJyWQaR3bpAZQb9LJmUQspUqzumU1UbEl",
      "text_head": "Cheryl Stern has played through the GTA 6 mission featuring her character Peggy and ended up stealing her own mobility s",
-     "eng": 96658,
-     "multiple_vs_median": 394.52,
+     "eng": 96660,
+     "multiple_vs_median": 392.93,
      "card_worthy": null,
      "qwen_card_worthy": false,
      "qwen_reason": "Celebrity news, not hardware or industry news.",
@@ -245,35 +247,35 @@
     {
      "url": "https://www.facebook.com/memeextremeofficial/posts/pfbid0313CYHa7w5Pm3UcL83y2M715Z2JH8FhbhUxtFz8EptS3dSo2F6CKowiEFEe6UsY98l",
      "text_head": "Since appearing as Cal Hampton in GTA 6, Bobby Moynihan has revealed that fans have been asking him to attend barbecues ",
-     "eng": 28916,
-     "multiple_vs_median": 118.02,
+     "eng": 30802,
+     "multiple_vs_median": 125.21,
      "card_worthy": null,
      "qwen_card_worthy": false,
-     "qwen_reason": "Celebrity news, not PC hardware or tech industry news.",
+     "qwen_reason": "Celebrity gossip, not PC hardware or tech news.",
      "tags": [
       "GTA 6",
       "Bobby Moynihan",
       "Celebrity"
      ],
-     "story": "GTA 6 actor Bobby Moynihan invited to real-life barbecues by fans.",
+     "story": "GTA 6 actor Bobby Moynihan says fans invite him to real-life barbecues.",
      "queued": false,
      "image_url_local_if_any": "file:///desk/fbimg/bf3dce6164.jpg"
     },
     {
      "url": "https://www.facebook.com/memeextremeofficial/posts/pfbid0RhxqMAheWST4VkNh2qpJM3LhQSmWvBip9AatjZtbk6D7v2rjTrHGZyGzDuHHAyMWl",
      "text_head": "GTA 6 actress Manni L. Perez called out the use of AI in gaming during her winning speech at The Game Awards \n… See more",
-     "eng": 7339,
-     "multiple_vs_median": 29.96,
+     "eng": 7343,
+     "multiple_vs_median": 29.85,
      "card_worthy": null,
      "qwen_card_worthy": true,
-     "qwen_reason": "AI in gaming debate hits GTA 6 and Epic Games execs.",
+     "qwen_reason": "AI in gaming debate hits PC hardware and industry news.",
      "tags": [
       "GTA 6",
       "AI",
-      "Epic Games",
-      "Game Awards"
+      "Game Awards",
+      "Epic Games"
      ],
-     "story": "GTA 6 actress Manni L. Perez criticizes AI use at The Game Awards.",
+     "story": "GTA 6 actress criticizes AI use while an Epic exec claims AI could make a similar game quickly.",
      "queued": false,
      "image_url_local_if_any": "file:///desk/fbimg/6f4d8f1073.jpg"
     }
@@ -283,25 +285,23 @@
    "name": "eTeknix.com",
    "url": "https://www.facebook.com/eTeknix",
    "posts_read": 24,
-   "median_eng": 11.5,
+   "median_eng": 11,
    "login_wall": false,
    "error": null,
    "standouts": [
     {
      "url": "https://www.facebook.com/eTeknix#img-937277891_1946000736761918_7836802155609",
      "text_head": "Microsoft Recommends Reinstalling Windows 11 for Error 0x800f081f \n… See more",
-     "eng": 558,
-     "multiple_vs_median": 48.52,
+     "eng": 567,
+     "multiple_vs_median": 51.55,
      "card_worthy": null,
-     "qwen_card_worthy": true,
-     "qwen_reason": "Microsoft's fix is a nuclear option, sparking immediate user frustration.",
+     "qwen_card_worthy": false,
+     "qwen_reason": "Niche error code, not a major company controversy.",
      "tags": [
-      "Microsoft",
       "Windows 11",
-      "Tech Support",
-      "User Experience"
+      "Microsoft"
      ],
-     "story": "Microsoft's solution for a specific Windows 11 error is a full reinstall, angering users.",
+     "story": "Microsoft suggests reinstalling Windows 11 to fix error 0x800f081f.",
      "queued": false,
      "image_url_local_if_any": "file:///desk/fbimg/1bf10db566.jpg"
     },
@@ -309,16 +309,16 @@
      "url": "https://www.facebook.com/eTeknix#img-937525962_1043452894711719_6150325574046",
      "text_head": "Saros Has Sold Fewer Than 600,000 Copies in Eight Months \n… See more",
      "eng": 231,
-     "multiple_vs_median": 20.09,
+     "multiple_vs_median": 21.0,
      "card_worthy": null,
      "qwen_card_worthy": true,
-     "qwen_reason": "Game sales flop sparks debate on pricing and value.",
+     "qwen_reason": "PC gaming sales flop sparks debate on game quality.",
      "tags": [
-      "gaming",
-      "sales",
-      "controversy"
+      "PC Gaming",
+      "Sales",
+      "Saros"
      ],
-     "story": "Saros game sales underperform with fewer than 600k copies sold.",
+     "story": "Saros game sales underperform with fewer than 600k copies sold in eight months.",
      "queued": false,
      "image_url_local_if_any": "file:///desk/fbimg/3c7da1a9a1.jpg"
     }
@@ -328,41 +328,41 @@
    "name": "It's FOSS",
    "url": "https://www.facebook.com/itsfoss",
    "posts_read": 20,
-   "median_eng": 580,
+   "median_eng": 530.5,
    "login_wall": false,
    "error": null,
    "standouts": [
     {
      "url": "https://www.facebook.com/itsfoss/posts/pfbid0dwPi3hTdCSN7tCQLwbk7vSGP9mRggivWvbUXYDpBBnWVyNfeZtMnGNBeS4jeUaG8l",
      "text_head": "Is this the beginning of the end for VirtualBox? \n… See more",
-     "eng": 3878,
-     "multiple_vs_median": 6.69,
+     "eng": 3879,
+     "multiple_vs_median": 7.31,
      "card_worthy": null,
      "qwen_card_worthy": false,
-     "qwen_reason": "VirtualBox is Linux software, not PC hardware or gaming news.",
+     "qwen_reason": "VirtualBox is not PC hardware or console gaming news.",
      "tags": [
-      "Linux",
-      "VirtualBox",
-      "Software"
+      "virtualbox",
+      "linux"
      ],
-     "story": "VirtualBox development slows and key engineers leave, putting its future in doubt.",
+     "story": "VirtualBox development slows as key engineers leave.",
      "queued": false,
      "image_url_local_if_any": "file:///desk/fbimg/ee253479a1.jpg"
     },
     {
      "url": "https://www.facebook.com/itsfoss/posts/pfbid023UdNVFQEkDuzvgMgSKeq6bnyeT93ntQFf5coppnDUV2pxiVUHeikWAtrnxgRaZ39l",
      "text_head": "Remember when you actually owned your movies and music? \n… See more",
-     "eng": 2839,
-     "multiple_vs_median": 4.89,
+     "eng": 2841,
+     "multiple_vs_median": 5.36,
      "card_worthy": null,
      "qwen_card_worthy": true,
-     "qwen_reason": "Ties streaming costs to physical media resale value.",
+     "qwen_reason": "Ownership vs streaming debate fits hardware/lifestyle lane perfectly.",
      "tags": [
-      "streaming",
       "physical media",
-      "consumer rights"
+      "streaming",
+      "ownership",
+      "gen z"
      ],
-     "story": "Gen Z is buying physical media again due to rising streaming costs.",
+     "story": "Gen Z is buying physical media again due to streaming costs and desire for ownership.",
      "queued": false,
      "image_url_local_if_any": "file:///desk/fbimg/617fe80ccc.jpg"
     },
@@ -370,17 +370,17 @@
      "url": "https://www.facebook.com/itsfoss/posts/pfbid0E2eDCDqQm5UZbpiUnfPNqVFh9pvXvz7sdBnVSUCdovN53d2ewAEVoHfo5gExXEx4l",
      "text_head": "Linus Torvalds has released Linux 7.4-rc7, with the stable Linux 7.4 kernel still on track for a December 20 release.… S",
      "eng": 2738,
-     "multiple_vs_median": 4.72,
+     "multiple_vs_median": 5.16,
      "card_worthy": null,
      "qwen_card_worthy": true,
-     "qwen_reason": "Torvalds' anti-AI stance sparks intense developer debate.",
+     "qwen_reason": "Torvalds' anti-AI stance sparks massive debate among PC enthusiasts.",
      "tags": [
       "Linux",
       "Linus Torvalds",
       "AI",
-      "Open Source"
+      "PC Gaming"
      ],
-     "story": "Linus Torvalds releases Linux 7.4-rc7 and tells devs to ignore AI noise.",
+     "story": "Linux creator Linus Torvalds releases kernel update while telling developers to ignore AI noise.",
      "queued": false,
      "image_url_local_if_any": "file:///desk/fbimg/759731a820.jpg"
     }
@@ -389,26 +389,26 @@
   {
    "name": "Dexerto",
    "url": "https://www.facebook.com/Dexerto",
-   "posts_read": 25,
-   "median_eng": 295,
+   "posts_read": 26,
+   "median_eng": 292,
    "login_wall": false,
    "error": null,
    "standouts": [
     {
      "url": "https://www.facebook.com/Dexerto#img-974506136_1481898290110573_5673260713748",
      "text_head": "A free browser extension completely removes AI-generated summaries from Google and Bing search results… See more",
-     "eng": 3145,
-     "multiple_vs_median": 10.66,
+     "eng": 3252,
+     "multiple_vs_median": 11.14,
      "card_worthy": null,
      "qwen_card_worthy": true,
-     "qwen_reason": "AI search summaries spark massive user debate.",
+     "qwen_reason": "AI search backlash is a major topic for PC gamers.",
      "tags": [
       "AI",
       "Google",
       "Bing",
       "Privacy"
      ],
-     "story": "Browser extension blocks AI summaries in Google and Bing.",
+     "story": "Browser extension removes AI summaries from Google and Bing search results.",
      "queued": false,
      "image_url_local_if_any": "file:///desk/fbimg/74dc9a5670.jpg"
     },
@@ -416,24 +416,25 @@
      "url": "https://www.facebook.com/Dexerto#img-972154348_1846879889917830_1225039145726",
      "text_head": "Twitch’s incoming CEO says he’ll donate his stream earnings to charities and small streamers… See more",
      "eng": 2367,
-     "multiple_vs_median": 8.02,
+     "multiple_vs_median": 8.11,
      "card_worthy": null,
      "qwen_card_worthy": true,
-     "qwen_reason": "Twitch leadership controversy sparks debate on streamer pay.",
+     "qwen_reason": "Twitch leadership controversy sparks debate on streamer monetization.",
      "tags": [
       "Twitch",
-      "Gaming",
+      "Streaming",
+      "Business",
       "Controversy"
      ],
-     "story": "Incoming Twitch CEO pledges to donate his salary to charity and small streamers.",
+     "story": "Twitch's incoming CEO pledges to donate his salary to charities and small streamers.",
      "queued": false,
      "image_url_local_if_any": "file:///desk/fbimg/ce8fd51488.jpg"
     },
     {
      "url": "https://www.facebook.com/Dexerto#img-938821953_1199634582420924_8962392193082",
      "text_head": "Asmongold showed what his house looks like after two days of professional cleaning… See more",
-     "eng": 1235,
-     "multiple_vs_median": 4.19,
+     "eng": 1268,
+     "multiple_vs_median": 4.34,
      "card_worthy": null,
      "qwen_card_worthy": false,
      "qwen_reason": "Celebrity gossip, not PC hardware or tech news.",
@@ -441,7 +442,7 @@
       "Asmongold",
       "Celebrity"
      ],
-     "story": "Asmongold's house after professional cleaning.",
+     "story": "Asmongold's house cleaning and personal life.",
      "queued": false,
      "image_url_local_if_any": "file:///desk/fbimg/18829d14f8.jpg"
     }
@@ -451,119 +452,121 @@
    "name": "IGN",
    "url": "https://www.facebook.com/ign",
    "posts_read": 27,
-   "median_eng": 344,
+   "median_eng": 414,
    "login_wall": false,
    "error": null,
    "standouts": [
     {
      "url": "https://www.facebook.com/ign#img-962624449_2076010329755249_2373469743534",
      "text_head": "Nintendo has announced a Direct that will feature \"a first look at the world of The Legend of Zelda brought to life in a",
-     "eng": 2549,
-     "multiple_vs_median": 7.41,
+     "eng": 2770,
+     "multiple_vs_median": 6.69,
      "card_worthy": null,
      "qwen_card_worthy": false,
-     "qwen_reason": "Movie news, not hardware or tech company news.",
+     "qwen_reason": "Movie news, not hardware or PC gaming.",
      "tags": [
-      "Zelda",
       "Nintendo",
-      "Live-Action"
+      "Zelda",
+      "Live Action"
      ],
-     "story": "Nintendo announces a live-action Zelda Direct event.",
+     "story": "Nintendo announces a Direct for a live-action Zelda film.",
      "queued": false,
      "image_url_local_if_any": "file:///desk/fbimg/2c6e9c0d71.jpg"
     },
     {
      "url": "https://www.facebook.com/ign#img-972154174_1170377825764500_3202052990911",
      "text_head": "Marvel Cinematic Universe star Samuel L. Jackson has said that he is just as confused about Marvel leaving Nick Fury out",
-     "eng": 1837,
-     "multiple_vs_median": 5.34,
+     "eng": 2419,
+     "multiple_vs_median": 5.84,
      "card_worthy": null,
      "qwen_card_worthy": false,
-     "qwen_reason": "Celebrity and movie news, not PC hardware or tech.",
+     "qwen_reason": "Purely celebrity and movie news, not PC hardware or tech.",
      "tags": [
-      "Marvel",
-      "Samuel L. Jackson",
-      "Nick Fury"
+      "celebrity",
+      "marvel",
+      "movies"
      ],
-     "story": "Samuel L. Jackson expresses confusion over Nick Fury's absence in recent Avengers films.",
-     "queued": true,
+     "story": "Samuel L. Jackson confused about Nick Fury's absence in recent Avengers films.",
+     "queued": false,
      "image_url_local_if_any": "file:///desk/fbimg/20b5906dca.jpg"
     },
     {
-     "url": "https://www.facebook.com/ign#img-938189247_2166906444190959_8756636120400",
-     "text_head": "In Avengers: Doomsday, some of the characters are pretty useful. And some... not useful at all! Link in the comments for",
-     "eng": 1534,
-     "multiple_vs_median": 4.46,
+     "url": "https://www.facebook.com/ign#img-939743238_1953824335781134_6071493889128",
+     "text_head": "Sales for vinyl records, CDs, and DVDs are on the rise — a trend that’s making gamers give Sony some side-eye amid the c",
+     "eng": 1736,
+     "multiple_vs_median": 4.19,
      "card_worthy": null,
      "qwen_card_worthy": false,
-     "qwen_reason": "Movie news, not PC hardware or tech news.",
+     "qwen_reason": "Unverified rumor about 2028 console plans.",
      "tags": [
-      "Marvel",
-      "Movies"
+      "Rumor",
+      "PlayStation",
+      "Physical Media"
      ],
-     "story": "Ranking Avengers: Doomsday characters by usefulness.",
-     "queued": true,
-     "image_url_local_if_any": "file:///desk/fbimg/b41dcceaf1.jpg"
+     "story": "Unconfirmed claim that PlayStation will remove disc drives by 2028.",
+     "queued": false,
+     "image_url_local_if_any": "file:///desk/fbimg/f0646b933d.jpg"
     }
    ]
   },
   {
    "name": "PC Gamer",
    "url": "https://www.facebook.com/pcgamermagazine",
-   "posts_read": 23,
-   "median_eng": 30,
+   "posts_read": 24,
+   "median_eng": 29,
    "login_wall": false,
    "error": null,
    "standouts": [
     {
-     "url": "https://www.facebook.com/pcgamermagazine#img-939743128_1642616270518488_8786347384785",
-     "text_head": "The Witcher 4 won't ignore the The Witcher 3's multiple endings | News… See more",
-     "eng": 595,
-     "multiple_vs_median": 19.83,
-     "card_worthy": null,
-     "qwen_card_worthy": true,
-     "qwen_reason": "Gaming news sparking debate on narrative choices.",
-     "tags": [
-      "Witcher 4",
-      "CD Projekt Red",
-      "Gaming News"
-     ],
-     "story": "Witcher 4 will not ignore The Witcher 3's multiple endings.",
-     "queued": false,
-     "image_url_local_if_any": "file:///desk/fbimg/b6038df711.jpg"
-    },
-    {
      "url": "https://www.facebook.com/pcgamermagazine#img-961468051_1537099608284514_2809414824699",
      "text_head": "Doom's game director thinks there's still potential in the series' current design philosophy: 'There's definitely anothe",
-     "eng": 538,
-     "multiple_vs_median": 17.93,
+     "eng": 597,
+     "multiple_vs_median": 20.59,
      "card_worthy": null,
      "qwen_card_worthy": false,
-     "qwen_reason": "Pure game news, no hardware or tech industry angle.",
+     "qwen_reason": "Game design opinion, not a hardware or tech news event.",
      "tags": [
       "Doom",
-      "Game Design"
+      "Game Design",
+      "Bethesda"
      ],
-     "story": "Doom game director confirms potential for more sequels.",
-     "queued": true,
+     "story": "Doom's game director believes the current design philosophy has potential for more sequels.",
+     "queued": false,
      "image_url_local_if_any": "file:///desk/fbimg/eb3c493133.jpg"
     },
     {
      "url": "https://www.facebook.com/pcgamermagazine/posts/pfbid0Q4jQ7Cw58WehpzDspCiMimtPP5ssaNCus2DWSQ8qKBNVQ7fko3jK4afPavezt2v3l",
      "text_head": "'We messed something up,' Epic says, as it removes Palworld from its store just 3 days after launch and cancels a planne",
-     "eng": 519,
-     "multiple_vs_median": 17.3,
+     "eng": 520,
+     "multiple_vs_median": 17.93,
+     "card_worthy": null,
+     "qwen_card_worthy": false,
+     "qwen_reason": "Story is about Epic Games, not PC hardware or Nvidia/AMD/Intel.",
+     "tags": [
+      "Epic Games",
+      "Palworld",
+      "Fortnite"
+     ],
+     "story": "Epic removes Palworld and cancels Fortnite crossover.",
+     "queued": false,
+     "image_url_local_if_any": "file:///desk/fbimg/a3fbfe5600.jpg"
+    },
+    {
+     "url": "https://www.facebook.com/pcgamermagazine/posts/pfbid02WxmVHbGUA83BUCbsvsqfdFZr9Jz3kBUP7UuyfwLX3x6U6H6YSb9R5BYoEdERnZ4el",
+     "text_head": "Steam won't allow third-party events to fill in for the cancelled Next Fest because of the same 'build review process an",
+     "eng": 514,
+     "multiple_vs_median": 17.72,
      "card_worthy": null,
      "qwen_card_worthy": true,
-     "qwen_reason": "Epic removing Palworld sparks debate on censorship and IP.",
+     "qwen_reason": "Steam's gatekeeping sparks debate on indie dev access.",
      "tags": [
-      "Palworld",
-      "Epic Games",
-      "PC Gaming"
+      "Steam",
+      "Indie Games",
+      "Valve"
      ],
-     "story": "Epic removes Palworld from store and cancels Fortnite collab.",
+     "story": "Steam blocks third-party events from replacing Next Fest due to review backlog.",
      "queued": true,
-     "image_url_local_if_any": "file:///desk/fbimg/a3fbfe5600.jpg"
+     "image_url_local_if_any": "file:///desk/fbimg/ad5c606921.jpg"
     }
    ]
   },
@@ -571,7 +574,7 @@
    "name": "Tom's Hardware",
    "url": "https://www.facebook.com/tomshardware",
    "posts_read": 26,
-   "median_eng": 11,
+   "median_eng": 6,
    "login_wall": false,
    "error": null,
    "standouts": []
@@ -580,60 +583,59 @@
    "name": "Wccftech",
    "url": "https://www.facebook.com/wccftech",
    "posts_read": 26,
-   "median_eng": 737,
+   "median_eng": 739,
    "login_wall": false,
    "error": null,
    "standouts": [
     {
      "url": "https://www.facebook.com/wccftech#img-939709501_2229085631011084_4651214536878",
      "text_head": "God of War Laufey is estimated to be the most pre-ordered PS5 game of 2027, generating around $20 million in pre-orders.",
-     "eng": 11332,
-     "multiple_vs_median": 15.38,
+     "eng": 12891,
+     "multiple_vs_median": 17.44,
      "card_worthy": null,
      "qwen_card_worthy": true,
-     "qwen_reason": "Pre-order controversy and Kratos absence spark debate.",
+     "qwen_reason": "High engagement potential on Kratos absence and Sony's marketing.",
      "tags": [
-      "God of War",
       "PS5",
-      "Pre-orders",
-      "Kratos"
+      "God of War",
+      "Pre-orders"
      ],
-     "story": "God of War: The Flame and the Forge leads PS5 pre-orders despite fan backlash over Kratos' absence.",
+     "story": "God of War: The Deceiver is the top PS5 pre-order of 2027 despite fan backlash over Kratos' absence.",
      "queued": false,
      "image_url_local_if_any": "file:///desk/fbimg/43815e5db5.jpg"
     },
     {
      "url": "https://www.facebook.com/wccftech#img-938104560_1522776396443488_1957256519662",
      "text_head": "An independent developer has released an intriguing open-source utility called UnhobbleX, which addresses one of the big",
-     "eng": 5795,
-     "multiple_vs_median": 7.86,
+     "eng": 5797,
+     "multiple_vs_median": 7.84,
      "card_worthy": null,
      "qwen_card_worthy": true,
-     "qwen_reason": "UnhobbleX fixes Nvidia PhysX CPU bottleneck, boosting FPS.",
+     "qwen_reason": "Fixes Nvidia's CPU bottleneck, beating GPU PhysX.",
      "tags": [
       "Nvidia",
       "PhysX",
-      "UnhobbleX",
-      "PC Gaming"
+      "Open Source",
+      "Performance"
      ],
-     "story": "Open-source tool UnhobbleX fixes Nvidia PhysX CPU bottleneck, boosting FPS from 15 to 200.",
+     "story": "UnhobbleX bypasses Nvidia's legacy PhysX CPU bottleneck to deliver massive FPS gains.",
      "queued": false,
      "image_url_local_if_any": "file:///desk/fbimg/8e89438fbd.jpg"
     },
     {
      "url": "https://www.facebook.com/wccftech#img-972103531_2645734732562019_1925787539749",
      "text_head": "Sony CEO Hiroki Totoki suggests the PS6 isn't coming anytime soon, stating that the company is in no hurry to push the g",
-     "eng": 4777,
-     "multiple_vs_median": 6.48,
+     "eng": 4779,
+     "multiple_vs_median": 6.47,
      "card_worthy": null,
-     "qwen_card_worthy": true,
-     "qwen_reason": "Sony delays PS6, sparking console upgrade debate.",
+     "qwen_card_worthy": false,
+     "qwen_reason": "Unverified rumor; no official statement exists yet.",
      "tags": [
       "PS6",
       "Sony",
-      "Gaming"
+      "Rumor"
      ],
-     "story": "Sony CEO Hiroki Totoki hints PS6 launch is delayed, citing no need for aggressive generational transition.",
+     "story": "Unverified claim that Sony CEO Hiroki Totoki delayed PS6 release.",
      "queued": false,
      "image_url_local_if_any": "file:///desk/fbimg/2ed5ae8670.jpg"
     }
@@ -651,16 +653,16 @@
   {
    "name": "The Verge",
    "url": "https://www.facebook.com/verge",
-   "posts_read": 23,
-   "median_eng": 9,
+   "posts_read": 20,
+   "median_eng": 14,
    "login_wall": false,
    "error": null,
    "standouts": [
     {
      "url": "https://www.facebook.com/verge#img-938575549_1555059243150210_2689411725430",
      "text_head": "From guessing PINs and reading lips to reconstructing shredded documents and deciphering handwriting from the movement o",
-     "eng": 7829,
-     "multiple_vs_median": 869.89,
+     "eng": 7942,
+     "multiple_vs_median": 567.29,
      "card_worthy": null,
      "qwen_card_worthy": true,
      "qwen_reason": "AI surveillance tech sparks privacy debate.",
@@ -676,8 +678,8 @@
     {
      "url": "https://www.facebook.com/verge#img-961468108_1555201796469288_3313628170799",
      "text_head": "With each of his previous Dune films, Denis Villeneuve managed to realize Frank Herbert’s fantastical world of spice-fue",
-     "eng": 1000,
-     "multiple_vs_median": 111.11,
+     "eng": 1037,
+     "multiple_vs_median": 74.07,
      "card_worthy": null,
      "qwen_card_worthy": false,
      "qwen_reason": "Movie review, not PC hardware or tech news.",
@@ -685,7 +687,7 @@
       "movies",
       "dune"
      ],
-     "story": "Review of Dune: Part Three's conclusion.",
+     "story": "The Verge reviews Dune: Part Three as a breathtaking conclusion to the trilogy.",
      "queued": false,
      "image_url_local_if_any": "file:///desk/fbimg/c2f1c68e5f.jpg"
     }
@@ -694,61 +696,59 @@
   {
    "name": "Kotaku",
    "url": "https://www.facebook.com/kotaku",
-   "posts_read": 24,
-   "median_eng": 96.5,
+   "posts_read": 25,
+   "median_eng": 90,
    "login_wall": false,
    "error": null,
    "standouts": [
     {
      "url": "https://www.facebook.com/kotaku#img-937291337_1518232340178372_3150996082696",
      "text_head": "GTA 6′s Unofficial PC Ports Already Have Mods Adding Home Ownership, Star Wars Vehicles, And More ",
-     "eng": 11962,
-     "multiple_vs_median": 123.96,
+     "eng": 12075,
+     "multiple_vs_median": 134.17,
      "card_worthy": null,
      "qwen_card_worthy": false,
-     "qwen_reason": "Not real news; GTA 6 is not yet released.",
+     "qwen_reason": "Unreleased game mods are not real news.",
      "tags": [
-      "gaming",
-      "pc",
-      "mods"
+      "GTA 6",
+      "PC Gaming",
+      "Mods"
      ],
-     "story": "Fake news about GTA 6 mods.",
+     "story": "Mods for an unofficial GTA 6 PC port add Star Wars vehicles.",
      "queued": false,
      "image_url_local_if_any": "file:///desk/fbimg/ffdf711df9.jpg"
     },
     {
      "url": "https://www.facebook.com/kotaku#img-936735140_1519295240072082_8012616208440",
      "text_head": "Long-Rumored, Extra-Violent Assembly Cut Of Gremlins Leaks Online ",
-     "eng": 1384,
-     "multiple_vs_median": 14.34,
+     "eng": 1523,
+     "multiple_vs_median": 16.92,
      "card_worthy": null,
      "qwen_card_worthy": false,
-     "qwen_reason": "Movie news, not PC hardware or gaming.",
+     "qwen_reason": "Movie news, not PC hardware or tech industry news.",
      "tags": [
-      "movies",
-      "gremlins"
+      "movies"
      ],
-     "story": "Leaked violent assembly cut of Gremlins found online.",
+     "story": "A leaked violent assembly cut of the movie Gremlins has surfaced online.",
      "queued": false,
      "image_url_local_if_any": "file:///desk/fbimg/14e8370070.jpg"
     },
     {
-     "url": "https://www.facebook.com/kotaku/posts/pfbid02K7WRry5e5uqcHQajJQQBFVCqLRxGAGLA6mUXeZsW3wK2Am6b1jQKcJhwM1jJ7rLel",
-     "text_head": "A PS1 RPG Classic Has Mysteriously Appeared On Steam And Everyone’s Worried It’s A Rogue AI Port \n https://l.kotaku.com/",
-     "eng": 1067,
-     "multiple_vs_median": 11.06,
+     "url": "https://www.facebook.com/kotaku#img-937584076_1518662603468679_3094486953774",
+     "text_head": "World Of Warcraft: Forever – One Month Later ",
+     "eng": 847,
+     "multiple_vs_median": 9.41,
      "card_worthy": null,
-     "qwen_card_worthy": true,
-     "qwen_reason": "Steam piracy and AI port paranoia drive massive PC gaming debate.",
+     "qwen_card_worthy": false,
+     "qwen_reason": "Not real news; appears to be a meme or satire.",
      "tags": [
-      "Steam",
-      "AI",
-      "PS1",
-      "Piracy"
+      "World of Warcraft",
+      "gaming",
+      "meme"
      ],
-     "story": "A PS1 RPG mysteriously appeared on Steam, sparking fears it is a rogue AI-generated port.",
+     "story": "A satirical post about World of Warcraft being 'forever' one month later.",
      "queued": false,
-     "image_url_local_if_any": "file:///desk/fbimg/ca7db25d6e.jpg"
+     "image_url_local_if_any": "file:///desk/fbimg/06090655f2.jpg"
     }
    ]
   }
@@ -758,82 +758,28 @@
   "pages_read": 15,
   "posts_read": 348,
   "standouts": 35,
-  "newly_queued": 8,
-  "qwen_card_worthy": 20,
+  "newly_queued": 2,
+  "qwen_card_worthy": 16,
   "login_wall": false
  },
  "newly_queued": [
   {
-   "id": "1806add5d7",
-   "page": "RammCodes",
-   "url": "https://www.facebook.com/rammcodes/posts/pfbid02cGxZZX8U1tbxQj2UsYufJkQus65taWhpyDV5ahRLDjBH1UzNFCBL31s87FWvLEDZl",
-   "eng": 1196,
-   "ratio": 3.83,
-   "qwen_card_worthy": true,
-   "story": "TwinDesk lets users unify PC, Mac, and Android devices into one desktop workspace."
-  },
-  {
-   "id": "00e4a17de2",
-   "page": "RammCodes",
-   "url": "https://www.facebook.com/rammcodes/posts/pfbid0FhQGvYtdTNefJmKgjiyhfBfpTVf3YkVAQVyJg2hLV9bsnFzQtidryoLLVvdEWEcBl",
-   "eng": 1104,
-   "ratio": 3.54,
-   "qwen_card_worthy": false,
-   "story": "OpenTick: a lightweight TradingView alternative written in Anthropic's Rattle language."
-  },
-  {
-   "id": "6d6b0d2bbf",
+   "id": "fae6ac7aec",
    "page": "VideoCardz",
-   "url": "https://www.facebook.com/VideoCardz/posts/pfbid02McsFoxGmaypDW1VwURei94asYHCFYSpFEYkrLzkGFm11UNJCH2xPv4NJCZ9NuZLrl",
-   "eng": 193,
-   "ratio": 6.89,
-   "qwen_card_worthy": true,
-   "story": "Gigabyte relaunches RTX 3070 Ti Gaming OC with a GA102 chip."
-  },
-  {
-   "id": "d079e731f1",
-   "page": "UFD Tech",
-   "url": "https://www.facebook.com/UFDTech/posts/pfbid0yhSdmG1TfoF7RmLiaVC5qTjQNft1ZhjmX746HXcEtzsiV6E4fSiScr51m6KWL17ol",
-   "eng": 155,
-   "ratio": 28.18,
+   "url": "https://www.facebook.com/VideoCardz/posts/pfbid02zjWQGjrSgK1Qfh9TsaHJm4yd9R5Xb7nGi2euLCA1ExcBWDqi4Hqr1mZrWBRqpbYPl",
+   "eng": 311,
+   "ratio": 12.2,
    "qwen_card_worthy": false,
-   "story": "MKBHD named the iPhone Duo his top phone of 2026."
+   "story": "A Japanese retailer is selling non-existent 'RX 9000' graphics cards."
   },
   {
-   "id": "20b5906dca",
-   "page": "IGN",
-   "url": "https://www.facebook.com/ign#img-972154174_1170377825764500_3202052990911",
-   "eng": 1837,
-   "ratio": 5.34,
-   "qwen_card_worthy": false,
-   "story": "Samuel L. Jackson expresses confusion over Nick Fury's absence in recent Avengers films."
-  },
-  {
-   "id": "b41dcceaf1",
-   "page": "IGN",
-   "url": "https://www.facebook.com/ign#img-938189247_2166906444190959_8756636120400",
-   "eng": 1534,
-   "ratio": 4.46,
-   "qwen_card_worthy": false,
-   "story": "Ranking Avengers: Doomsday characters by usefulness."
-  },
-  {
-   "id": "eb3c493133",
+   "id": "ad5c606921",
    "page": "PC Gamer",
-   "url": "https://www.facebook.com/pcgamermagazine#img-961468051_1537099608284514_2809414824699",
-   "eng": 538,
-   "ratio": 17.93,
-   "qwen_card_worthy": false,
-   "story": "Doom game director confirms potential for more sequels."
-  },
-  {
-   "id": "a3fbfe5600",
-   "page": "PC Gamer",
-   "url": "https://www.facebook.com/pcgamermagazine/posts/pfbid0Q4jQ7Cw58WehpzDspCiMimtPP5ssaNCus2DWSQ8qKBNVQ7fko3jK4afPavezt2v3l",
-   "eng": 519,
-   "ratio": 17.3,
+   "url": "https://www.facebook.com/pcgamermagazine/posts/pfbid02WxmVHbGUA83BUCbsvsqfdFZr9Jz3kBUP7UuyfwLX3x6U6H6YSb9R5BYoEdERnZ4el",
+   "eng": 514,
+   "ratio": 17.72,
    "qwen_card_worthy": true,
-   "story": "Epic removes Palworld from store and cancels Fortnite collab."
+   "story": "Steam blocks third-party events from replacing Next Fest due to review backlog."
   }
  ]
 }
