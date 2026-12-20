@@ -1805,6 +1805,245 @@
      "rebuttal": "Fair on the overclaim: I'll cut 'watches your screen' and the price placeholder. Primary source is LG's own press release (UltraGear evo, AIbyME assistant), plus Engadget, Gizmodo and Wccftech. New headline: LG is putting an AI assistant inside its new UltraGear gaming monitor, with brain's angle of tying it to the same LG whose TVs were caught tuning for RTINGS. Take stays crowd side (nobody asked for AI in a monitor). I accept it's the weakest of the five and slot it last."
     }
    ]
+  },
+  {
+   "id": "1220-2157-de84",
+   "round": 1,
+   "status": "open",
+   "created": "2026-12-20T21:57:43+00:00",
+   "dials": "# Daily dials for Sun Dec 20, 2026 (from the 3:17am review, written ~3:50am)\n\nVoyager scoreboard on time (pull 10:18Z, perfdesk matched). Card baseline 85.0K views (FB photo posts 48h-10.5d, n=32). 28-day card $ median $9.68 (n=127). Dec 19 cards are 13-16h old, called early. Dec 18 graded at 30-42h.\n\n## Yesterday in 3 lines\n- FB Sat Dec 19: 3 cards of 10 (slate 11:30 Steam offline fix, 1:10 Bing wallpaper, 2:30 Sony PS6) + 6 videos = 9 posts. Lab #36 never posted (auto mode blocked the 8:58 publish, no tap, killed by timing). Fast lane 0 (day 5, even after the 11:41am loosen), morning lab 0, velocity 0. Cards $25.23 / 175K so far, videos $86.00.\n- Winners: \"This Extension Grabs Every Free Game For You\" video 424.7K / $73.66 at 20h (best post of the week), Steam offline fix card 152K / $21.85 at 16h (1.79x, score 4). Losers: Bing wallpaper 6.1K / $0.84 (0.07x), Sony PS6 16.6K / $2.54 (0.20x).\n- Dec 18 at 30-42h: lab #35 Win11 reinstall 380.4K / $49.67 (4.47x at 30h, confirms the exploit design); the 4 day cards 0.29-0.57x (Google 0.57x, Paradox 0.54x, Secure Boot 0.47x, ZOTAC 0.29x). X Dec 19: 5 posts, 31.3K impressions; GTA 6 fake PC download PSA video at 3:42pm did 18.9K.\n\n## Lean into (max 5, each with the evidence)\n1. NEW: gamer win / free thing for you (a company finally gives users something, or a free tool): Extension video 424.7K / $73.66, Steam offline card 1.79x at 16h even with L1 and L4 missing. 28d gamer-win cards median $14.34 (n=11) vs page $8.89. Put these at ",
+   "candidates": [
+    {
+     "n": 1,
+     "platform": "fb",
+     "slot": "11:30am",
+     "headline": "Epic's new Fortnite terms make parents responsible for every purchase their kid makes",
+     "story": "Epic's updated Terms of Service (preview dated Dec 13, effective Jan 21 2027) say the parent is responsible for all use of the account including purchases and V-Bucks redemptions, dropping the old 'to the extent permitted by law' qualifier, and add 'Batched Cases' that bundle up to 100 mass claims under one arbitrator. Opt-out is by mailed letter within 30 days.",
+     "take": "your kid taps buy, you eat the bill, and you cant even sue together anymore",
+     "crowd": "Parents and gamers against Epic: shifting all liability to parents while making mass claims harder.",
+     "top_comments": [
+      "Epic got fined $245M for tricking kids into purchases and now this",
+      "so they want parents liable but also block class action",
+      "this is why my kid plays on an account with no card attached"
+     ],
+     "sources": [
+      "https://outputlag.com/news/fortnites-new-terms-put-every-kid-purchase-on-parents-and-the-ai-clause-players-spotted-isnt-new/",
+      "https://www.dexerto.com/fortnite/fortnites-new-terms-hold-parents-responsible-for-everything-their-kids-do-on-their-accounts-3438137/"
+     ],
+     "demand": 6,
+     "saga": "company vs gamers (Epic)",
+     "claude_case_for": "Household game + money from parents' wallets + one clause receipt; company overcharging/cheating the buyer is a live dial (Poland 2.86x). Fortnite parents is a mass audience, not niche.",
+     "age_h": 30,
+     "lab_score": 5,
+     "lab_miss": [
+      "L4"
+     ],
+     "tags": {
+      "archetype": "company-vs-gamers",
+      "stakes": "money",
+      "topic": "fortnite",
+      "subject_type": "face",
+      "emotion": "anger"
+     }
+    },
+    {
+     "n": 2,
+     "platform": "fb",
+     "slot": "1:10pm",
+     "headline": "Epic pulled Palworld and is refunding every buyer AND letting them keep it free",
+     "story": "Epic delisted Palworld from its store days after its Dec 15 launch when the promised Fortnite Depresso outfit could not be delivered ('We messed something up on our end'). Everyone who bought it gets a full refund and keeps the game for free.",
+     "take": "free palworld because epic fumbled a skin. ill take it",
+     "crowd": "Gamers find it funny and a win: refund plus free copy.",
+     "top_comments": [
+      "meanwhile steam has no issues",
+      "free palworld lets go",
+      "epic messing up in my favor for once"
+     ],
+     "sources": [
+      "https://windowsreport.com/heres-why-epic-games-pulled-palworld-from-its-store-and-is-giving-buyers-a-free-copy/",
+      "https://www.dexerto.com/fortnite/epic-refunds-palworld-players-after-fortnite-depresso-skin-is-canceled-3438083/"
+     ],
+     "demand": 5,
+     "saga": "free stuff / company finally gives in",
+     "claude_case_for": "Gamer win / free thing is lean-into #1 (Extension 424.7K, Steam offline 1.79x). Character hero (Depresso/Pal) + one quote receipt.",
+     "age_h": 66,
+     "lab_score": 4,
+     "lab_miss": [
+      "L4",
+      "L2"
+     ],
+     "tags": {
+      "archetype": "gamer-win",
+      "stakes": "money",
+      "topic": "palworld",
+      "subject_type": "game-character",
+      "emotion": "joy"
+     }
+    },
+    {
+     "n": 3,
+     "platform": "fb",
+     "slot": "1:10pm",
+     "headline": "Intel just open-sourced tech that cuts game texture memory by up to ~73%, and it runs on Nvidia and AMD cards",
+     "story": "Intel released Texture Set Neural Compression (TSNC) on GitHub under MIT license; vs typical block compression it shrinks texture sets about 3.8x in its low mode (~73% less), validated on GeForce RTX 40/50 and Radeon RX 9000, fallback on almost any D3D12 GPU. No games ship it yet.",
+     "take": "funny how the optimization shows up right after 8gb cards cost $400",
+     "crowd": "Cynical: optimization only shows up when hardware is too expensive (1012 upvotes).",
+     "top_comments": [
+      "(1012) It's funny how only when hardware has become prohibitively expensive do we suddenly magically get super optimization software",
+      "(438) People generally only start optimizing anything only when there is an actual need to"
+     ],
+     "sources": [
+      "https://hwbusters.com/news/intel-open-sources-tsnc-neural-texture-compression-and-it-runs-on-geforce-and-radeon-too/",
+      "https://www.techspot.com/news/115015-intel-open-source-compression-could-make-game-textures.html",
+      "https://www.notebookcheck.net/Intel-open-sources-technology-that-could-cut-gaming-texture-memory-by-73.1477366.0.html"
+     ],
+     "demand": 5,
+     "saga": "RAM/VRAM prices",
+     "claude_case_for": "Free thing for every GPU owner during the RAM price crisis, r/technology 2.7K. Hardware audience is the page's core.",
+     "age_h": 16,
+     "lab_score": 4,
+     "lab_miss": [
+      "L2",
+      "L1"
+     ],
+     "tags": {
+      "archetype": "gamer-win",
+      "stakes": "hardware",
+      "topic": "vram",
+      "subject_type": "logo",
+      "emotion": "hope"
+     }
+    },
+    {
+     "n": 4,
+     "platform": "fb",
+     "slot": "2:30pm",
+     "headline": "Indie dev quits games after someone cloned his 5-year project with ChatGPT in 20 minutes",
+     "story": "An indie developer says he is leaving game development after a ChatGPT-made clone of the game he spent 5+ years on appeared, reportedly built in about 20 minutes.",
+     "take": "5 years of work vs 20 minutes of prompts. thats the whole ai problem in one story",
+     "crowd": "Sides with the dev; AI clone as theft of years of labor.",
+     "top_comments": [
+      "(336) An indie developer says he's quitting the games industry after someone used ChatGPT to clone a game he spent over 5 years making"
+     ],
+     "sources": [
+      "https://www.dexerto.com/gaming/indie-dev-quitting-games-after-chatgpt-used-to-clone-his-game-in-20-minutes-3438299/",
+      "https://x.com/Dexerto/status/2134612304981348797"
+     ],
+     "demand": 5,
+     "saga": "AI vs devs",
+     "claude_case_for": "AI-replaces-devs saga is alive (Levine, Epic COO 7.4x). One person hurt + big number contrast receipt.",
+     "age_h": 11,
+     "lab_score": 3,
+     "lab_miss": [
+      "L2",
+      "L4",
+      "L3"
+     ],
+     "tags": {
+      "archetype": "villain-quote",
+      "stakes": "jobs",
+      "topic": "ai",
+      "subject_type": "game",
+      "emotion": "sad"
+     }
+    },
+    {
+     "n": 5,
+     "platform": "fb",
+     "slot": "2:30pm",
+     "headline": "MKBHD says he quit interviewing tech CEOs, calls Tim Cook 'the final boss of not answering the question'",
+     "story": "Marques Brownlee explained why he stopped doing CEO interviews, singling out Apple's Tim Cook as the 'final boss' of dodging questions.",
+     "take": "he's not wrong, every apple interview is a press release with a face",
+     "crowd": "Sides with MKBHD; Apple execs are evasive (r/apple 1.9K).",
+     "top_comments": [
+      "(1893) MKBHD Calls Tim Cook the Final Boss of Not Answering the Question"
+     ],
+     "sources": [
+      "https://www.reddit.com/r/apple/comments/1yp65km/mkbhd_calls_tim_cook_the_final_boss_of_not/"
+     ],
+     "demand": 4,
+     "saga": null,
+     "claude_case_for": "Two famous faces + a quotable line; villain-quote format median $17.22.",
+     "age_h": 9,
+     "lab_score": 4,
+     "lab_miss": [
+      "L4",
+      "L1"
+     ],
+     "tags": {
+      "archetype": "villain-quote",
+      "stakes": "none",
+      "topic": "apple",
+      "subject_type": "face",
+      "emotion": "funny"
+     }
+    },
+    {
+     "n": 6,
+     "platform": "fb",
+     "slot": "2:30pm",
+     "headline": "Microsoft is pitching 8GB Windows 11 laptops as 'up to 40% faster' at multitasking and users aren't buying it",
+     "story": "Microsoft marketing claims new 8GB Windows 11 laptops are up to 40% faster at multitasking; users push back that 8GB is 2014-era and RAM prices are pushing makers to ship less memory.",
+     "take": "8gb in 2027 is a downgrade with a press release",
+     "crowd": "Skeptical of Microsoft, 8GB is not enough.",
+     "top_comments": [
+      "8gb with windows 11 is barely usable",
+      "this is RAM shortage cope"
+     ],
+     "sources": [
+      "https://www.windowslatest.com/2026/12/20/what-is-this-2014-era-microsoft-is-pitching-8gb-windows-11-laptops-as-up-to-40-faster-at-multitasking-and-many-users-arent-buying-it/"
+     ],
+     "demand": 4,
+     "saga": "RAM prices",
+     "claude_case_for": "RAM price saga + Microsoft spin; one number receipt.",
+     "age_h": 8,
+     "lab_score": 3,
+     "lab_miss": [
+      "L2",
+      "L4",
+      "L3"
+     ],
+     "tags": {
+      "archetype": "company-vs-gamers",
+      "stakes": "hardware",
+      "topic": "windows",
+      "subject_type": "logo",
+      "emotion": "anger"
+     }
+    },
+    {
+     "n": 7,
+     "platform": "fb",
+     "slot": "2:30pm",
+     "headline": "People are paying $200 for a cable just so their RTX 4090 doesn't melt",
+     "story": "A r/pcmasterrace post about installing a WireBalance load-balancing 12VHPWR cable to stop connector melting hit 1.5K upvotes; top comments blame the connector standard.",
+     "take": "spent $1,800 on the card and now you need insurance for the plug",
+     "crowd": "Angry at Nvidia's 12VHPWR connector (1717 upvotes 'imagine if we had a connector that's not trash').",
+     "top_comments": [
+      "(1717) imagine if we had a connector that's not trash",
+      "(650) Its insane that you need to spend additional 200 just to prevent your multiple thousand GPU from burning"
+     ],
+     "sources": [
+      "https://www.reddit.com/r/pcmasterrace/comments/1yomjhw/finally_gaming_without_fear_stupid_12vhpwr/"
+     ],
+     "demand": 5,
+     "saga": "12VHPWR melting",
+     "claude_case_for": "Real hardware hero, crowd clear, number receipt.",
+     "age_h": 25,
+     "lab_score": 4,
+     "lab_miss": [
+      "L4",
+      "L3"
+     ],
+     "tags": {
+      "archetype": "company-vs-gamers",
+      "stakes": "hardware",
+      "topic": "gpu",
+      "subject_type": "hardware",
+      "emotion": "anger"
+     }
+    }
+   ]
   }
  ]
 }
