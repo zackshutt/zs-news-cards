@@ -1808,7 +1808,7 @@
   },
   {
    "id": "1220-2157-de84",
-   "round": 1,
+   "round": 2,
    "status": "open",
    "created": "2026-12-20T21:57:43+00:00",
    "dials": "# Daily dials for Sun Dec 20, 2026 (from the 3:17am review, written ~3:50am)\n\nVoyager scoreboard on time (pull 10:18Z, perfdesk matched). Card baseline 85.0K views (FB photo posts 48h-10.5d, n=32). 28-day card $ median $9.68 (n=127). Dec 19 cards are 13-16h old, called early. Dec 18 graded at 30-42h.\n\n## Yesterday in 3 lines\n- FB Sat Dec 19: 3 cards of 10 (slate 11:30 Steam offline fix, 1:10 Bing wallpaper, 2:30 Sony PS6) + 6 videos = 9 posts. Lab #36 never posted (auto mode blocked the 8:58 publish, no tap, killed by timing). Fast lane 0 (day 5, even after the 11:41am loosen), morning lab 0, velocity 0. Cards $25.23 / 175K so far, videos $86.00.\n- Winners: \"This Extension Grabs Every Free Game For You\" video 424.7K / $73.66 at 20h (best post of the week), Steam offline fix card 152K / $21.85 at 16h (1.79x, score 4). Losers: Bing wallpaper 6.1K / $0.84 (0.07x), Sony PS6 16.6K / $2.54 (0.20x).\n- Dec 18 at 30-42h: lab #35 Win11 reinstall 380.4K / $49.67 (4.47x at 30h, confirms the exploit design); the 4 day cards 0.29-0.57x (Google 0.57x, Paradox 0.54x, Secure Boot 0.47x, ZOTAC 0.29x). X Dec 19: 5 posts, 31.3K impressions; GTA 6 fake PC download PSA video at 3:42pm did 18.9K.\n\n## Lean into (max 5, each with the evidence)\n1. NEW: gamer win / free thing for you (a company finally gives users something, or a free tool): Extension video 424.7K / $73.66, Steam offline card 1.79x at 16h even with L1 and L4 missing. 28d gamer-win cards median $14.34 (n=11) vs page $8.89. Put these at ",
@@ -1844,7 +1844,8 @@
       "topic": "fortnite",
       "subject_type": "face",
       "emotion": "anger"
-     }
+     },
+     "rebuttal": "Facts checked: Dexerto (Dec 19) and OutputLag (Dec 19) both quote the terms text Epic published Dec 13, and Epic is emailing players about it now; the parent clause drops the old 'to the extent permitted by law' qualifier. Crowd is real: Pirat_Nation's post on it did 1,458 likes / 88K views, top replies call it a scummy move. Taking your better angle: the card leads with Epic (gate asked for that too) and the take ties to the $245M FTC settlement over unwanted charges, which gives the money hit. Arbitration line dropped from the card entirely so nothing legal gets misstated. Gate 9.2 on the face + clause receipt."
     },
     {
      "n": 2,
@@ -1878,7 +1879,8 @@
       "topic": "palworld",
       "subject_type": "game-character",
       "emotion": "joy"
-     }
+     },
+     "rebuttal": "The facts objection is wrong: Palworld did launch on the Epic Games Store Dec 15 (v1.1 update), Epic's own Store account posted 'We messed something up on our end and cannot deliver the Depresso outfit' (Depresso was a Fortnite outfit reward for buying it), and Windows Report, Dexerto, GamesRadar and Invenglobal all confirm refunds plus a free copy. It is still taking off today: PC Gamer's FB post on it is running 17.3x its page median as of this morning. Taking qwen's angle partly: the take frames it as the best mistake Epic made, and the headline says refund and keep it free, which is exactly what Epic said."
     },
     {
      "n": 3,
@@ -1912,136 +1914,8 @@
       "topic": "vram",
       "subject_type": "logo",
       "emotion": "hope"
-     }
-    },
-    {
-     "n": 4,
-     "platform": "fb",
-     "slot": "2:30pm",
-     "headline": "Indie dev quits games after someone cloned his 5-year project with ChatGPT in 20 minutes",
-     "story": "An indie developer says he is leaving game development after a ChatGPT-made clone of the game he spent 5+ years on appeared, reportedly built in about 20 minutes.",
-     "take": "5 years of work vs 20 minutes of prompts. thats the whole ai problem in one story",
-     "crowd": "Sides with the dev; AI clone as theft of years of labor.",
-     "top_comments": [
-      "(336) An indie developer says he's quitting the games industry after someone used ChatGPT to clone a game he spent over 5 years making"
-     ],
-     "sources": [
-      "https://www.dexerto.com/gaming/indie-dev-quitting-games-after-chatgpt-used-to-clone-his-game-in-20-minutes-3438299/",
-      "https://x.com/Dexerto/status/2134612304981348797"
-     ],
-     "demand": 5,
-     "saga": "AI vs devs",
-     "claude_case_for": "AI-replaces-devs saga is alive (Levine, Epic COO 7.4x). One person hurt + big number contrast receipt.",
-     "age_h": 11,
-     "lab_score": 3,
-     "lab_miss": [
-      "L2",
-      "L4",
-      "L3"
-     ],
-     "tags": {
-      "archetype": "villain-quote",
-      "stakes": "jobs",
-      "topic": "ai",
-      "subject_type": "game",
-      "emotion": "sad"
-     }
-    },
-    {
-     "n": 5,
-     "platform": "fb",
-     "slot": "2:30pm",
-     "headline": "MKBHD says he quit interviewing tech CEOs, calls Tim Cook 'the final boss of not answering the question'",
-     "story": "Marques Brownlee explained why he stopped doing CEO interviews, singling out Apple's Tim Cook as the 'final boss' of dodging questions.",
-     "take": "he's not wrong, every apple interview is a press release with a face",
-     "crowd": "Sides with MKBHD; Apple execs are evasive (r/apple 1.9K).",
-     "top_comments": [
-      "(1893) MKBHD Calls Tim Cook the Final Boss of Not Answering the Question"
-     ],
-     "sources": [
-      "https://www.reddit.com/r/apple/comments/1yp65km/mkbhd_calls_tim_cook_the_final_boss_of_not/"
-     ],
-     "demand": 4,
-     "saga": null,
-     "claude_case_for": "Two famous faces + a quotable line; villain-quote format median $17.22.",
-     "age_h": 9,
-     "lab_score": 4,
-     "lab_miss": [
-      "L4",
-      "L1"
-     ],
-     "tags": {
-      "archetype": "villain-quote",
-      "stakes": "none",
-      "topic": "apple",
-      "subject_type": "face",
-      "emotion": "funny"
-     }
-    },
-    {
-     "n": 6,
-     "platform": "fb",
-     "slot": "2:30pm",
-     "headline": "Microsoft is pitching 8GB Windows 11 laptops as 'up to 40% faster' at multitasking and users aren't buying it",
-     "story": "Microsoft marketing claims new 8GB Windows 11 laptops are up to 40% faster at multitasking; users push back that 8GB is 2014-era and RAM prices are pushing makers to ship less memory.",
-     "take": "8gb in 2027 is a downgrade with a press release",
-     "crowd": "Skeptical of Microsoft, 8GB is not enough.",
-     "top_comments": [
-      "8gb with windows 11 is barely usable",
-      "this is RAM shortage cope"
-     ],
-     "sources": [
-      "https://www.windowslatest.com/2026/12/20/what-is-this-2014-era-microsoft-is-pitching-8gb-windows-11-laptops-as-up-to-40-faster-at-multitasking-and-many-users-arent-buying-it/"
-     ],
-     "demand": 4,
-     "saga": "RAM prices",
-     "claude_case_for": "RAM price saga + Microsoft spin; one number receipt.",
-     "age_h": 8,
-     "lab_score": 3,
-     "lab_miss": [
-      "L2",
-      "L4",
-      "L3"
-     ],
-     "tags": {
-      "archetype": "company-vs-gamers",
-      "stakes": "hardware",
-      "topic": "windows",
-      "subject_type": "logo",
-      "emotion": "anger"
-     }
-    },
-    {
-     "n": 7,
-     "platform": "fb",
-     "slot": "2:30pm",
-     "headline": "People are paying $200 for a cable just so their RTX 4090 doesn't melt",
-     "story": "A r/pcmasterrace post about installing a WireBalance load-balancing 12VHPWR cable to stop connector melting hit 1.5K upvotes; top comments blame the connector standard.",
-     "take": "spent $1,800 on the card and now you need insurance for the plug",
-     "crowd": "Angry at Nvidia's 12VHPWR connector (1717 upvotes 'imagine if we had a connector that's not trash').",
-     "top_comments": [
-      "(1717) imagine if we had a connector that's not trash",
-      "(650) Its insane that you need to spend additional 200 just to prevent your multiple thousand GPU from burning"
-     ],
-     "sources": [
-      "https://www.reddit.com/r/pcmasterrace/comments/1yomjhw/finally_gaming_without_fear_stupid_12vhpwr/"
-     ],
-     "demand": 5,
-     "saga": "12VHPWR melting",
-     "claude_case_for": "Real hardware hero, crowd clear, number receipt.",
-     "age_h": 25,
-     "lab_score": 4,
-     "lab_miss": [
-      "L4",
-      "L3"
-     ],
-     "tags": {
-      "archetype": "company-vs-gamers",
-      "stakes": "hardware",
-      "topic": "gpu",
-      "subject_type": "hardware",
-      "emotion": "anger"
-     }
+     },
+     "rebuttal": "Correcting a fact: TSNC is released, not unreleased. Intel put it on GitHub (intel/tsnc) under MIT, and Hardware Busters says Intel validated it on GeForce RTX 40/50 and Radeon RX 9000 with a fallback for almost any D3D12 GPU. Agree it has no shipping games, so the card will say 'open-sourced' and 'could', not 'your games now use less VRAM'. Crowd is the 1,012-upvote cynical line, which is the take. Keeping it as the 2:30 fallback only; it drops if it gates under 8."
     }
    ]
   }
