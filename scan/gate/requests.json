@@ -3599,6 +3599,21 @@
    "status": "open",
    "mode": "enforce",
    "created": "2026-12-20T01:30:13+00:00"
+  },
+  {
+   "id": "1220-1447-6e9c",
+   "platform": "fb",
+   "card": "2026-12-20-nvidia-210mhz-fix-fb.png",
+   "slug": "nvidia-210mhz-fix",
+   "headline": "A free tool from one dev is reviving Nvidia laptops stuck at 210 MHz",
+   "take": "One dev on GitHub beat every support line.",
+   "story": "Free open-source GitHub tool (Tom's Hardware Dec 19) works around a bug where Nvidia gaming laptop GPUs (Dell, ASUS, more) get stuck at 210 MHz because sensors report impossible 752W power, restoring full performance with no reinstall",
+   "bg_source": "face-lib",
+   "lane": "gpu-drivers",
+   "round": 1,
+   "status": "open",
+   "mode": "enforce",
+   "created": "2026-12-20T14:47:21+00:00"
   }
  ]
 }
