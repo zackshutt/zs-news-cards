@@ -1,0 +1,40 @@
+{
+ "id": "1220-2220-53bc",
+ "card": "2026-12-21-intel-tsnc-v3-fb.png",
+ "round": 1,
+ "mode": "enforce",
+ "at": "2026-12-20T22:21:15+00:00",
+ "checks": {
+  "story": [
+   4,
+   "Tribal (Intel vs Nvidia/AMD, gamers vs expensive VRAM), direct stakes (viewer's PC texture memory), winning kind (gamer win/fix), and not a loser category."
+  ],
+  "subject": [
+   2,
+   "Real Intel Arc B580 hardware photo, big and readable, leaves room for the receipt box."
+  ],
+  "receipt": [
+   2,
+   "Readable receipt clips: 192 MB → 10.6 MB and tested on RTX 40/50 + Radeon RX 9000."
+  ],
+  "headline": [
+   2,
+   "Leads with INTEL, names Nvidia/AMD stakes, readable at phone size."
+  ],
+  "punch": [
+   2,
+   "High contrast purple/red/yellow, scroll-stopping, comparable saturation to references."
+  ]
+ },
+ "score": 9.0,
+ "verdict": "maybe",
+ "one_line": "Strong mechanics but lacks the famous-face/known-person hook that the top references use, so it won't hit banger levels at thumbnail size.",
+ "fixes": [
+  "Swap the Intel Arc product shot for a known face (e.g., Jensen or Pat Gelsinger) filling about half the frame, per the face-story rule.",
+  "Enlarge and isolate the 192 MB → 10.6 MB receipt clip so it reads instantly at phone size.",
+  "Tighten the headline to lead with the villain/stakes: 'Intel just cut VRAM use 73% — even on Nvidia and AMD.'"
+ ],
+ "closest_reference": "Most like the Jensen/SSD-driver banger (hardware + number receipt), but weaker because it uses a corporate product photo instead of a known exec face and has a longer, less punchy headline.",
+ "refs": 7,
+ "secs": 160.5
+}
