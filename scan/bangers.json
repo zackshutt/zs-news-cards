@@ -1,68 +1,19 @@
 {
- "updated": "2026-11-29",
- "note": "Reference set for the banger QC check, refreshed by the optimizer Nov 29 (copied from claude/zs-news-card-bangers-pending.json by the Nov 30 10:41am scan).",
- "fb": [
-  {
-   "file": "2026-11-05-discord-rust-fb.png",
-   "metric": "1.33M views (46.6x)",
-   "why": "giant brand logo on brand color, one UI receipt with the number boxed, CTO admission headline"
-  },
-  {
-   "file": "2026-11-27-gta6-pc-multiplayer-fb.png",
-   "metric": "4.08M views (34.9x)",
-   "why": "real split-screen scene full-bleed, game UI tags and FPS counter drawn on, no receipt clip"
-  },
-  {
-   "file": "2026-11-04-altman-out-of-context-fb.png",
-   "metric": "991K views (34.7x)",
-   "why": "famous face close-up, recreated post clip, said-vs-said villain headline"
-  },
-  {
-   "file": "2026-11-24-discord-auto-clips-fb.png",
-   "metric": "3.14M views (28.1x)",
-   "why": "giant Discord mark on blurple, one recreated post receipt, it listens to you hook"
-  },
-  {
-   "file": "2026-11-16-kfc-gta6-funeral-fb.png",
-   "metric": "2.14M views (24.9x)",
-   "why": "real absurd scene full-bleed (coffin, KFC sign), GTA 6 badge, one obituary clip"
-  },
-  {
-   "file": "2026-11-26-nvidia-621-black-screens-fb.png",
-   "metric": "2.88M views (24.6x)",
-   "why": "Jensen face plus the dead laptop screen, driver number as the receipt, fix-that-broke-it take"
-  }
- ],
- "x": [
-  {
-   "file": "2026-11-17-gabe-gates-of-hell-x2.png",
-   "image1": "2026-11-17-gabe-gates-of-hell-xr.jpg",
-   "metric": "41,975 likes (336x)",
-   "why": "giant Steam logo on Steam blue as image 1, Gabe face plus one quote on the card"
-  },
-  {
-   "file": "2026-11-06-amd-dc-first-x2.png",
-   "image1": "2026-11-06-amd-dc-first-xr.jpg",
-   "metric": "2,693 likes (68x)",
-   "why": "the viewer's Radeon card full-bleed as image 1, CEO admission headline"
-  },
-  {
-   "file": "2026-11-04-altman-so-much-ram-v3-x2.png",
-   "image1": "2026-11-04-altman-so-much-ram-v3-xr.jpg",
-   "metric": "1,377 likes (54x)",
-   "why": "face as image 1, quote card, villain framing"
-  },
-  {
-   "file": "2026-11-07-ea-vault-x2.png",
-   "image1": "2026-11-07-ea-vault-v2-xr.jpg",
-   "metric": "1,712 likes (35x)",
-   "why": "real photo of the find as image 1, Road Rash nostalgia on the card"
-  },
-  {
-   "file": "2026-11-15-ram-hawks-x2.png",
-   "image1": "2026-11-15-ram-hawks-xr.jpg",
-   "metric": "3,103 likes (25.6x)",
-   "why": "Corsair RAM stick full-bleed as image 1, judge quote with hawks highlighted, jab take"
-  }
- ]
+  "updated": "2026-12-20",
+  "note": "Reference set for the banger QC check, refreshed by the Sunday 3:17am daily review (Voyager perf, 35-day pull). fb = top 6 FB image cards by reactions+comments+shares, trailing 30 days, 48h+ old. x = top 5 X image posts by likes, trailing 30 days. Multiples are views vs the page's FB card median (85K, Dec 20).",
+  "fb": [
+    {"file": "2026-11-27-gta6-pc-multiplayer-fb.png", "metric": "4.15M views (48.8x), 24.6K reactions, 1.1K shares", "why": "real split-screen scene full-bleed, game UI and FPS counter drawn on, modders-beat-Rockstar take"},
+    {"file": "2026-11-24-discord-auto-clips-fb.png", "metric": "3.15M views (37.1x), 19.5K reactions, 1.2K shares", "why": "giant Discord mark on blurple, one recreated post receipt, it listens to you hook"},
+    {"file": "2026-12-15-epic-ai-gta6-fb.png", "metric": "632K views (7.4x), 6.3K reactions, 804 comments", "why": "known exec face at half the frame, insulting AI quote as receipt, gamers vs exec"},
+    {"file": "2026-11-26-nvidia-621-black-screens-fb.png", "metric": "2.90M views (34.2x), 6.4K reactions", "why": "Jensen face plus the dead laptop screen, driver number as receipt, fix-that-broke-it take"},
+    {"file": "2026-12-16-lab-classic-outlook-2035-fb.png", "metric": "1.38M views (16.2x), 6.0K reactions, 968 comments", "why": "labeled Nadella face, recreated admin alert and toggle as UI receipt, company backs down"},
+    {"file": "2026-12-03-nova-lake-52-core-v2-fb.png", "metric": "1.75M views (20.6x), 5.9K reactions", "why": "real Intel chip full-bleed on brand blue, one spec receipt strip, new-socket-again jab"}
+  ],
+  "x": [
+    {"file": "2026-12-05-5090-hogwarts-x-reddit.jpg", "metric": "2,258 likes, 505K impressions", "why": "tall Reddit-reacts layout, giveaway winner story text under one striking image, what-would-you-do ending"},
+    {"file": "2026-12-05-rtx-int8-dlss-x2.png", "image1": "2026-12-05-rtx-int8-dlss-x1.jpg", "metric": "1,196 likes, 84K impressions", "why": "free FPS for old RTX cards, the reader's own GPU as hero, number receipt"},
+    {"file": "2026-12-04-nvidia-621-47-x2.png", "image1": "2026-12-04-nvidia-621-47-xr.jpg", "metric": "401 likes, 27K impressions", "why": "driver breaks PCs again, forum receipt highlighted, check-your-PC PSA"},
+    {"file": "2026-12-02-fortnite-linux-x2.png", "image1": "2026-12-02-fortnite-linux-xr.png", "metric": "344 likes, 41K impressions", "why": "Epic villain move vs Steam Deck owners, brand logos, one-line catch"},
+    {"file": "2026-11-30-nvidia-gsync-tweaks-v2-x2.png", "image1": "2026-11-30-nvidia-gsync-tweaks-x1.png", "metric": "197 likes, 14K impressions", "why": "Nvidia driver bug on your OLED, settings receipt, do-this-now fix"}
+  ]
 }
