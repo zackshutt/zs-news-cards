@@ -1,0 +1,40 @@
+{
+ "id": "1221-2213-03c9",
+ "card": "2026-12-22-pi-nvidia-cores-fb.png",
+ "round": 1,
+ "mode": "enforce",
+ "at": "2026-12-21T22:14:40+00:00",
+ "checks": {
+  "story": [
+   4,
+   "Modders vs Nvidia is tribal; CUDA cores hit the builder's own hardware/money; it's a gamer/company win (unlocking locked silicon), and it's none of the loser categories."
+  ],
+  "subject": [
+   2,
+   "Jensen Huang's face fills the right half and is instantly readable at phone size, with the A30X hardware inset and the before/after core numbers as receipts."
+  ],
+  "receipt": [
+   2,
+   "The 3,584 vs 7,168 CUDA core counts plus \"Unlocked with a $5 Pico 2\" are two large, readable proof clips that directly prove the doubling claim."
+  ],
+  "headline": [
+   1,
+   "Readable and high-stakes, but it opens with \"MODDER USES...\" instead of the famous name (Jensen/Nvidia) or a quote leading with the villain, so it misses the first-words rule."
+  ],
+  "punch": [
+   2,
+   "Dark saturated field, huge yellow numbers, big face, and clean layout match the references' contrast and scroll-stop; not quieter, busier, or homemade."
+  ]
+ },
+ "score": 9.2,
+ "verdict": "banger",
+ "one_line": "Jensen's face plus the 3,584→7,168 receipt makes a clear modder-vs-Nvidia win, but the headline buries the villain/quote instead of leading with it.",
+ "fixes": [
+  "Lead the headline with the famous name/villain or the take quote, e.g. \"JENSEN'S CHIPS WERE HALF-LOCKED — A $5 PICO UNLOCKED THEM\"",
+  "Move Zack's \"The cores were there all along\" take into the headline or make it larger so it reads at thumbnail scale",
+  "Keep the core-count receipt clips large and uncluttered; they are the strongest proof on the card"
+ ],
+ "closest_reference": "Most like reference image 4 (Epic's coo / Daniel Vogel face + quote receipt, gamers vs exec); it's weaker because image 4 leads the headline with the exec name and quote, while this draft opens with a generic \"Modder uses...\" line.",
+ "refs": 7,
+ "secs": 258.7
+}
