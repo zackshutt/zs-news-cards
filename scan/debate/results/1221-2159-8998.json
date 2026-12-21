@@ -161,9 +161,123 @@
      "better_angle": ""
     }
    }
+  },
+  "2": {
+   "1": {
+    "brain": {
+     "verdict": "kill",
+     "survive": 3,
+     "why": "Claude addresses the 2028 disc claim but not the core staleness problem: the post/deletion was already widely covered and is a minor PR stumble rather than a fresh, high-stakes story.",
+     "case_against_one_line": "Already covered by Tom's/IGN; minor deletion, not a real policy change."
+    },
+    "qwen": {
+     "verdict": "keep",
+     "survive": 8,
+     "why": "Claude successfully refutes the staleness and premise objections by clarifying the timeline and confirming Sony's official policy, though the story remains a derivative reaction piece.",
+     "case_against_one_line": "Still a reaction to a viral tweet rather than a primary news event."
+    },
+    "survive_avg": 5.5,
+    "kills": 1
+   },
+   "2": {
+    "brain": {
+     "verdict": "kill",
+     "survive": 2,
+     "why": "Claude conceded the core objection—no refund or price drop means zero direct viewer stakes—rather than rebutting it.",
+     "case_against_one_line": "No refund or price drop means viewers have no direct financial stake."
+    },
+    "qwen": {
+     "verdict": "kill",
+     "survive": 2,
+     "why": "Claude explicitly concedes the objection is valid and downgrades the pick to backup status.",
+     "case_against_one_line": "Dry legal story with no immediate financial benefit to viewers."
+    },
+    "survive_avg": 2.0,
+    "kills": 2
+   },
+   "3": {
+    "brain": {
+     "verdict": "kill",
+     "survive": 3,
+     "why": "Claude clarifies attribution and social engineering but still relies on one unconfirmed YouTuber account without Sony verification, leaving the core credibility and embarrassment risk intact.",
+     "case_against_one_line": "Single unverified YouTuber claim; no Sony confirmation or receipts."
+    },
+    "qwen": {
+     "verdict": "kill",
+     "survive": 4,
+     "why": "Claude mitigates the technical inaccuracy but fails to address the core objection that the story is a stale recirculation of a known saga with low news value.",
+     "case_against_one_line": "Stale saga recirculation lacks breaking news impact or tribal engagement."
+    },
+    "survive_avg": 3.5,
+    "kills": 2
+   },
+   "4": {
+    "brain": {
+     "verdict": "kill",
+     "survive": 3,
+     "why": "Claude only reasserts the quote is recent and ignores that the AI-hypocrisy beat already ran yesterday with no new fact or direct viewer stake.",
+     "case_against_one_line": "Same AI-hypocrisy narrative ran yesterday; no new fact or viewer stake."
+    },
+    "qwen": {
+     "verdict": "kill",
+     "survive": 3,
+     "why": "Claude only corrects the timeline error but completely fails to address the core objection that the story lacks a new 'winning kind' fact or direct viewer stake.",
+     "case_against_one_line": "Stale narrative with no new facts or direct viewer impact."
+    },
+    "survive_avg": 3.0,
+    "kills": 2
+   },
+   "5": {
+    "brain": {
+     "verdict": "kill",
+     "survive": 3,
+     "why": "Claude doubled down on the disputed RX 9000 claim and restated caveats without answering the strongest objection: the niche older-hardware story is already covered and too small for the 11:30am slot, so the 6X headline will underperform and mislead.",
+     "case_against_one_line": "Niche RX 6000/7000 story already covered; 6X headline overpromises for 11:30am."
+    },
+    "qwen": {
+     "verdict": "kill",
+     "survive": 2,
+     "why": "Claude's factual correction is correct but fails to address the core editorial objection that the story is niche, unverified, and overhyped.",
+     "case_against_one_line": "Niche mod, untested latency, and misleading '6X' headline remain fatal flaws."
+    },
+    "survive_avg": 2.5,
+    "kills": 2
+   },
+   "7": {
+    "brain": {
+     "verdict": "kill",
+     "survive": 2,
+     "why": "Claude conceded the strongest objection rather than answering it, admitting the sold-out Japan markdown has no reader stake and is only backup material.",
+     "case_against_one_line": "Single sold-out Japan store markdown lacks direct stakes for audience."
+    },
+    "qwen": {
+     "verdict": "kill",
+     "survive": 1,
+     "why": "Claude explicitly concedes the story lacks stake for the audience and relegates it to backup status, failing to justify its primary slot.",
+     "case_against_one_line": "Geographic niche with zero direct stakes for the majority audience."
+    },
+    "survive_avg": 1.5,
+    "kills": 2
+   },
+   "8": {
+    "brain": {
+     "verdict": "kill",
+     "survive": 3,
+     "why": "Claude repeats the hook and cites corroboration but does not answer the single-source, undisclosed-method, datacenter-niche, low-consumer-relevance objections.",
+     "case_against_one_line": "Single-source niche datacenter mod with undisclosed method and no consumer relevance."
+    },
+    "qwen": {
+     "verdict": "kill",
+     "survive": 3,
+     "why": "Claude merely restated the source and hook without addressing the fatal flaw that the niche hardware and undisclosed method make it irrelevant to the mass audience.",
+     "case_against_one_line": "Niche datacenter hardware with no consumer relevance or disclosed method."
+    },
+    "survive_avg": 3.0,
+    "kills": 2
+   }
   }
  },
- "round": 1,
- "at": "2026-12-21T22:08:54+00:00",
- "secs": 568.3
+ "round": 2,
+ "at": "2026-12-21T22:12:28+00:00",
+ "secs": 117.8
 }
