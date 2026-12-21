@@ -1,0 +1,37 @@
+{
+ "id": "1221-2200-3446",
+ "subject": "Nvidia A30X graphics card",
+ "rounds": [
+  {
+   "round": 1,
+   "searched": 1,
+   "sources": {
+    "outlet": 1,
+    "brave_down": "402 CREDIT_EXHAUSTED"
+   },
+   "passed_gate": 1,
+   "scored": 1,
+   "best_score": 7.8,
+   "secs": 6.0,
+   "direction": "the A30X card or the modded board with a Raspberry Pi Pico wired on, close up",
+   "candidates": [
+    {
+     "file": "assets/req/1221-2200-3446/r1a.jpg",
+     "score": 7.8,
+     "match": 10,
+     "scroll_stop": 8,
+     "clean": 2,
+     "has_people": false,
+     "note": "Shows the correct Nvidia A30X board but is ruined by large baked-in marketing text and a URL watermark that cannot be removed.",
+     "source": "https://wccftech.com/modder-uses-5-raspberry-pi-to-double-nvidia-a30x-gpus-cuda-core-count-to-7168-unlocking-more-cores-than-an-a100/",
+     "url": "https://cdn.wccftech.com/wp-content/uploads/2026/12/a30x-unlock-featured-v2.webp",
+     "via": "outlet",
+     "size": "1600x900"
+    }
+   ]
+  }
+ ],
+ "round": 1,
+ "status": "answered",
+ "at": "2026-12-21T22:09:10+00:00"
+}
