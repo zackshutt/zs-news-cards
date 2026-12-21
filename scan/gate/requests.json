@@ -3899,6 +3899,21 @@
    "status": "open",
    "mode": "enforce",
    "created": "2026-12-21T15:46:17+00:00"
+  },
+  {
+   "id": "1221-1846-5948",
+   "platform": "fb",
+   "card": "2026-12-21-amd-video-loop-fb.png",
+   "slug": "amd-video-loop",
+   "headline": "AMD's new Radeon driver is breaking video playback, and a tester flagged it days before launch",
+   "take": "Back to 26.11.2 we go.",
+   "story": "AMD's Adrenalin 26.12.1 driver (Dec 16) makes hardware-accelerated video stutter and loop in Chrome, Firefox, Edge, VLC on RX 7000 and some RX 6000; a Guru3D tester warned about it on the release candidate Dec 13; AMD hasn't confirmed a fix; users roll back to 26.11.2 (Tom's Hardware Dec 21, Wccftech Dec 18)",
+   "bg_source": "face-library",
+   "lane": "gpu-drivers",
+   "round": 1,
+   "status": "open",
+   "mode": "enforce",
+   "created": "2026-12-21T18:46:10+00:00"
   }
  ]
 }
