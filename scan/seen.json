@@ -27806,5 +27806,54 @@
   "found_via": [
    "storydesk"
   ]
+ },
+ {
+  "key": "indie-dev-chatgpt-clone-hit1-skipped-gate7.0-after-2-reworks-no-face",
+  "flagged": "2026-12-21T14:53Z",
+  "hit": 1,
+  "lane": "ai",
+  "tribal": true,
+  "found_via": [
+   "storydesk"
+  ],
+  "gate": {
+   "ids": [
+    "1221-1445-5032",
+    "1221-1448-fa02",
+    "1221-1449-29d5"
+   ],
+   "scores": [
+    5.0,
+    7.5,
+    7.0
+   ]
+  },
+  "factgate": {
+   "claims": 4,
+   "signoff": true,
+   "fixed": 0
+  },
+  "inspo": {
+   "ids": [
+    "ad3ec7da59"
+   ],
+   "pages": [
+    "TweakTown"
+   ],
+   "moves": [
+    "gameplay screenshot hero",
+    "highlight 5 years vs 20 minutes stat in headline"
+   ]
+  }
+ },
+ {
+  "key": "amd-fsr4-mod-6x-mfg-hit2-skipped-morninglab-single-source",
+  "flagged": "2026-12-21T14:53Z",
+  "hit": 2,
+  "lane": "gpu-drivers",
+  "tribal": true,
+  "found_via": [
+   "storydesk"
+  ]
  }
 ]
