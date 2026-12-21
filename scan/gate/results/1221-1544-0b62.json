@@ -1,0 +1,40 @@
+{
+ "id": "1221-1544-0b62",
+ "card": "2026-12-21-openai-ai-wedding-fb.png",
+ "round": 1,
+ "mode": "enforce",
+ "at": "2026-12-21T15:45:18+00:00",
+ "checks": {
+  "story": [
+   1,
+   "OpenAI is tribal as a villain, but this is a random absurd AI one-off with no direct stakes to the viewer's PC, games, data or money — an explicit loser story type"
+  ],
+  "subject": [
+   2,
+   "Sam Altman is a known exec face filling the frame with a real photo, matching the winning face-story pattern"
+  ],
+  "receipt": [
+   1,
+   "one Tom's Hardware receipt clip; it's small and likely unreadable at phone thumbnail size"
+  ],
+  "headline": [
+   2,
+   "opens with OPENAI and the plug/wedding stakes, readable at phone size"
+  ],
+  "punch": [
+   1,
+   "yellow highlights give some contrast but the dark face and small receipt read quieter and busier than the banger references"
+  ]
+ },
+ "score": 4.8,
+ "verdict": "miss",
+ "one_line": "The story is an absurd AI one-off with no direct stakes, so even a known Altman face can't carry it to banger level.",
+ "fixes": [
+  "pick a stronger story with direct stakes or a clear villain-vs-gamers angle",
+  "make the receipt clip larger and higher-contrast so it proves the story at phone size",
+  "brighten the face/background and tighten layout so it matches the bangers' scroll-stopping punch"
+ ],
+ "closest_reference": "image 4 (Epic coo/Daniel Vogel AI quote) — weaker, because that story had a clear exec jab and readable insult receipt, while this one is an absurd one-off with a tiny receipt",
+ "refs": 7,
+ "secs": 38.9
+}
