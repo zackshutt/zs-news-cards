@@ -1,0 +1,169 @@
+{
+ "id": "1221-2159-8998",
+ "rounds": {
+  "1": {
+   "1": {
+    "brain": {
+     "against": "It’s already been covered by Tom’s Hardware and IGN and rival cards ran 7.6x–10.7x, so by Dec 21 it’s stale recirc, and the “Sony is killing discs in 2028” premise is a reply’s claim rather than a confirmed Sony announcement, making the card likely to underperform and risk misleading readers.",
+     "other_risks": [
+      "Headline implies PlayStation deleted the post because of disc backlash when Sony hasn’t confirmed the reason",
+      "Disc/preservation outrage reads as nostalgia-tinged industry news rather than a direct gamer fix, which recent losers show weakens cards"
+     ],
+     "kill": 6,
+     "better_angle": "Lead with the verified receipt: screenshot the 193K-like reply and frame it as a fan win/PSA—“PlayStation deleted its nostalgic post after fans said you can’t unwrap a download code”—without asserting a confirmed 2028 disc phase-out."
+    },
+    "qwen": {
+     "against": "The story is stale by the time it airs (posted Dec 17, airing Dec 21), and the 'deletion' is a minor PR stumble rather than a substantive policy shift, making it a low-stakes nostalgia hit that fails the 'direct stakes' test for current PS5 owners.",
+     "other_risks": [
+      "Redundant with the ongoing 'Sony ending PS5 discs in 2028' saga, which has already been covered extensively; this adds no new information.",
+      "Facebook's algorithm is currently favoring 'gamer wins' and 'fixes' (like the Steam offline post) over corporate drama, and this story lacks a clear 'win' or actionable takeaway for the viewer."
+     ],
+     "kill": 7,
+     "better_angle": "Focus on the 'PS5 Physical Disc Drive' as a tangible, purchasable solution to the 2028 fear, turning the drama into a 'here's how you keep your library safe' PSA."
+    }
+   },
+   "2": {
+    "brain": {
+     "against": "It’s a dry class-action dismissal/business-legal story with no fix, no readable receipt, a question caption, and a headline that doesn’t start with a name or quote, so scrolling PS5 gamers will treat it as abstract industry news rather than a gamer win and it will underperform the card baseline.",
+     "other_risks": [
+      "Headline starts with \"Judge\" not a name/quote and the caption asks a question, losing checklist points;",
+      "Plaintiffs have 45 days to amend, so \"Sony keeps refunds\" isn’t final and could require a correction."
+     ],
+     "kill": 4,
+     "better_angle": "Lead with Sony/PS5 and a price-tag or receipt screenshot: \"Sony keeps the $500M tariff refund—PS5 prices stay up\" (no question), with the 45-day amend window as a secondary line."
+    },
+    "qwen": {
+     "against": "The story is a legal technicality with zero immediate financial impact on the viewer (no refund is coming, no price drop is promised), making it a 'business' story that fails the direct stakes test despite the Sony brand recognition.",
+     "other_risks": [
+      "The 'Judge says' headline is misleading; the judge dismissed the *claim* for refunds, he did not rule that Sony can 'keep' money in a way that implies wrongdoing, creating a false villain narrative that savvy commenters will correct.",
+      "This is a recirculated legal update with no new evidence or 'winning kind' outcome (it's a loss for the plaintiffs), which historically performs poorly compared to active fixes or leaks."
+     ],
+     "kill": 7,
+     "better_angle": "Focus on the 'PS5 Price Hike Saga' as a broader trend: 'Sony just won the tariff lawsuit, but here’s what it means for your next console purchase' (shift from specific legal win to future market impact)."
+    }
+   },
+   "3": {
+    "brain": {
+     "against": "The whole card rests on one YouTuber's unverified claim (SpawnPoiint) echoed by two small outlets, with no receipts, screenshots, or Sony confirmation—so the \"2FA + passkey bypass in one minute\" headline overstates a social-engineering support reset as a technical hack and could embarrass Zack if Sony clarifies it as phishing or user error.",
+     "other_risks": [
+      "1:10pm slot has weak recent form (fast-lane Google FTC card got 0.17x); PSN \"chapter 3+\" saga risks audience fatigue; accusing Sony of a security failure on single-source anecdote carries defamation/embarrassment risk if refuted."
+     ],
+     "kill": 6,
+     "better_angle": "Flip it to an actionable PSN lock-down PSA with SpawnPoiint's X post/screenshot as the receipt and Sony's silence as the villain: \"Sony won't say how SpawnPoiint lost his 2FA-protected PSN account—here's how to lock yours.\""
+    },
+    "qwen": {
+     "against": "The story is a stale recirculation of a social engineering vulnerability that has already been covered extensively in the 'PSN support social engineering' saga, making it a low-impact PSA rather than a breaking news event that drives tribal engagement.",
+     "other_risks": [
+      "The 'villain' is Sony's support process, not a specific executive or company policy change, reducing the 'gamer vs. corp' tribal heat compared to recent high-performing stories.",
+      "The source is a single YouTuber's anecdote with no official Sony statement or widespread technical exploit, risking credibility if the 'passkey bypass' claim is nuanced or misinterpreted by the audience."
+     ],
+     "kill": 6,
+     "better_angle": ""
+    }
+   },
+   "4": {
+    "brain": {
+     "against": "It's an industry terms-of-service story (ban effective Jan 21, 2027) with no direct stake to the viewer's own PC/games/data, the villain quote is defensive rather than damning, and the AI-hypocrisy beat was already run yesterday (Ken Levine, 0.96x) — so demand 8 is inflated and it will likely fall short of the 82K card baseline.",
+     "other_risks": [
+      "Headline doesn't start with the name or a quote, losing a demand point",
+      "Sources are press recircs, not a fresh receipt clip or screenshot"
+     ],
+     "kill": 6,
+     "better_angle": "Lead with Tim Sweeney by name and the Jan 21 Fortnite creator impact: 'Tim Sweeney: AI training is fine — unless it's your Fortnite work,' framed as a PSA for creators whose IP is affected."
+    },
+    "qwen": {
+     "against": "The story is a stale recirculation of a narrative that peaked 48 hours ago, lacking any new 'winning kind' fact (like a specific game ban or financial penalty) to justify the slot, making it a low-engagement opinion piece rather than breaking news.",
+     "other_risks": [
+      "The 'hypocrisy' angle is already exhausted; the top comments are repetitive memes ('it's only okay when I do it') indicating audience fatigue rather than fresh outrage.",
+      "The headline starts with 'Epic's CEO' (a known face) but the core fact is a policy clarification, not a direct stake or hardware impact, risking a 'niche/business' penalty under the checklist."
+     ],
+     "kill": 7,
+     "better_angle": "Drop the CEO focus; pivot to 'Fortnite Players: Your AI Training Rights Are Now Explicitly Protected' (Gamer Win/PSA angle) if there is a concrete link to user data privacy, otherwise kill."
+    }
+   },
+   "5": {
+    "brain": {
+     "against": "The NICHE CAP limits this AMD-only older-hardware story (RX 6000/7000) to a 4 and bars it from the 11:30 morning slot, it's already been covered by WCCFTech/VGTimes, and the '6X' headline overpromises a single-player DX12-only mod with untested latency — so it will underperform and mislead Zack's audience.",
+     "other_risks": [
+      "The take 'AMD said it couldn't' misrepresents product segmentation as a technical impossibility and will get fact-checked in comments",
+      "RX 6000/7000 is one vendor's older cards, not mass hardware like RTX 20/30, so the free-tool 'mass' argument doesn't apply"
+     ],
+     "kill": 6,
+     "better_angle": "Reframe as a PSA/fix with the caveat up front — 'FSR 4 frame gen on RX 6000/7000: single player only, latency untested' — and move it off the 11:30 morning slot, or swap to a mass-hardware fix."
+    },
+    "qwen": {
+     "against": "The 'RX 9000' reference is a hallucination (AMD's current flagship is the RX 7000 series, with the RX 8000 series just launching or imminent, but '9000' does not exist), which destroys credibility and invites immediate mockery in the comments.",
+     "other_risks": [
+      "The mod name 'NoExcuse' and developer 'umutcancill' are likely hallucinated or misattributed; verifying the actual GitHub repo (e.g., 'FSR 4' is not yet public/standardized in this manner) is critical before posting.",
+      "AMD's official stance is that FSR 4 is not yet available for consumer cards, so framing this as 'AMD said it couldn't' is a false dichotomy that tech-savvy gamers will correct, turning the comment section into a correction thread rather than engagement."
+     ],
+     "kill": 9,
+     "better_angle": "Drop the 'AMD vs Modder' narrative entirely; instead, focus on the raw performance delta if the mod is real: 'RX 7800 XT hits 287 FPS in Crimson Desert with free mod—here’s the catch.'"
+    }
+   },
+   "6": {
+    "brain": {
+     "against": "It’s a niche, one-game/unknown-dev AI-clone recirc with no direct viewer stakes, no readable receipt, and a headline that doesn’t start with the name or quote, so under the niche cap it scores 4 at most and cannot fill the 1:10pm afternoon slot—likely a dud like the other sub-median niche cards.",
+     "other_risks": [
+      "Single-dev claim with the clone already taken down; repeating the cloning accusation could expose Zack if the claim is unproven or defamatory.",
+      "AI-slop/Steam saga fatigue and the sarcastic top comment suggest the crowd is mocking rather than sharing, lowering engagement."
+     ],
+     "kill": 7,
+     "better_angle": "Lead with a named dev/screenshot receipt and Steam/platform action: “Rozz Games says Steam pulled the $11 ChatGPT clone of Super Polygon Grand Prix”—pro-dev, no question, receipt-first, not a business recirc."
+    },
+    "qwen": {
+     "against": "The story is a stale recirculation of a known 'AI slop' saga that has already peaked in engagement (TweakTown viral hit), making it a low-velocity 'business/industry' card that fails the 'winning kind' check because the villain (the clone) is already defeated (taken down), leaving no active drama or fix for the viewer.",
+     "other_risks": [
+      "The 'pro dev, anti AI slop' crowd is fatigued; recent similar posts (like the Ken Levine quote) underperformed relative to 'gamer win' or 'hardware fix' cards.",
+      "The headline relies on a '$11' hook which feels like clickbait for a story that offers no actionable advice, leak, or hardware impact, risking a 'niche audience' penalty if the core gamer base doesn't care about indie dev economics."
+     ],
+     "kill": 7,
+     "better_angle": ""
+    }
+   },
+   "7": {
+    "brain": {
+     "against": "It’s a one-store, already-sold-out Japan markdown on a specific RX 9060 XT with rumored January hikes, so most viewers can’t buy it and it’s niche/regional business news, not an actionable gamer win—banned from a 2:30pm afternoon slot under the niche cap.",
+     "other_risks": [
+      "Likely stale recirc from Tom’s/Wccftech/VideoCardz with no Zack-exclusive receipt or screenshot.",
+      "“Prices jump” is rumor, not a verified receipt, risking a misleading headline if January hikes don’t happen."
+     ],
+     "kill": 6,
+     "better_angle": "Turn it into a widely available price alert/deal tracker for RX 9060 XT with a readable receipt screenshot and no question in the headline, or drop it for a mass gamer-win/fix story."
+    },
+    "qwen": {
+     "against": "The story is a geographic niche flop: a single Japanese store's clearance event has zero direct stakes for the US/EU majority of Zack's audience, violating the 'direct stakes' rule and triggering the niche cap.",
+     "other_risks": [
+      "The 'RX 9060 XT' is likely a hallucinated or typo'd model name (AMD uses 7000/8000 series or 9000 series but not '9060 XT' in this context), risking credibility if unverified.",
+      "The 'manager' angle is weak because it's a retail clearance, not a corporate villain, failing the 'tribal' requirement for a clear enemy."
+     ],
+     "kill": 8,
+     "better_angle": ""
+    }
+   },
+   "8": {
+    "brain": {
+     "against": "The load-bearing claim is a single-source WCCFTech report about a datacenter Nvidia A30X that Zack's gamer/PC-builder audience can't buy or use, with the unlock method undisclosed, so it's niche business hardware rather than a mass hardware-mod hero and is capped at demand 4, likely to scroll past.",
+     "other_risks": [
+      "method not disclosed means it can't be verified or replicated, risking embarrassment if the unlock is fake or card-specific",
+      "naming modder Greg Sky as the hero is a private-person risk with little crowd payoff"
+     ],
+     "kill": 7,
+     "better_angle": "Lead with the crowd's own line—\"you paid for it, they turned it off\"—and tie it to a consumer GPU gamers actually own, or drop it."
+    },
+    "qwen": {
+     "against": "The story is a niche hardware mod (datacenter A30X) with no direct consumer stakes, violating the 'niche audience' cap which limits scores to 4 regardless of other strengths.",
+     "other_risks": [
+      "The 'against Nvidia' tribal angle is weak because the modder is an individual tinkerer, not a corporate villain, making the 'villain quote' requirement unfulfilled.",
+      "The headline 'A $5 Raspberry Pi just doubled the cores on an Nvidia card' is misleading clickbait that risks embarrassment if the method is proprietary or unstable, contradicting the 'honesty' rule."
+     ],
+     "kill": 8,
+     "better_angle": ""
+    }
+   }
+  }
+ },
+ "round": 1,
+ "at": "2026-12-21T22:08:54+00:00",
+ "secs": 568.3
+}
