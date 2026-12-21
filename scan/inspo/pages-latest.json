@@ -1,6 +1,6 @@
 {
- "at": "2026-12-21T00:22:06+00:00",
- "at_phoenix": "2026-12-20 17:22 MST",
+ "at": "2026-12-21T04:22:08+00:00",
+ "at_phoenix": "2026-12-20 21:22 MST",
  "by": "Voyager-1 webdesk (~/webdesk-src/fbpages.sh)",
  "note": "card_worthy is null: tools/inspo_fb.js has no card-worthy flag of its own; qwen_card_worthy is V1 qwen's call.",
  "pages": [
@@ -8,57 +8,59 @@
    "name": "RammCodes",
    "url": "https://www.facebook.com/rammcodes",
    "posts_read": 22,
-   "median_eng": 212.5,
+   "median_eng": 204,
    "login_wall": false,
    "error": null,
    "standouts": [
     {
-     "url": "https://www.facebook.com/rammcodes/posts/pfbid02hQEDZBX13AGts4nMtkL4UW2ZogYnTDPE5arJvem2t7d1AT3xfUSJjx8fXJ5UCwBWl",
-     "text_head": "Bruh... mfs are really cooking an entire OS from scratch. \n… See more",
-     "eng": 2545,
-     "multiple_vs_median": 11.98,
-     "card_worthy": null,
-     "qwen_card_worthy": true,
-     "qwen_reason": "Impossible OS is real, fits PC lane, sparks debate.",
-     "tags": [
-      "Impossible OS",
-      "PC News",
-      "OS Development"
-     ],
-     "story": "A new 64-bit OS built from scratch for x86-64 hardware with a native Win32 API.",
-     "queued": false,
-     "image_url_local_if_any": "file:///desk/fbimg/5f09d4f52a.jpg"
-    },
-    {
      "url": "https://www.facebook.com/rammcodes/posts/pfbid02cGxZZX8U1tbxQj2UsYufJkQus65taWhpyDV5ahRLDjBH1UzNFCBL31s87FWvLEDZl",
      "text_head": "WAIT, WHAT??... Now you can turn your PC, laptop, tablet, and phone into ONE giant desk? \n… See more",
-     "eng": 1479,
-     "multiple_vs_median": 6.96,
+     "eng": 1484,
+     "multiple_vs_median": 7.27,
      "card_worthy": null,
      "qwen_card_worthy": true,
-     "qwen_reason": "Cross-device control tool sparks Mac vs PC debate.",
+     "qwen_reason": "Open source tool unifies devices; sparks platform wars.",
      "tags": [
-      "PC hardware",
-      "software",
-      "tech debate"
+      "PC software",
+      "Open source",
+      "Cross-platform"
      ],
-     "story": "TwinDesk lets users unify Mac, Windows, and Android devices into one workspace.",
+     "story": "TwinDesk is a free, open-source app that lets you control multiple devices from one PC.",
      "queued": false,
      "image_url_local_if_any": "file:///desk/fbimg/1806add5d7.jpg"
     },
     {
+     "url": "https://www.facebook.com/rammcodes/posts/pfbid0639x1LNzbp8M3zh26B6PPuTrBemMoMCRmfWYjiUM9XdbDtt3asr2xLzKCdEy8dkCl",
+     "text_head": "Bruh... someone finally cooked a live wallpaper engine for Windows in Rust. \n… See more",
+     "eng": 1470,
+     "multiple_vs_median": 7.21,
+     "card_worthy": null,
+     "qwen_card_worthy": true,
+     "qwen_reason": "Rust Windows wallpaper engine rivals Wallpaper Engine.",
+     "tags": [
+      "Rust",
+      "Windows",
+      "Wallpaper Engine",
+      "Open Source"
+     ],
+     "story": "New lightweight Rust-based live wallpaper engine for Windows 10/11 released.",
+     "queued": true,
+     "image_url_local_if_any": "file:///desk/fbimg/6a1e8cffee.jpg"
+    },
+    {
      "url": "https://www.facebook.com/rammcodes/posts/pfbid02KYqz7DpTJrVkrGTFK7J6qLTbMwBVK4pwgxXLqwWJ8VEvi7hwsRtEoYHpNNvHdgkFl",
      "text_head": "What in the actual F*ck??... Someone already cooked a TradingView alternative using Anthropic's new programming language",
-     "eng": 1381,
-     "multiple_vs_median": 6.5,
+     "eng": 1416,
+     "multiple_vs_median": 6.94,
      "card_worthy": null,
      "qwen_card_worthy": false,
-     "qwen_reason": "Finance software, not PC hardware or gaming news.",
+     "qwen_reason": "Finance/Trading niche, not PC hardware or gaming news.",
      "tags": [
       "trading",
-      "software"
+      "open-source",
+      "anthropic"
      ],
-     "story": "OpenTick is a lightweight TradingView alternative written in Anthropic's Rattle language.",
+     "story": "OpenTick is a lightweight, open-source TradingView alternative written in Anthropic's Rattle language.",
      "queued": false,
      "image_url_local_if_any": "file:///desk/fbimg/17f0f8d52e.jpg"
     }
@@ -68,62 +70,62 @@
    "name": "TweakTown",
    "url": "https://www.facebook.com/TweakTown",
    "posts_read": 26,
-   "median_eng": 42.5,
+   "median_eng": 33.5,
    "login_wall": false,
    "error": null,
    "standouts": [
     {
+     "url": "https://www.facebook.com/TweakTown#img-938216265_1767134305458064_8052080396225",
+     "text_head": "Samsung's 1TB 9100 Pro is listed at Amazon for $229 - $110 below its April peak. \nR… See more",
+     "eng": 482,
+     "multiple_vs_median": 14.39,
+     "card_worthy": null,
+     "qwen_card_worthy": true,
+     "qwen_reason": "Samsung price drop sparks debate on SSD market timing.",
+     "tags": [
+      "Samsung",
+      "SSD",
+      "Price Drop",
+      "Deals"
+     ],
+     "story": "Samsung 9100 Pro 1TB SSD price drops $110 to $229 on Amazon.",
+     "queued": true,
+     "image_url_local_if_any": "file:///desk/fbimg/80f7f97623.jpg"
+    },
+    {
      "url": "https://www.facebook.com/TweakTown#img-935727738_1765350242303137_5075402827404",
      "text_head": "StarDeck can switch Stream Deck controls between on-foot, flight, mining and salvage modes as a Star Citizen player's si",
-     "eng": 426,
-     "multiple_vs_median": 10.02,
+     "eng": 442,
+     "multiple_vs_median": 13.19,
      "card_worthy": null,
      "qwen_card_worthy": false,
-     "qwen_reason": "Niche game plugin, not hardware price or big tech drama.",
+     "qwen_reason": "Niche game plugin, not a major tech or hardware controversy.",
      "tags": [
-      "Star Citizen",
       "Elgato",
-      "Gaming"
+      "Star Citizen",
+      "Stream Deck"
      ],
-     "story": "Elgato releases a Star Citizen plugin for Stream Deck.",
+     "story": "Elgato releases a Stream Deck plugin for Star Citizen telemetry.",
      "queued": false,
      "image_url_local_if_any": "file:///desk/fbimg/f30b075394.jpg"
     },
     {
      "url": "https://www.facebook.com/TweakTown#img-936787868_1764195829085245_1904716491241",
      "text_head": "A leaked render points to a Nova Lake-S chip with 28 cores and 144MB of L3 cache. The cache appears integrated into its ",
-     "eng": 416,
-     "multiple_vs_median": 9.79,
+     "eng": 420,
+     "multiple_vs_median": 12.54,
      "card_worthy": null,
      "qwen_card_worthy": true,
-     "qwen_reason": "Intel Nova Lake leak sparks cache architecture debate.",
+     "qwen_reason": "Intel Nova Lake specs spark debate on AMD rivalry.",
      "tags": [
       "Intel",
       "Nova Lake",
-      "CPU Leaks",
-      "PC Hardware"
+      "PC Hardware",
+      "CPU"
      ],
-     "story": "Leaked die shot reveals Intel's 28-core Nova Lake-S CPU features 144MB L3 cache integrated into the compute tile.",
+     "story": "Leaked die shot reveals Intel's 28-core Nova Lake-S with 144MB L3 cache.",
      "queued": false,
      "image_url_local_if_any": "file:///desk/fbimg/aa690c9af1.jpg"
-    },
-    {
-     "url": "https://www.facebook.com/TweakTown#img-937047862_1765383192299842_2438521104027",
-     "text_head": "In the developer's Metro: Last Light test at 3440×1440 on High, standard UnhobbleX CPU PhysX reached 242 FPS, ahead of R",
-     "eng": 331,
-     "multiple_vs_median": 7.79,
-     "card_worthy": null,
-     "qwen_card_worthy": true,
-     "qwen_reason": "UnhobbleX mod beats Nvidia PhysX on CPU, sparking debate.",
-     "tags": [
-      "Nvidia",
-      "UnhobbleX",
-      "PhysX",
-      "PC Gaming"
-     ],
-     "story": "Open-source UnhobbleX mod enables multithreaded CPU PhysX, outperforming GPU acceleration in Metro: Last Light.",
-     "queued": true,
-     "image_url_local_if_any": "file:///desk/fbimg/ebd03259c4.jpg"
     }
    ]
   },
@@ -138,54 +140,54 @@
     {
      "url": "https://www.facebook.com/VideoCardz/posts/pfbid0wBsDMaE5qFyKLyLMXPRhFFgnMv23HsMC7eU937ucPrmsTiqhtjoHtRaGqF3va8B7l",
      "text_head": "Japanese retailer responds to rumored January Radeon RX 9000 price hikes by slashing prices, RX 9060 XT 16GB for just $2",
-     "eng": 428,
-     "multiple_vs_median": 16.15,
+     "eng": 450,
+     "multiple_vs_median": 16.98,
      "card_worthy": null,
      "qwen_card_worthy": false,
-     "qwen_reason": "RX 9000 series does not exist yet.",
+     "qwen_reason": "RX 9000 series does not exist; this is fake news.",
      "tags": [
       "fake news",
       "AMD",
-      "hardware"
+      "PC hardware"
      ],
-     "story": "VideoCardz posted a fake story about non-existent RX 9000 series.",
+     "story": "A retailer is selling non-existent RX 9000 series cards at low prices.",
      "queued": false,
      "image_url_local_if_any": "file:///desk/fbimg/4c806d112d.jpg"
     },
     {
      "url": "https://www.facebook.com/VideoCardz/posts/pfbid0J5E4tneQjoxeC7QjLC8wfs17mf9ZXanYYhD49jbKfEFaJwP6wSrYTUCUB17iu9uQl",
      "text_head": "Gigabyte officially relaunches GeForce RTX 3070 Ti Gaming OC with GA102 GPU \nhttps://videocardz.com/.../gigabyte-officia",
-     "eng": 220,
-     "multiple_vs_median": 8.3,
+     "eng": 226,
+     "multiple_vs_median": 8.53,
      "card_worthy": null,
      "qwen_card_worthy": true,
-     "qwen_reason": "GA102 GPU in RTX 3070 Ti sparks massive debate.",
+     "qwen_reason": "GA102 GPU in RTX 3070 Ti sparks immediate debate.",
      "tags": [
-      "PC Hardware",
       "Nvidia",
-      "PC Gaming"
+      "Gigabyte",
+      "PC Hardware",
+      "RTX 3070 Ti"
      ],
-     "story": "Gigabyte relaunches RTX 3070 Ti with GA102 chip, sparking debate.",
+     "story": "Gigabyte officially relaunches RTX 3070 Ti Gaming OC with GA102 GPU.",
      "queued": false,
      "image_url_local_if_any": "file:///desk/fbimg/231022d94d.jpg"
     },
     {
-     "url": "https://www.facebook.com/VideoCardz/posts/pfbid02XKqzAhvyL8F32huf1nBN7UXiuX4rFv8H1GhdLDzzaZvDcG5AxkkbidTTwuwwEpmwl",
+     "url": "https://www.facebook.com/VideoCardz/posts/pfbid0TnCoFYJcUv6j4Qj13pEPV7sTaxsczFaTpHdJv9TZMEDxTL9GpmBYrJTQ7iP1HCiol",
      "text_head": "PowerColor launches €1,400 Radeon RX 9070 XT Red Devil Relics Edition with UV-reactive backplates \nhttps://videocardz.co",
-     "eng": 167,
-     "multiple_vs_median": 6.3,
+     "eng": 171,
+     "multiple_vs_median": 6.45,
      "card_worthy": null,
      "qwen_card_worthy": true,
-     "qwen_reason": "Absurd pricing sparks immediate debate on value and market greed.",
+     "qwen_reason": "Absurd pricing sparks immediate debate on value.",
      "tags": [
       "PC Hardware",
-      "AMD",
-      "Pricing",
-      "PowerColor"
+      "Amd",
+      "Pricing"
      ],
-     "story": "PowerColor releases a €1,400 Radeon RX 9070 XT Red Devil Relics Edition.",
+     "story": "PowerColor launches a €1,400 Radeon RX 9070 XT Red Devil Relics Edition.",
      "queued": false,
-     "image_url_local_if_any": "file:///desk/fbimg/7664463df6.jpg"
+     "image_url_local_if_any": "file:///desk/fbimg/3c1e9e0e46.jpg"
     }
    ]
   },
@@ -200,15 +202,14 @@
     {
      "url": "https://www.facebook.com/UFDTech/posts/pfbid033YtLwvwHXArgMHE1oXf5ixNhakz3P8G83CbVXY2CkgpWWQDhPc7CxBqTyz6vztQvl",
      "text_head": "The biggest tech reviewer has picked his winner. What do you think?… See more",
-     "eng": 170,
-     "multiple_vs_median": 24.29,
+     "eng": 171,
+     "multiple_vs_median": 24.43,
      "card_worthy": null,
      "qwen_card_worthy": false,
-     "qwen_reason": "iPhone is not PC hardware or console gaming.",
+     "qwen_reason": "iPhone news is outside PC hardware and gaming lane.",
      "tags": [
-      "Apple",
-      "MKBHD",
-      "Smartphones"
+      "mobile",
+      "mkbhd"
      ],
      "story": "MKBHD named the iPhone Duo his top phone of 2026.",
      "queued": false,
@@ -220,22 +221,23 @@
    "name": "Meme Extreme",
    "url": "https://www.facebook.com/memeextremeofficial",
    "posts_read": 21,
-   "median_eng": 257,
+   "median_eng": 263,
    "login_wall": false,
    "error": null,
    "standouts": [
     {
      "url": "https://www.facebook.com/memeextremeofficial/posts/pfbid0NvzF6SDr6NCQES8Aew3PktToieSV78xKBJyWQaR3bpAZQb9LJmUQspUqzumU1UbEl",
      "text_head": "Cheryl Stern has played through the GTA 6 mission featuring her character Peggy and ended up stealing her own mobility s",
-     "eng": 96764,
-     "multiple_vs_median": 376.51,
+     "eng": 96864,
+     "multiple_vs_median": 368.3,
      "card_worthy": null,
-     "qwen_card_worthy": false,
-     "qwen_reason": "Celebrity news, not hardware, pricing, or industry policy.",
+     "qwen_card_worthy": true,
+     "qwen_reason": "GTA 6 news, celebrity gaming, and funny gameplay moment.",
      "tags": [
       "GTA 6",
-      "Actress",
-      "Gameplay"
+      "Cheryl Stern",
+      "Rockstar Games",
+      "PC Gaming"
      ],
      "story": "Actress Cheryl Stern stole her own mobility scooter in a GTA 6 mission.",
      "queued": false,
@@ -244,36 +246,35 @@
     {
      "url": "https://www.facebook.com/memeextremeofficial/posts/pfbid0313CYHa7w5Pm3UcL83y2M715Z2JH8FhbhUxtFz8EptS3dSo2F6CKowiEFEe6UsY98l",
      "text_head": "Since appearing as Cal Hampton in GTA 6, Bobby Moynihan has revealed that fans have been asking him to attend barbecues ",
-     "eng": 34214,
-     "multiple_vs_median": 133.13,
+     "eng": 34635,
+     "multiple_vs_median": 131.69,
      "card_worthy": null,
      "qwen_card_worthy": false,
-     "qwen_reason": "Celebrity news, not PC hardware or tech industry.",
+     "qwen_reason": "Celebrity news, not PC hardware or tech industry news.",
      "tags": [
       "GTA 6",
       "Bobby Moynihan"
      ],
-     "story": "GTA 6 actor Bobby Moynihan invited to real-life barbecues by fans.",
+     "story": "GTA 6 actor Bobby Moynihan says fans invite him to barbecues.",
      "queued": false,
      "image_url_local_if_any": "file:///desk/fbimg/bf3dce6164.jpg"
     },
     {
-     "url": "https://www.facebook.com/memeextremeofficial/posts/pfbid0RhxqMAheWST4VkNh2qpJM3LhQSmWvBip9AatjZtbk6D7v2rjTrHGZyGzDuHHAyMWl",
+     "url": "https://www.facebook.com/memeextremeofficial/posts/pfbid02VZQYXqdUMqxi34rQpSePZYxv9ydEKkziKNnqkTC5X8QZwLCTsiXHKUMcVmfCox79l",
      "text_head": "GTA 6 actress Manni L. Perez called out the use of AI in gaming during her winning speech at The Game Awards \n… See more",
      "eng": 7346,
-     "multiple_vs_median": 28.58,
+     "multiple_vs_median": 27.93,
      "card_worthy": null,
      "qwen_card_worthy": true,
-     "qwen_reason": "AI in gaming sparks intense community debate.",
+     "qwen_reason": "AI controversy in gaming sparks immediate audience debate.",
      "tags": [
-      "GTA 6",
-      "AI",
-      "Game Awards",
-      "Industry"
+      "gta 6",
+      "ai in gaming",
+      "game awards"
      ],
-     "story": "GTA 6 actress Manni L. Perez criticizes AI use while Epic exec claims AI can make similar games quickly.",
+     "story": "GTA 6 actress Manni L. Perez criticizes AI use at The Game Awards.",
      "queued": false,
-     "image_url_local_if_any": "file:///desk/fbimg/6f4d8f1073.jpg"
+     "image_url_local_if_any": "file:///desk/fbimg/27e2a03fef.jpg"
     }
    ]
   },
@@ -291,14 +292,14 @@
      "eng": 573,
      "multiple_vs_median": 52.09,
      "card_worthy": null,
-     "qwen_card_worthy": true,
-     "qwen_reason": "Microsoft's fix for a Windows 11 error sparks immediate user frustration.",
+     "qwen_card_worthy": false,
+     "qwen_reason": "Generic troubleshooting, not a major event or controversy.",
      "tags": [
-      "Microsoft",
       "Windows 11",
+      "Microsoft",
       "Tech Support"
      ],
-     "story": "Microsoft suggests reinstalling Windows 11 to fix error 0x800f081f.",
+     "story": "Microsoft advises users to reinstall Windows 11 to fix error 0x800f081f.",
      "queued": false,
      "image_url_local_if_any": "file:///desk/fbimg/1bf10db566.jpg"
     }
@@ -308,7 +309,7 @@
    "name": "It's FOSS",
    "url": "https://www.facebook.com/itsfoss",
    "posts_read": 20,
-   "median_eng": 491.5,
+   "median_eng": 492,
    "login_wall": false,
    "error": null,
    "standouts": [
@@ -321,44 +322,44 @@
      "qwen_card_worthy": false,
      "qwen_reason": "VirtualBox is Linux software, not PC hardware or gaming.",
      "tags": [
-      "VirtualBox",
       "Linux",
-      "Open Source"
+      "VirtualBox"
      ],
-     "story": "VirtualBox development slows and engineers leave, putting its future in doubt.",
+     "story": "VirtualBox development slows as engineers leave.",
      "queued": false,
      "image_url_local_if_any": "file:///desk/fbimg/ee253479a1.jpg"
     },
     {
      "url": "https://www.facebook.com/itsfoss/posts/pfbid023UdNVFQEkDuzvgMgSKeq6bnyeT93ntQFf5coppnDUV2pxiVUHeikWAtrnxgRaZ39l",
      "text_head": "Remember when you actually owned your movies and music? \n… See more",
-     "eng": 2851,
-     "multiple_vs_median": 5.8,
+     "eng": 2960,
+     "multiple_vs_median": 6.02,
      "card_worthy": null,
      "qwen_card_worthy": true,
-     "qwen_reason": "Physical media ownership debate fits hardware lane perfectly.",
+     "qwen_reason": "Ownership vs subscription debate hits PC hardware and gaming.",
      "tags": [
-      "physical media",
       "streaming",
-      "ownership"
+      "ownership",
+      "gen z",
+      "media"
      ],
-     "story": "Gen Z returns to physical media due to streaming costs and ownership desires.",
+     "story": "Gen Z is buying physical media again due to streaming fatigue.",
      "queued": false,
      "image_url_local_if_any": "file:///desk/fbimg/617fe80ccc.jpg"
     },
     {
      "url": "https://www.facebook.com/itsfoss/posts/pfbid02Ht5vNtmEcVBUJMsMg4adZ4ZLt6L28nr67g1XD8gYgymHa1WToe4EVe6U6J3EdT8ul",
      "text_head": "Linus Torvalds has released Linux 7.4-rc7, with the stable Linux 7.4 kernel still on track for a December 20 release.… S",
-     "eng": 2738,
+     "eng": 2739,
      "multiple_vs_median": 5.57,
      "card_worthy": null,
      "qwen_card_worthy": true,
-     "qwen_reason": "Torvalds' anti-AI stance sparks massive debate among PC enthusiasts.",
+     "qwen_reason": "Torvalds' anti-AI stance sparks intense community debate.",
      "tags": [
       "Linux",
-      "AI",
       "Linus Torvalds",
-      "Tech Culture"
+      "AI",
+      "Open Source"
      ],
      "story": "Linus Torvalds releases Linux 7.4-rc7 and tells developers to ignore AI noise.",
      "queued": false,
@@ -370,43 +371,59 @@
    "name": "Dexerto",
    "url": "https://www.facebook.com/Dexerto",
    "posts_read": 27,
-   "median_eng": 603,
+   "median_eng": 604,
    "login_wall": false,
    "error": null,
    "standouts": [
     {
      "url": "https://www.facebook.com/Dexerto#img-974506136_1481898290110573_5673260713748",
      "text_head": "A free browser extension completely removes AI-generated summaries from Google and Bing search results… See more",
-     "eng": 3256,
-     "multiple_vs_median": 5.4,
+     "eng": 3258,
+     "multiple_vs_median": 5.39,
      "card_worthy": null,
      "qwen_card_worthy": true,
-     "qwen_reason": "AI search backlash directly hits big tech and user experience.",
+     "qwen_reason": "AI search backlash directly impacts PC users.",
      "tags": [
       "AI",
       "Google",
       "Bing",
       "Privacy"
      ],
-     "story": "Extension removes AI summaries from Google and Bing search results.",
+     "story": "Browser extension removes AI summaries from Google and Bing.",
      "queued": false,
      "image_url_local_if_any": "file:///desk/fbimg/74dc9a5670.jpg"
     },
     {
      "url": "https://www.facebook.com/Dexerto#img-972154427_1900715221244655_7366238510179",
      "text_head": "Naruto creator Masashi Kishimoto is returning to draw a new Naruto manga despite worsening eyesight and finger pain… See",
-     "eng": 2638,
-     "multiple_vs_median": 4.37,
+     "eng": 2746,
+     "multiple_vs_median": 4.55,
      "card_worthy": null,
      "qwen_card_worthy": false,
-     "qwen_reason": "Anime news is not PC hardware or big tech.",
+     "qwen_reason": "Anime news is explicitly excluded from the lane.",
      "tags": [
       "anime",
       "manga"
      ],
-     "story": "Naruto creator Masashi Kishimoto returns to draw manga despite health issues.",
+     "story": "Naruto creator Masashi Kishimoto returning to draw manga despite health issues.",
      "queued": false,
      "image_url_local_if_any": "file:///desk/fbimg/8537594cb2.jpg"
+    },
+    {
+     "url": "https://www.facebook.com/Dexerto#img-936888668_1117571627960360_2073011004920",
+     "text_head": "VTuber ChaCha revealed her face after an old acquaintance allegedly tried to blackmail her with high school photos… See ",
+     "eng": 1868,
+     "multiple_vs_median": 3.09,
+     "card_worthy": null,
+     "qwen_card_worthy": false,
+     "qwen_reason": "VTuber drama is not PC hardware or big tech news.",
+     "tags": [
+      "VTuber",
+      "drama"
+     ],
+     "story": "VTuber ChaCha revealed her face after blackmail allegations.",
+     "queued": true,
+     "image_url_local_if_any": "file:///desk/fbimg/08289fa872.jpg"
     }
    ]
   },
@@ -414,130 +431,128 @@
    "name": "IGN",
    "url": "https://www.facebook.com/ign",
    "posts_read": 27,
-   "median_eng": 470,
+   "median_eng": 580,
    "login_wall": false,
    "error": null,
    "standouts": [
     {
-     "url": "https://www.facebook.com/ign#img-972154174_1170377825764500_3202052990911",
-     "text_head": "Marvel Cinematic Universe star Samuel L. Jackson has said that he is just as confused about Marvel leaving Nick Fury out",
-     "eng": 2872,
-     "multiple_vs_median": 6.11,
+     "url": "https://www.facebook.com/ign/posts/pfbid0ZxCEeegjqaYvDXYzKMsvL7w3DFdLRPo8eXCc5fwz7HFcPgAa6vTaX4jF28juK82Kl",
+     "text_head": "Lance Henriksen, the actor best known for roles in such films as Aliens, The Terminator, Disney's Tarzan, and Scream 3, ",
+     "eng": 7994,
+     "multiple_vs_median": 13.78,
      "card_worthy": null,
      "qwen_card_worthy": false,
-     "qwen_reason": "Celebrity and movie news, not PC hardware or tech.",
+     "qwen_reason": "Celebrity news, not PC hardware or tech industry news.",
      "tags": [
-      "Marvel",
-      "Samuel L. Jackson",
-      "Avengers"
+      "celebrity",
+      "actor",
+      "obituary"
      ],
-     "story": "Samuel L. Jackson expresses confusion over Nick Fury's absence in recent Avengers films.",
+     "story": "Actor Lance Henriksen has died at age 86.",
+     "queued": true,
+     "image_url_local_if_any": "file:///desk/fbimg/f88d0451f2.jpg"
+    },
+    {
+     "url": "https://www.facebook.com/ign#img-964793707_1348885967379393_9046631152219",
+     "text_head": "“Get angry. Argue. Take ownership. Because this one was made for you... the fans,” said Avengers: Doomsday co-director J",
+     "eng": 4429,
+     "multiple_vs_median": 7.64,
+     "card_worthy": null,
+     "qwen_card_worthy": false,
+     "qwen_reason": "Movie news, not PC hardware or gaming.",
+     "tags": [
+      "movies",
+      "marvel"
+     ],
+     "story": "Joe Russo hopes fans see Avengers: Doomsday despite poor reviews.",
      "queued": false,
-     "image_url_local_if_any": "file:///desk/fbimg/20b5906dca.jpg"
+     "image_url_local_if_any": "file:///desk/fbimg/8973c416f4.jpg"
     },
     {
      "url": "https://www.facebook.com/ign#img-939738205_1708162000946949_5251668533852",
      "text_head": "Avengers: Doomsday defied the negative reviews, opening to the biggest domestic box office weekend in history with an es",
-     "eng": 2818,
-     "multiple_vs_median": 6.0,
+     "eng": 3350,
+     "multiple_vs_median": 5.78,
      "card_worthy": null,
      "qwen_card_worthy": false,
-     "qwen_reason": "Movie box office news is not PC hardware or gaming news.",
+     "qwen_reason": "Movie news, not PC hardware or tech.",
      "tags": [
       "movies",
       "box office"
      ],
-     "story": "Avengers: Doomsday opens to $365 million domestic box office.",
-     "queued": true,
-     "image_url_local_if_any": "file:///desk/fbimg/6c2632a8ff.jpg"
-    },
-    {
-     "url": "https://www.facebook.com/ign#img-939743238_1953824335781134_6071493889128",
-     "text_head": "Sales for vinyl records, CDs, and DVDs are on the rise — a trend that’s making gamers give Sony some side-eye amid the c",
-     "eng": 2077,
-     "multiple_vs_median": 4.42,
-     "card_worthy": null,
-     "qwen_card_worthy": true,
-     "qwen_reason": "Sony's discless PS5 sparks debate on physical media.",
-     "tags": [
-      "Sony",
-      "PS5",
-      "Physical Media",
-      "Gaming"
-     ],
-     "story": "Physical media sales rise as gamers criticize Sony's plan to remove discs from the PS5.",
+     "story": "Avengers: Doomsday opens with $365 million domestic box office.",
      "queued": false,
-     "image_url_local_if_any": "file:///desk/fbimg/f0646b933d.jpg"
+     "image_url_local_if_any": "file:///desk/fbimg/6c2632a8ff.jpg"
     }
    ]
   },
   {
    "name": "PC Gamer",
    "url": "https://www.facebook.com/pcgamermagazine",
-   "posts_read": 25,
-   "median_eng": 29,
+   "posts_read": 26,
+   "median_eng": 36.5,
    "login_wall": false,
    "error": null,
    "standouts": [
     {
+     "url": "https://www.facebook.com/pcgamermagazine#img-970771801_4684341865209899_3512601594929",
+     "text_head": "Megabonk's secretive creator revealed to be YouTuber DaniDev, who made the action roguelike to prove that his games aren",
+     "eng": 828,
+     "multiple_vs_median": 22.68,
+     "card_worthy": null,
+     "qwen_card_worthy": true,
+     "qwen_reason": "Gamer identity drama fits gaming news lane perfectly.",
+     "tags": [
+      "gaming",
+      "indie",
+      "controversy"
+     ],
+     "story": "DaniDev revealed as Megabonk creator after claiming games were unpopular.",
+     "queued": true,
+     "image_url_local_if_any": "file:///desk/fbimg/2b44fd1408.jpg"
+    },
+    {
      "url": "https://www.facebook.com/pcgamermagazine#img-961468051_1537099608284514_2809414824699",
      "text_head": "Doom's game director thinks there's still potential in the series' current design philosophy: 'There's definitely anothe",
-     "eng": 684,
-     "multiple_vs_median": 23.59,
+     "eng": 702,
+     "multiple_vs_median": 19.23,
      "card_worthy": null,
      "qwen_card_worthy": false,
-     "qwen_reason": "Pure game news, no hardware or tech angle.",
+     "qwen_reason": "Pure game news, no hardware or tech company angle.",
      "tags": [
-      "Doom",
-      "Game Design"
+      "doom",
+      "gaming",
+      "id software"
      ],
-     "story": "Doom's director confirms more sequels are likely.",
+     "story": "Doom's game director confirms the series has more potential for future entries.",
      "queued": false,
      "image_url_local_if_any": "file:///desk/fbimg/eb3c493133.jpg"
     },
     {
      "url": "https://www.facebook.com/pcgamermagazine/posts/pfbid02TSDajEHhAAVi48eV9gqs4g5xcMhXE47cvuUAQxcorCxio7butY77yeFeBARBtXsRl",
      "text_head": "'We messed something up,' Epic says, as it removes Palworld from its store just 3 days after launch and cancels a planne",
-     "eng": 527,
-     "multiple_vs_median": 18.17,
+     "eng": 531,
+     "multiple_vs_median": 14.55,
      "card_worthy": null,
      "qwen_card_worthy": true,
-     "qwen_reason": "Epic vs Palworld controversy sparks debate.",
+     "qwen_reason": "Epic's Palworld removal sparks piracy and censorship debates.",
      "tags": [
       "Epic Games",
       "Palworld",
-      "Store Policy",
-      "Gaming News"
+      "PC Gaming",
+      "Controversy"
      ],
-     "story": "Epic Games removes Palworld from its store and cancels a Fortnite crossover just three days after launch.",
+     "story": "Epic removes Palworld from Steam Store, sparking piracy and censorship debates.",
      "queued": false,
      "image_url_local_if_any": "file:///desk/fbimg/31aa9657c9.jpg"
-    },
-    {
-     "url": "https://www.facebook.com/pcgamermagazine/posts/pfbid02WxmVHbGUA83BUCbsvsqfdFZr9Jz3kBUP7UuyfwLX3x6U6H6YSb9R5BYoEdERnZ4el",
-     "text_head": "Steam won't allow third-party events to fill in for the cancelled Next Fest because of the same 'build review process an",
-     "eng": 521,
-     "multiple_vs_median": 17.97,
-     "card_worthy": null,
-     "qwen_card_worthy": true,
-     "qwen_reason": "Steam's gatekeeping sparks developer vs user debate.",
-     "tags": [
-      "Steam",
-      "Next Fest",
-      "Valve",
-      "PC Gaming"
-     ],
-     "story": "Steam blocks third-party events from replacing the cancelled Next Fest.",
-     "queued": false,
-     "image_url_local_if_any": "file:///desk/fbimg/ad5c606921.jpg"
     }
    ]
   },
   {
    "name": "Tom's Hardware",
    "url": "https://www.facebook.com/tomshardware",
-   "posts_read": 27,
-   "median_eng": 9,
+   "posts_read": 26,
+   "median_eng": 9.5,
    "login_wall": false,
    "error": null,
    "standouts": []
@@ -546,61 +561,61 @@
    "name": "Wccftech",
    "url": "https://www.facebook.com/wccftech",
    "posts_read": 26,
-   "median_eng": 689,
+   "median_eng": 721,
    "login_wall": false,
    "error": null,
    "standouts": [
     {
      "url": "https://www.facebook.com/wccftech#img-939709501_2229085631011084_4651214536878",
      "text_head": "God of War Laufey is estimated to be the most pre-ordered PS5 game of 2027, generating around $20 million in pre-orders.",
-     "eng": 14582,
-     "multiple_vs_median": 21.16,
+     "eng": 15043,
+     "multiple_vs_median": 20.86,
      "card_worthy": null,
-     "qwen_card_worthy": false,
-     "qwen_reason": "Unverified rumor, not confirmed news.",
+     "qwen_card_worthy": true,
+     "qwen_reason": "High engagement potential regarding Kratos' absence.",
      "tags": [
-      "PS5",
       "God of War",
-      "Rumor"
+      "PS5",
+      "Gaming News"
      ],
-     "story": "Unconfirmed report claims God of War Laufey is top PS5 pre-order.",
+     "story": "God of War: The Flame and the Frost leads PS5 pre-orders despite fan backlash over Kratos' absence.",
      "queued": false,
      "image_url_local_if_any": "file:///desk/fbimg/43815e5db5.jpg"
     },
     {
+     "url": "https://www.facebook.com/wccftech#img-932593731_987677747542099_71640416107356",
+     "text_head": "With Christmas approaching, one Japanese retailer dropped the price of a popular RDNA 4 GPU to almost half of its MSRP.",
+     "eng": 6171,
+     "multiple_vs_median": 8.56,
+     "card_worthy": null,
+     "qwen_card_worthy": false,
+     "qwen_reason": "RX 9060 XT does not exist; story is fake.",
+     "tags": [
+      "AMD",
+      "Fake News",
+      "GPU Prices"
+     ],
+     "story": "Wccftech posted fake pricing for a non-existent AMD RX 9060 XT.",
+     "queued": false,
+     "image_url_local_if_any": "file:///desk/fbimg/d61ef12f74.jpg"
+    },
+    {
      "url": "https://www.facebook.com/wccftech#img-938104560_1522776396443488_1957256519662",
      "text_head": "An independent developer has released an intriguing open-source utility called UnhobbleX, which addresses one of the big",
-     "eng": 5806,
-     "multiple_vs_median": 8.43,
+     "eng": 5908,
+     "multiple_vs_median": 8.19,
      "card_worthy": null,
      "qwen_card_worthy": true,
-     "qwen_reason": "Fixes Nvidia bottleneck, sparks debate on legacy tech.",
+     "qwen_reason": "Fixes Nvidia PhysX bottleneck, beating GPU acceleration.",
      "tags": [
       "Nvidia",
       "PhysX",
       "PC Gaming",
       "Performance"
      ],
-     "story": "Open-source tool UnhobbleX fixes Nvidia PhysX CPU bottleneck, boosting FPS.",
+     "story": "Open-source UnhobbleX tool fixes Nvidia PhysX CPU bottleneck, boosting FPS.",
      "queued": false,
      "image_url_local_if_any": "file:///desk/fbimg/8e89438fbd.jpg"
-    },
-    {
-     "url": "https://www.facebook.com/wccftech#img-932593731_987677747542099_71640416107356",
-     "text_head": "With Christmas approaching, one Japanese retailer dropped the price of a popular RDNA 4 GPU to almost half of its MSRP.",
-     "eng": 5013,
-     "multiple_vs_median": 7.28,
-     "card_worthy": null,
-     "qwen_card_worthy": false,
-     "qwen_reason": "AMD RX 9060 XT does not exist.",
-     "tags": [
-      "AMD",
-      "GPU",
-      "Fake News"
-     ],
-     "story": "Wccftech posted a fake story about a non-existent AMD GPU.",
-     "queued": true,
-     "image_url_local_if_any": "file:///desk/fbimg/d61ef12f74.jpg"
     }
    ]
   },
@@ -616,33 +631,34 @@
   {
    "name": "The Verge",
    "url": "https://www.facebook.com/verge",
-   "posts_read": 20,
-   "median_eng": 15.5,
+   "posts_read": 21,
+   "median_eng": 14,
    "login_wall": false,
    "error": null,
    "standouts": [
     {
      "url": "https://www.facebook.com/verge#img-938575549_1555059243150210_2689411725430",
      "text_head": "From guessing PINs and reading lips to reconstructing shredded documents and deciphering handwriting from the movement o",
-     "eng": 8054,
-     "multiple_vs_median": 519.61,
+     "eng": 8058,
+     "multiple_vs_median": 575.57,
      "card_worthy": null,
      "qwen_card_worthy": true,
-     "qwen_reason": "AI surveillance tech sparks privacy debate.",
+     "qwen_reason": "AI privacy invasion sparks massive hardware debate.",
      "tags": [
       "AI",
       "Privacy",
-      "OpenAI"
+      "OpenAI",
+      "Security"
      ],
-     "story": "OpenAI's GPT-4o enables lip-reading and audio reconstruction, raising privacy concerns.",
+     "story": "New AI models reconstructing speech from lip movements and shredding documents.",
      "queued": false,
      "image_url_local_if_any": "file:///desk/fbimg/4ea491e6fc.jpg"
     },
     {
      "url": "https://www.facebook.com/verge#img-961468108_1555201796469288_3313628170799",
      "text_head": "With each of his previous Dune films, Denis Villeneuve managed to realize Frank Herbert’s fantastical world of spice-fue",
-     "eng": 1070,
-     "multiple_vs_median": 69.03,
+     "eng": 1074,
+     "multiple_vs_median": 76.71,
      "card_worthy": null,
      "qwen_card_worthy": false,
      "qwen_reason": "Movie review, not PC hardware or tech news.",
@@ -657,18 +673,18 @@
     {
      "url": "https://www.facebook.com/verge#img-963016792_1557088536280614_7723288903859",
      "text_head": "Within recent memory, people who made software and hardware understood their job was to serve their customer. It was to ",
-     "eng": 479,
-     "multiple_vs_median": 30.9,
+     "eng": 801,
+     "multiple_vs_median": 57.21,
      "card_worthy": null,
      "qwen_card_worthy": true,
-     "qwen_reason": "Tech industry criticism sparks debate on customer service.",
+     "qwen_reason": "Tech ethics debate fits hardware/gaming audience perfectly.",
      "tags": [
       "Silicon Valley",
-      "Tech Culture",
-      "Customer Service"
+      "Tech Ethics",
+      "Consumer Rights"
      ],
-     "story": "Elizabeth Lopatto argues tech companies have stopped serving customers.",
-     "queued": true,
+     "story": "Elizabeth Lopatto argues big tech has abandoned serving customers.",
+     "queued": false,
      "image_url_local_if_any": "file:///desk/fbimg/bfc5013a02.jpg"
     }
    ]
@@ -677,15 +693,15 @@
    "name": "Kotaku",
    "url": "https://www.facebook.com/kotaku",
    "posts_read": 24,
-   "median_eng": 46,
+   "median_eng": 90,
    "login_wall": false,
    "error": null,
    "standouts": [
     {
      "url": "https://www.facebook.com/kotaku#img-936735140_1519295240072082_8012616208440",
      "text_head": "Long-Rumored, Extra-Violent Assembly Cut Of Gremlins Leaks Online ",
-     "eng": 1643,
-     "multiple_vs_median": 35.72,
+     "eng": 1647,
+     "multiple_vs_median": 18.3,
      "card_worthy": null,
      "qwen_card_worthy": false,
      "qwen_reason": "Movie news, not PC hardware or gaming industry news.",
@@ -693,43 +709,43 @@
       "movies",
       "gremlins"
      ],
-     "story": "A leaked violent cut of the movie Gremlins has surfaced online.",
+     "story": "Leaked violent assembly cut of the movie Gremlins.",
      "queued": false,
      "image_url_local_if_any": "file:///desk/fbimg/14e8370070.jpg"
     },
     {
-     "url": "https://www.facebook.com/kotaku#img-937584076_1518662603468679_3094486953774",
-     "text_head": "World Of Warcraft: Forever – One Month Later ",
-     "eng": 899,
-     "multiple_vs_median": 19.54,
-     "card_worthy": null,
-     "qwen_card_worthy": false,
-     "qwen_reason": "Satire, not real news or event.",
-     "tags": [
-      "gaming",
-      "satire",
-      "warcraft"
-     ],
-     "story": "Kotaku posted a fake 'one month later' meme about WoW: Forever.",
-     "queued": false,
-     "image_url_local_if_any": "file:///desk/fbimg/06090655f2.jpg"
-    },
-    {
      "url": "https://www.facebook.com/kotaku/posts/pfbid0MAsnAwYa4t5VWAoQSEQLXiHZ5ZLmD3LLDvc36DV6TjMgqKeoWT3MPv8n6qksPHYYl",
      "text_head": "Dune Star Timothée Chalamet Ends SNL With Plea To Regulate AI: ‘Because We Don’t All Want To Fucking Die’ \n https://l.ko",
-     "eng": 819,
-     "multiple_vs_median": 17.8,
+     "eng": 1062,
+     "multiple_vs_median": 11.8,
      "card_worthy": null,
      "qwen_card_worthy": false,
-     "qwen_reason": "Celebrity news, not PC hardware or tech company news.",
+     "qwen_reason": "Celebrity news, not PC hardware or tech industry news.",
      "tags": [
       "Timothée Chalamet",
       "SNL",
       "AI regulation"
      ],
      "story": "Timothée Chalamet's SNL monologue about AI regulation.",
-     "queued": true,
+     "queued": false,
      "image_url_local_if_any": "file:///desk/fbimg/f6e9eaedad.jpg"
+    },
+    {
+     "url": "https://www.facebook.com/kotaku#img-937584076_1518662603468679_3094486953774",
+     "text_head": "World Of Warcraft: Forever – One Month Later ",
+     "eng": 909,
+     "multiple_vs_median": 10.1,
+     "card_worthy": null,
+     "qwen_card_worthy": false,
+     "qwen_reason": "Satirical meme, not real news or event.",
+     "tags": [
+      "gaming",
+      "meme",
+      "warcraft"
+     ],
+     "story": "Fake Kotaku post joking about WoW being 'forever' one month later.",
+     "queued": false,
+     "image_url_local_if_any": "file:///desk/fbimg/06090655f2.jpg"
     }
    ]
   }
@@ -737,57 +753,57 @@
  "totals": {
   "pages": 15,
   "pages_read": 15,
-  "posts_read": 349,
-  "standouts": 34,
+  "posts_read": 350,
+  "standouts": 35,
   "newly_queued": 5,
   "qwen_card_worthy": 17,
   "login_wall": false
  },
  "newly_queued": [
   {
-   "id": "ebd03259c4",
+   "id": "6a1e8cffee",
+   "page": "RammCodes",
+   "url": "https://www.facebook.com/rammcodes/posts/pfbid0639x1LNzbp8M3zh26B6PPuTrBemMoMCRmfWYjiUM9XdbDtt3asr2xLzKCdEy8dkCl",
+   "eng": 1470,
+   "ratio": 7.21,
+   "qwen_card_worthy": true,
+   "story": "New lightweight Rust-based live wallpaper engine for Windows 10/11 released."
+  },
+  {
+   "id": "80f7f97623",
    "page": "TweakTown",
-   "url": "https://www.facebook.com/TweakTown#img-937047862_1765383192299842_2438521104027",
-   "eng": 331,
-   "ratio": 7.79,
+   "url": "https://www.facebook.com/TweakTown#img-938216265_1767134305458064_8052080396225",
+   "eng": 482,
+   "ratio": 14.39,
    "qwen_card_worthy": true,
-   "story": "Open-source UnhobbleX mod enables multithreaded CPU PhysX, outperforming GPU acceleration in Metro: Last Light."
+   "story": "Samsung 9100 Pro 1TB SSD price drops $110 to $229 on Amazon."
   },
   {
-   "id": "6c2632a8ff",
+   "id": "08289fa872",
+   "page": "Dexerto",
+   "url": "https://www.facebook.com/Dexerto#img-936888668_1117571627960360_2073011004920",
+   "eng": 1868,
+   "ratio": 3.09,
+   "qwen_card_worthy": false,
+   "story": "VTuber ChaCha revealed her face after blackmail allegations."
+  },
+  {
+   "id": "f88d0451f2",
    "page": "IGN",
-   "url": "https://www.facebook.com/ign#img-939738205_1708162000946949_5251668533852",
-   "eng": 2818,
-   "ratio": 6.0,
+   "url": "https://www.facebook.com/ign/posts/pfbid0ZxCEeegjqaYvDXYzKMsvL7w3DFdLRPo8eXCc5fwz7HFcPgAa6vTaX4jF28juK82Kl",
+   "eng": 7994,
+   "ratio": 13.78,
    "qwen_card_worthy": false,
-   "story": "Avengers: Doomsday opens to $365 million domestic box office."
+   "story": "Actor Lance Henriksen has died at age 86."
   },
   {
-   "id": "d61ef12f74",
-   "page": "Wccftech",
-   "url": "https://www.facebook.com/wccftech#img-932593731_987677747542099_71640416107356",
-   "eng": 5013,
-   "ratio": 7.28,
-   "qwen_card_worthy": false,
-   "story": "Wccftech posted a fake story about a non-existent AMD GPU."
-  },
-  {
-   "id": "bfc5013a02",
-   "page": "The Verge",
-   "url": "https://www.facebook.com/verge#img-963016792_1557088536280614_7723288903859",
-   "eng": 479,
-   "ratio": 30.9,
+   "id": "2b44fd1408",
+   "page": "PC Gamer",
+   "url": "https://www.facebook.com/pcgamermagazine#img-970771801_4684341865209899_3512601594929",
+   "eng": 828,
+   "ratio": 22.68,
    "qwen_card_worthy": true,
-   "story": "Elizabeth Lopatto argues tech companies have stopped serving customers."
-  },
-  {
-   "id": "f6e9eaedad",
-   "page": "Kotaku",
-   "url": "https://www.facebook.com/kotaku/posts/pfbid0MAsnAwYa4t5VWAoQSEQLXiHZ5ZLmD3LLDvc36DV6TjMgqKeoWT3MPv8n6qksPHYYl",
-   "eng": 819,
-   "ratio": 17.8,
-   "qwen_card_worthy": false,
-   "story": "Timothée Chalamet's SNL monologue about AI regulation."
+   "story": "DaniDev revealed as Megabonk creator after claiming games were unpopular."
   }
  ]
 }
