@@ -2377,5 +2377,59 @@
   "had_image": true,
   "judged": "2026-12-19",
   "ratio_at_judge": 0.77
+ },
+ "fb:656551117547269_122211781226913141": {
+  "subject": "hardware",
+  "face_person": null,
+  "subject_fill": "65%",
+  "what_it_shows": "Two PS5 consoles (one vertical, one horizontal) with a quote box citing Sony CEO Hiroki Totoki on 100 million PS5s sold and \"PS6: NO RUSH,\" plus a Zack Shutt price-hike receipt at the bottom.",
+  "verdict": "below",
+  "why": "The card relies on hardware and a text quote instead of a known face at about half the frame, which the binding rules and current bangers show drives Facebook reactions; the story is price-data/nostalgia territory that the story-demand checklist deprioritizes, so it scored only 205 engagement (0.57x median) with 147 reactions, 49 comments, and 9 shares.",
+  "design_points": [
+   "Hardware (two PS5s) fills most of the frame but no recognizable face appears",
+   "Large quote block and \"PS6: NO RUSH\" text dominate over a single readable receipt",
+   "Zack Shutt quote receipt at the bottom adds a voice but is small and easy to miss",
+   "PS logo mark and NEWS chip are present but do not carry the take"
+  ],
+  "one_change": "Swap the hardware photo for a known Sony exec face at about half the frame and pair it with a price-hike receipt image to match the banger pattern",
+  "had_image": true,
+  "judged": "2026-12-20",
+  "ratio_at_judge": 0.57
+ },
+ "fb:656551117547269_122211781184913141": {
+  "subject": "face",
+  "face_person": "Satya Nadella",
+  "subject_fill": "45%",
+  "what_it_shows": "Satya Nadella portrait on the right next to a stacked Chromium bug-report and Bing popup panel on the left, with a bold headline about Bing Wallpaper forcing itself over Chrome.",
+  "verdict": "miss",
+  "why": "It earned 98 engagement versus a 358.5 median, or 0.27x, which is below the 0.4x miss threshold. Although it uses a known face filling about half the frame like the bangers, the story is a niche browser bug with crowded UI panels instead of one strong receipt, and the caption asks a question the binding rules say to avoid.",
+  "design_points": [
+   "Nadella's face occupies roughly the right half of the frame, matching the face-story pattern, but his pensive pose does not sell an emotion in one glance.",
+   "The left side stacks three UI panels (bug report, recommended settings, slowdown claim) that compete for attention at phone size.",
+   "The headline and bug-report text ask \"Change back to Google Search?\", a question the FB rules prohibit.",
+   "There is no single highlighted receipt strip; the \"20-25% slower\" claim is just bold text without a clear visual proof point."
+  ],
+  "one_change": "Collapse the left side into one clean highlighted receipt panel, such as the Bing popup itself, and replace the question caption with a direct stakes statement.",
+  "had_image": true,
+  "judged": "2026-12-20",
+  "ratio_at_judge": 0.27
+ },
+ "fb:656551117547269_122211781208913141": {
+  "subject": "face",
+  "face_person": "Gabe Newell",
+  "subject_fill": "35%",
+  "what_it_shows": "Gabe Newell smiling beside a recreated Steam GO OFFLINE update receipt and a small Steam Deck inset",
+  "verdict": "hit",
+  "why": "Gabe Newell is a known face that stops the scroll and the Steam offline UI receipt gives the story concrete stakes, so the tribal Valve take earned 1902 reactions and 78 shares at 5.77x median. The face sits under half the frame and shares space with a small Deck inset, so it clears the hit bar but does not match the biggest face-plus-receipt bangers.",
+  "design_points": [
+   "Recognizable Gabe Newell face on the right reads emotion in one glance",
+   "Recreated Steam GO OFFLINE receipt with no internet highlighted acts as proof",
+   "Yellow NEWS kicker and highlighted GO OFFLINE and INTERNET IS DOWN give high contrast",
+   "Small Steam Deck inset adds hardware context without crowding the face"
+  ],
+  "one_change": null,
+  "had_image": true,
+  "judged": "2026-12-20",
+  "ratio_at_judge": 5.77
  }
 }

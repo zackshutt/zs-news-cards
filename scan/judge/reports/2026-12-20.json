@@ -1,0 +1,262 @@
+{
+ "date": "2026-12-20",
+ "base": {
+  "pulled_at": "2026-12-21T05:09Z",
+  "fb_eng_med14": 358.5,
+  "fb_views_med14": 59428.0,
+  "fb_n14": 58,
+  "x_likes_med7": 99,
+  "x_n7": 1,
+  "errors": 0,
+  "fb_views_missing": 0
+ },
+ "summary": {
+  "headline": "A known face with one receipt and direct stakes wins on FB; hardware and question captions lose",
+  "lessons": [
+   {
+    "text": "sony-ps6-no-rush stayed below at 0.57x with 205 engagement because it used hardware and a text quote instead of a known face at about half the frame and a price-hike receipt.",
+    "cards": [
+     "sony-ps6-no-rush"
+    ],
+    "n": 1,
+    "lead": true
+   },
+   {
+    "text": "steam-offline-fix hit at 5.77x with 1902 reactions and 78 shares because Gabe Newell's face at about half the frame pairs with a clean Steam offline UI receipt and a direct Valve take.",
+    "cards": [
+     "steam-offline-fix"
+    ],
+    "n": 1,
+    "lead": true
+   },
+   {
+    "text": "bing-wallpaper-chrome missed at 0.27x with 98 engagement versus a 358.5 median because a face is not enough when the UI is crowded and the caption asks a question the binding rules ban.",
+    "cards": [
+     "bing-wallpaper-chrome"
+    ],
+    "n": 1,
+    "lead": true
+   }
+  ],
+  "photo_sources": "On FB face-lib n=6 median 4.26 beats face-req n=4 median 2.74 and logo n=8 median 1.01.",
+  "watch_next": "Check whether adding a known face at about half the frame and one boxed receipt lifts flat FB hardware and face cards past the 1.3x hit band."
+ },
+ "table": [
+  {
+   "platform": "fb",
+   "photo_source": "face (source not logged)",
+   "n": 14,
+   "median_ratio": 0.89,
+   "best": 20.27,
+   "worst": 0.1
+  },
+  {
+   "platform": "fb",
+   "photo_source": "face-lib",
+   "n": 6,
+   "median_ratio": 4.26,
+   "best": 13.81,
+   "worst": 0.43
+  },
+  {
+   "platform": "fb",
+   "photo_source": "face-req",
+   "n": 4,
+   "median_ratio": 2.74,
+   "best": 4.26,
+   "worst": 1.56
+  },
+  {
+   "platform": "fb",
+   "photo_source": "hardware",
+   "n": 34,
+   "median_ratio": 1.04,
+   "best": 8.29,
+   "worst": 0.09
+  },
+  {
+   "platform": "fb",
+   "photo_source": "infographic",
+   "n": 8,
+   "median_ratio": 0.87,
+   "best": 3.08,
+   "worst": 0.11
+  },
+  {
+   "platform": "fb",
+   "photo_source": "key-art",
+   "n": 10,
+   "median_ratio": 0.82,
+   "best": 8.98,
+   "worst": 0.06
+  },
+  {
+   "platform": "fb",
+   "photo_source": "logo",
+   "n": 8,
+   "median_ratio": 1.01,
+   "best": 5.75,
+   "worst": 0.17
+  },
+  {
+   "platform": "fb",
+   "photo_source": "meme",
+   "n": 2,
+   "median_ratio": 3.21,
+   "best": 5.91,
+   "worst": 0.51
+  },
+  {
+   "platform": "fb",
+   "photo_source": "scene",
+   "n": 13,
+   "median_ratio": 0.34,
+   "best": 2.61,
+   "worst": 0.07
+  },
+  {
+   "platform": "fb",
+   "photo_source": "text",
+   "n": 2,
+   "median_ratio": 0.43,
+   "best": 0.7,
+   "worst": 0.17
+  },
+  {
+   "platform": "fb",
+   "photo_source": "unknown",
+   "n": 2,
+   "median_ratio": 5.6,
+   "best": 10.98,
+   "worst": 0.22
+  },
+  {
+   "platform": "x",
+   "photo_source": "face-req",
+   "n": 1,
+   "median_ratio": 6.17,
+   "best": 6.17,
+   "worst": 6.17
+  },
+  {
+   "platform": "x",
+   "photo_source": "hardware",
+   "n": 11,
+   "median_ratio": 1.31,
+   "best": 36.35,
+   "worst": 0.17
+  },
+  {
+   "platform": "x",
+   "photo_source": "infographic",
+   "n": 1,
+   "median_ratio": 0.93,
+   "best": 0.93,
+   "worst": 0.93
+  },
+  {
+   "platform": "x",
+   "photo_source": "key-art",
+   "n": 5,
+   "median_ratio": 0.72,
+   "best": 2.04,
+   "worst": 0.31
+  },
+  {
+   "platform": "x",
+   "photo_source": "logo",
+   "n": 6,
+   "median_ratio": 0.88,
+   "best": 1.98,
+   "worst": 0.34
+  },
+  {
+   "platform": "x",
+   "photo_source": "meme",
+   "n": 1,
+   "median_ratio": 0.61,
+   "best": 0.61,
+   "worst": 0.61
+  },
+  {
+   "platform": "x",
+   "photo_source": "scene",
+   "n": 3,
+   "median_ratio": 0.49,
+   "best": 0.96,
+   "worst": 0.35
+  },
+  {
+   "platform": "x",
+   "photo_source": "text",
+   "n": 3,
+   "median_ratio": 0.39,
+   "best": 0.93,
+   "worst": 0.17
+  },
+  {
+   "platform": "x",
+   "photo_source": "unknown",
+   "n": 2,
+   "median_ratio": 1.04,
+   "best": 1.78,
+   "worst": 0.31
+  }
+ ],
+ "cards": {
+  "fb:656551117547269_122211781226913141": {
+   "subject": "hardware",
+   "face_person": null,
+   "subject_fill": "65%",
+   "what_it_shows": "Two PS5 consoles (one vertical, one horizontal) with a quote box citing Sony CEO Hiroki Totoki on 100 million PS5s sold and \"PS6: NO RUSH,\" plus a Zack Shutt price-hike receipt at the bottom.",
+   "verdict": "below",
+   "why": "The card relies on hardware and a text quote instead of a known face at about half the frame, which the binding rules and current bangers show drives Facebook reactions; the story is price-data/nostalgia territory that the story-demand checklist deprioritizes, so it scored only 205 engagement (0.57x median) with 147 reactions, 49 comments, and 9 shares.",
+   "design_points": [
+    "Hardware (two PS5s) fills most of the frame but no recognizable face appears",
+    "Large quote block and \"PS6: NO RUSH\" text dominate over a single readable receipt",
+    "Zack Shutt quote receipt at the bottom adds a voice but is small and easy to miss",
+    "PS logo mark and NEWS chip are present but do not carry the take"
+   ],
+   "one_change": "Swap the hardware photo for a known Sony exec face at about half the frame and pair it with a price-hike receipt image to match the banger pattern",
+   "had_image": true,
+   "judged": "2026-12-20",
+   "ratio_at_judge": 0.57
+  },
+  "fb:656551117547269_122211781184913141": {
+   "subject": "face",
+   "face_person": "Satya Nadella",
+   "subject_fill": "45%",
+   "what_it_shows": "Satya Nadella portrait on the right next to a stacked Chromium bug-report and Bing popup panel on the left, with a bold headline about Bing Wallpaper forcing itself over Chrome.",
+   "verdict": "miss",
+   "why": "It earned 98 engagement versus a 358.5 median, or 0.27x, which is below the 0.4x miss threshold. Although it uses a known face filling about half the frame like the bangers, the story is a niche browser bug with crowded UI panels instead of one strong receipt, and the caption asks a question the binding rules say to avoid.",
+   "design_points": [
+    "Nadella's face occupies roughly the right half of the frame, matching the face-story pattern, but his pensive pose does not sell an emotion in one glance.",
+    "The left side stacks three UI panels (bug report, recommended settings, slowdown claim) that compete for attention at phone size.",
+    "The headline and bug-report text ask \"Change back to Google Search?\", a question the FB rules prohibit.",
+    "There is no single highlighted receipt strip; the \"20-25% slower\" claim is just bold text without a clear visual proof point."
+   ],
+   "one_change": "Collapse the left side into one clean highlighted receipt panel, such as the Bing popup itself, and replace the question caption with a direct stakes statement.",
+   "had_image": true,
+   "judged": "2026-12-20",
+   "ratio_at_judge": 0.27
+  },
+  "fb:656551117547269_122211781208913141": {
+   "subject": "face",
+   "face_person": "Gabe Newell",
+   "subject_fill": "35%",
+   "what_it_shows": "Gabe Newell smiling beside a recreated Steam GO OFFLINE update receipt and a small Steam Deck inset",
+   "verdict": "hit",
+   "why": "Gabe Newell is a known face that stops the scroll and the Steam offline UI receipt gives the story concrete stakes, so the tribal Valve take earned 1902 reactions and 78 shares at 5.77x median. The face sits under half the frame and shares space with a small Deck inset, so it clears the hit bar but does not match the biggest face-plus-receipt bangers.",
+   "design_points": [
+    "Recognizable Gabe Newell face on the right reads emotion in one glance",
+    "Recreated Steam GO OFFLINE receipt with no internet highlighted acts as proof",
+    "Yellow NEWS kicker and highlighted GO OFFLINE and INTERNET IS DOWN give high contrast",
+    "Small Steam Deck inset adds hardware context without crowding the face"
+   ],
+   "one_change": null,
+   "had_image": true,
+   "judged": "2026-12-20",
+   "ratio_at_judge": 5.77
+  }
+ }
+}
