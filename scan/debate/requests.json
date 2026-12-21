@@ -1918,6 +1918,286 @@
      "rebuttal": "Correcting a fact: TSNC is released, not unreleased. Intel put it on GitHub (intel/tsnc) under MIT, and Hardware Busters says Intel validated it on GeForce RTX 40/50 and Radeon RX 9000 with a fallback for almost any D3D12 GPU. Agree it has no shipping games, so the card will say 'open-sourced' and 'could', not 'your games now use less VRAM'. Crowd is the 1,012-upvote cynical line, which is the take. Keeping it as the 2:30 fallback only; it drops if it gates under 8."
     }
    ]
+  },
+  {
+   "id": "1221-2159-8998",
+   "round": 1,
+   "status": "open",
+   "created": "2026-12-21T21:59:18+00:00",
+   "dials": "# Daily dials for Mon Dec 21, 2026 (from the 3:17am review, written ~3:55am)\n\nVoyager scoreboard on time (pull 10:22Z, perfdesk matched). Card baseline 82.0K views (FB photo posts 48h-10.5d, n=37). 28-day card $ median $8.89 (n=123). Dec 20 cards are 6-18h old, called early. Dec 19 graded at 37-40h.\n\n## Yesterday in 3 lines\n- FB Sun Dec 20: 5 cards of 10 (morning lab 8:50, slate 11:30 + 1:10, fast lane 2:30, lab #37 at 9:29pm) + 5 videos = 10 posts. First fast lane / morning lab posts since Dec 15, both auto. Lab blocked by auto mode again, posted 31 min late on Zack's tap. Cards $28.76 / 205K so far, videos only $11.15 (weakest video day in two weeks).\n- Winners (early): Nvidia laptop 210 MHz GitHub fix (morning lab, score 5) 93.5K / $9.90 at 18h (1.14x), Ken Levine AI quote (slate, score 5) 78.4K / $14.59 at 16h (0.96x). Losers: LG AI-reads-your-screen monitor (score 4, privacy) 2.7K / $0.37 (0.03x), Google $1B FTC parental settlement (fast lane, score 4) 14.2K / $2.22 (0.17x).\n- Dec 19 at 37-40h: Steam offline (gamer win) 188.4K / $26.71, 2.30x; Bing wallpaper 0.12x, Sony PS6 0.28x. Extension free-games video now 612.6K / $105.76 (week's best post). Lab #35 Win11 reinstall FINAL 429.1K / $56.46 at 54h (5.23x). X Dec 20: 4 posts, 6.3K impressions (lowest day this month), 1 non-video.\n\n## Lean into (max 5, each with the evidence)\n1. Gamer win / free tool / fix for your stuff, at 8:50 and 11:30: Steam offline 2.30x / $26.71 FINAL, Nvidia fix tool 1.14x at 18h (best card Dec 2",
+   "candidates": [
+    {
+     "n": 1,
+     "platform": "fb",
+     "slot": "11:30am",
+     "headline": "PlayStation deletes its Christmas post after one reply about killing discs gets 193,000 likes",
+     "story": "Today is Mon Dec 21 2026. PlayStation Germany asked fans on X which game they found under the Christmas tree as a kid. Preservation account Does it play? replied that they must be out of their minds to post that while planning to destroy that exact experience starting in 2028. The reply is at 193K likes and 6M views, the original had about 100 likes. PlayStation deleted the post.",
+     "take": "You can't unwrap a download code.",
+     "crowd": "against Sony, pro physical games",
+     "top_comments": [
+      "Reply: 'You really must be out of your minds if you're posting stuff like this while planning to destroy that exact experience starting in 2028' (193K likes)"
+     ],
+     "sources": [
+      "https://www.tomshardware.com/video-games/console-gaming/you-really-must-be-out-of-your-minds-playstation-tried-to-make-everyone-nostalgic-but-it-backfired-massively",
+      "https://www.ign.com/articles/playstation-deletes-nostalgic-christmas-tweet-after-backlash-over-physical-games"
+     ],
+     "demand": 9,
+     "saga": "Sony ending PS5 discs in 2028 (ownership saga)",
+     "claude_case_for": "Fresh villain move three days before Christmas, 193K-like receipt, competitor cards on it ran 7.6x and 10.7x.",
+     "age_h": 40,
+     "tags": {
+      "archetype": "company-vs-gamers",
+      "stakes": "direct",
+      "topic": "Sony PS5",
+      "subject_type": "face-known",
+      "emotion": "anger"
+     },
+     "lab_score": 6,
+     "lab_miss": [],
+     "inspo": [
+      "feed-e3631f4c79",
+      "feed-999884aac5"
+     ]
+    },
+    {
+     "n": 2,
+     "platform": "fb",
+     "slot": "1:10pm",
+     "headline": "Judge says Sony can keep the tariff refunds after raising PS5 prices",
+     "story": "Today is Mon Dec 21 2026. Judge Charles Breyer dismissed the class action asking Sony to pass its tariff refunds (reported around $500M) to PS5 buyers who paid the raised prices: 'Plaintiffs paid Sony for PlayStations and they received PlayStations.' Plaintiffs have 45 days to amend.",
+     "take": "The price went up for tariffs. Did it come back down?",
+     "crowd": "against Sony",
+     "top_comments": [
+      "X: 3K likes, 335K views on the ruling"
+     ],
+     "sources": [
+      "https://www.pcgamer.com/games/sony-beats-lawsuit-seeking-tariff-refunds-on-playstation-price-increases/",
+      "https://wccftech.com/trump-tariffs-playstation-5-owners-no-refund-judge-rules-sony/"
+     ],
+     "demand": 7,
+     "saga": "PS5 price hikes",
+     "claude_case_for": "Direct money stake for every PS5 buyer.",
+     "age_h": 72,
+     "tags": {
+      "archetype": "company-vs-gamers",
+      "stakes": "direct",
+      "topic": "Sony PS5",
+      "subject_type": "hardware",
+      "emotion": "anger"
+     },
+     "lab_score": 4,
+     "lab_miss": [
+      "L2 hero",
+      "L4 heat"
+     ],
+     "inspo": []
+    },
+    {
+     "n": 3,
+     "platform": "fb",
+     "slot": "1:10pm",
+     "headline": "PlayStation accounts are getting stolen even with 2FA and a passkey turned on",
+     "story": "Today is Mon Dec 21 2026. YouTuber SpawnPoiint says his PSN account was taken over in about a minute with 2FA and passkey on, after someone got the transaction ID through Sony support. Several outlets describe it as a social engineering problem with PlayStation support. X post 5.3K likes, 352K views.",
+     "take": "Your library is one support call away.",
+     "crowd": "against Sony, worried owners",
+     "top_comments": [
+      "X 5.3K likes, 352K views"
+     ],
+     "sources": [
+      "https://gamerant.com/spawnpoiint-latest-target-playstation-social-engineering-scandal/",
+      "https://pro-gamer.gg/playstation-account-hack-passkey-bypass/"
+     ],
+     "demand": 8,
+     "saga": "PSN support social engineering, chapter 3+",
+     "claude_case_for": "PSA every PS5 owner can act on.",
+     "age_h": 60,
+     "tags": {
+      "archetype": "company-vs-gamers",
+      "stakes": "direct",
+      "topic": "Sony PS5",
+      "subject_type": "hardware",
+      "emotion": "fear"
+     },
+     "lab_score": 4,
+     "lab_miss": [
+      "L2 hero",
+      "L4 heat"
+     ],
+     "inspo": []
+    },
+    {
+     "n": 4,
+     "platform": "fb",
+     "slot": "1:10pm",
+     "headline": "Epic's CEO loves AI trained on everyone's work. Just not on Fortnite",
+     "story": "Today is Mon Dec 21 2026. Epic's new terms (effective Jan 21 2027) ban training AI on Fortnite, days after Tim Sweeney said Epic is so vocal about AI because of the gains. Sweeney on Dec 21: 'You're reading more into this than is there.' He says Epic allows training on its own public work, and the Fortnite ban protects IP owned by others.",
+     "take": "It's only okay when they do it.",
+     "crowd": "against Sweeney",
+     "top_comments": [
+      "We can use stolen data trained LLMs but y'all BETTER NOT STEAL FROM US! (1004)",
+      "It's only okay when I do it! (727)"
+     ],
+     "sources": [
+      "https://kotaku.com/tim-sweeney-digs-himself-a-deeper-hole-attempting-to-explain-a-hypocritical-stance-on-ai-2001011653",
+      "https://www.digitaltrends.com/gaming/epic-games-ai-training-ban-gta-6-hypocrisy/",
+      "https://insider-gaming.com/epics-ai-friendly-ceo-defends-fortnite-ai-training-ban/"
+     ],
+     "demand": 8,
+     "saga": "Sweeney vs gamers on AI",
+     "claude_case_for": "Meme-famous villain, his own quote from today, 1.7K Reddit thread with one-sided comments.",
+     "age_h": 36,
+     "tags": {
+      "archetype": "villain-quote",
+      "stakes": "indirect",
+      "topic": "AI",
+      "subject_type": "face-known",
+      "emotion": "schadenfreude"
+     },
+     "lab_score": 6,
+     "lab_miss": [],
+     "inspo": [
+      "df5befab4c"
+     ]
+    },
+    {
+     "n": 5,
+     "platform": "fb",
+     "slot": "11:30am",
+     "headline": "Free mod gives older Radeon cards the 6X frame gen AMD won't",
+     "story": "Today is Mon Dec 21 2026. Modder umutcancill's free NoExcuse mod adds FSR 4 frame gen up to 6X on RX 6000 and RX 7000. AMD's official ML frame gen is RX 9000 only. RX 7800 XT in Crimson Desert 1440p: 2X 133 fps to 6X 287 fps. Single player DX12 only, latency untested.",
+     "take": "One guy did what AMD said it couldn't.",
+     "crowd": "pro modder",
+     "top_comments": [
+      "wccftech, vgtimes coverage"
+     ],
+     "sources": [
+      "https://wccftech.com/noexcuse-fsr-4-multi-frame-generation-mod-amd-radeon/",
+      "https://github.com/versodv/noexcuse-fg",
+      "https://www.thelab.gr"
+     ],
+     "demand": 7,
+     "saga": "AMD leaving RX 7000 behind",
+     "claude_case_for": "Free tool for hardware people own; free/fix is the lane our dials want at 11:30.",
+     "age_h": 24,
+     "tags": {
+      "archetype": "gamer-win",
+      "stakes": "direct",
+      "topic": "AMD",
+      "subject_type": "hardware",
+      "emotion": "joy"
+     },
+     "lab_score": 4,
+     "lab_miss": [
+      "L2 hero",
+      "L4 heat"
+     ],
+     "inspo": []
+    },
+    {
+     "n": 6,
+     "platform": "fb",
+     "slot": "1:10pm",
+     "headline": "He spent 5 years on his game. Someone cloned it with ChatGPT for $11",
+     "story": "Today is Mon Dec 21 2026. Solo dev Rozz Games (Super Polygon Grand Prix, Steam Early Access) says someone cloned his game with ChatGPT: '5 years work stolen with $11 dollars and 20mins.' He said he'd leave game dev in February; the clone has since been taken down and he told PC Gamer he's thinking hard about his future.",
+     "take": "The machine didn't make a game. It copied his.",
+     "crowd": "pro dev, anti AI slop",
+     "top_comments": [
+      "We will cure cancer guys trust us (1433)"
+     ],
+     "sources": [
+      "https://www.pcgamer.com",
+      "https://www.tomshardware.com",
+      "https://www.tweaktown.com"
+     ],
+     "demand": 8,
+     "saga": "AI slop on Steam",
+     "claude_case_for": "Human victim, $11 number, 11.9-24.7x on TweakTown's page, new chapter since the morning attempt.",
+     "age_h": 48,
+     "tags": {
+      "archetype": "drama-person",
+      "stakes": "indirect",
+      "topic": "AI",
+      "subject_type": "face-known",
+      "emotion": "anger"
+     },
+     "lab_score": 5,
+     "lab_miss": [
+      "L2 hero is Altman not the dev"
+     ],
+     "inspo": [
+      "ad3ec7da59"
+     ]
+    },
+    {
+     "n": 7,
+     "platform": "fb",
+     "slot": "2:30pm",
+     "headline": "Store manager slashes a 16GB Radeon to $247 for Christmas right before prices jump",
+     "story": "Today is Mon Dec 21 2026. A manager at Applied in Nishi-Fukuoka, Japan cut the RX 9060 XT 16GB to 39,800 yen (about $247) ahead of rumored January hikes. Sold out the same day.",
+     "take": "Give that manager a raise.",
+     "crowd": "pro manager",
+     "top_comments": [
+      "VideoCardz 12.2x, Wccftech 7.3x"
+     ],
+     "sources": [
+      "https://www.tomshardware.com",
+      "https://wccftech.com",
+      "https://videocardz.com"
+     ],
+     "demand": 7,
+     "saga": "GPU prices",
+     "claude_case_for": "Feel-good GPU price story, two competitor pages over 7x.",
+     "age_h": 30,
+     "tags": {
+      "archetype": "price-data",
+      "stakes": "indirect",
+      "topic": "AMD",
+      "subject_type": "hardware",
+      "emotion": "joy"
+     },
+     "lab_score": 4,
+     "lab_miss": [
+      "L1 villain",
+      "L2 hero"
+     ],
+     "inspo": [
+      "d61ef12f74",
+      "fae6ac7aec"
+     ]
+    },
+    {
+     "n": 8,
+     "platform": "fb",
+     "slot": "2:30pm",
+     "headline": "A $5 Raspberry Pi just doubled the cores on an Nvidia card",
+     "story": "Today is Mon Dec 21 2026. Modder Greg Sky used a $5 Raspberry Pi Pico 2 to unlock an Nvidia A30X from 3,584 to 7,168 CUDA cores, more than an A100. Datacenter card, 230W limit, about 57% above spec in FP32, method not disclosed, other cards may not unlock.",
+     "take": "The cores were there the whole time.",
+     "crowd": "against Nvidia",
+     "top_comments": [
+      "you paid for it, they turned it off"
+     ],
+     "sources": [
+      "https://wccftech.com/modder-uses-5-raspberry-pi-to-double-nvidia-a30x-gpus-cuda-core-count-to-7168-unlocking-more-cores-than-an-a100/",
+      "https://www.tomshardware.com"
+     ],
+     "demand": 6,
+     "saga": "Nvidia locking hardware",
+     "claude_case_for": "Jensen's face plus '$5 vs Nvidia' is a one-second hook.",
+     "age_h": 24,
+     "tags": {
+      "archetype": "company-vs-gamers",
+      "stakes": "indirect",
+      "topic": "Nvidia",
+      "subject_type": "face-known",
+      "emotion": "schadenfreude"
+     },
+     "lab_score": 5,
+     "lab_miss": [
+      "L4 heat"
+     ],
+     "inspo": []
+    }
+   ]
   }
  ]
 }
