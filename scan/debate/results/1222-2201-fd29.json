@@ -161,9 +161,75 @@
      "better_angle": ""
     }
    }
+  },
+  "2": {
+   "1": {
+    "brain": {
+     "verdict": "kill",
+     "survive": 3,
+     "why": "Claude substitutes format familiarity and crowd vibes for the missing direct gamer stake, never rebutting that an internal letter omitting GeForce/gaming is low-impact business news.",
+     "case_against_one_line": "Internal apology never mentions GeForce or gaming, so no direct PC-gamer stake."
+    },
+    "qwen": {
+     "verdict": "kill",
+     "survive": 3,
+     "why": "Claude confirms the letter never mentions GeForce or gaming, proving the objection that it lacks direct PC/money stake for the audience is valid and unaddressed.",
+     "case_against_one_line": "Internal apology with zero gaming mentions is irrelevant business news."
+    },
+    "survive_avg": 3.0,
+    "kills": 2
+   },
+   "2": {
+    "brain": {
+     "verdict": "kill",
+     "survive": 3,
+     "why": "Claude reframes the 2022 tip as a current crowd discovery but never answers the staleness/recirc rule or the 69.9K baseline objection.",
+     "case_against_one_line": "Four-year-old feature recirculated as new; violates stale-recirc rule and baseline."
+    },
+    "qwen": {
+     "verdict": "kill",
+     "survive": 3,
+     "why": "Claude's claim that the Reddit post is from 2026 is a factual hallucination that invalidates his entire rebuttal.",
+     "case_against_one_line": "The story is a four-year-old tip recirculated as breaking news."
+    },
+    "survive_avg": 3.0,
+    "kills": 2
+   },
+   "3": {
+    "brain": {
+     "verdict": "kill",
+     "survive": 3,
+     "why": "Claude reasserts the disputed 6X claim and frames the RTX-vs-AMD split as a distinction, but does not honestly concede that the core mod-unlocks-frame-gen narrative just aired today or that the single buggy 2X Wccftech test undercuts the headline.",
+     "case_against_one_line": "Same mod narrative as today's AMD card; 6X rests on one buggy 2X test."
+    },
+    "qwen": {
+     "verdict": "kill",
+     "survive": 2,
+     "why": "Claude fails to refute the core 'stale/saturated' objection that the audience already consumed this narrative today.",
+     "case_against_one_line": "Audience fatigue from identical AMD mod coverage earlier today."
+    },
+    "survive_avg": 2.5,
+    "kills": 2
+   },
+   "6": {
+    "brain": {
+     "verdict": "kill",
+     "survive": 2,
+     "why": "Claude only confirmed the quote and deletion but did not answer the core objection that a deleted, indirect SEO/business item with no screenshot or gamer stake will not stop a scrolling audience.",
+     "case_against_one_line": "Deleted receipt, no gamer hook, stale industry recirc."
+    },
+    "qwen": {
+     "verdict": "kill",
+     "survive": 2,
+     "why": "Claude only clarifies the source attribution but completely fails to address the core objections regarding the story's stale nature and lack of immediate gamer engagement.",
+     "case_against_one_line": "Stale industry news with no direct gamer utility or visual hook."
+    },
+    "survive_avg": 2.0,
+    "kills": 2
+   }
   }
  },
- "round": 1,
- "at": "2026-12-22T22:08:13+00:00",
- "secs": 345.0
+ "round": 2,
+ "at": "2026-12-22T22:13:06+00:00",
+ "secs": 94.2
 }
