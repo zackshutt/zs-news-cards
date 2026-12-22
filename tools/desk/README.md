@@ -52,3 +52,9 @@ Pages are in `scan/inspo/pages.json` (Zack's list). FB pages are read in Zack's 
 - Status: `... python /desk/deskworker.py status`; log: `tail -n 30 ~/newsdesk/desk/desk.log`.
 - The brain is shared: the nightly judge holds it 11:15 to 11:45 pm Phoenix, so the desk pauses gate and inspo work then.
 - Test without models: `deskworker.py once --fake --dry` (with `DESK_REMOTE` set to a local bare repo and `FAKE_IMG_DIR` to a folder of jpgs).
+
+## Velocity from every source (Dec 21, 2026)
+- `scan/inspo/velocity-latest.json`: Facebook, written by Voyager-1 (listed pages `source` "fb"; home feed + pages found in it "feed").
+- `scan/inspo/social-velocity.json`: Reddit + X, written by the cloud lanes with `tools/desk/social_velocity.py` (one Composio workbench cell; Voyager can't read either site). The hourly fast lane runs it Reddit only.
+- `scan/inspo/velocity-all.json`: `python3 tools/desk/velocity_merge.py` groups the same story across sources and ranks it: most outlets first, then gain over that source's own bar. Raw gains are not comparable between sites.
+- `tools/velocity.py` is the older Reddit heat meter and is a different script from the box's Facebook `~/webdesk-src/velocity.py`.
