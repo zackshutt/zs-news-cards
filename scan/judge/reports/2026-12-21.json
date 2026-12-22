@@ -1,0 +1,300 @@
+{
+ "date": "2026-12-21",
+ "base": {
+  "pulled_at": "2026-12-22T05:08Z",
+  "fb_eng_med14": 358,
+  "fb_views_med14": 60085,
+  "fb_n14": 53,
+  "x_likes_med7": null,
+  "x_n7": 0,
+  "errors": 0,
+  "fb_views_missing": 0
+ },
+ "summary": {
+  "headline": "Known face plus one clean receipt and tribal stakes wins; dry text scene and hardware cards stay flat",
+  "lessons": [
+   {
+    "text": "A known face at about half the frame with one readable receipt and a tribal take is a hit: levine-ai-fun reached 5.32x the FB median with 1904 engagement.",
+    "cards": [
+     "levine-ai-fun"
+    ],
+    "n": 1,
+    "lead": true
+   },
+   {
+    "text": "A face is not enough by itself: nvidia-210mhz-fix stayed flat at 0.85x because Jensen's neutral expression and a cluttered multi-number receipt did not sell the take in one glance.",
+    "cards": [
+     "nvidia-210mhz-fix"
+    ],
+    "n": 1,
+    "lead": true
+   },
+   {
+    "text": "Text scene and hardware cards without a face or receipt stay flat or miss: gta6-port-letters at 1.21x, google-ai-off-switch at 0.4x, and lg-ai-monitor at 0.08x.",
+    "cards": [
+     "gta6-port-letters",
+     "google-ai-off-switch",
+     "lg-ai-monitor"
+    ],
+    "n": 3,
+    "lead": false
+   }
+  ],
+  "photo_sources": "On FB face-lib n=6 median 4.26 beats face-req n=4 median 2.74 and logo n=8 median 1.01.",
+  "watch_next": "Check whether adding a known face at about half the frame and one boxed receipt lifts flat FB text scene and hardware cards past the 1.3x hit band."
+ },
+ "table": [
+  {
+   "platform": "fb",
+   "photo_source": "face (source not logged)",
+   "n": 16,
+   "median_ratio": 0.89,
+   "best": 20.27,
+   "worst": 0.1
+  },
+  {
+   "platform": "fb",
+   "photo_source": "face-lib",
+   "n": 6,
+   "median_ratio": 4.26,
+   "best": 13.81,
+   "worst": 0.43
+  },
+  {
+   "platform": "fb",
+   "photo_source": "face-req",
+   "n": 4,
+   "median_ratio": 2.74,
+   "best": 4.26,
+   "worst": 1.56
+  },
+  {
+   "platform": "fb",
+   "photo_source": "hardware",
+   "n": 35,
+   "median_ratio": 1.04,
+   "best": 8.29,
+   "worst": 0.09
+  },
+  {
+   "platform": "fb",
+   "photo_source": "infographic",
+   "n": 8,
+   "median_ratio": 0.89,
+   "best": 3.08,
+   "worst": 0.11
+  },
+  {
+   "platform": "fb",
+   "photo_source": "key-art",
+   "n": 10,
+   "median_ratio": 0.82,
+   "best": 8.98,
+   "worst": 0.06
+  },
+  {
+   "platform": "fb",
+   "photo_source": "logo",
+   "n": 8,
+   "median_ratio": 1.01,
+   "best": 5.87,
+   "worst": 0.17
+  },
+  {
+   "platform": "fb",
+   "photo_source": "meme",
+   "n": 2,
+   "median_ratio": 3.21,
+   "best": 5.91,
+   "worst": 0.51
+  },
+  {
+   "platform": "fb",
+   "photo_source": "scene",
+   "n": 13,
+   "median_ratio": 0.34,
+   "best": 2.61,
+   "worst": 0.07
+  },
+  {
+   "platform": "fb",
+   "photo_source": "text",
+   "n": 2,
+   "median_ratio": 0.43,
+   "best": 0.7,
+   "worst": 0.17
+  },
+  {
+   "platform": "fb",
+   "photo_source": "unknown",
+   "n": 2,
+   "median_ratio": 5.6,
+   "best": 10.98,
+   "worst": 0.22
+  },
+  {
+   "platform": "x",
+   "photo_source": "face-req",
+   "n": 1,
+   "median_ratio": 6.17,
+   "best": 6.17,
+   "worst": 6.17
+  },
+  {
+   "platform": "x",
+   "photo_source": "hardware",
+   "n": 11,
+   "median_ratio": 1.31,
+   "best": 36.35,
+   "worst": 0.17
+  },
+  {
+   "platform": "x",
+   "photo_source": "infographic",
+   "n": 1,
+   "median_ratio": 0.93,
+   "best": 0.93,
+   "worst": 0.93
+  },
+  {
+   "platform": "x",
+   "photo_source": "key-art",
+   "n": 5,
+   "median_ratio": 0.72,
+   "best": 2.04,
+   "worst": 0.31
+  },
+  {
+   "platform": "x",
+   "photo_source": "logo",
+   "n": 6,
+   "median_ratio": 0.88,
+   "best": 1.98,
+   "worst": 0.34
+  },
+  {
+   "platform": "x",
+   "photo_source": "meme",
+   "n": 1,
+   "median_ratio": 0.61,
+   "best": 0.61,
+   "worst": 0.61
+  },
+  {
+   "platform": "x",
+   "photo_source": "scene",
+   "n": 3,
+   "median_ratio": 0.49,
+   "best": 0.96,
+   "worst": 0.35
+  },
+  {
+   "platform": "x",
+   "photo_source": "text",
+   "n": 3,
+   "median_ratio": 0.39,
+   "best": 0.93,
+   "worst": 0.17
+  },
+  {
+   "platform": "x",
+   "photo_source": "unknown",
+   "n": 2,
+   "median_ratio": 1.04,
+   "best": 1.78,
+   "worst": 0.31
+  }
+ ],
+ "cards": {
+  "fb:656551117547269_122212288814913141": {
+   "subject": "text",
+   "face_person": null,
+   "subject_fill": "unknown (no image)",
+   "what_it_shows": "No image available; the caption opens on a stat about 14,000 GitHub repos for unofficial GTA 6 PC ports, so a scroller would likely see a text- or repo-focused card rather than a face, hardware, or scene.",
+   "verdict": "flat",
+   "why": "Engagement of 432 is 1.21x the 14-day median of 358, which falls in the flat band (0.7 to 1.3x), and it is not a hit because it has only 272 reactions and 13 shares, below the 1K reactions or 100 shares threshold. Views are only 0.77x median, and the dry repo-count caption lacks the face, receipt, or direct-stakes hook that the bangers use, so it underperformed against cards like the GTA 6 split-screen at 24.6K reactions.",
+   "design_points": [
+    "No image was provided, so subject, face fill, and visual contrast cannot be verified.",
+    "The caption leads with a raw number (14,000 repos) instead of a known face at about half the frame or a readable receipt, which the binding rules tie to the top cards.",
+    "It avoids a question in the caption, which complies with the rule, but it does not clearly frame tribal stakes or a saga chapter.",
+    "The 0.77x view multiple suggests it did not break into the feed the way the 30x-plus bangers do."
+   ],
+   "one_change": "Replace the repo-stat opening with a recognizable GTA or Rockstar face filling roughly half the frame plus one readable receipt such as a takedown letter, and rewrite the caption around a direct gamer-versus-executive stake instead of a count.",
+   "had_image": false,
+   "judged": "2026-12-21",
+   "ratio_at_judge": 1.21
+  },
+  "fb:656551117547269_122212229744913141": {
+   "subject": "scene",
+   "face_person": null,
+   "subject_fill": "65%",
+   "what_it_shows": "a Google AI Overview settings panel with Schools + kids accounts COMING and Everyone else NO, plus a small Zack Shutt circle and a big yellow headline",
+   "verdict": "below",
+   "why": "The card is a dry UI screenshot with text as the main visual and only a tiny Zack face, so it lacks the big known face and bold receipt that drive the top FB cards; the schools-vs-everyone-else hook is present but the image does not sell it in one glance, giving 124 reactions and 11 shares at 0.4x median engagement.",
+   "design_points": [
+    "UI screenshot fills the frame but reads as a settings panel not a story",
+    "Zack face is a small bottom-left circle, not the half-frame face the bangers use",
+    "Yellow NO and highlighted headline give contrast but compete with dense body text",
+    "The settlement receipt is tiny footer copy rather than a big readable receipt"
+   ],
+   "one_change": "Swap the UI screenshot for a known face at about half the photo area with the NO as a large readable receipt, keeping the schools-vs-everyone-else take",
+   "had_image": true,
+   "judged": "2026-12-21",
+   "ratio_at_judge": 0.4
+  },
+  "fb:656551117547269_122212074686913141": {
+   "subject": "hardware",
+   "face_person": null,
+   "subject_fill": "about 65%",
+   "what_it_shows": "a curved LG gaming monitor displaying a space game with an AI analysis panel overlaid and a large yellow headline about AI reading your screen",
+   "verdict": "miss",
+   "why": "It earned 28 engagement versus a 358 median, a 0.08x ratio, because it is a generic hardware card with no recognizable face, no receipt clip, and an abstract AI angle that offers no tribal stake or direct conflict. The bangers that pass use a known face at half the frame plus a concrete receipt and a us-versus-them take, none of which appear here.",
+   "design_points": [
+    "The monitor and game art fill the frame but the game scene is generic key art rather than a recognizable moment.",
+    "The AI panel callout is small UI text in the top-left and does not read as a receipt at phone size.",
+    "Zack's avatar in the bottom-left is tiny and does not function as the known-face driver that the top cards rely on.",
+    "The caption asks a question, which the binding rules say to avoid on Facebook."
+   ],
+   "one_change": "Swap the generic game scene for a known exec face at roughly half the frame paired with one concrete AI receipt showing the monitor reading screen content, and remove the question from the caption.",
+   "had_image": true,
+   "judged": "2026-12-21",
+   "ratio_at_judge": 0.08
+  },
+  "fb:656551117547269_122212074662913141": {
+   "subject": "face",
+   "face_person": "Ken Levine",
+   "subject_fill": "75%",
+   "what_it_shows": "A close-up of Ken Levine's face filling most of the frame, with a black-and-yellow quote box over his chest reading \"It has no f**king idea what fun is.\" and a large all-caps headline below.",
+   "verdict": "hit",
+   "why": "It landed at 1778 reactions, 63 comments, and 63 shares for 1904 engagement, 5.32x the 14-day median card, matching the banger pattern of a known face at about half the frame with a readable receipt quote. The gamers-versus-AI tribal take and high-contrast yellow text likely drove the scroll-stop and reactions, while the single-digit shares kept it from an even bigger number.",
+   "design_points": [
+    "Ken Levine's face fills roughly three-quarters of the photo area and reads his expression in one glance.",
+    "The black quote box with yellow highlight is legible at phone size and acts as the receipt.",
+    "The all-caps headline with yellow emphasis on \"HAS NO IDEA WHAT FUN IS\" creates strong contrast against the dark background.",
+    "The bottom Zack avatar and comment receipt add a personality layer without crowding the face."
+   ],
+   "one_change": null,
+   "had_image": true,
+   "judged": "2026-12-21",
+   "ratio_at_judge": 5.32
+  },
+  "fb:656551117547269_122212198148913141": {
+   "subject": "face",
+   "face_person": "Jensen Huang",
+   "subject_fill": "about 50%",
+   "what_it_shows": "Jensen Huang face beside a bug receipt reading GPU clock stuck at 210 MHz and 752 W power, under a headline about a free GitHub fix reviving Nvidia laptops.",
+   "verdict": "flat",
+   "why": "It follows the face-plus-receipt banger template and landed at 0.85x the 14-day median engagement (305 vs 358), so it is flat rather than a miss. The story is a narrow driver-clock bug instead of tribal stakes, and Jensen's neutral expression with a cluttered multi-number receipt does not sell the take in one glance like the 621 black-screens card did.",
+   "design_points": [
+    "Jensen face fills roughly half the frame, matching the known-face rule",
+    "Big readable receipt with 210 MHz and 752 W numbers on the left",
+    "Neutral face expression does not match the frustration of the bug",
+    "Receipt has small footer text and multiple stats that compete for attention"
+   ],
+   "one_change": "Replace the neutral Jensen shot with an expressive frustrated or smug face and reduce the receipt to a single 210 MHz stuck-clock number with a clearer gamer-stakes headline.",
+   "had_image": true,
+   "judged": "2026-12-21",
+   "ratio_at_judge": 0.85
+  }
+ }
+}
