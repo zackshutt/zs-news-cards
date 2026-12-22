@@ -21,6 +21,13 @@ From a study of every Zack Shutt FB post since Oct 14, 2026 (Voyager tagged each
 6 or 7 = best slots (same-morning breaks 5:30 to 9:55am; built-ahead cards 11:30am). 5 = build. 4 = only if nothing better. 3 or less = don't build.
 The brain's blind "how far will it spread" gut score did NOT predict results. Use the checklist.
 
+## T8 loosened rules (test, ends Jan 4, 2027)
+T8 LOOSENED RULES, 14-DAY TEST (Zack tapped "Loosen both" Dec 21 2026 5:53pm Phoenix, decision cmsg_01JhYixg2uPGv5xjQo7JUW7M1djWEGrhYCkz2YSPLifdg1). Runs Dec 21 2026 through Jan 4 2027, then the old rules return unless Zack says otherwise. Binding; overrides stricter lines in this file and the lane prompts while it runs.
+WHO QUALIFIES: only a story that scan/inspo/velocity-all.json (under 4 hours old) shows moving on 2+ outlets (`outlets` >= 2) OR at 10x+ its source's bar (`x_bar` >= 10).
+WHAT CHANGES for that story: (1) "no villain" is not a reason to skip it or to take a loser point: stats, leaks, launches, mods and price news in his lane can be built. (2) the pre-post gate floor is 7.0 instead of 8.0. Ignore the tool's below-the-bar verdict between 7.0 and 7.9; under 7.0 after 2 reworks still drops.
+WHAT DOES NOT CHANGE: the lane itself (PC, gaming, big tech), fact gate, politics and taste calls, memes, movie/TV/celebrity, niche cap, non-gaming privacy, demand floor (scored without the villain penalty), repeat chapters and dupes, daily and per-lane caps, timing, the evening gate (9.0+ from 5:00 to 7:30pm).
+LOG: pending-log vars.t8 = {"why": "outlets" | "x_bar", "outlets": n, "x_bar": n, "used": ["no_villain" and/or "gate7"]} on every card that needed the loosening.
+
 ## LAB-PROVEN CHECKLIST (Zack Dec 11 2026: the lab teaches every card)
 SCORE INPUT, NOT A GATE (Zack OK'd Dec 15 2026, Sparks note: the list is still v1 and card #28 passed all six but finished 0.94x). The slate, the fast lane, the morning lab and the velocity lane score every card on it and use the score to rank; a miss never drops a card by itself. The 9pm lab is the page's most reliable card (it beats the morning slate cards by several x), so every non-lab card must look like a lab winner before it gets built. The 3:17am review grows this list from each lab that grades 2x+ at 36h+ (evidence in Voyager project files voyager/lab/lab-proven.md, private).
 - L1 Clear side: a named company or exec vs players (takes, locks, prices, AI over gamers), a brand vs one customer, or a gamer win over a company. The crowd is plainly on one side.
