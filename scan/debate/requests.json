@@ -2170,6 +2170,241 @@
      "rebuttal": "Tom's Hardware and Wccftech both have it Dec 21 2026. Card would say it is a datacenter card. Hook is that the cores were on the chip and switched off."
     }
    ]
+  },
+  {
+   "id": "1222-2201-fd29",
+   "round": 1,
+   "status": "open",
+   "created": "2026-12-22T22:01:28+00:00",
+   "dials": "# Daily dials for Tue Dec 22, 2026 (from the 3:17am review, written ~3:45am)\n\nVoyager scoreboard on time (pull 10:22Z, perfdesk matched). Card baseline 69.9K views (FB photo posts 48h-10.5d, n=29), down from 82.0K yesterday as the Dec 10-11 cards aged out, so x values run higher than in yesterday's note. 28-day card $ median $8.89 (n=123). Dec 21 cards are 6-16h old, called early. Dec 20 day cards graded at 37-43h.\n\n## Yesterday in 3 lines\n- FB Mon Dec 21: 4 cards of 10 (slate 11:30 + 1:10, fast lane 2:30, lab #38 at 8:58pm on Zack's tap, on time) + 5 videos = 9 posts. Cards $19.69 / 156.5K so far, videos $19.30 (rent-your-PC LF $10.48). No morning card, no 5:10 or 6:40.\n- Early winners: Intel TSNC free tool (score 4) 72.1K / $7.11 at 14h (1.03x already), Epic parent terms (score 5) 54.7K / $8.95 at 16h (0.78x). Early losers: AMD driver video bug (fast lane auto, score 5, gate 10) 19.8K / $2.48 at 13h (0.28x), posted 39 min after Zack's own video on the same story; lab #38 Copilot passwords 9.9K / $1.15 at 6h (lab #37 had 16.1K and #35 75.8K at the same age).\n- Dec 20 graded: Nvidia laptop fix 144.1K / $14.44 (2.06x), Ken Levine 103.3K / $18.63 (1.48x), Google FTC 0.33x, LG AI monitor 0.06x. X Dec 21: 5 posts, 9.2K impressions, 3 of 3 non-video (1 text, 2 quotes).\n\n## Lean into (max 5, each with the evidence)\n1. Free tool / community fix / gamer win cards: Steam offline 2.88x / $28.60, Nvidia 210 MHz fix 2.06x / $14.44 (both past 36h), Intel TSNC 1.03x at 14h. 3 for 3, from s",
+   "candidates": [
+    {
+     "n": 1,
+     "platform": "fb",
+     "slot": "11:30am",
+     "headline": "Jensen Huang told Nvidia's staff \"I let you down\". The letter never mentions GeForce.",
+     "story": "Nvidia CEO Jensen Huang sent all employees a year-end letter on Monday Dec 21 2026 that opens with an apology: 'I let you down. I deeply regret my personal failings and the pain they brought you.' He promises to work tirelessly to earn back trust. He is back as CEO after resigning in November. The full letter says the word gamers once, in a list, and never says GeForce or gaming (Claude read the whole letter). Card stays on the quote and gamers' reaction, says nothing about the private scandal.",
+     "take": "Cool. Now do gamers.",
+     "crowd": "PC gamers think Nvidia forgot them for AI money",
+     "top_comments": [],
+     "sources": [
+      "https://www.techspot.com/news/115063-jensen-huang-tells-nvidia-employees-you-down-read.html",
+      "https://gamesbeat.com/jensen-huang-tells-nvidia-employees-these-weeks-have-been-humbling-for-me/",
+      "https://www.washingtonpost.com/technology/2026/12/22/huang-tells-deep-regret-end-of-year-letter-nvidia-employees/"
+     ],
+     "demand": 6,
+     "saga": "nvidia vs gamers",
+     "lab_score": "5/6 (L4 heat is news-wide, no big gamer thread)",
+     "claude_case_for": "Most famous face in PC gaming plus a four-word quote everybody can read, today's news on every outlet. Villain-quote plus Jensen is the page's best performing combo.",
+     "age_h": 20,
+     "tags": {
+      "archetype": "villain-quote",
+      "stakes": "indirect",
+      "topic": "nvidia",
+      "subject_type": "face-known",
+      "emotion": "anger"
+     },
+     "inspo": "Gizmodo Jensen posts 491.8x and 255.8x: tight face, one white headline"
+    },
+    {
+     "n": 2,
+     "platform": "fb",
+     "slot": "1:10pm",
+     "headline": "Your PC's volume icon has been scrollable for years. Nobody told you.",
+     "story": "An r/pcmasterrace post, 'I've been dragging sliders like a caveman when you can just scroll the volume icon', hit 37,600 upvotes in under a day. In Windows 11 you hover the speaker icon in the taskbar and roll the mouse wheel. Microsoft added it in 2021 Insider builds and shipped it widely with 22H2 in 2022.",
+     "take": "Today I learned I'm also a caveman.",
+     "crowd": "everyone laughing at themselves for never knowing",
+     "top_comments": [
+      "(11973) Today I learned that I am also a caveman",
+      "(3710) i just scrolled my battery back to full charge",
+      "(534) I have been a PC gamer for 20 years and am also a caveman"
+     ],
+     "sources": [
+      "https://www.reddit.com/r/pcmasterrace/comments/1yqb4u3/ive_been_dragging_sliders_like_a_caveman_when_you/",
+      "https://www.windowslatest.com/2022/12/21/windows-11-22h2s-new-feature-lets-you-adjust-volume-with-mouse-wheel/",
+      "https://www.pcgamer.com/microsoft-proves-it-is-listening-to-your-feedback-with-windows-11s-volume-scroll-feature/"
+     ],
+     "demand": 7,
+     "saga": "windows tips",
+     "lab_score": "5/6 (no villain, L1 soft)",
+     "claude_case_for": "Hottest PC thread of the day by far, works on the reader's own PC in two seconds, people will try it and comment. Free tip cards are 3 for 3 on the page.",
+     "age_h": 20,
+     "tags": {
+      "archetype": "psa-fix",
+      "stakes": "direct",
+      "topic": "windows",
+      "subject_type": "screenshot",
+      "emotion": "amusement"
+     },
+     "inspo": "Windows giant-logo card 4.79x; real UI blown up huge"
+    },
+    {
+     "n": 3,
+     "platform": "fb",
+     "slot": "2:30pm",
+     "headline": "Nvidia keeps this for RTX 50 cards. A free mod just handed it to the rest.",
+     "story": "Universal MFG Unlocker 1.8.0, a free mod by dashdogy on GitHub, adds DLSS upscaling and up to 6X Multi Frame Generation to 64-bit DX11/DX12 games that never supported it, and works on RTX 20, 30 and 40 cards. Nvidia officially limits Multi Frame Generation to RTX 50. Wccftech tested it in Dark Souls III on an RTX 4060 laptop: 60 to about 120 FPS at 2X, with HUD artifacts and a crash on exit. Not for online or anti-cheat games.",
+     "take": "One modder did what Nvidia said needed a new GPU.",
+     "crowd": "gamers vs Nvidia locking features to new cards",
+     "top_comments": [],
+     "sources": [
+      "https://wccftech.com/universal-mfg-unlocker-1-8-0-brings-dlss-sr-dlaa-up-to-6x-multi-frame-generation-to-unsupported-games-we-tested-it-in-dark-souls-iii/",
+      "https://github.com/dashdogy/MFG-Unlocker",
+      "https://www.nvidia.com/en-us/geforce/news/dlss4-multi-frame-generation-ai-innovations"
+     ],
+     "demand": 7,
+     "saga": "nvidia locks",
+     "lab_score": "5/6 (L4 no big thread)",
+     "claude_case_for": "Free tool, gamer win, the reader's own card gets something Nvidia sells. Today's AMD 6X mod card was a different crowd.",
+     "age_h": 8,
+     "tags": {
+      "archetype": "gamer-win",
+      "stakes": "direct",
+      "topic": "nvidia",
+      "subject_type": "face-known",
+      "emotion": "joy"
+     },
+     "inspo": "Wccftech datacenter GPU mod +1569 in 4h"
+    },
+    {
+     "n": 4,
+     "platform": "fb",
+     "slot": "2:30pm",
+     "headline": "PNY reportedly denied an RTX 4090 warranty claim over memory errors its tests don't check",
+     "story": "An RTX 4090 owner with warranty through Feb 2027 says PNY sent his failing card back marked 'pass'. He then logged 24 uncorrectable memory errors. PNY's reply, per his Reddit post: those checks are outside standard RMA testing for consumer GeForce. Case closed.",
+     "take": "\"It passed\" the test they didn't run.",
+     "crowd": "buyers vs warranty departments",
+     "top_comments": [],
+     "sources": [
+      "https://wccftech.com/rtx-4090-rma-nightmare-pny-denies-vram-error-checks/",
+      "https://www.fpsnews.net/hardware/pny-refuse-la-garantie-d-une-rtx-4090-aux-erreurs-vram/"
+     ],
+     "demand": 6,
+     "saga": "gpu warranty",
+     "lab_score": "4/6",
+     "claude_case_for": "Company vs gamer with a real receipt and a $1,600+ card.",
+     "age_h": 10,
+     "tags": {
+      "archetype": "company-vs-gamers",
+      "stakes": "indirect",
+      "topic": "gpu",
+      "subject_type": "hardware",
+      "emotion": "anger"
+     },
+     "inspo": ""
+    },
+    {
+     "n": 5,
+     "platform": "fb",
+     "slot": "1:10pm",
+     "headline": "A free tool now tells you exactly what's making your PC games stutter",
+     "story": "Stuttometer is a free open-source Windows tool by developer xdr0p. It watches a game with Windows' own tracing, no injection, and names what caused each stutter: a driver, a background app, shader compilation. It does not fix the cause itself. The exe is unsigned so antivirus may warn.",
+     "take": "So it wasn't your GPU. It was the app you forgot was running.",
+     "crowd": "PC gamers sick of guessing at stutter",
+     "top_comments": [],
+     "sources": [
+      "https://videocardz.com/newz/stuttometer-is-an-open-source-tool-that-tells-you-why-pc-games-stutter",
+      "https://github.com/xdr0p/stuttometer"
+     ],
+     "demand": 7,
+     "saga": "free tools",
+     "lab_score": "4/6 (no hero face)",
+     "claude_case_for": "Every PC gamer has this problem. GameWatch's post on it did 1,168 engagements.",
+     "age_h": 30,
+     "tags": {
+      "archetype": "psa-fix",
+      "stakes": "direct",
+      "topic": "pc stutter",
+      "subject_type": "screenshot",
+      "emotion": "curiosity"
+     },
+     "inspo": "GameWatch FB 1168"
+    },
+    {
+     "n": 6,
+     "platform": "fb",
+     "slot": "5:10pm",
+     "headline": "Google said nobody clicks websites anymore. Then it deleted the post.",
+     "story": "A Google Cloud blog post said AI answers mean 'far fewer people click through to see the source' and that the deal with websites 'is breaking'. Google Search had said clicks were stable. Google pulled the post and called it an editorial lapse, too broad and not Search guidance.",
+     "take": "Said the quiet part out loud, then hit delete.",
+     "crowd": "people tired of AI answers",
+     "top_comments": [],
+     "sources": [
+      "https://www.engadget.com/2354185/google-admits-far-fewer-people-click-through-to-see-the-source-in-search/",
+      "https://www.techspot.com/news/115051-google-team-admitted-ai-answers-cutting-clicks-websites.html",
+      "https://seroundtable.com/google-far-fewer-people-click-through-to-see-the-source-42804.html"
+     ],
+     "demand": 5,
+     "saga": "google ai",
+     "lab_score": "5/6",
+     "claude_case_for": "Caught-and-deleted villain story with Sundar's face and a one-line receipt.",
+     "age_h": 40,
+     "tags": {
+      "archetype": "villain-quote",
+      "stakes": "indirect",
+      "topic": "google search",
+      "subject_type": "face-known",
+      "emotion": "anger"
+     },
+     "inspo": "CNBC Altman 135.8x"
+    },
+    {
+     "n": 7,
+     "platform": "fb",
+     "slot": "2:30pm",
+     "headline": "The Elder Scrolls 6 reportedly won't make 2028 either",
+     "story": "Bloomberg's Jason Schreier wrote in his Discord that Xbox wishes The Elder Scrolls VI could make 2028. The game was announced at E3 2018. Skyrim came out in 2011.",
+     "take": "Skyrim babies will be old enough to buy it.",
+     "crowd": "tired fans who saw this coming",
+     "top_comments": [
+      "(447) Well this was obvious",
+      "(425) An 18 year gap from Skyrim is insane"
+     ],
+     "sources": [
+      "https://gagadget.com/en/717713-the-elder-scrolls-vi-is-still-at-least-2-3-years-out-says-bloombergs-schreier/",
+      "https://www.notebookcheck.net/Insider-leaks-The-Elder-Scrolls-6-release-date-as-2028-29-despite-Xbox-prioritizing-game.1337067.0.html"
+     ],
+     "demand": 6,
+     "saga": "tes6 wait",
+     "lab_score": "5/6",
+     "claude_case_for": "Huge franchise and an easy one-word reaction.",
+     "age_h": 12,
+     "tags": {
+      "archetype": "leak-rumor",
+      "stakes": "indirect",
+      "topic": "elder scrolls",
+      "subject_type": "face-known",
+      "emotion": "frustration"
+     },
+     "inspo": ""
+    },
+    {
+     "n": 8,
+     "platform": "fb",
+     "slot": "2:30pm",
+     "headline": "He wanted a Steam gift card. His brother built him an actual valve.",
+     "story": "r/Steam user Azaramdv mounted a real brass valve on a brass coaster, aged it, and put a Steam gift card QR code on it for his brother's Christmas present, in a box with a Gabe Newell Santa sticker. PC Gamer covered it Dec 22.",
+     "take": "Gabe would frame this.",
+     "crowd": "Steam fans loving it",
+     "top_comments": [],
+     "sources": [
+      "https://www.pcgamer.com/hardware/steam-fan-turns-actual-valve-into-gift-card-for-their-brothers-christmas-present-it-quickly-escalated/"
+     ],
+     "demand": 4,
+     "saga": "steam love",
+     "lab_score": "3/6",
+     "claude_case_for": "Two days before Christmas, Steam fans, one funny object.",
+     "age_h": 10,
+     "tags": {
+      "archetype": "absurd-funny",
+      "stakes": "none",
+      "topic": "steam",
+      "subject_type": "object",
+      "emotion": "joy"
+     },
+     "inspo": ""
+    }
+   ]
   }
  ]
 }
