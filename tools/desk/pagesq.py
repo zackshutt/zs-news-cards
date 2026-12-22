@@ -21,6 +21,8 @@ PROMPT = """You pick stories for Zack Shutt's Facebook news cards. His lane: PC 
 news, big tech companies (Nvidia, AMD, Intel, Microsoft, Sony, Valve, AI companies) doing something people argue about.
 A competitor page ({page}) posted this and it is beating that page's normal engagement {mult}x.
 Post text: {text}
+Today is {today}. GTA 6 is out on PS5 and Xbox (released November 2026). Your knowledge is older than these posts; never
+reject a story because it conflicts with what you remember.
 Be strict: most posts are NOT card-worthy. Say true only if all three hold: (1) it is in his lane above, (2) it is real
 news or a real event, not a meme, ad, giveaway, trailer/poster drop, movie/TV/anime/celebrity/comics news or career advice,
 (3) his audience would pick a side in the comments. Reply with JSON only:
@@ -28,7 +30,7 @@ news or a real event, not a meme, ad, giveaway, trailer/poster drop, movie/TV/an
 
 
 def qwen(s, page):
-    msg = [{'type': 'text', 'text': PROMPT.format(page=page, mult=s['multiple_vs_median'], text=s['text'][:500])}]
+    msg = [{'type': 'text', 'text': PROMPT.format(today=datetime.datetime.now(datetime.timezone(datetime.timedelta(hours=-7))).strftime('%B %-d, %Y'), page=page, mult=s['multiple_vs_median'], text=s['text'][:500])}]
     img = f"/desk/fbimg/{s['id']}.jpg"
     if os.path.exists(img):
         msg.append({'type': 'image_url', 'image_url': {'url': 'data:image/jpeg;base64,' + base64.b64encode(open(img, 'rb').read()).decode()}})
@@ -86,7 +88,7 @@ latest = {
     'at': run['at'], 'at_phoenix': at.astimezone(datetime.timezone(datetime.timedelta(hours=-7))).strftime('%Y-%m-%d %H:%M MST'),
     'by': 'Voyager-1 webdesk (~/webdesk-src/fbpages.sh)',
     'note': 'card_worthy is null: tools/inspo_fb.js has no card-worthy flag of its own; qwen_card_worthy is V1 qwen\'s call.',
-    'pages': [{'name': p['name'], 'url': p['url'], 'posts_read': p['posts_read'], 'median_eng': p['median_eng'],
+    'pages': [{'name': p['name'], 'url': p['url'], 'discovered': bool(p.get('discovered')), 'posts_read': p['posts_read'], 'median_eng': p['median_eng'],
                'login_wall': p['login_wall'], 'error': p['error'],
                'standouts': [{'url': s['url'], 'text_head': s['text'][:120], 'eng': s['eng'],
                               'multiple_vs_median': s['multiple_vs_median'], 'card_worthy': None,

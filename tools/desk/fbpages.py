@@ -7,16 +7,23 @@
 # READ-ONLY: goto + scroll only. No clicks, no typing, no likes/follows/comments. One tab, pages one after another,
 # a few seconds apart. Every page visit is logged to /data/logs/actions.jsonl.
 # Output: /data/fbgrab/pages_out.json and /data/fbgrab/pages/<id>.jpg (id = inspo.py's sha1(url)[:10]).
-import asyncio, datetime, hashlib, json, os, random, re
+import asyncio, datetime, hashlib, json, os, random, re, time
 from playwright.async_api import async_playwright
 
 CDP = 'http://127.0.0.1:9221'
 OUT = '/data/fbgrab'
 LOG = '/data/logs/actions.jsonl'
+# Dec 21: discovered pages (from the home feed) come after the listed ones and only start inside this many seconds, so the
+# run ends before the :33 cloud read. Each is capped at DISC_TIMEOUT_S; a bad one never touches the listed pages.
+DISC_START_BY_S = 780
+DISC_TIMEOUT_S = 75
 SRC = open(OUT + '/inspo_fb.js').read()
 # take the async IIFE out of inspo_fb.js (it is written for the cloud's javascript_tool) and return its image src too
 IIFE = SRC[SRC.index('(async () =>'):SRC.rindex('})();') + 4]
 IIFE = IIFE.replace("image_url: ''", "image_url: (img.currentSrc || img.src)")
+# Dec 13: also return EVERY post read (url, text head, eng) so velocity.py can measure engagement gained between reads
+IIFE = IIFE.replace("posts: wins })", "posts: wins, all: all.map(p => ({ url: p.url, t: (p.text || '').slice(0, 60), eng: p.eng })) })")
+assert 'all: all.map' in IIFE, 'inspo_fb.js changed shape; velocity needs the all-posts list'
 JS = 'async () => ' + IIFE
 
 
@@ -47,6 +54,7 @@ async def read_page(page, p):
         return r
     d = decode(await page.evaluate(JS))
     r.update(posts_read=d['n'], median_eng=d['median'], top_eng=d['top_eng'])
+    r['all'] = d.get('all', [])
     os.makedirs(OUT + '/pages', exist_ok=True)
     for s in d['posts']:
         src = s.pop('image_url', '') or ''
@@ -67,17 +75,22 @@ async def read_page(page, p):
 
 async def main():
     pages = json.load(open(OUT + '/pages_in.json'))
-    res = []
+    res, t0 = [], time.time()
     async with async_playwright() as pw:
         b = await pw.chromium.connect_over_cdp(CDP)  # never b.close(): that would close the shared Chrome
         page = await b.contexts[0].new_page()
         try:
             for i, p in enumerate(pages):
+                if p.get('discovered') and time.time() - t0 > DISC_START_BY_S:
+                    print(f"out of time, {len(pages) - i} discovered pages not read")
+                    break
                 try:
-                    r = await read_page(page, p)
+                    r = await (asyncio.wait_for(read_page(page, p), DISC_TIMEOUT_S) if p.get('discovered') else read_page(page, p))
                 except Exception as e:
                     r = {'name': p['name'], 'url': p['fb'], 'posts_read': 0, 'median_eng': None, 'standouts': [],
                          'login_wall': False, 'error': repr(e)[:200]}
+                if p.get('discovered'):
+                    r['discovered'] = True
                 res.append(r)
                 print(f"{r['name']}: {r['posts_read']} posts, median {r['median_eng']}, {len(r['standouts'])} standouts"
                       + (' LOGIN WALL' if r['login_wall'] else '') + (f" ERR {r['error']}" if r['error'] else ''), flush=True)
