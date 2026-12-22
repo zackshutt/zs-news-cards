@@ -1,0 +1,40 @@
+{
+ "id": "1222-2215-2743",
+ "card": "2026-12-23-volume-scroll-v2-fb.png",
+ "round": 1,
+ "mode": "enforce",
+ "at": "2026-12-22T22:16:07+00:00",
+ "checks": {
+  "story": [
+   3,
+   "Direct stakes (works on the viewer's own PC now) + winning kind (PSA/fix) + not a loser category; tribal is weak since it's a self-deprecating tip rather than gamers vs a villain, so it misses the 4th point"
+  ],
+  "subject": [
+   2,
+   "Satya Nadella is a known exec face filling the right side, and the Reddit post is a real screenshot receipt; both are readable at phone size and leave room for each other"
+  ],
+  "receipt": [
+   2,
+   "The r/pcmasterrace post with 37K upvotes and the highlighted 'scroll the volume icon' line is one clear, readable receipt proving the trick"
+  ],
+  "headline": [
+   2,
+   "Opens with MICROSOFT (known name) and states the stakes for PC gamers; big bold yellow/white text is scannable at phone size"
+  ],
+  "punch": [
+   2,
+   "High-contrast yellow/white on dark, big type, clean layout; matches the references' scroll-stop vitality rather than looking quieter or homemade"
+  ]
+ },
+ "score": 9.2,
+ "verdict": "banger",
+ "one_line": "Strong exec-face-plus-receipt design and a useful PC trick, but the story is a minor utility tip rather than high-drama, so it rides on design more than narrative.",
+ "fixes": [
+  "Make the take a jab at Microsoft for hiding the shortcut instead of a self-deprecating 'caveman' line",
+  "Add a second readable receipt showing the taskbar speaker icon with the scroll gesture in action",
+  "Keep Satya large but tighten the Reddit crop so the 37K and highlighted line read instantly at phone size"
+ ],
+ "closest_reference": "Most like the Epic/Daniel Vogel face-plus-receipt banger (image 4); weaker because the story is a low-stakes volume tip rather than AI/GTA drama.",
+ "refs": 7,
+ "secs": 314.3
+}
