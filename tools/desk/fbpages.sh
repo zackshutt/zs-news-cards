@@ -3,7 +3,7 @@
 # fbpages.py reads each page in scan/inspo/pages.json in the webdesk `web` Chrome (read-only, one tab, sequential),
 # running tools/inspo_fb.js as-is; pagesq.py (desk container) tags standouts with V1 qwen in parallel, queues new ones
 # into scan/inspo/queue.jsonl and pushes scan/inspo/pages-latest.json. Cron 13 5,9,13,17,21 (Phoenix), log
-# ~/webdesk/logs/fbpages.log. Holds the fbfeed + fbgrab locks so it never shares the web profile with them.
+# ~/webdesk/logs/fbpages.log. velocity.py (Dec 13) then measures engagement gained since the last read. Holds the fbfeed + fbgrab locks so it never shares the web profile with them.
 # Source: ~/webdesk-src/fbpages.sh, fbpages.py, pagesq.py (mirror in the repo's tools/desk/).
 set -u
 W=$HOME/webdesk/fbgrab
@@ -22,6 +22,27 @@ p = [x for x in p if x.get("fb") and not x.get("skip")]
 p.sort(key=lambda x: not x.get("priority"))
 json.dump(p, open(sys.argv[1], "w"), indent=1)
 print(len(p), "pages to read")' "$W/pages_in.json" || exit 1
+# Dec 21: also read pages the home feed turned up (feedauthors.py), after the listed ones. Any problem here = listed pages only.
+python3 - "$W/pages_in.json" "$D/feed_authors.json" <<'PY' || echo "discovered pages skipped"
+import json, os, re, sys
+CAP = 8
+pin, fa = sys.argv[1:]
+pages = json.load(open(pin))
+norm = lambda u: re.sub(r'^https?://(www\.|m\.)?', '', (u or '').lower()).rstrip('/')
+have = {norm(p['fb']) for p in pages} | {p['name'].lower() for p in pages}
+au = json.load(open(fa)) if os.path.exists(fa) else {}
+add = []
+for a in sorted(au.values(), key=lambda a: (a['last_seen'], a['times_seen']), reverse=True):
+    if len(add) == CAP:
+        break
+    if norm(a['url']) in have or a['name'].lower() in have:
+        continue
+    have |= {norm(a['url']), a['name'].lower()}
+    add.append({'name': a['name'], 'fb': a['url'], 'discovered': True})
+json.dump(pages + add, open(pin + '.tmp', 'w'), indent=1, ensure_ascii=False)
+os.replace(pin + '.tmp', pin)
+print(len(add), 'discovered pages added:', ', '.join(a['name'] for a in add))
+PY
 rm -f "$W/pages_out.json"
 sg docker -c "docker exec -i webdesk python3 -" < "$HOME/webdesk-src/fbpages.py"
 [ -s "$W/pages_out.json" ] || { echo "no pages_out.json, nothing queued"; exit 1; }
@@ -29,4 +50,6 @@ cp -n "$W"/pages/*.jpg "$D/fbimg/" 2>/dev/null
 find "$W/pages" -name '*.jpg' -mtime +3 -delete
 cp "$W/pages_out.json" "$D/fbpages.json"
 sg docker -c "docker exec -i -w /desk desk python3 -" < "$HOME/webdesk-src/pagesq.py"
+# Dec 13: velocity (engagement gained since the last read) -> scan/inspo/velocity-latest.json for the cloud velocity lane
+sg docker -c "docker exec -i -w /desk desk python3 -" < "$HOME/webdesk-src/velocity.py"
 exit 0
