@@ -1,0 +1,40 @@
+{
+ "id": "1222-1353-e920",
+ "card": "2026-12-22-xbox-outage-fb.png",
+ "round": 1,
+ "mode": "enforce",
+ "at": "2026-12-22T13:54:25+00:00",
+ "checks": {
+  "story": [
+   4,
+   "Gamers vs Xbox, direct stakes (paid games locked), company-vs-gamers winner, not a loser category"
+  ],
+  "subject": [
+   1,
+   "Xbox console render and tiny Zack face; not a known face filling frame or a readable real outage screenshot"
+  ],
+  "receipt": [
+   1,
+   "Generic status quote and small CTO line are weak/unreadable proof of paid single-player games being locked"
+  ],
+  "headline": [
+   2,
+   "Xbox named first with clear villain and money stakes, big and readable at phone size"
+  ],
+  "punch": [
+   1,
+   "High-contrast red/yellow but busier and more homemade than the clean reference bangers"
+  ]
+ },
+ "score": 7.5,
+ "verdict": "maybe",
+ "one_line": "A strong tribal/money story undermined by a clean product render instead of a failure receipt and a cluttered layout.",
+ "fixes": [
+  "Swap the Xbox console render for a real outage/error screenshot or a known angry-gamer face filling the photo area",
+  "Add a second readable receipt clip showing a digital game license lock or the CTO \"unacceptable\" quote",
+  "Strip the status bar/NEWS tag clutter so the headline and receipt read in half a second"
+ ],
+ "closest_reference": "Our Nvidia SSD banger (Jensen face + dead laptop, number receipt); weaker because it uses a clean product render rather than a face/failure scene and lacks a readable number receipt.",
+ "refs": 7,
+ "secs": 39.1
+}
