@@ -1,0 +1,40 @@
+{
+ "id": "1222-2211-44f3",
+ "card": "2026-12-23-mfg-unlocker-fb.png",
+ "round": 1,
+ "mode": "enforce",
+ "at": "2026-12-22T22:11:32+00:00",
+ "checks": {
+  "story": [
+   4,
+   "Tribal (gamers vs Nvidia), direct stakes (viewer's own RTX 20/30/40 PC and games), winning kind (company vs gamers / gamer win via free mod), and none of the loser categories."
+  ],
+  "subject": [
+   2,
+   "Known face (Jensen) plus real hardware (GPU) filling the frame, readable instantly, with the receipt overlay sitting in the middle rather than covering the face."
+  ],
+  "receipt": [
+   2,
+   "One clear receipt clip: the red-X/green-check grid showing Nvidia blocks MFG on 20/30/40 but allows 50, while the free mod checks every card."
+  ],
+  "headline": [
+   2,
+   "Opens with the famous name NVIDIA, names the villain and the stakes (6X frame gen locked to RTX 50, free mod for old cards), and is big all-caps readable at phone size."
+  ],
+  "punch": [
+   2,
+   "High contrast, yellow NEWS pill and highlights, Jensen face, green Nvidia logo; matches the bangers' scroll-stop saturation and isn't quieter or homemade."
+  ]
+ },
+ "score": 10.0,
+ "verdict": "banger",
+ "one_line": "Jensen's face plus an instant red-X/green-check receipt makes the Nvidia-versus-gamers stakes stop the scroll in half a second.",
+ "fixes": [
+  "Make the free-mod name and '6X' number larger in the overlay so the receipt is unmistakable at phone size.",
+  "Add a second small receipt clip showing the mod working in an old game if available.",
+  "Keep the headline exactly as is; do not soften 'Jensen hates this one free mod.'"
+ ],
+ "closest_reference": "Most like reference image 5 (Jensen face + laptop/driver receipt, Nvidia SSD fix driver); about equal to, possibly slightly stronger than, that banger.",
+ "refs": 7,
+ "secs": 178.6
+}
