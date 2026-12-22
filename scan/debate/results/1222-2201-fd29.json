@@ -1,0 +1,169 @@
+{
+ "id": "1222-2201-fd29",
+ "rounds": {
+  "1": {
+   "1": {
+    "brain": {
+     "against": "It is an internal CEO apology letter that never mentions GeForce or gaming, so it is business/industry news with no direct PC/money stake for scrolling gamers, and the \"now do gamers\" take is snark on a widely recirculated apology rather than a pro-gamer fix, win, or leak.",
+     "other_risks": [
+      "Already covered by every outlet, so it is stale recirc with likely small Reddit engagement",
+      "Mocking a letter about \"personal failings and pain\" risks looking mean rather than on the crowd's side"
+     ],
+     "kill": 6,
+     "better_angle": ""
+    },
+    "qwen": {
+     "against": "The story is a corporate internal memo with zero direct impact on PC gamers, and the 'villain' angle is undermined by the fact that Jensen Huang is already the established antagonist in the 'Nvidia vs Gamers' saga, making this a redundant, low-stakes business update rather than a tribal win.",
+     "other_risks": [
+      "The 'gamers' mention is buried in a list, violating the 'direct stakes' rule and risking a 'niche/business' penalty.",
+      "Zack's audience is fatigued by Nvidia drama; without a specific product failure or price hike, this reads as PR spin, not a gamer win."
+     ],
+     "kill": 8,
+     "better_angle": "Drop the letter entirely; it's internal HR news. If you must run Nvidia, pivot to the 'Intel TSNC' free tool angle which already proved it can hit 2.88x engagement by offering a tangible fix, or wait for a concrete product announcement that affects the viewer's wallet or FPS."
+    }
+   },
+   "2": {
+    "brain": {
+     "against": "The load-bearing \"news\" is false: scrollable volume shipped in Windows 11 22H2 in late 2022 and every source is from 2022, so this is a four-year-old tip recirculated as a \"today I learned\" discovery, which the page's own rules flag as stale recirc and will make Zack look out of touch while underperforming the 69.9K card baseline.",
+     "other_risks": [
+      "The only receipt is a Reddit self-post whose top comments are jokes, not proof of novelty; commenters will likely say they've known this for years, driving negative/been-there engagement rather than shares.",
+      "No screenshot or demo of the feature in action is included, so it misses the \"real screenshot/hardware\" demand line and a 1:10pm afternoon soft-tip slot is a weak place for unproven recycled content."
+     ],
+     "kill": 7,
+     "better_angle": "Drop the single-old-tip frame; if used, make it a screenshot/video-backed \"hidden Windows 11 features PC gamers still miss\" roundup with several tips, or skip it for a fresher story."
+    },
+    "qwen": {
+     "against": "The story is stale (released in Dec 2022) and the Reddit post is a 2024 artifact, meaning the 'hot' signal is a false positive for a feature that is four years old and already widely known.",
+     "other_risks": [
+      "The 'caveman' angle is overused and risks making the audience feel mocked rather than empowered, lowering engagement quality.",
+      "The slot (1:10pm) is low-traffic; a 'free tip' card needs high-volume morning or evening slots to justify the engagement cost."
+     ],
+     "kill": 8,
+     "better_angle": ""
+    }
+   },
+   "3": {
+    "brain": {
+     "against": "It is a near-duplicate of today's AMD 6X frame-gen mod card, and its only receipt is a single Wccftech Dark Souls III test that actually showed 2× (not 6×) with HUD artifacts and an exit crash, so the \"6X\" headline overpromises buggy, offline-only modware and will look like recycled hype.",
+     "other_risks": [
+      "Promoting an unsupported GitHub mod that crashes and is barred from online/anti-cheat games invites \"bricked my GPU/got me banned\" replies and a terms-of-service gray area for Zack.",
+      "Single-source Wccftech with no independent verification; could be stale recirc rather than a new chapter."
+     ],
+     "kill": 5,
+     "better_angle": "Lead with the tested number, not the box art: \"RTX 4060 laptop: 60→120 FPS in Dark Souls III via a free mod—artifacts, exit crash, offline only.\" Frame it as \"Nvidia says buy an RTX 50; this modder put MFG on RTX 20/30/40, single-player only.\""
+    },
+    "qwen": {
+     "against": "The story is already stale and saturated, as the 'Universal MFG Unlocker' was the primary driver of the high-performing AMD 6X mod card that just aired in the fast lane earlier today, meaning the audience has already consumed this specific narrative.",
+     "other_risks": [
+      "The Wccftech source explicitly notes 'HUD artifacts and a crash on exit,' which risks embarrassing Zack if he promotes a 'gamer win' that is technically unstable and potentially risky for users' systems.",
+      "The 'Nvidia vs. Gamers' tribal angle is exhausted for this specific feature; pushing it again within hours of the previous card will likely trigger fatigue rather than engagement."
+     ],
+     "kill": 8,
+     "better_angle": ""
+    }
+   },
+   "4": {
+    "brain": {
+     "against": "It’s a single Reddit-owner RMA anecdote about a $1,600+ RTX 4090 with no independent PNY confirmation, making it a niche warranty/business story that likely breaches the afternoon niche cap and risks embarrassment/defamation if PNY disputes the “pass” claim.",
+     "other_risks": [
+      "Wccftech/FPSnews appear to be recirculating one Reddit post without a verified receipt or PNY response",
+      "If the top Reddit comment is under ~100 upvotes, the crowd is too small for a 2:30pm fast-lane card"
+     ],
+     "kill": 6,
+     "better_angle": "Turn it into a GeForce VRAM-error RMA PSA: headline starts with PNY/Nvidia, quote the policy, and show viewers how to log uncorrectable memory errors before shipping a card."
+    },
+    "qwen": {
+     "against": "The story is a single-source anecdote with no actionable advice or broader industry pattern, making it a 'business/data' flop that fails the niche-audience cap because it lacks a recognizable villain quote or official statement to anchor the outrage.",
+     "other_risks": [
+      "Source #2 is a French article (FPSNews) repackaging the same Reddit thread, adding no new verification or English-language primary source.",
+      "The 'villain' is a generic RMA process, not a named exec or policy, which historically flops (see: Google FTC 0.33x, LG AI monitor 0.06x) unless tied to a specific product recall or major policy shift."
+     ],
+     "kill": 7,
+     "better_angle": ""
+    }
+   },
+   "5": {
+    "brain": {
+     "against": "The load-bearing download is an unsigned exe from an unknown developer that the story itself admits antivirus may flag, so pushing it to a mass PC-gaming audience risks embarrassing Zack if a reader's AV treats it as malware and the tool only diagnoses without fixing anything.",
+     "other_risks": [
+      "Already recirculated by GameWatch (only ~1,168 engagements, a weak signal) so second-mover fatigue is real; headline opens with \"A free tool\" rather than a name/quote, costing a demand point under the Dec 4 card rules."
+     ],
+     "kill": 6,
+     "better_angle": "Lead with a named culprit/receipt screenshot as a PSA/fix (e.g., \"Shader compilation is stuttering your game — this free tool proves it\"), start the headline with the tool or a quote, and disclose the unsigned-exe/AV warning up front to defuse the safety risk."
+    },
+    "qwen": {
+     "against": "The story is a direct duplicate of the 'Intel TSNC' card posted just hours ago in the same fast-lane slot, which already flopped at 0.28x engagement and $2.48 RPM, proving the audience has zero appetite for generic 'PC stutter tool' news.",
+     "other_risks": [
+      "The 'unsigned exe' warning creates immediate friction for the average user, reducing click-through rates compared to 'one-click fix' narratives.",
+      "The tool is by an unknown developer (xdr0p) with no viral social proof, making it indistinguishable from the dozens of other 'optimization' scams the community distrusts."
+     ],
+     "kill": 9,
+     "better_angle": ""
+    }
+   },
+   "6": {
+    "brain": {
+     "against": "The load-bearing receipt is a deleted Google Cloud blog post recirculated through tech press, so there is no readable screenshot to show and the story is indirect SEO/business news rather than a direct PC/gamer stake, meaning a scrolling gamer will not stop and it reads as stale industry recirc.",
+     "other_risks": [
+      "The crowd \"people tired of AI answers\" is broad, not Zack's gamer/PC-builder tribe, and likely fails the ~100 upvote niche tell.",
+      "Because the post was deleted, the villain quote is unverifiable on card, risking an egg-on-face correction if the premise is misstated."
+     ],
+     "kill": 6,
+     "better_angle": "Pivot to AI answers scraping game guides/wikis and cutting clicks to the sites gamers actually use, with a before/after screenshot of an AI overview versus a game wiki—direct stakes, gamer-win/PSA frame."
+    },
+    "qwen": {
+     "against": "The story is already stale news (Engadget/Techspot links imply prior coverage) and lacks the immediate, tangible 'gamer win' or hardware stakes that drive the page's highest engagement, making it a generic tech-biz item that will underperform against the 'free tool/fix' trend.",
+     "other_risks": [
+      "The 'deleted post' angle is weak because Google explicitly called it an 'editorial lapse' and clarified it was not official Search guidance, removing the villainous 'gotcha' factor.",
+      "The audience is too broad (general internet users) rather than specific gamers/PC builders, risking low tribal engagement and high bounce rates."
+     ],
+     "kill": 7,
+     "better_angle": ""
+    }
+   },
+   "7": {
+    "brain": {
+     "against": "It’s a stale single-source Discord recirc of a widely reported delay with no new receipt, no direct viewer stake, no villain or fix, and top comments already call it obvious, so a paid 2:30 card will likely scroll-past and lose money.",
+     "other_risks": [
+      "The take mocks tired fans (“Skyrim babies”) instead of siding with them, risking a ratio or embarrassment",
+      "Schreier isn’t a known face to most FB gamers and there’s no screenshot, hardware, or readable receipt to stop the scroll"
+     ],
+     "kill": 6,
+     "better_angle": "Quote-led card: “Xbox still wishes Elder Scrolls VI could make 2028,” Schreier says—seven years after announcement, nothing shown"
+    },
+    "qwen": {
+     "against": "The story is a stale recirculation of a rumor that has already been debunked or heavily contextualized by Schreier’s own Discord logs, meaning the 'shock' value is zero and the audience has already reacted, leaving no fresh engagement to drive revenue.",
+     "other_risks": [
+      "The 'Skyrim babies' take is cynical and likely to trigger negative sentiment rather than tribal engagement, as fans are already fatigued by the delay.",
+      "The headline starts with 'The Elder Scrolls 6' but lacks a specific villain or actionable stake, falling into the 'nostalgia/industry' trap which scores poorly on demand."
+     ],
+     "kill": 8,
+     "better_angle": ""
+    }
+   },
+   "8": {
+    "brain": {
+     "against": "A niche, single-source holiday craft about one private Reddit user (demand 4, already at the niche cap) with no receipt, no known face, and no direct stakes — and the niche cap bars it from filling the 2:30pm afternoon slot.",
+     "other_risks": [
+      "Single PC Gamer source on a private Reddit user risks amplifying an unverified or doctored post and embarrassing Zack if Azaramdv's thread is small or fake.",
+      "Feel-good Gabe Newell riff has no villain, no readable receipt clip, and the headline doesn't open with a name or quote, so it reads like brand filler rather than a Zack Shutt card."
+     ],
+     "kill": 6,
+     "better_angle": "Reframe as a Steam gift-card QR-code scam/PSA (scan codes before gifting) with a readable receipt, or drop it for a mass hardware fix."
+    },
+    "qwen": {
+     "against": "The story is a 'niche-audience' flop with zero direct stakes or tribal villain, scoring a hard cap of 4 on the demand checklist because it relies on a single Reddit post with low engagement and a PC Gamer recap that adds no new value.",
+     "other_risks": [
+      "The 'Gabe would frame this' take is a weak, unverifiable prediction that fails the 'known face/real screenshot' binding rule for impact.",
+      "The slot (2:30pm) is prime engagement time, but this content is 'cute' rather than 'urgent,' likely to be outperformed by hardware fixes or industry drama."
+     ],
+     "kill": 8,
+     "better_angle": ""
+    }
+   }
+  }
+ },
+ "round": 1,
+ "at": "2026-12-22T22:08:13+00:00",
+ "secs": 345.0
+}
