@@ -1,0 +1,40 @@
+{
+ "id": "1222-1351-b215",
+ "card": "2026-12-22-xbox-outage-fb.png",
+ "round": 1,
+ "mode": "enforce",
+ "at": "2026-12-22T13:51:21+00:00",
+ "checks": {
+  "story": [
+   4,
+   "Gamers vs Xbox is tribal; not being able to play paid games hits direct stakes/money; it's company-vs-gamers, a winning kind; and it's not a loser type like industry news or nostalgia."
+  ],
+  "subject": [
+   1,
+   "The Xbox console/logo is known hardware and readable, but the frame is crowded with the logo, status box, tiny Zack face, and clown emoji, so it doesn't cleanly leave ~half the photo area for receipts."
+  ],
+  "receipt": [
+   1,
+   "Only one receipt clip (the Xbox status box) and its body text is small at phone size; there's no second readable proof like the CTO 'unacceptable' quote or a second outage screenshot."
+  ],
+  "headline": [
+   2,
+   "Starts with XBOX, names the villain and the stakes (paid games, Christmas), and the big all-caps text reads at phone size."
+  ],
+  "punch": [
+   1,
+   "High saturation/contrast helps, but it's busier and more homemade than the references, and the clown emoji violates Zack's no-emoji rule, undercutting scroll-stop."
+  ]
+ },
+ "score": 7.0,
+ "verdict": "maybe",
+ "one_line": "A strong Xbox-vs-gamers story is weakened by a cluttered photo area, a postage-stamp face, and a clown emoji instead of clean, readable receipts.",
+ "fixes": [
+  "Remove the clown emoji and enlarge Zack's face or swap in a real outage/error screenshot per the no-emoji, face-first sourcing rule.",
+  "Add a second readable receipt clip (e.g., the CTO 'unacceptable' quote or the Dec 22 status) so the proof is undeniable at phone size.",
+  "Simplify the photo area to a full-bleed Xbox console or error screen with the big headline, removing the competing logo/status-box overlap."
+ ],
+ "closest_reference": "Most like our GTA 6 modders banger (full-bleed scene with drawn-on receipts and a jab take), but weaker because it's cluttered and uses an emoji instead of clean, readable proof.",
+ "refs": 7,
+ "secs": 53.1
+}
