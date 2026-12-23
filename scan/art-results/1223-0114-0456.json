@@ -1,0 +1,115 @@
+{
+ "id": "1223-0114-0456",
+ "subject": "grizzled one-eyed soldier video game hero doing a facepalm",
+ "rounds": [
+  {
+   "round": 1,
+   "model": "z-image-turbo",
+   "format": "fb",
+   "generated": 12,
+   "scored": 12,
+   "eligible": 0,
+   "best_score": 3.0,
+   "brain": "off",
+   "advice": "",
+   "secs": 387.0,
+   "gen_secs": 373.8,
+   "direction": "head bowed, hand flat over forehead and eyes, tired and embarrassed, dark Christmas night",
+   "concepts": [
+    "claude-1: Solid Snake from Metal Gear Solid facepalming, head bowed low, one gloved hand pressed flat over his forehead and eyes, fingers spread, bandana, stubble, grey stealth suit, ashamed and tired, on the right half of the frame, waist-up, warm out-of-focus Christmas tree lights in a dark room, empty dark space on the left, cinematic 3D game render, sharp detail, cinematic photograph, shallow depth of field, dramatic lighting, high detail",
+    "claude-2: Venom Snake with a black eyepatch and beard facepalming, head bowed, his red mechanical prosthetic hand covering his forehead and eyes, olive military jacket, embarrassed, on the right half of the frame, waist-up, warm out-of-focus Christmas tree lights in a dark room, empty dark space on the left, cinematic 3D game render, sharp detail, cinematic photograph, shallow depth of field, dramatic lighting, high detail"
+   ],
+   "all": [
+    {
+     "n": 1,
+     "score": 1.0,
+     "concept": "claude-1",
+     "note": "Perfect emotional match and clean composition, but the character is missing the required one eye.",
+     "face": true
+    },
+    {
+     "n": 2,
+     "score": 2.5,
+     "concept": "claude-2",
+     "note": "Shows a Venom-like monster with a robotic hand instead of a grizzled one-eyed soldier, ruining the concept.",
+     "face": false
+    },
+    {
+     "n": 3,
+     "score": 1.0,
+     "concept": "claude-1",
+     "note": "Excellent grizzled soldier facepalm with perfect mood, but the character has two eyes instead of the requested one.",
+     "face": true
+    },
+    {
+     "n": 4,
+     "score": 2.0,
+     "concept": "claude-2",
+     "note": "Shows a Venom symbiote with a robotic hand, not a grizzled one-eyed soldier, and the hand is covering the face rather than the forehead.",
+     "face": false
+    },
+    {
+     "n": 5,
+     "score": 1.0,
+     "concept": "claude-1",
+     "note": "Perfect character and mood match, but the background bokeh is slightly busy and the top-left corner is too dark for optimal headline contrast.",
+     "face": true
+    },
+    {
+     "n": 6,
+     "score": 2.0,
+     "concept": "claude-2",
+     "note": "Shows a Venom/robot hybrid instead of a one-eyed soldier, and the hand is raised in a facepalm gesture but the subject is completely wrong.",
+     "face": false
+    },
+    {
+     "n": 7,
+     "score": 1.0,
+     "concept": "claude-1",
+     "note": "Perfect character and pose, but the background bokeh is slightly busy near the top.",
+     "face": true
+    },
+    {
+     "n": 8,
+     "score": 2.6,
+     "concept": "claude-2",
+     "note": "Shows a Venom figure with a red robotic hand instead of a human soldier, and the hand is placed on the side of the head rather than flat over the forehead.",
+     "face": false
+    },
+    {
+     "n": 9,
+     "score": 1.0,
+     "concept": "claude-1",
+     "note": "Perfect emotional match and clean composition, but the character is clearly two-eyed, missing the specific 'one-eyed' detail requested.",
+     "face": true
+    },
+    {
+     "n": 10,
+     "score": 3.0,
+     "concept": "claude-2",
+     "note": "Shows a red robotic Venom character instead of a one-eyed soldier, and the hand is gripping the head rather than doing a flat facepalm.",
+     "face": false
+    },
+    {
+     "n": 11,
+     "score": 1.0,
+     "concept": "claude-1",
+     "note": "Perfect grizzled soldier facepalm, but the background is slightly too busy with bokeh lights for clean text overlay.",
+     "face": true
+    },
+    {
+     "n": 12,
+     "score": 1.9,
+     "concept": "claude-2",
+     "note": "Shows a Venom mask with a robotic hand instead of a grizzled one-eyed soldier, and the hand is placed on the side of the head rather than a flat facepalm.",
+     "face": false
+    }
+   ],
+   "sheet": "assets/art/1223-0114-0456/r1-sheet.jpg",
+   "candidates": []
+  }
+ ],
+ "round": 1,
+ "status": "nothing-good",
+ "at": "2026-12-23T02:17:59+00:00"
+}
