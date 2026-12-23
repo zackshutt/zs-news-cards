@@ -1,0 +1,278 @@
+{
+ "date": "2026-12-22",
+ "base": {
+  "pulled_at": "2026-12-23T05:08Z",
+  "fb_eng_med14": 369,
+  "fb_views_med14": 61647,
+  "fb_n14": 49,
+  "x_likes_med7": null,
+  "x_n7": 0,
+  "errors": 0,
+  "fb_views_missing": 0
+ },
+ "summary": {
+  "headline": "Faces need the right mood and tribal stakes; hardware clears but does not hit",
+  "lessons": [
+   {
+    "text": "A known face at about half the frame does not carry a non-tribal business story: copilot-passwords (face-lib, Nadella) scored 0.61x with 226 engagement and amd-video-loop (face-req, Lisa Su smiling on bad driver news) scored 0.67x with 248, both below the 369 median because the take was a feature announcement or PSA with no tribal stakes.",
+    "cards": [
+     "copilot-passwords",
+     "amd-video-loop"
+    ],
+    "n": 2,
+    "lead": true
+   },
+   {
+    "text": "Hardware can clear the median but will not hit without a known face and a tribal saga: intel-tsnc reached 1.77x with 587 reactions and 43 shares, above but below hit range, because it had no face at about half the frame and was a product spec story.",
+    "cards": [
+     "intel-tsnc"
+    ],
+    "n": 1,
+    "lead": true
+   },
+   {
+    "text": "A known face plus one readable receipt lifts above the median but tribal urgency is still needed to reach hit range: epic-parents hit 2.52x with 929 engagement yet stayed below the 1K reactions or 100 share hit threshold because the terms-of-service story lacked direct tribal stakes.",
+    "cards": [
+     "epic-parents"
+    ],
+    "n": 1,
+    "lead": true
+   }
+  ],
+  "photo_sources": "On FB face-lib n=7 median 3.0 beats face-req n=4 median 2.74 and logo n=8 median 1.01.",
+  "watch_next": "Check whether adding a known face at about half the frame and one boxed receipt lifts flat FB hardware and face cards past the 1.3x hit band."
+ },
+ "table": [
+  {
+   "platform": "fb",
+   "photo_source": "face (source not logged)",
+   "n": 17,
+   "median_ratio": 1.0,
+   "best": 20.27,
+   "worst": 0.1
+  },
+  {
+   "platform": "fb",
+   "photo_source": "face-lib",
+   "n": 7,
+   "median_ratio": 3.0,
+   "best": 13.81,
+   "worst": 0.43
+  },
+  {
+   "platform": "fb",
+   "photo_source": "face-req",
+   "n": 4,
+   "median_ratio": 2.74,
+   "best": 4.26,
+   "worst": 1.56
+  },
+  {
+   "platform": "fb",
+   "photo_source": "hardware",
+   "n": 36,
+   "median_ratio": 1.04,
+   "best": 8.29,
+   "worst": 0.08
+  },
+  {
+   "platform": "fb",
+   "photo_source": "infographic",
+   "n": 8,
+   "median_ratio": 0.89,
+   "best": 3.08,
+   "worst": 0.11
+  },
+  {
+   "platform": "fb",
+   "photo_source": "key-art",
+   "n": 10,
+   "median_ratio": 0.82,
+   "best": 8.98,
+   "worst": 0.06
+  },
+  {
+   "platform": "fb",
+   "photo_source": "logo",
+   "n": 8,
+   "median_ratio": 1.01,
+   "best": 5.76,
+   "worst": 0.17
+  },
+  {
+   "platform": "fb",
+   "photo_source": "meme",
+   "n": 2,
+   "median_ratio": 3.21,
+   "best": 5.91,
+   "worst": 0.51
+  },
+  {
+   "platform": "fb",
+   "photo_source": "scene",
+   "n": 14,
+   "median_ratio": 0.38,
+   "best": 2.61,
+   "worst": 0.07
+  },
+  {
+   "platform": "fb",
+   "photo_source": "text",
+   "n": 3,
+   "median_ratio": 0.7,
+   "best": 1.35,
+   "worst": 0.17
+  },
+  {
+   "platform": "fb",
+   "photo_source": "unknown",
+   "n": 2,
+   "median_ratio": 5.6,
+   "best": 10.98,
+   "worst": 0.22
+  },
+  {
+   "platform": "x",
+   "photo_source": "face-req",
+   "n": 1,
+   "median_ratio": 6.17,
+   "best": 6.17,
+   "worst": 6.17
+  },
+  {
+   "platform": "x",
+   "photo_source": "hardware",
+   "n": 11,
+   "median_ratio": 1.31,
+   "best": 36.35,
+   "worst": 0.17
+  },
+  {
+   "platform": "x",
+   "photo_source": "infographic",
+   "n": 1,
+   "median_ratio": 0.93,
+   "best": 0.93,
+   "worst": 0.93
+  },
+  {
+   "platform": "x",
+   "photo_source": "key-art",
+   "n": 5,
+   "median_ratio": 0.72,
+   "best": 2.04,
+   "worst": 0.31
+  },
+  {
+   "platform": "x",
+   "photo_source": "logo",
+   "n": 6,
+   "median_ratio": 0.88,
+   "best": 1.98,
+   "worst": 0.34
+  },
+  {
+   "platform": "x",
+   "photo_source": "meme",
+   "n": 1,
+   "median_ratio": 0.61,
+   "best": 0.61,
+   "worst": 0.61
+  },
+  {
+   "platform": "x",
+   "photo_source": "scene",
+   "n": 3,
+   "median_ratio": 0.49,
+   "best": 0.96,
+   "worst": 0.35
+  },
+  {
+   "platform": "x",
+   "photo_source": "text",
+   "n": 3,
+   "median_ratio": 0.39,
+   "best": 0.93,
+   "worst": 0.17
+  },
+  {
+   "platform": "x",
+   "photo_source": "unknown",
+   "n": 2,
+   "median_ratio": 1.04,
+   "best": 1.78,
+   "worst": 0.31
+  }
+ ],
+ "cards": {
+  "fb:656551117547269_122212442528913141": {
+   "subject": "face",
+   "face_person": "Satya Nadella",
+   "subject_fill": "about 50%",
+   "what_it_shows": "Satya Nadella portrait on the right next to a Microsoft notice quote about syncing passwords and browsing history, with a headline about Edge users syncing passwords to Copilot",
+   "verdict": "below",
+   "why": "The card follows the face rule with Nadella filling roughly half the frame, but the story is a business feature announcement with no tribal stakes or saga chapter, so it scored 0.61x median engagement (226 vs 369) and missed the hit threshold. The highlighted notice text and Clippy nostalgia joke do not create the direct reader stakes that the top bangers use.",
+   "design_points": [
+    "Nadella face occupies about half the photo area on the right, matching the known-face rule",
+    "Highlighted words in the notice quote (passwords, browsing history) create a mini receipt but it is still a text box",
+    "Bottom Clippy quote leans on nostalgia, which the rules flag as weak story demand",
+    "Left-side notice card is text-heavy and competes with the face for the one-second read"
+   ],
+   "one_change": "Swap the notice quote for a recreated Edge/Copilot sync prompt receipt and reframe the take as users versus Microsoft instead of a feature announcement",
+   "had_image": true,
+   "judged": "2026-12-22",
+   "ratio_at_judge": 0.61
+  },
+  "fb:656551117547269_122212388846913141": {
+   "subject": "face",
+   "face_person": "Lisa Su",
+   "subject_fill": "50%",
+   "what_it_shows": "Lisa Su in an orange jacket holding up a phone showing a Radeon Adrenalin 26.12.1 receipt that says videos stutter and loop and shipped anyway, with a big news headline and a Zack Shutt quote at the bottom.",
+   "verdict": "below",
+   "why": "Engagement is 248, which is 0.67x the 14-day median of 369, putting it in the below range but not a miss. The design follows the face rule with Lisa Su at about half the frame and includes a readable receipt, but the smiling face is the wrong mood for bad driver news and the take reads as a PSA/nostalgia fix rather than a tribal saga, so it underperformed the bangers.",
+   "design_points": [
+    "Lisa Su fills about half the photo area, matching the known-face pattern that wins on FB.",
+    "The receipt on the right is readable and specific with dates and the SHIPPED ANYWAY line, which the rules reward over no receipt.",
+    "A smiling face for a driver-bug story is a mood mismatch; bad news calls for a serious or frustrated expression.",
+    "The caption starts mid-sentence and offers no tribal hook, so the story demand is weak despite the strong face and receipt."
+   ],
+   "one_change": "Replace the smiling Lisa Su with a serious or frustrated expression and reframe the take as gamers versus AMD instead of a back-to-old-driver PSA.",
+   "had_image": true,
+   "judged": "2026-12-22",
+   "ratio_at_judge": 0.67
+  },
+  "fb:656551117547269_122212250552913141": {
+   "subject": "hardware",
+   "face_person": null,
+   "subject_fill": "65%",
+   "what_it_shows": "An Intel Arc B580 graphics card fills the frame with a TSNC receipt strip (192 MB to 10.6 MB) and a red UP TO 73% LESS banner over a purple grid background.",
+   "verdict": "above",
+   "why": "It cleared the median at 1.77x engagement because the hardware is large and readable and the texture-memory receipt gives a concrete stake for Nvidia and AMD owners. It did not become a hit because there is no famous face at about half the frame and the take is a product spec story rather than a tribal saga, so reactions stopped at 587 with only 43 shares.",
+   "design_points": [
+    "The Intel Arc card is full-bleed and dominates the photo area, which reads instantly at phone size."
+   ],
+   "one_change": "Swap the small Intel logo corner for a recognizable Intel face filling about half the frame to match the face-driven banger pattern.",
+   "had_image": true,
+   "judged": "2026-12-22",
+   "ratio_at_judge": 1.77
+  },
+  "fb:656551117547269_122212250582913141": {
+   "subject": "face",
+   "face_person": "Tim Sweeney",
+   "subject_fill": "55%",
+   "what_it_shows": "Tim Sweeney mid-speech with an Epic receipt box quoting new parent-responsibility terms and a large all-caps headline",
+   "verdict": "above",
+   "why": "It follows the banger formula with a known face at about half the frame and a highlighted receipt, lifting it to 2.52x the median (929 engagement), but the terms-of-service story lacks the tribal urgency of the 7x-to-48x bangers so it stays below the hit threshold of 1K reactions or 100 shares.",
+   "design_points": [
+    "Recognizable face fills roughly half the photo area, matching the face rule that drives top cards",
+    "Yellow receipt box with highlighted terms is scannable in one second and gives direct stakes",
+    "Zack Shutt quote at the bottom adds a voice but references the old $245M settlement rather than the new terms",
+    "High-contrast yellow and white text on dark background reads well at phone size"
+   ],
+   "one_change": "Replace the bottom Zack quote with a fresher stake receipt tied to the January 21 terms to raise direct stakes and push it toward hit range",
+   "had_image": true,
+   "judged": "2026-12-22",
+   "ratio_at_judge": 2.52
+  }
+ }
+}

@@ -2521,5 +2521,74 @@
   "had_image": true,
   "judged": "2026-12-21",
   "ratio_at_judge": 0.85
+ },
+ "fb:656551117547269_122212442528913141": {
+  "subject": "face",
+  "face_person": "Satya Nadella",
+  "subject_fill": "about 50%",
+  "what_it_shows": "Satya Nadella portrait on the right next to a Microsoft notice quote about syncing passwords and browsing history, with a headline about Edge users syncing passwords to Copilot",
+  "verdict": "below",
+  "why": "The card follows the face rule with Nadella filling roughly half the frame, but the story is a business feature announcement with no tribal stakes or saga chapter, so it scored 0.61x median engagement (226 vs 369) and missed the hit threshold. The highlighted notice text and Clippy nostalgia joke do not create the direct reader stakes that the top bangers use.",
+  "design_points": [
+   "Nadella face occupies about half the photo area on the right, matching the known-face rule",
+   "Highlighted words in the notice quote (passwords, browsing history) create a mini receipt but it is still a text box",
+   "Bottom Clippy quote leans on nostalgia, which the rules flag as weak story demand",
+   "Left-side notice card is text-heavy and competes with the face for the one-second read"
+  ],
+  "one_change": "Swap the notice quote for a recreated Edge/Copilot sync prompt receipt and reframe the take as users versus Microsoft instead of a feature announcement",
+  "had_image": true,
+  "judged": "2026-12-22",
+  "ratio_at_judge": 0.61
+ },
+ "fb:656551117547269_122212388846913141": {
+  "subject": "face",
+  "face_person": "Lisa Su",
+  "subject_fill": "50%",
+  "what_it_shows": "Lisa Su in an orange jacket holding up a phone showing a Radeon Adrenalin 26.12.1 receipt that says videos stutter and loop and shipped anyway, with a big news headline and a Zack Shutt quote at the bottom.",
+  "verdict": "below",
+  "why": "Engagement is 248, which is 0.67x the 14-day median of 369, putting it in the below range but not a miss. The design follows the face rule with Lisa Su at about half the frame and includes a readable receipt, but the smiling face is the wrong mood for bad driver news and the take reads as a PSA/nostalgia fix rather than a tribal saga, so it underperformed the bangers.",
+  "design_points": [
+   "Lisa Su fills about half the photo area, matching the known-face pattern that wins on FB.",
+   "The receipt on the right is readable and specific with dates and the SHIPPED ANYWAY line, which the rules reward over no receipt.",
+   "A smiling face for a driver-bug story is a mood mismatch; bad news calls for a serious or frustrated expression.",
+   "The caption starts mid-sentence and offers no tribal hook, so the story demand is weak despite the strong face and receipt."
+  ],
+  "one_change": "Replace the smiling Lisa Su with a serious or frustrated expression and reframe the take as gamers versus AMD instead of a back-to-old-driver PSA.",
+  "had_image": true,
+  "judged": "2026-12-22",
+  "ratio_at_judge": 0.67
+ },
+ "fb:656551117547269_122212250552913141": {
+  "subject": "hardware",
+  "face_person": null,
+  "subject_fill": "65%",
+  "what_it_shows": "An Intel Arc B580 graphics card fills the frame with a TSNC receipt strip (192 MB to 10.6 MB) and a red UP TO 73% LESS banner over a purple grid background.",
+  "verdict": "above",
+  "why": "It cleared the median at 1.77x engagement because the hardware is large and readable and the texture-memory receipt gives a concrete stake for Nvidia and AMD owners. It did not become a hit because there is no famous face at about half the frame and the take is a product spec story rather than a tribal saga, so reactions stopped at 587 with only 43 shares.",
+  "design_points": [
+   "The Intel Arc card is full-bleed and dominates the photo area, which reads instantly at phone size."
+  ],
+  "one_change": "Swap the small Intel logo corner for a recognizable Intel face filling about half the frame to match the face-driven banger pattern.",
+  "had_image": true,
+  "judged": "2026-12-22",
+  "ratio_at_judge": 1.77
+ },
+ "fb:656551117547269_122212250582913141": {
+  "subject": "face",
+  "face_person": "Tim Sweeney",
+  "subject_fill": "55%",
+  "what_it_shows": "Tim Sweeney mid-speech with an Epic receipt box quoting new parent-responsibility terms and a large all-caps headline",
+  "verdict": "above",
+  "why": "It follows the banger formula with a known face at about half the frame and a highlighted receipt, lifting it to 2.52x the median (929 engagement), but the terms-of-service story lacks the tribal urgency of the 7x-to-48x bangers so it stays below the hit threshold of 1K reactions or 100 shares.",
+  "design_points": [
+   "Recognizable face fills roughly half the photo area, matching the face rule that drives top cards",
+   "Yellow receipt box with highlighted terms is scannable in one second and gives direct stakes",
+   "Zack Shutt quote at the bottom adds a voice but references the old $245M settlement rather than the new terms",
+   "High-contrast yellow and white text on dark background reads well at phone size"
+  ],
+  "one_change": "Replace the bottom Zack quote with a fresher stake receipt tied to the January 21 terms to raise direct stakes and push it toward hit range",
+  "had_image": true,
+  "judged": "2026-12-22",
+  "ratio_at_judge": 2.52
  }
 }
