@@ -2302,7 +2302,7 @@
   },
   {
    "id": "1223-2157-b4f5",
-   "round": 1,
+   "round": 2,
    "status": "open",
    "created": "2026-12-23T21:57:57+00:00",
    "dials": "# Daily dials for Wed Dec 23, 2026 (from the 3:17am review, written ~3:50am)\n\nVoyager scoreboard on time (pull 10:22Z, perfdesk matched). Card baseline 60.9K views (FB photo posts 48h-10.5d, n=30), down from 69.9K yesterday, so x values run higher than in yesterday's note. 28-day card $ median $8.27 (perfdesk, n=121). Dec 22 cards are 6-22h old, called early. Dec 21 day cards graded at 37-40h.\n\n## Yesterday in 3 lines\n- FB Tue Dec 22: 8 cards of 10 + 9 videos/clips. Cards $241.39 / 1.84M so far, the best card day since Dec 16 ($282). Videos $59.34 (Windows DIES LF $31.18 at 19h).\n- Two velocity cards made 76% of the card money: Meta pirated books $126.52 / 826K at 22h (13.6x) and PlayStation Santa Snake $57.52 / 482K at 9h (7.9x). Then Nvidia A30X + $5 Pico 292K / $32.38 at 13h (4.8x) and lab #39 xQc 166.8K / $14.44 at 6h (2.7x; #35 had 75.8K and #38 had 9.9K at about that age).\n- Losers, early: Sweeney AI ban 0.13x (lab score 6, gate 10), YouTube layout 0.26x, NoExcuse 6X mod 0.37x, PS5 Windows 11 0.44x. X: 4 posts, 1 of 3 non-video, 17.6K impressions.\n\n## Lean into (max 5, each with the evidence)\n1. Posts already taking off elsewhere, remade close and fast. Velocity cards: Amazon empty box $48.43 final, Meta 13.6x and Santa Snake 7.9x early. 3 for 3. Yesterday's two are both past 5K reactions, against 12 such cards in the 44 days before. A real hit goes out now, even in the evening: Santa Snake went live at 6:34pm.\n2. Big company caught doing what it punishes everyone else ",
@@ -2339,38 +2339,8 @@
      "lab_miss": [
       "L4"
      ],
-     "platform": "fb"
-    },
-    {
-     "n": 2,
-     "slot": "1:10pm",
-     "headline": "AMD's next GPU price hike is reportedly set for January",
-     "story": "Board partners reportedly held off a planned December Radeon RX 9000 price increase to clear stock over the holidays; ChannelGate says most will raise prices in January 2027 as GDDR6 memory costs climb again.",
-     "take": "So the sale is the good news.",
-     "crowd": "PC builders are tired of hikes, treat the delay as a last window",
-     "top_comments": [],
-     "sources": [
-      "https://www.pcgamer.com/hardware/graphics-cards/its-a-christmas-miracle-the-last-amd-gpu-price-hike-of-the-year-has-been-cancelled-to-save-more-misery-until-2027/",
-      "https://wccftech.com/amd-board-partners-reportedly-put-a-hold-on-radeon-rx-9000-series-price-hike-temporarily/",
-      "https://www.eteknix.com/amd-hold-off-on-radeon-rx-9000-price-hikes-until-january/"
-     ],
-     "demand": 5,
-     "saga": "GPU prices",
-     "claude_case_for": "Direct money stakes with a date on it for anyone holding Christmas cash, Lisa Su's face (her Nov 6 card did 436K).",
-     "age_h": 94,
-     "tags": {
-      "archetype": "price-data",
-      "stakes": "money",
-      "topic": "amd",
-      "subject_type": "face-known",
-      "emotion": "anger"
-     },
-     "lab_score": 4,
-     "lab_miss": [
-      "L4",
-      "L1"
-     ],
-     "platform": "fb"
+     "platform": "fb",
+     "rebuttal": "The date objection is fair: Valve published Steam Replay on Dec 15. But the heat is now: r/Steam 2.6K upvotes in 4 hours today, Eurogamer's Dec 22 post on the same number ran 7.7x its page median. The crowd line about wallets is theirs (630 upvotes). Take changes to 'You can't ship it broken for $80 and act surprised.' Primary data from Valve, Gabe's face plus one giant number did 505K on Dec 2."
     },
     {
      "n": 3,
@@ -2401,7 +2371,8 @@
      "lab_miss": [
       "L4"
      ],
-     "platform": "fb"
+     "platform": "fb",
+     "rebuttal": "Crowd split is about AI for code, not about hiding it; nobody defends hiding it, so the take 'Then put it on the box' is on the side of everybody. The quote is his own X post from this week, reported by PC Gamer, IGN and VGC Dec 21-23 2026, and the receipt is that post. Cliff Bleszinski made Gears of War, which is on the card."
     },
     {
      "n": 4,
@@ -2434,7 +2405,8 @@
       "L4",
       "L3"
      ],
-     "platform": "fb"
+     "platform": "fb",
+     "rebuttal": "Resident Evil Requiem is real: released February 27 2026 on PC, PS5, Switch 2 and Xbox, store page Steam app 3764200. The Denuvo removal is dated Dec 23 2026 on DSOGaming, Beebom and OpenCritic, from the SteamDB depot history. Not stale, it happened today. Being cracked in April is the joke: paying buyers were the only ones still running Denuvo for 8 months. New headline: 'Capcom just removed Denuvo from Resident Evil Requiem, 8 months after pirates cracked it.' Our last Denuvo card did 1.08M views."
     },
     {
      "n": 5,
@@ -2464,71 +2436,8 @@
       "L4",
       "L1"
      ],
-     "platform": "fb"
-    },
-    {
-     "n": 6,
-     "slot": "1:10pm",
-     "headline": "Steam Workshop shut for Brotato after malware mods flooded in every day",
-     "story": "Valve temporarily closed Brotato's Steam Workshop to new mods after malicious AI-made mods with files that contact remote servers were posted each day. It comes back with every mod approved by the developer.",
-     "take": "One auto update and you're cooked.",
-     "crowd": "Avoid the Workshop for now, Valve should be scanning mods",
-     "top_comments": [
-      "(614) Valve, being aware of our multiple reports on virus mods, took the decision to temporarily suspend new additions to the workshop.",
-      "(136) This has happened a lot recently to the point where I'd advise avoiding the workshop entirely."
-     ],
-     "sources": [
-      "https://kotaku.com/valve-forced-to-take-beloved-indie-roguelikes-steam-workshop-offline-after-its-flooded-with-ai-generated-malware-mods-2001012992",
-      "https://www.reddit.com/r/pcgaming/comments/1yru8t9/"
-     ],
-     "demand": 5,
-     "saga": "Steam malware",
-     "claude_case_for": "Real security stake for anyone subscribed to Steam mods; r/pcgaming 1.4K in 8 hours.",
-     "age_h": 28,
-     "tags": {
-      "archetype": "psa-fix",
-      "stakes": "direct",
-      "topic": "steam",
-      "subject_type": "game-character",
-      "emotion": "fear"
-     },
-     "lab_score": 4,
-     "lab_miss": [
-      "L4",
-      "L2"
-     ],
-     "platform": "fb"
-    },
-    {
-     "n": 7,
-     "slot": "2:30pm",
-     "headline": "Google admitted AI search sends 'far fewer people' to websites, then deleted it",
-     "story": "Google acknowledged in a post that AI search means far fewer people visit websites, and the statement was removed.",
-     "take": "They said the quiet part, then hit delete.",
-     "crowd": "AI took everyone's work and now keeps the traffic",
-     "top_comments": [
-      "(3052) Now that several AI companies have collectively stolen humanity's intellectual property, I'm going to start a business where I feed AI my intellectual property."
-     ],
-     "sources": [
-      "https://www.reddit.com/r/technology/comments/1yreyj8/google_admits_ai_search_is_making_far_fewer/"
-     ],
-     "demand": 4,
-     "saga": "AI companies taking work",
-     "claude_case_for": "8.5K upvotes; big company caught then deleting is a lean-into dial.",
-     "age_h": 43,
-     "tags": {
-      "archetype": "company-vs-gamers",
-      "stakes": "indirect",
-      "topic": "google",
-      "subject_type": "face-known",
-      "emotion": "anger"
-     },
-     "lab_score": 4,
-     "lab_miss": [
-      "L1",
-      "L3"
-     ],
-     "platform": "fb"
+     "platform": "fb",
+     "rebuttal": "The application was published on WIPO in the last few days and Automaton covered it Dec 23 2026, so it isn't a recirculation of the January 2025 camera patent. The card says 'patent' in the headline, so no vaporware claim. The controller is in the hands of 100 million PS5 owners."
     }
    ]
   },
