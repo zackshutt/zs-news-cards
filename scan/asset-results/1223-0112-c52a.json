@@ -1,0 +1,64 @@
+{
+ "id": "1223-0112-c52a",
+ "subject": "METAL GEAR SOLID V: THE PHANTOM PAIN",
+ "rounds": [
+  {
+   "round": 1,
+   "searched": 41,
+   "sources": {
+    "steam": 13,
+    "commons": 28,
+    "brave_down": "402 CREDIT_EXHAUSTED"
+   },
+   "passed_gate": 5,
+   "scored": 5,
+   "best_score": 9.7,
+   "secs": 26.8,
+   "direction": "Snake's face and upper body large in frame, hand over face, head down, facepalm if one exists; otherwise a clear close portrait showing face, eyepatch, beard and gloved hand",
+   "candidates": [
+    {
+     "file": "assets/req/1223-0112-c52a/r1a.jpg",
+     "score": 9.7,
+     "match": 10,
+     "scroll_stop": 9,
+     "clean": 10,
+     "has_people": true,
+     "note": "Perfect portrait of Venom Snake with iconic eyepatch and metal arm, but the facepalm direction is not present.",
+     "source": "https://store.steampowered.com/app/287700/",
+     "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/287700/ss_0b38ffb37180ffbadcc0c1d645f65b59c5861d1b.1920x1080.jpg",
+     "via": "steam",
+     "size": "1920x1080"
+    },
+    {
+     "file": "assets/req/1223-0112-c52a/r1b.jpg",
+     "score": 8.7,
+     "match": 9,
+     "scroll_stop": 8,
+     "clean": 9,
+     "has_people": true,
+     "note": "Excellent close-up of Venom Snake with eyepatch and beard, but he is looking down rather than performing a facepalm.",
+     "source": "https://store.steampowered.com/app/287700/",
+     "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/287700/ss_07e02953fb92a3ee6375633c5b77ba82e4b769d5.1920x1080.jpg",
+     "via": "steam",
+     "size": "1920x1080"
+    },
+    {
+     "file": "assets/req/1223-0112-c52a/r1c.jpg",
+     "score": 6.5,
+     "match": 8,
+     "scroll_stop": 7,
+     "clean": 2,
+     "has_people": true,
+     "note": "Shows Snake in a facepalm pose, but the image is ruined by heavy UI overlays (distance markers, weapon HUD) that violate the 'no text' rule.",
+     "source": "https://store.steampowered.com/app/287700/",
+     "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/287700/ss_8d3e8949591899054dc0ae7e56dc04ddab5ba7b5.1920x1080.jpg",
+     "via": "steam",
+     "size": "1920x1080"
+    }
+   ]
+  }
+ ],
+ "round": 1,
+ "status": "answered",
+ "at": "2026-12-23T01:13:06+00:00"
+}
