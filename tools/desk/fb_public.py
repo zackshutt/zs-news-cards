@@ -2,7 +2,8 @@
 # HOW: paste this whole file into ONE Composio COMPOSIO_REMOTE_WORKBENCH cell (about 30 s, read-only). The cell's last value is one
 # JSON object: save it as scan/inspo/fb-public.json, then: python3 tools/desk/velocity_merge.py
 # Runs on ScrapeCreators through Composio, paid per call out of Zack's Composio wallet. MAX_CALLS is the cost cap: don't raise
-# it, and don't run this more than 13 times a day, without asking Zack. Failed calls are never retried.
+# it, and don't run this more than 13 times a day (Zack OK'd about $12 a month
+# on Dec 22, 2026), without asking him. Failed calls are never retried.
 # A call returns 3 posts, newest first, with exact post time and counts. The list misses some posts (the Dec 22 PlayStation one,
 # for example), so the 5 logged-in reads a day stay; hits they found are re-measured here by their own link.
 # HIT: under 24 h old and (1,000+ engagement per 4 h over its life with 500+ total, or 400+ gained per hour since the last read).
@@ -47,13 +48,14 @@ def fp_call(slug, args, who):
 
 def fp_row(page, x, url):
     at = dt.datetime.fromisoformat(x["creation_time"].replace("Z", "+00:00"))
-    eng = sum(x.get(k) or 0 for k in ("reaction_count", "comment_count", "share_count"))
+    likes = x.get("reaction_count") if x.get("reaction_count") is not None else x.get("like_count")   # page list vs single post
+    eng = (likes or 0) + (x.get("comment_count") or 0) + (x.get("share_count") or 0)
     text = re.sub(r"\s+", " ", x.get("text") or x.get("description") or "").strip()
     pic = x.get("image") or x.get("image_url") or ""
     tc = [c.get("text") for c in x.get("top_comments") or [] if c.get("text")][:2]
     return {"source": "public", "page": page, "id": "fp-" + str(x.get("id") or x.get("post_id") or re.sub(r"\W", "", url)[-24:]),
             "url": url, "text_head": text[:200], "text": text[:600], "image": pic, "top_comments": tc,
-            "reactions": x.get("reaction_count"), "comments": x.get("comment_count"), "shares": x.get("share_count"), "eng": eng,
+            "reactions": likes, "comments": x.get("comment_count"), "shares": x.get("share_count"), "eng": eng,
             "posted_at": x["creation_time"], "age_h": round(max((fp_now - at).total_seconds() / 3600, 0.1), 1)}
 
 

@@ -45,6 +45,19 @@ def load(name, health):
     return d
 
 
+def log_new(pub):
+    """New no-login hits join the box's hit log, so the lane's 24 h backlog holds hits from every read."""
+    if not pub:
+        return
+    path = os.path.join(ROOT, "velocity-log.jsonl")
+    have = {json.loads(x).get("url") for x in open(path, encoding="utf-8")} if os.path.exists(path) else set()
+    keys = ("source", "age_h", "page", "url", "text_head", "eng", "gain_4h", "gain_1h", "new_hit", "id")
+    with open(path, "a", encoding="utf-8") as f:
+        for h in pub["hits"]:
+            if h.get("new_hit") and h["url"] not in have:
+                f.write(json.dumps({"at": pub["at"], **{k: h.get(k) for k in keys}}, ensure_ascii=False) + "\n")
+
+
 def same_story(a, b):
     both = a & b
     return len(both) >= 3 and len(both) / max(1, min(len(a), len(b))) >= 0.5
@@ -85,7 +98,9 @@ def main():
     health = []
     docs = [load("velocity-latest.json", health), load("social-velocity.json", health)]
     if os.path.exists(os.path.join(ROOT, "fb-public.json")):   # Dec 22: hourly no-login page read (fb_public.py)
-        docs.append(load("fb-public.json", health))
+        pub = load("fb-public.json", health)
+        docs.append(pub)
+        log_new(pub)
     stories = merge(docs)
     json.dump({"at": dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds"), "health": health, "stories": stories},
               open(os.path.join(ROOT, "velocity-all.json"), "w"), ensure_ascii=False, indent=1)
