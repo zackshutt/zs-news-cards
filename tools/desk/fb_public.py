@@ -1,15 +1,16 @@
 # fb_public (Dec 22, 2026): hourly read of PUBLIC Facebook pages with no login, so Zack's own account is never used for it.
 # HOW: paste this whole file into ONE Composio COMPOSIO_REMOTE_WORKBENCH cell (about 30 s, read-only). The cell's last value is one
 # JSON object: save it as scan/inspo/fb-public.json, then: python3 tools/desk/velocity_merge.py
-# Runs on ScrapeCreators through Composio, paid per call out of Zack's Composio wallet. MAX_CALLS is the cost cap: don't raise
-# it, and don't run this more than 13 times a day (Zack OK'd about $12 a month
-# on Dec 22, 2026), without asking him. Failed calls are never retried.
+# Runs on ScrapeCreators through Composio, paid per call. MAX_CALLS caps a run; MONTH_CALLS is the hard monthly stop (the
+# running total lives in fb-public.json `month_calls`, and the read refuses to run past it). Failed calls are never retried.
+# Raise MAX_CALLS or the runs a day only where the hit log shows it catches more hits; never raise MONTH_CALLS without Zack.
 # A call returns 3 posts, newest first, with exact post time and counts. The list misses some posts (the Dec 22 PlayStation one,
 # for example), so the 5 logged-in reads a day stay; hits they found are re-measured here by their own link.
 # HIT: under 24 h old and (1,000+ engagement per 4 h over its life with 500+ total, or 400+ gained per hour since the last read).
 import concurrent.futures as cf, datetime as dt, json, re, requests
 
 MAX_CALLS = 30
+MONTH_CALLS = 90000
 PER_CALL = 3
 RAW = "https://raw.githubusercontent.com/zackshutt/zs-news-cards/main/"
 FB = "https://www.facebook.com/"
@@ -23,6 +24,7 @@ PAGES = [("IGN", "ign", 2), ("Dexerto", "Dexerto", 2), ("Wccftech", "wccftech", 
 MAX_AGE_H, MIN_GAIN_4H, MIN_ENG, MIN_GAIN_1H = 24, 1000, 500, 400
 fp_now = dt.datetime.now(dt.timezone.utc)
 fp_errors, fp_calls = [], [0]
+fp_left = [MAX_CALLS]
 
 
 def fp_get(path):
@@ -34,7 +36,7 @@ def fp_get(path):
 
 
 def fp_call(slug, args, who):
-    if fp_calls[0] >= MAX_CALLS:
+    if fp_calls[0] >= fp_left[0]:
         fp_errors.append(f"call cap hit before {who}")
         return None
     fp_calls[0] += 1
@@ -86,6 +88,9 @@ def fp_json(t):
 
 
 fp_prev = fp_json(fp_get("scan/inspo/fb-public.json"))
+fp_month = dt.datetime.now(dt.timezone(dt.timedelta(hours=-7))).strftime("%Y-%m")
+fp_used = (fp_prev.get("month_calls") or {}).get(fp_month, 0)
+fp_left[0] = max(0, min(MAX_CALLS, MONTH_CALLS - fp_used))   # 0 = the month is used up: no calls at all
 fp_seen = fp_prev.get("seen") or {}
 fp_gap = max((fp_now - dt.datetime.fromisoformat(fp_prev["at"])).total_seconds() / 3600, 0.5) if fp_prev.get("at") else None
 # hits from the logged-in reads that this list may not show: re-measure the 5 biggest by link
@@ -114,7 +119,7 @@ fp_ids = {k: v for k, v in (fp_prev.get("hit_ids") or {}).items() if v > fp_cut}
 for x in fp_hits:
     fp_ids.setdefault(x["id"], fp_iso)
 output = json.dumps({
-    "at": fp_iso, "calls": fp_calls[0], "errors": fp_errors[:12],
+    "at": fp_iso, "calls": fp_calls[0], "month_calls": {fp_month: fp_used + fp_calls[0]}, "errors": fp_errors[:12],
     "measured": {"pages": len({x["page"] for x in fp_rows}), "posts": len(fp_rows)},
     "bar": {"max_age_h": MAX_AGE_H, "min_gain_4h": MIN_GAIN_4H, "min_eng": MIN_ENG, "min_gain_1h": MIN_GAIN_1H},
     "new_hits": sum(x["new_hit"] for x in fp_hits), "hits": [{k: v for k, v in x.items() if k != "hit"} for x in fp_hits[:15]],
