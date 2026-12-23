@@ -1,0 +1,51 @@
+{
+ "id": "1223-0112-4189",
+ "subject": "Marvel's Spider-Man 2",
+ "rounds": [
+  {
+   "round": 1,
+   "searched": 32,
+   "sources": {
+    "steam": 20,
+    "commons": 12,
+    "brave_down": "402 CREDIT_EXHAUSTED"
+   },
+   "passed_gate": 13,
+   "scored": 13,
+   "best_score": 6.0,
+   "secs": 34.0,
+   "direction": "Spider-Man in full mask, close, hand on his face, head down, facepalm; otherwise a clear close upper-body shot of the masked suit",
+   "candidates": [
+    {
+     "file": "assets/req/1223-0112-4189/r1a.jpg",
+     "score": 6.0,
+     "match": 3,
+     "scroll_stop": 9,
+     "clean": 9,
+     "has_people": true,
+     "note": "High-quality Venom vs Spider-Man action shot with a visible watermark, but fails the specific 'facepalm/head down' direction as the character is looking up in combat.",
+     "source": "https://store.steampowered.com/app/2651280/",
+     "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2651280/ss_b4be948946130b7e140be82f24f1f9ccefae9117.1920x1080.jpg",
+     "via": "steam",
+     "size": "1920x1080"
+    },
+    {
+     "file": "assets/req/1223-0112-4189/r1b.jpg",
+     "score": 5.7,
+     "match": 3,
+     "scroll_stop": 8,
+     "clean": 9,
+     "has_people": false,
+     "note": "High-quality Spider-Man shot, but the character is in a dynamic swinging pose rather than the requested close-up facepalm.",
+     "source": "https://store.steampowered.com/app/2651280/",
+     "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2651280/ss_474a7ffe98998719c22025cc99da1f45dfca025e.1920x1080.jpg",
+     "via": "steam",
+     "size": "1920x1080"
+    }
+   ]
+  }
+ ],
+ "round": 1,
+ "status": "answered",
+ "at": "2026-12-23T01:13:14+00:00"
+}
