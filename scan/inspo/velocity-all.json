@@ -1,40 +1,286 @@
 {
- "at": "2026-12-23T03:34:55+00:00",
- "health": [
-  "velocity-latest.json: stale, 189 min old",
-  "social-velocity.json: stale, 180 min old"
- ],
+ "at": "2026-12-23T04:35:03+00:00",
+ "health": [],
  "stories": [
   {
-   "story": "PlayStation Germany's attempt at a Christmas-themed tweet backfired after an angry fan ratioed the post, leading to its removal 😬 The tweet originally asked fans to remember the excitement of finding ",
+   "story": "Clint Eastwood has died aged 96 https://t.co/zyNNdAUIxe",
    "sources": [
-    "public"
+    "fb",
+    "x"
    ],
-   "outlets": 1,
-   "x_bar": 10.6,
+   "outlets": 2,
+   "x_bar": 50.8,
    "posts": [
     {
-     "source": "public",
-     "page": "Crippling Things",
-     "id": "fp-1738705940957111",
-     "url": "https://www.facebook.com/photo/?fbid=1738705940957111&set=a.325874058906980",
-     "text_head": "PlayStation Germany's attempt at a Christmas-themed tweet backfired after an angry fan ratioed the post, leading to its removal 😬 The tweet originally asked fans to remember the excitement of finding ",
-     "text": "PlayStation Germany's attempt at a Christmas-themed tweet backfired after an angry fan ratioed the post, leading to its removal 😬 The tweet originally asked fans to remember the excitement of finding their favourite PlayStation games under the Christmas tree as kids. More than 6.3 million views and 200,000 likes have been recorded on a response calling out Sony's plans to stop producing physical discs for new games in January 2028.",
-     "image": "https://scontent-lga3-2.xx.fbcdn.net/v/t39.99422-6/972154486_1202078292191113_6523384315341317511_n.png?stp=dst-jpg_tt6&cstp=mx1346x1684&ctp=s1346x1684&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=cbtOlUHIoX8Q7kNvwHuJCtR&_nc_oc=AdpouQRqb-gno-qITZWqhUAeOS9WogvBGuqjARo7pEzRSkhzC71bytbgtW10e3aRhnY&_nc_zt=14&_nc_ht=scontent-lga3-2.xx&_nc_gid=pdAbmi4J9skA5H1euq9NIw&_nc_ss=78389&oh=00_AQUJ6o6_bp1ZKJtUn_OZCR6N5xwbFWyTeUYywc3jKsJ0hg&oe=6B30FF80",
-     "top_comments": [],
-     "reactions": 22932,
-     "comments": 715,
-     "shares": 1698,
-     "eng": 25345,
-     "posted_at": "2026-12-22T18:00:05.000Z",
-     "age_h": 9.6,
-     "gain_4h": 10560,
-     "gain_1h": 4227,
-     "fast": true,
-     "new_hit": false,
+     "source": "x",
+     "page": "@Dexerto",
+     "id": "x-2135554265053544564",
+     "text_head": "Clint Eastwood has died aged 96 https://t.co/zyNNdAUIxe",
+     "url": "https://x.com/Dexerto/status/2135554265053544564",
+     "link": "",
+     "eng": 34204,
+     "comments": 304,
+     "age_h": 2.7,
+     "gain_4h": 50754,
      "page_median": null,
      "vel_x": null,
-     "x_bar": 10.6
+     "followers": 1458380,
+     "x_bar": 50.8
+    },
+    {
+     "source": "x",
+     "page": "@IGN",
+     "id": "x-2135555958696731061",
+     "text_head": "Clint Eastwood, the actor best known for roles in such films as The Good, the Bad and the Ugly, Dirty Harry, and Unforgiven, has died at the age of 96. https://t.co/IQdlGRsDGO",
+     "url": "https://x.com/IGN/status/2135555958696731061",
+     "link": "",
+     "eng": 10757,
+     "comments": 146,
+     "age_h": 2.6,
+     "gain_4h": 16653,
+     "page_median": null,
+     "vel_x": null,
+     "followers": 10368436,
+     "x_bar": 16.7
+    },
+    {
+     "source": "fb",
+     "page": "Dexerto",
+     "url": "https://www.facebook.com/Dexerto#img-979042861_4575887219344338_4281205207754",
+     "text_head": "Clint Eastwood has died aged 96",
+     "eng": 2650,
+     "prev_eng": null,
+     "new_since_last_read": true,
+     "gain": 2650,
+     "gain_4h": 2651,
+     "page_median": 505,
+     "vel_x": 5.2,
+     "hit": true,
+     "id": "a926686619",
+     "image_local": "file:///desk/fbimg/a926686619.jpg",
+     "qwen_card_worthy": false,
+     "qwen_reason": "Celebrity news, not PC hardware or gaming industry news.",
+     "tags": [
+      "celebrity",
+      "news"
+     ],
+     "story": "Clint Eastwood has died aged 96.",
+     "sensitive": "death",
+     "x_bar": 5.3
+    }
+   ]
+  },
+  {
+   "story": "PlayStation Germany deleted a Christmas tweet after fans ratioed it for mentioning 2028.",
+   "sources": [
+    "feed"
+   ],
+   "outlets": 2,
+   "x_bar": 15.5,
+   "posts": [
+    {
+     "source": "feed",
+     "page": "Crippling Things",
+     "url": "https://www.facebook.com/cripplingthings/posts/pfbid0w1PCuph2E11hXKDLWyJQWCjev8SEeCbAMCDaWRvva3WrsKavHtxV2GqAQgvmoRUil",
+     "text_head": "PlayStation Germany's attempt at a Chris",
+     "eng": 27581,
+     "prev_eng": 12110,
+     "new_since_last_read": false,
+     "gain": 15471,
+     "gain_4h": 15477,
+     "page_median": 382,
+     "vel_x": 40.5,
+     "hit": true,
+     "id": "7c7cfc6dfb",
+     "image_local": "file:///desk/fbimg/7c7cfc6dfb.jpg",
+     "qwen_card_worthy": true,
+     "qwen_reason": "Sony's PR failure and fan backlash over 2028 news.",
+     "tags": [
+      "Sony",
+      "Social Media",
+      "Community"
+     ],
+     "story": "PlayStation Germany deleted a Christmas tweet after fans ratioed it for mentioning 2028.",
+     "sensitive": "none",
+     "x_bar": 15.5
+    },
+    {
+     "source": "feed",
+     "page": "Gamer Things",
+     "url": "https://www.facebook.com/photo/?fbid=1688009102988923&set=a.730115042111672",
+     "text_head": "PlayStation Germany has taken down its C",
+     "eng": 4244,
+     "prev_eng": null,
+     "new_since_last_read": false,
+     "gain": 4244,
+     "gain_4h": 1674,
+     "page_median": null,
+     "vel_x": null,
+     "age_h": 10.14,
+     "author_url": "https://www.facebook.com/verybestgamers",
+     "in_lane": true,
+     "id": "feed-8f865710f1",
+     "hit": true,
+     "image_local": "file:///desk/fbimg/feed-8f865710f1.jpg",
+     "qwen_card_worthy": true,
+     "qwen_reason": "Sony alienating PS5 owners with GTA 6 launch timing.",
+     "tags": [
+      "Sony",
+      "GTA 6",
+      "PS5",
+      "Social Media"
+     ],
+     "story": "PlayStation Germany deleted a nostalgic tweet after fans ratioed it for ignoring GTA 6 launch.",
+     "sensitive": "none",
+     "x_bar": 1.7
+    }
+   ]
+  },
+  {
+   "story": "Clint Eastwood dies at 96 in December 2026.",
+   "sources": [
+    "fb"
+   ],
+   "outlets": 1,
+   "x_bar": 41.4,
+   "posts": [
+    {
+     "source": "fb",
+     "page": "IGN",
+     "url": "https://www.facebook.com/ign/posts/pfbid02ocWoAiwu5zYh8C5SfTFGh1WefdB7wugBXBYvQB9QMsXWrEfaf3yRJLtCUPhwUySbl",
+     "text_head": "Clint Eastwood, the actor best known for",
+     "eng": 20687,
+     "prev_eng": null,
+     "new_since_last_read": true,
+     "gain": 20687,
+     "gain_4h": 20696,
+     "page_median": 981,
+     "vel_x": 21.1,
+     "hit": true,
+     "id": "417448b344",
+     "image_local": "file:///desk/fbimg/417448b344.jpg",
+     "qwen_card_worthy": false,
+     "qwen_reason": "Celebrity news, not PC hardware or tech industry.",
+     "tags": [
+      "celebrity",
+      "obituary"
+     ],
+     "story": "Clint Eastwood dies at 96 in December 2026.",
+     "sensitive": "death",
+     "x_bar": 41.4
+    }
+   ]
+  },
+  {
+   "story": "GTA 6 is out, sparking debate over which franchise entry is best.",
+   "sources": [
+    "feed"
+   ],
+   "outlets": 1,
+   "x_bar": 5.7,
+   "posts": [
+    {
+     "source": "feed",
+     "page": "Crippling Things",
+     "url": "https://www.facebook.com/cripplingthings/posts/pfbid024BCFAPrn8FBpmc2B14kZBPQEFdpViByyvHjfmgiykoikmTJknjsRHvFreAEECnsl",
+     "text_head": "San Andreas remains our pick for the gre",
+     "eng": 5704,
+     "prev_eng": 41,
+     "new_since_last_read": false,
+     "gain": 5663,
+     "gain_4h": 5665,
+     "page_median": 382,
+     "vel_x": 14.8,
+     "hit": true,
+     "id": "d2d949e435",
+     "image_local": "file:///desk/fbimg/d2d949e435.jpg",
+     "qwen_card_worthy": true,
+     "qwen_reason": "GTA 6 launch debate triggers massive franchise nostalgia wars.",
+     "tags": [
+      "gta 6",
+      "gta 5",
+      "rockstar games",
+      "gaming"
+     ],
+     "story": "GTA 6 is out, sparking debate over which franchise entry is best.",
+     "sensitive": "none",
+     "x_bar": 5.7
+    }
+   ]
+  },
+  {
+   "story": "A woman was left in tears after airline staff refused to let her pet fish board a flight with her\n\nShe had to leave it at Chicago O’Hare Airport, where staff are now looking after it over Christmas ht",
+   "sources": [
+    "x"
+   ],
+   "outlets": 1,
+   "x_bar": 5.7,
+   "posts": [
+    {
+     "source": "x",
+     "page": "@Dexerto",
+     "id": "x-2135571292950495278",
+     "text_head": "A woman was left in tears after airline staff refused to let her pet fish board a flight with her\n\nShe had to leave it at Chicago O’Hare Airport, where staff are now looking after it over Christmas ht",
+     "url": "https://x.com/Dexerto/status/2135571292950495278",
+     "link": "",
+     "eng": 2226,
+     "comments": 38,
+     "age_h": 1.6,
+     "gain_4h": 5678,
+     "page_median": null,
+     "vel_x": null,
+     "followers": 1458380,
+     "x_bar": 5.7
+    }
+   ]
+  },
+  {
+   "story": "X Is Down for Everyone",
+   "sources": [
+    "reddit"
+   ],
+   "outlets": 1,
+   "x_bar": 5.6,
+   "posts": [
+    {
+     "source": "reddit",
+     "page": "r/technology",
+     "id": "rd-1yr8upd",
+     "text_head": "X Is Down for Everyone",
+     "url": "https://www.reddit.com/r/technology/comments/1yr8upd/x_is_down_for_everyone/",
+     "link": "",
+     "eng": 12968,
+     "comments": 1114,
+     "age_h": 9.2,
+     "gain_4h": 5614,
+     "page_median": 630,
+     "vel_x": 8.9,
+     "x_bar": 5.6
+    }
+   ]
+  },
+  {
+   "story": "New bipartisan bill would ban AI making health insurance denials",
+   "sources": [
+    "reddit"
+   ],
+   "outlets": 1,
+   "x_bar": 5.5,
+   "posts": [
+    {
+     "source": "reddit",
+     "page": "r/technology",
+     "id": "rd-1yr7wg9",
+     "text_head": "New bipartisan bill would ban AI making health insurance denials",
+     "url": "https://www.reddit.com/r/technology/comments/1yr7wg9/new_bipartisan_bill_would_ban_ai_making_health/",
+     "link": "",
+     "eng": 13695,
+     "comments": 216,
+     "age_h": 9.9,
+     "gain_4h": 5546,
+     "page_median": 630,
+     "vel_x": 8.8,
+     "x_bar": 5.5
     }
    ]
   },
@@ -72,6 +318,42 @@
    ]
   },
   {
+   "story": "xQc clones indie game with AI, sparking demo debate.",
+   "sources": [
+    "fb"
+   ],
+   "outlets": 1,
+   "x_bar": 4.5,
+   "posts": [
+    {
+     "source": "fb",
+     "page": "PC Gamer",
+     "url": "https://www.facebook.com/pcgamermagazine#img-981319986_1181343694429462_8684487890712",
+     "text_head": "xQc streams himself cloning someone else",
+     "eng": 2314,
+     "prev_eng": 86,
+     "new_since_last_read": false,
+     "gain": 2228,
+     "gain_4h": 2229,
+     "page_median": 123,
+     "vel_x": 18.1,
+     "hit": true,
+     "id": "95c08bc7bc",
+     "image_local": "file:///desk/fbimg/95c08bc7bc.jpg",
+     "qwen_card_worthy": true,
+     "qwen_reason": "AI cloning games sparks debate on indie protection.",
+     "tags": [
+      "AI",
+      "Indie Games",
+      "Streaming"
+     ],
+     "story": "xQc clones indie game with AI, sparking demo debate.",
+     "sensitive": "none",
+     "x_bar": 4.5
+    }
+   ]
+  },
+  {
    "story": "OpenAI agents threw a wedding, start a family and skipped work | An AI wedding, a virtual daughter and a research project left unfinished. OpenAI's latest experiment has taken an unexpected turn, prom",
    "sources": [
     "public"
@@ -101,6 +383,107 @@
      "page_median": null,
      "vel_x": null,
      "x_bar": 4.5
+    }
+   ]
+  },
+  {
+   "story": "US court finds FBI violated domestic surveillance rules",
+   "sources": [
+    "reddit"
+   ],
+   "outlets": 1,
+   "x_bar": 4.4,
+   "posts": [
+    {
+     "source": "reddit",
+     "page": "r/technology",
+     "id": "rd-1yrj8oo",
+     "text_head": "US court finds FBI violated domestic surveillance rules",
+     "url": "https://www.reddit.com/r/technology/comments/1yrj8oo/us_court_finds_fbi_violated_domestic_surveillance/",
+     "link": "",
+     "eng": 1239,
+     "comments": 28,
+     "age_h": 1.1,
+     "gain_4h": 4387,
+     "page_median": 630,
+     "vel_x": 7.0,
+     "x_bar": 4.4
+    }
+   ]
+  },
+  {
+   "story": "Police accused of searching 96,486 Flock cameras to track a former officer who criticized them",
+   "sources": [
+    "reddit"
+   ],
+   "outlets": 1,
+   "x_bar": 4.3,
+   "posts": [
+    {
+     "source": "reddit",
+     "page": "r/technology",
+     "id": "rd-1yr2x8o",
+     "text_head": "Police accused of searching 96,486 Flock cameras to track a former officer who criticized them",
+     "url": "https://www.reddit.com/r/technology/comments/1yr2x8o/police_accused_of_searching_96486_flock_cameras/",
+     "link": "",
+     "eng": 14060,
+     "comments": 304,
+     "age_h": 13.2,
+     "gain_4h": 4265,
+     "page_median": 630,
+     "vel_x": 6.8,
+     "x_bar": 4.3
+    }
+   ]
+  },
+  {
+   "story": "Boat knocked off Cal’s hat and glasses. So now they’re mine.",
+   "sources": [
+    "reddit"
+   ],
+   "outlets": 1,
+   "x_bar": 3.9,
+   "posts": [
+    {
+     "source": "reddit",
+     "page": "r/GTA6",
+     "id": "rd-1yr94jp",
+     "text_head": "Boat knocked off Cal’s hat and glasses. So now they’re mine.",
+     "url": "https://www.reddit.com/r/GTA6/comments/1yr94jp/boat_knocked_off_cals_hat_and_glasses_so_now/",
+     "link": "",
+     "eng": 8814,
+     "comments": 51,
+     "age_h": 9.1,
+     "gain_4h": 3893,
+     "page_median": 715,
+     "vel_x": 5.4,
+     "x_bar": 3.9
+    }
+   ]
+  },
+  {
+   "story": "Krispy Kreme plans to take on Tim Hortons by more than tripling its number of stores in Canada\n\nThe news comes as Dunkin will finally be returning to Canada after nearly 10 years https://t.co/U4tnMLDp",
+   "sources": [
+    "x"
+   ],
+   "outlets": 1,
+   "x_bar": 3.5,
+   "posts": [
+    {
+     "source": "x",
+     "page": "@Dexerto",
+     "id": "x-2135503241131548779",
+     "text_head": "Krispy Kreme plans to take on Tim Hortons by more than tripling its number of stores in Canada\n\nThe news comes as Dunkin will finally be returning to Canada after nearly 10 years https://t.co/U4tnMLDp",
+     "url": "https://x.com/Dexerto/status/2135503241131548779",
+     "link": "",
+     "eng": 5371,
+     "comments": 123,
+     "age_h": 6.1,
+     "gain_4h": 3537,
+     "page_median": null,
+     "vel_x": null,
+     "followers": 1458380,
+     "x_bar": 3.5
     }
    ]
   },
@@ -140,9 +523,36 @@
    ]
   },
   {
+   "story": "Roblox YouTuber AshleyBunni is speaking out after another creator was accused of copying her looks and videos\n\nShe says she finds it “deeply unsettling” but hopes Royale Dior can find confidence and s",
+   "sources": [
+    "x"
+   ],
+   "outlets": 1,
+   "x_bar": 3.0,
+   "posts": [
+    {
+     "source": "x",
+     "page": "@Dexerto",
+     "id": "x-2135510791050649680",
+     "text_head": "Roblox YouTuber AshleyBunni is speaking out after another creator was accused of copying her looks and videos\n\nShe says she finds it “deeply unsettling” but hopes Royale Dior can find confidence and s",
+     "url": "https://x.com/Dexerto/status/2135510791050649680",
+     "link": "",
+     "eng": 4183,
+     "comments": 62,
+     "age_h": 5.6,
+     "gain_4h": 3001,
+     "page_median": null,
+     "vel_x": null,
+     "followers": 1458380,
+     "x_bar": 3.0
+    }
+   ]
+  },
+  {
    "story": "Marvel Studios president Kevin Feige said that Avengers: Secret Wars will be \"one last chance to play with these copies,\" or variants, of beloved MCU characters. Link in the comments for more.",
    "sources": [
-    "public"
+    "public",
+    "x"
    ],
    "outlets": 1,
    "x_bar": 2.9,
@@ -169,6 +579,47 @@
      "page_median": null,
      "vel_x": null,
      "x_bar": 2.9
+    },
+    {
+     "source": "x",
+     "page": "@IGN",
+     "id": "x-2135511968387604955",
+     "text_head": "Marvel Studios president Kevin Feige has confirmed that Avengers: Secret Wars will be the end of the MCU's multiverse saga. https://t.co/ehERxnnboV https://t.co/uBrIBfBCqb",
+     "url": "https://x.com/IGN/status/2135511968387604955",
+     "link": "",
+     "eng": 1894,
+     "comments": 36,
+     "age_h": 5.5,
+     "gain_4h": 1378,
+     "page_median": null,
+     "vel_x": null,
+     "followers": 10368436,
+     "x_bar": 1.4
+    }
+   ]
+  },
+  {
+   "story": "Google admits AI search is making ‘far fewer people’ visit websites",
+   "sources": [
+    "reddit"
+   ],
+   "outlets": 1,
+   "x_bar": 2.8,
+   "posts": [
+    {
+     "source": "reddit",
+     "page": "r/technology",
+     "id": "rd-1yreyj8",
+     "text_head": "Google admits AI search is making ‘far fewer people’ visit websites",
+     "url": "https://www.reddit.com/r/technology/comments/1yreyj8/google_admits_ai_search_is_making_far_fewer/",
+     "link": "",
+     "eng": 3251,
+     "comments": 196,
+     "age_h": 4.7,
+     "gain_4h": 2770,
+     "page_median": 630,
+     "vel_x": 4.4,
+     "x_bar": 2.8
     }
    ]
   },
@@ -206,6 +657,179 @@
    ]
   },
   {
+   "story": "Post is cut off mid-sentence.",
+   "sources": [
+    "feed"
+   ],
+   "outlets": 1,
+   "x_bar": 2.6,
+   "posts": [
+    {
+     "source": "feed",
+     "page": "Crippling Things",
+     "url": "https://www.facebook.com/cripplingthings/posts/pfbid0sfyMxu4A5rYquxK9pLGPEgW9xMRHrZQ8bmN4Wvxk59nDf1mXkVVhDRRomTDALTFal",
+     "text_head": "The continued popularity of the PS5 mean",
+     "eng": 3422,
+     "prev_eng": 841,
+     "new_since_last_read": false,
+     "gain": 2581,
+     "gain_4h": 2582,
+     "page_median": 382,
+     "vel_x": 6.8,
+     "hit": true,
+     "id": "2b689dc1c2",
+     "image_local": null,
+     "qwen_card_worthy": false,
+     "qwen_reason": "Incomplete sentence; no specific news event provided.",
+     "tags": [
+      "gaming",
+      "ps5"
+     ],
+     "story": "Post is cut off mid-sentence.",
+     "sensitive": "none",
+     "x_bar": 2.6
+    }
+   ]
+  },
+  {
+   "story": "Howard Wolowitz appears in the Legend of Zelda movie trailer.",
+   "sources": [
+    "fb"
+   ],
+   "outlets": 1,
+   "x_bar": 2.6,
+   "posts": [
+    {
+     "source": "fb",
+     "page": "Kotaku",
+     "url": "https://www.facebook.com/kotaku#img-982245531_1522462129755393_3913173220715",
+     "text_head": "Everyone’s Favorite Part Of The Zelda Mo",
+     "eng": 1916,
+     "prev_eng": 618,
+     "new_since_last_read": false,
+     "gain": 1298,
+     "gain_4h": 1299,
+     "page_median": 10,
+     "vel_x": 129.9,
+     "hit": true,
+     "id": "5274cb2d0a",
+     "image_local": "file:///desk/fbimg/5274cb2d0a.jpg",
+     "qwen_card_worthy": false,
+     "qwen_reason": "Celebrity news and trailer reaction, not hardware or industry news.",
+     "tags": [
+      "Zelda Movie",
+      "Celebrity",
+      "Trailer"
+     ],
+     "story": "Howard Wolowitz appears in the Legend of Zelda movie trailer.",
+     "sensitive": "none",
+     "x_bar": 2.6
+    }
+   ]
+  },
+  {
+   "story": "Cal's Leg Tattoos LOL",
+   "sources": [
+    "reddit"
+   ],
+   "outlets": 1,
+   "x_bar": 2.4,
+   "posts": [
+    {
+     "source": "reddit",
+     "page": "r/GTA6",
+     "id": "rd-1yr8ns3",
+     "text_head": "Cal's Leg Tattoos LOL",
+     "url": "https://www.reddit.com/r/GTA6/comments/1yr8ns3/cals_leg_tattoos_lol/",
+     "link": "",
+     "eng": 5661,
+     "comments": 69,
+     "age_h": 9.4,
+     "gain_4h": 2416,
+     "page_median": 715,
+     "vel_x": 3.4,
+     "x_bar": 2.4
+    }
+   ]
+  },
+  {
+   "story": "RESIDENT EVIL REQUIEM ANNIVERSARY EDITION up for preorder at Best Buy ($69.99)\nPS5 https://t.co/IzWFjVt6Fe \nSwitch 2 KC https://t.co/2XrmN6V9vU \nXSX https://t.co/EomDZEWqQl #ad https://t.co/4OrY3pQU7S",
+   "sources": [
+    "x"
+   ],
+   "outlets": 1,
+   "x_bar": 2.3,
+   "posts": [
+    {
+     "source": "x",
+     "page": "@Wario64",
+     "id": "x-2135542369336295478",
+     "text_head": "RESIDENT EVIL REQUIEM ANNIVERSARY EDITION up for preorder at Best Buy ($69.99)\nPS5 https://t.co/IzWFjVt6Fe \nSwitch 2 KC https://t.co/2XrmN6V9vU \nXSX https://t.co/EomDZEWqQl #ad https://t.co/4OrY3pQU7S",
+     "url": "https://x.com/Wario64/status/2135542369336295478",
+     "link": "",
+     "eng": 2042,
+     "comments": 60,
+     "age_h": 3.5,
+     "gain_4h": 2345,
+     "page_median": null,
+     "vel_x": null,
+     "followers": 1687953,
+     "x_bar": 2.3
+    }
+   ]
+  },
+  {
+   "story": "Hey, so, beating this record doesn't do anything, for anyone thinking of trying.",
+   "sources": [
+    "reddit"
+   ],
+   "outlets": 1,
+   "x_bar": 2.2,
+   "posts": [
+    {
+     "source": "reddit",
+     "page": "r/GTA6",
+     "id": "rd-1yriafe",
+     "text_head": "Hey, so, beating this record doesn't do anything, for anyone thinking of trying.",
+     "url": "https://www.reddit.com/r/GTA6/comments/1yriafe/hey_so_beating_this_record_doesnt_do_anything_for/",
+     "link": "",
+     "eng": 1068,
+     "comments": 47,
+     "age_h": 2.0,
+     "gain_4h": 2164,
+     "page_median": 715,
+     "vel_x": 3.0,
+     "x_bar": 2.2
+    }
+   ]
+  },
+  {
+   "story": "\"Look at my voice with that butt!\"\n\nLexie Shoaibi was so excited to see how HOT Mandy is in GTA 6: https://t.co/4z9QavInPt",
+   "sources": [
+    "x"
+   ],
+   "outlets": 1,
+   "x_bar": 2.1,
+   "posts": [
+    {
+     "source": "x",
+     "page": "@IGN",
+     "id": "x-2135510848659476542",
+     "text_head": "\"Look at my voice with that butt!\"\n\nLexie Shoaibi was so excited to see how HOT Mandy is in GTA 6: https://t.co/4z9QavInPt",
+     "url": "https://x.com/IGN/status/2135510848659476542",
+     "link": "",
+     "eng": 2926,
+     "comments": 49,
+     "age_h": 5.6,
+     "gain_4h": 2101,
+     "page_median": null,
+     "vel_x": null,
+     "followers": 10368436,
+     "x_bar": 2.1
+    }
+   ]
+  },
+  {
    "story": "Chris Hemsworth has shared a message with Thor fans after the opening of Avengers: Doomsday. Link in the comments for more.",
    "sources": [
     "public"
@@ -235,6 +859,136 @@
      "page_median": null,
      "vel_x": null,
      "x_bar": 2.1
+    }
+   ]
+  },
+  {
+   "story": "Former PlayStation boss Jim Ryan argues a future without physical game discs would be depressing.",
+   "sources": [
+    "feed"
+   ],
+   "outlets": 1,
+   "x_bar": 1.8,
+   "posts": [
+    {
+     "source": "feed",
+     "page": "Apex Gaming",
+     "url": "https://www.facebook.com/photo/?fbid=1709699963859016&set=a.330191398476553",
+     "text_head": "A former PlayStation boss has expressed",
+     "eng": 7151,
+     "prev_eng": null,
+     "new_since_last_read": false,
+     "gain": 7151,
+     "gain_4h": 1841,
+     "page_median": null,
+     "vel_x": null,
+     "age_h": 15.54,
+     "author_url": "https://www.facebook.com/apexclipz",
+     "in_lane": true,
+     "id": "feed-d8d5c0c4b6",
+     "hit": true,
+     "image_local": "file:///desk/fbimg/feed-d8d5c0c4b6.jpg",
+     "qwen_card_worthy": true,
+     "qwen_reason": "Physical media debate sparks strong community opinions.",
+     "tags": [
+      "PlayStation",
+      "Physical Media",
+      "Gaming News"
+     ],
+     "story": "Former PlayStation boss Jim Ryan argues a future without physical game discs would be depressing.",
+     "sensitive": "none",
+     "x_bar": 1.8
+    }
+   ]
+  },
+  {
+   "story": "Sony deleted a nostalgic PS Christmas post after receiving negative feedback from fans.",
+   "sources": [
+    "feed"
+   ],
+   "outlets": 1,
+   "x_bar": 1.8,
+   "posts": [
+    {
+     "source": "feed",
+     "page": "Sixteen 50 Plays",
+     "url": "https://www.facebook.com/photo/?fbid=1596439102510453&set=a.722497429904629",
+     "text_head": "PlayStation tried a nostalgic Christmas",
+     "eng": 8239,
+     "prev_eng": null,
+     "new_since_last_read": false,
+     "gain": 8239,
+     "gain_4h": 1778,
+     "page_median": null,
+     "vel_x": null,
+     "age_h": 18.54,
+     "author_url": "https://www.facebook.com/sixteen50plays",
+     "in_lane": true,
+     "id": "feed-3905a5fb3d",
+     "hit": true,
+     "image_local": "file:///desk/fbimg/feed-3905a5fb3d.jpg",
+     "qwen_card_worthy": true,
+     "qwen_reason": "Sony deletes nostalgic post after backlash. High engagement.",
+     "tags": [
+      "PlayStation",
+      "Sony",
+      "Social Media",
+      "Backlash"
+     ],
+     "story": "Sony deleted a nostalgic PS Christmas post after receiving negative feedback from fans.",
+     "sensitive": "none",
+     "x_bar": 1.8
+    }
+   ]
+  },
+  {
+   "story": "I regret not buying one when i had the opportunity",
+   "sources": [
+    "reddit"
+   ],
+   "outlets": 1,
+   "x_bar": 1.6,
+   "posts": [
+    {
+     "source": "reddit",
+     "page": "r/pcmasterrace",
+     "id": "rd-1yrfsb9",
+     "text_head": "I regret not buying one when i had the opportunity",
+     "url": "https://www.reddit.com/r/pcmasterrace/comments/1yrfsb9/i_regret_not_buying_one_when_i_had_the_opportunity/",
+     "link": "",
+     "eng": 1622,
+     "comments": 396,
+     "age_h": 4.1,
+     "gain_4h": 1582,
+     "page_median": 190,
+     "vel_x": 8.3,
+     "x_bar": 1.6
+    }
+   ]
+  },
+  {
+   "story": "EVANGELION Crossover Trailer | Sonic Racing: CrossWorlds (releasing Jan 12, 2027) https://t.co/mVH3GGTvWK https://t.co/qO3k96ShSf",
+   "sources": [
+    "x"
+   ],
+   "outlets": 1,
+   "x_bar": 1.6,
+   "posts": [
+    {
+     "source": "x",
+     "page": "@Wario64",
+     "id": "x-2135544702111990218",
+     "text_head": "EVANGELION Crossover Trailer | Sonic Racing: CrossWorlds (releasing Jan 12, 2027) https://t.co/mVH3GGTvWK https://t.co/qO3k96ShSf",
+     "url": "https://x.com/Wario64/status/2135544702111990218",
+     "link": "",
+     "eng": 1290,
+     "comments": 12,
+     "age_h": 3.3,
+     "gain_4h": 1550,
+     "page_median": null,
+     "vel_x": null,
+     "followers": 1687953,
+     "x_bar": 1.6
     }
    ]
   },
@@ -272,37 +1026,104 @@
    ]
   },
   {
-   "story": "The continued popularity of the PS5 means Sony feels no pressure to rush the release of the PS6 🎮 Sony CEO Hiroki Totoki confirmed that PS5 sales have surpassed 100 million units, with demand remainin",
+   "story": "Gaming was better and more fun when studios still used their own engines",
    "sources": [
-    "public"
+    "reddit"
    ],
    "outlets": 1,
    "x_bar": 1.5,
    "posts": [
     {
-     "source": "public",
-     "page": "Crippling Things",
-     "id": "fp-1738819070945798",
-     "url": "https://www.facebook.com/cripplingthings/posts/pfbid0sfyMxu4A5rYquxK9pLGPEgW9xMRHrZQ8bmN4Wvxk59nDf1mXkVVhDRRomTDALTFal",
-     "text_head": "The continued popularity of the PS5 means Sony feels no pressure to rush the release of the PS6 🎮 Sony CEO Hiroki Totoki confirmed that PS5 sales have surpassed 100 million units, with demand remainin",
-     "text": "The continued popularity of the PS5 means Sony feels no pressure to rush the release of the PS6 🎮 Sony CEO Hiroki Totoki confirmed that PS5 sales have surpassed 100 million units, with demand remaining strong despite price increases. The company hasn't settled on a release date or price for the PS6, saying they are \"not in a situation where we really need to push a generational transition aggressively\"",
-     "image": "https://scontent-iad3-2.xx.fbcdn.net/v/t39.30808-6/939744367_1738654917628880_4226774636870056927_n.jpg?stp=dst-jpg_s1080x2048_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=cYiA0J7fUbwQ7kNvwHYDEdv&_nc_oc=AdrC4Ev0O9pFI-u1CpnCSWKEdVLjgoZVBZg0OclzkebOMp-kywBuz8opIfFfqXzhYfc&_nc_zt=23&_nc_ht=scontent-iad3-2.xx&_nc_gid=70lU0ajXofXRRhIqtGO_RQ&_nc_ss=70389&oh=00_AQW-qM1lbPoS7MopVzGz9fehsXwMWuHQy88hPVahhn_axQ&oe=6B31261F",
-     "top_comments": [
-      "There’s absolutely no need to rush it. Some of us (myself included) weren’t able to get a ps5 till within the past couple of years"
-     ],
-     "reactions": 2444,
-     "comments": 232,
-     "shares": 131,
-     "eng": 2807,
-     "posted_at": "2026-12-22T20:00:04.000Z",
-     "age_h": 7.6,
-     "gain_4h": 1477,
-     "gain_1h": 734,
-     "fast": true,
-     "new_hit": false,
+     "source": "reddit",
+     "page": "r/gaming",
+     "id": "rd-1yr2da7",
+     "text_head": "Gaming was better and more fun when studios still used their own engines",
+     "url": "https://www.reddit.com/r/gaming/comments/1yr2da7/gaming_was_better_and_more_fun_when_studios_still/",
+     "link": "",
+     "eng": 5185,
+     "comments": 898,
+     "age_h": 13.6,
+     "gain_4h": 1529,
+     "page_median": 28,
+     "vel_x": 54.6,
+     "x_bar": 1.5
+    }
+   ]
+  },
+  {
+   "story": "Discord has unbanned thousands of users after wrongly suspending members of a 20,000-person server belonging to Nyalra, the writer of Needy Streamer Overload.\n\nThe server was shut down over alleged ch",
+   "sources": [
+    "x"
+   ],
+   "outlets": 1,
+   "x_bar": 1.3,
+   "posts": [
+    {
+     "source": "x",
+     "page": "@Pirat_Nation",
+     "id": "x-2135541649577070896",
+     "text_head": "Discord has unbanned thousands of users after wrongly suspending members of a 20,000-person server belonging to Nyalra, the writer of Needy Streamer Overload.\n\nThe server was shut down over alleged ch",
+     "url": "https://x.com/Pirat_Nation/status/2135541649577070896",
+     "link": "",
+     "eng": 1169,
+     "comments": 44,
+     "age_h": 3.5,
+     "gain_4h": 1324,
      "page_median": null,
      "vel_x": null,
-     "x_bar": 1.5
+     "followers": 384393,
+     "x_bar": 1.3
+    }
+   ]
+  },
+  {
+   "story": "Nintendo spent a long time deciding which parts of the Zelda games should appear in the live-action movie.\n\nShigeru Miyamoto explained that choosing what to include was difficult because the series ha",
+   "sources": [
+    "x"
+   ],
+   "outlets": 1,
+   "x_bar": 1.3,
+   "posts": [
+    {
+     "source": "x",
+     "page": "@Pirat_Nation",
+     "id": "x-2135556245583016122",
+     "text_head": "Nintendo spent a long time deciding which parts of the Zelda games should appear in the live-action movie.\n\nShigeru Miyamoto explained that choosing what to include was difficult because the series ha",
+     "url": "https://x.com/Pirat_Nation/status/2135556245583016122",
+     "link": "",
+     "eng": 839,
+     "comments": 22,
+     "age_h": 2.6,
+     "gain_4h": 1309,
+     "page_median": null,
+     "vel_x": null,
+     "followers": 384393,
+     "x_bar": 1.3
+    }
+   ]
+  },
+  {
+   "story": "Post Steam sale clarity gonna hit like a truck",
+   "sources": [
+    "reddit"
+   ],
+   "outlets": 1,
+   "x_bar": 1.1,
+   "posts": [
+    {
+     "source": "reddit",
+     "page": "r/Steam",
+     "id": "rd-1yr8x1y",
+     "text_head": "Post Steam sale clarity gonna hit like a truck",
+     "url": "https://www.reddit.com/r/Steam/comments/1yr8x1y/post_steam_sale_clarity_gonna_hit_like_a_truck/",
+     "link": "",
+     "eng": 2523,
+     "comments": 127,
+     "age_h": 9.2,
+     "gain_4h": 1098,
+     "page_median": 8,
+     "vel_x": 146.4,
+     "x_bar": 1.1
     }
    ]
   },
