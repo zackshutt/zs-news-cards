@@ -1,0 +1,139 @@
+{
+ "id": "1223-1517-6475",
+ "subject": "small sad chubby shiba inu dog sitting",
+ "rounds": [
+  {
+   "round": 1,
+   "model": "z-image-turbo",
+   "format": "x",
+   "generated": 8,
+   "scored": 8,
+   "eligible": 8,
+   "best_score": 9.4,
+   "brain": "ok",
+   "advice": "Next round: more small sad puppy variants with a clearer down-and-sideways glance on pure white, tighter for phone readability.",
+   "secs": 190.3,
+   "gen_secs": 144.6,
+   "direction": "photorealistic, tiny slumped embarrassed shiba dog sitting, looking down and sideways, full body, isolated on plain pure white background",
+   "concepts": [
+    "claude-1: Photorealistic small chubby shiba inu dog sitting slumped on the floor, sad embarrassed face, ears back, eyes looking away to the side, full body visible, soft studio lighting, isolated on a plain pure white background, cinematic photograph, shallow depth of field, dramatic lighting, high detail",
+    "claude-2: Photorealistic tiny sad shiba inu puppy sitting with drooping shoulders and a guilty worried expression, three-quarter view, full body, seamless pure white studio background, cinematic photograph, shallow depth of field, dramatic lighting, high detail"
+   ],
+   "all": [
+    {
+     "n": 1,
+     "score": 8.7,
+     "concept": "claude-1",
+     "note": "Excellent photorealistic shiba with perfect white background and headline space, but the dog is looking at the camera rather than down/sideways as requested.",
+     "face": false
+    },
+    {
+     "n": 2,
+     "score": 9.4,
+     "concept": "claude-2",
+     "note": "Perfect photorealistic shiba puppy with the requested sad expression and white background, though the head is slightly too centered for the top headline space.",
+     "face": false
+    },
+    {
+     "n": 3,
+     "score": 8.7,
+     "concept": "claude-1",
+     "note": "Perfect photorealistic chubby Shiba with the right sad/embarrassed vibe and clean white background, but the dog is looking slightly up and sideways rather than down.",
+     "face": false
+    },
+    {
+     "n": 4,
+     "score": 8.7,
+     "concept": "claude-2",
+     "note": "Excellent photorealistic shiba puppy with perfect white background, though the dog looks slightly more curious than the requested 'sad/slumped' expression.",
+     "face": false
+    },
+    {
+     "n": 5,
+     "score": 8.7,
+     "concept": "claude-1",
+     "note": "The dog is sitting upright and alert rather than slumped or looking down as requested, but the subject is correct and the background is clean.",
+     "face": false
+    },
+    {
+     "n": 6,
+     "score": 8.7,
+     "concept": "claude-2",
+     "note": "Excellent photorealistic shiba puppy on a clean white background, though the dog is looking at the camera rather than down/sideways as requested.",
+     "face": false
+    },
+    {
+     "n": 7,
+     "score": 9.1,
+     "concept": "claude-1",
+     "note": "Perfectly captures the chubby, embarrassed shiba vibe with excellent white space, though the fur texture is slightly too smooth and uniform to be truly photorealistic.",
+     "face": false
+    },
+    {
+     "n": 8,
+     "score": 8.7,
+     "concept": "claude-2",
+     "note": "Excellent photorealistic Shiba puppy with perfect white background and headline space, though the dog is looking at the camera rather than down/sideways as requested.",
+     "face": false
+    }
+   ],
+   "sheet": "assets/art/1223-1517-6475/r1-sheet.jpg",
+   "candidates": [
+    {
+     "file": "assets/art/1223-1517-6475/r1a.jpg",
+     "rank": 1,
+     "score": 9.4,
+     "match": 10,
+     "scroll_stop": 9,
+     "clean": 9,
+     "headline_room": 9,
+     "note": "Perfect photorealistic shiba puppy with the requested sad expression and white background, though the head is slightly too centered for the top headline space.",
+     "brain_why": "Small sad puppy, slumped, looking down and sideways, full body on white—best matches the weak/new-dev take.",
+     "concept": "claude-2",
+     "prompt": "Photorealistic tiny sad shiba inu puppy sitting with drooping shoulders and a guilty worried expression, three-quarter view, full body, seamless pure white studio background, cinematic photograph, shallow depth of field, dramatic lighting, high detail",
+     "seed": 1227587551,
+     "option": 2,
+     "source": "ai:z-image-turbo",
+     "size": "1216x1216"
+    },
+    {
+     "file": "assets/art/1223-1517-6475/r1b.jpg",
+     "rank": 2,
+     "score": 8.7,
+     "match": 9,
+     "scroll_stop": 8,
+     "clean": 9,
+     "headline_room": 9,
+     "note": "Excellent photorealistic shiba puppy with perfect white background, though the dog looks slightly more curious than the requested 'sad/slumped' expression.",
+     "brain_why": "Another small sad puppy sitting full-body on white, readable at phone size and clearly embarrassed.",
+     "concept": "claude-2",
+     "prompt": "Photorealistic tiny sad shiba inu puppy sitting with drooping shoulders and a guilty worried expression, three-quarter view, full body, seamless pure white studio background, cinematic photograph, shallow depth of field, dramatic lighting, high detail",
+     "seed": 1227595470,
+     "option": 4,
+     "source": "ai:z-image-turbo",
+     "size": "1216x1216"
+    },
+    {
+     "file": "assets/art/1223-1517-6475/r1c.jpg",
+     "rank": 3,
+     "score": 9.1,
+     "match": 10,
+     "scroll_stop": 8,
+     "clean": 9,
+     "headline_room": 9,
+     "note": "Perfectly captures the chubby, embarrassed shiba vibe with excellent white space, though the fur texture is slightly too smooth and uniform to be truly photorealistic.",
+     "brain_why": "Chubby shiba sitting sideways on white, but adult and less sad, so weaker for the meme.",
+     "concept": "claude-1",
+     "prompt": "Photorealistic small chubby shiba inu dog sitting slumped on the floor, sad embarrassed face, ears back, eyes looking away to the side, full body visible, soft studio lighting, isolated on a plain pure white background, cinematic photograph, shallow depth of field, dramatic lighting, high detail",
+     "seed": 1227611207,
+     "option": 7,
+     "source": "ai:z-image-turbo",
+     "size": "1216x1216"
+    }
+   ]
+  }
+ ],
+ "round": 1,
+ "status": "answered",
+ "at": "2026-12-23T15:25:36+00:00"
+}
