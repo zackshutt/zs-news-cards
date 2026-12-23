@@ -43,13 +43,39 @@ json.dump(pages + add, open(pin + '.tmp', 'w'), indent=1, ensure_ascii=False)
 os.replace(pin + '.tmp', pin)
 print(len(add), 'discovered pages added:', ', '.join(a['name'] for a in add))
 PY
+# Dec 23: `fbpages.sh hot` = the hourly read. Same list, cut to the 10 pages that had the most posts at velocity in the last
+# 10 days (listed or discovered); the full read at 5,9,13,17,21 still covers everyone and refreshes this ranking.
+MODE=${1:-full}
+if [ "$MODE" = hot ]; then
+git -C "$R" show origin/main:scan/inspo/velocity-log.jsonl > "$W/vlog.jsonl" 2>/dev/null
+python3 - "$W/pages_in.json" "$W/vlog.jsonl" <<'PY' || { echo "hot list failed, skipped"; exit 1; }
+import datetime, json, os, sys
+pin, log = sys.argv[1:]
+CAP = 10
+pages = json.load(open(pin))
+since = datetime.datetime.now(datetime.timezone.utc) - datetime.timedelta(days=10)
+best = {}
+for l in open(log, encoding='utf-8'):
+    r = json.loads(l)
+    if datetime.datetime.fromisoformat(r['at']) >= since:
+        k = (r['page'], r['text_head'])
+        best[k] = max(best.get(k, 0), min(r['eng'], 20000))
+score = {}
+for (page, _), e in best.items():
+    score[page] = score.get(page, 0) + e
+hot = sorted(pages, key=lambda p: (-score.get(p['name'], 0), not p.get('priority')))[:CAP]
+json.dump(hot, open(pin + '.tmp', 'w'), indent=1, ensure_ascii=False)
+os.replace(pin + '.tmp', pin)
+print('hot read:', ', '.join(p['name'] for p in hot))
+PY
+fi
 rm -f "$W/pages_out.json"
 sg docker -c "docker exec -i webdesk python3 -" < "$HOME/webdesk-src/fbpages.py"
 [ -s "$W/pages_out.json" ] || { echo "no pages_out.json, nothing queued"; exit 1; }
 cp -n "$W"/pages/*.jpg "$D/fbimg/" 2>/dev/null
 find "$W/pages" -name '*.jpg' -mtime +3 -delete
 cp "$W/pages_out.json" "$D/fbpages.json"
-sg docker -c "docker exec -i -w /desk desk python3 -" < "$HOME/webdesk-src/pagesq.py"
+sg docker -c "docker exec -e READ_MODE=$MODE -i -w /desk desk python3 -" < "$HOME/webdesk-src/pagesq.py"
 # Dec 13: velocity (engagement gained since the last read) -> scan/inspo/velocity-latest.json for the cloud velocity lane
 sg docker -c "docker exec -i -w /desk desk python3 -" < "$HOME/webdesk-src/velocity.py"
 exit 0

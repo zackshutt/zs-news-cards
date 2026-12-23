@@ -102,6 +102,16 @@ latest = {
                'login_wall': any(p['login_wall'] for p in run['pages'])},
     'newly_queued': [{'id': r['id'], 'page': r['page'], 'url': r['url'], 'eng': r['eng'], 'ratio': r['ratio'],
                       'qwen_card_worthy': r['qwen']['qwen_card_worthy'], 'story': r['qwen']['story']} for r in new]}
+for p in latest['pages']:
+    p['read_at'] = run['at']
+if os.environ.get('READ_MODE') == 'hot':  # Dec 23: the hourly read covers ~10 pages; keep the last read of the others
+    try:
+        old = json.load(open(os.path.join(d.REPO, 'scan/inspo/pages-latest.json')))
+        got = {p['name'] for p in latest['pages']}
+        latest['pages'] += [{**p, 'read_at': p.get('read_at', old['at'])} for p in old['pages'] if p['name'] not in got]
+        latest['read_mode'] = 'hot'
+    except (OSError, ValueError, KeyError) as e:
+        print('old pages-latest not merged', repr(e)[:80])
 json.dump(latest, open(os.path.join(d.REPO, 'scan/inspo/pages-latest.json'), 'w'), ensure_ascii=False, indent=1)
 t = latest['totals']
 ok = d.publish(f"inspo: Voyager competitor FB read, {t['pages_read']} pages, {t['standouts']} standouts, {len(new)} new",

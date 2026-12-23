@@ -28,6 +28,12 @@ from concurrent.futures import ThreadPoolExecutor
 MIN_GAIN_4H = 500
 MIN_VEL_X = 3.0
 MIN_GAP_H, MAX_GAP_H = 2.0, 12.0   # prev read must be this far back (a re-run 10 min later measures nothing)
+# Dec 23: hourly reads of the hot pages. The 4 h bar above still runs against the read nearest 4 h back; on top of it, a post
+# is ALSO at velocity when it jumps inside about one hour ("fast": true), which catches it 1-3 h sooner.
+TARGET_GAP_H = 4.0
+FAST_MIN_GAP_H, FAST_MAX_GAP_H = 0.75, 2.0
+FAST_MIN_GAIN_1H = 400
+FAST_MIN_X_1H = 1.0                # one hour's gain vs the page's median post
 KEEP_DAYS = 14
 FEED_MIN_GAIN_4H = 1000
 FEED_MAX_AGE_H = 24
@@ -60,6 +66,46 @@ def snap_from_run(run):
     return {'at': run['at'], 'pages': pages}
 
 
+def pick_prev(snaps, cur, lo, hi, target):
+    """Per page, the snapshot nearest `target` hours back inside [lo, hi]. Per page because hourly reads cover only the hot ones."""
+    t1 = datetime.datetime.fromisoformat(cur['at'])
+    pages = {}
+    for s in snaps:
+        gap = (t1 - datetime.datetime.fromisoformat(s['at'])).total_seconds() / 3600
+        if not lo <= gap <= hi:
+            continue
+        for name, p in s['pages'].items():
+            if not p.get('posts') or p.get('login_wall') or p.get('error'):
+                continue
+            if name not in pages or abs(gap - target) < abs(pages[name]['gap_h'] - target):
+                pages[name] = {**p, 'gap_h': gap}
+    return {'at': min((s['at'] for s in snaps if lo <= (t1 - datetime.datetime.fromisoformat(s['at'])).total_seconds() / 3600 <= hi),
+                      key=lambda a: abs((t1 - datetime.datetime.fromisoformat(a)).total_seconds() / 3600 - target)),
+            'pages': pages} if pages else None
+
+
+def add_fast(rows, prev, cur):
+    """Mark rows that jumped inside the last hour or so, on top of the 4 h bar."""
+    if not prev:
+        return rows
+    by = {(r['page'], r['url']): r for r in rows}
+    for f in compare(prev, cur)[1]:
+        gap = f['gap_h']
+        g1 = f['gain'] / max(gap, 1)
+        r = by.get((f['page'], f['url']))
+        if r is None:   # page has no 4 h read to compare with: the hourly one is all we have
+            r = by[(f['page'], f['url'])] = {**f, 'hit': False}
+            rows.append(r)
+        r['gain_1h'] = round(g1)
+        r['fast'] = g1 >= FAST_MIN_GAIN_1H and g1 >= FAST_MIN_X_1H * max(f['page_median'] or 0, 1)
+        if r['fast']:
+            r['hit'] = True
+            r['gain_4h'] = max(r['gain_4h'], f['gain_4h'])
+            r['vel_x'] = max(r['vel_x'], f['vel_x'])
+    rows.sort(key=lambda r: -r['gain_4h'])
+    return rows
+
+
 def compare(prev, cur):
     """Velocity rows for every post in cur that we can measure, hits flagged."""
     t0 = datetime.datetime.fromisoformat(prev['at'])
@@ -70,6 +116,7 @@ def compare(prev, cur):
         q = prev['pages'].get(name)
         if not q or p.get('login_wall') or p.get('error') or not p['posts']:
             continue
+        gap = q.get('gap_h', hours)
         med = max(p.get('median') or 0, 1)
         by_url = {x['url']: x for x in q['posts']}
         by_head = {x['h']: x for x in q['posts'] if len(x['h']) >= 20}
@@ -86,11 +133,11 @@ def compare(prev, cur):
                 if x['eng'] < 2.5 * med:
                     continue
                 gain, new = x['eng'], True
-            gain_4h = gain * 4 / max(hours, 1)
+            gain_4h = gain * 4 / max(gap, 1)
             vel_x = gain_4h / med
             rows.append({'source': 'feed' if p.get('discovered') else 'fb', 'page': name, 'url': x['url'], 'text_head': x['h'], 'eng': x['eng'],
                          'prev_eng': None if new else old['eng'], 'new_since_last_read': new, 'gain': gain,
-                         'gain_4h': round(gain_4h), 'page_median': p.get('median'), 'vel_x': round(vel_x, 1),
+                         'gain_4h': round(gain_4h), 'page_median': p.get('median'), 'vel_x': round(vel_x, 1), 'gap_h': round(gap, 2),
                          'hit': gain_4h >= MIN_GAIN_4H and vel_x >= MIN_VEL_X})
     rows.sort(key=lambda r: -r['gain_4h'])
     return hours, rows
@@ -181,7 +228,9 @@ def report(prev, cur, hours, rows, frows=(), watch=(), feed=None):
                         'feed_posts_seen': len(feed['posts']) if feed else 0,
                         'feed_posts_with_age': sum(p.get('age_h') is not None for p in feed['posts']) if feed else 0,
                         'feed_read_at': feed['at'] if feed else None},
-            'measured': len(rows), 'hits': hits,
+            'measured': len(rows), 'hits': hits, 'new_hits': sum(bool(r.get('new_hit')) for r in hits),
+            'fast_bar': {'min_gain_1h': FAST_MIN_GAIN_1H, 'min_x_1h': FAST_MIN_X_1H,
+                         'meaning': 'fast: gained this much inside about one hour. new_hit: first read that lists this post as a hit in 24 h'},
             'near_misses': [r for r in rows if not r['hit']][:5],
             'feed_watch': list(watch),
             'feed_watch_note': 'in-lane home-feed posts whose posted time is unknown: big, but speed not measured, so not hits',
@@ -214,13 +263,13 @@ def main():
     sd = '/desk/velocity'
     os.makedirs(sd, exist_ok=True)
     t1 = datetime.datetime.fromisoformat(cur['at'])
-    prev = None
-    for f in sorted(glob.glob(sd + '/snap-*.json'), reverse=True):
+    snaps = []
+    for f in sorted(glob.glob(sd + '/snap-*.json'), reverse=True)[:40]:
         s = json.load(open(f))
-        gap = (t1 - datetime.datetime.fromisoformat(s['at'])).total_seconds() / 3600
-        if MIN_GAP_H <= gap <= MAX_GAP_H:
-            prev = s
-            break
+        if 0 < (t1 - datetime.datetime.fromisoformat(s['at'])).total_seconds() / 3600 <= MAX_GAP_H:
+            snaps.append(s)
+    prev = pick_prev(snaps, cur, MIN_GAP_H, MAX_GAP_H, TARGET_GAP_H)
+    fast_prev = pick_prev(snaps, cur, FAST_MIN_GAP_H, FAST_MAX_GAP_H, 1.0)
     if prev is None:  # first run: previous pages-latest.json in git
         try:
             revs = subprocess.run(['git', '-C', d.REPO, 'log', '-3', '--format=%h', '--', 'scan/inspo/pages-latest.json'],
@@ -239,6 +288,7 @@ def main():
         if os.path.getmtime(f) < t1.timestamp() - KEEP_DAYS * 86400:
             os.remove(f)
     hours, rows = compare(prev, cur) if prev else (None, [])
+    rows = add_fast(rows, fast_prev, cur)
     if prev is None:
         print('no earlier read 2-12 h back: pages not measured this time (snapshot saved), feed posts only')
     feed, frows, watch = None, [], []
@@ -250,6 +300,16 @@ def main():
     except Exception as e:
         print('feed skipped', repr(e)[:160])
     hits = [r for r in [*rows, *frows] if r['hit']]
+    lately = set()   # posts already listed as hits in the last 24 h (photo links are stable; pfbid ones rotate, so text too)
+    try:
+        for l in open(os.path.join(d.REPO, 'scan/inspo/velocity-log.jsonl'), encoding='utf-8'):
+            o = json.loads(l)
+            if (t1 - datetime.datetime.fromisoformat(o['at'])).total_seconds() < 86400:
+                lately |= {o['url'], (o['page'], o['text_head'])}
+    except (OSError, ValueError) as e:
+        print('hit history unreadable', repr(e)[:80])
+    for r in hits:
+        r['new_hit'] = r['url'] not in lately and (len(r['text_head']) < 20 or (r['page'], r['text_head']) not in lately)
     import hashlib
     for r in hits:  # standouts already carry pagesq's qwen tags; add the sensitive flag + tag the rest, all in parallel
         r['id'] = r.get('id') or hashlib.sha1(r['url'].encode()).hexdigest()[:10]  # feed rows bring their own feed-<id>
@@ -266,7 +326,7 @@ def main():
     with open(os.path.join(d.REPO, 'scan/inspo/velocity-log.jsonl'), 'a', encoding='utf-8') as f:
         for r in hits:
             f.write(json.dumps({'at': cur['at'], **{k: r.get(k) for k in (
-                'source', 'age_h', 'page', 'url', 'text_head', 'eng', 'gain', 'gain_4h', 'vel_x', 'new_since_last_read',
+                'source', 'new_hit', 'fast', 'gain_1h', 'age_h', 'page', 'url', 'text_head', 'eng', 'gain', 'gain_4h', 'vel_x', 'new_since_last_read',
                 'qwen_card_worthy', 'sensitive', 'story')}}, ensure_ascii=False) + '\n')
     ok = d.publish(f"inspo: velocity, {len(hits)} at velocity of {len(rows)} page posts + {len(frows)} feed posts",
                    ['scan/inspo/velocity-latest.json', 'scan/inspo/velocity-log.jsonl'])
