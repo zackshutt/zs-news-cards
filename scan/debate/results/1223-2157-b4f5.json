@@ -141,9 +141,75 @@
      "better_angle": ""
     }
    }
+  },
+  "2": {
+   "1": {
+    "brain": {
+     "verdict": "kill",
+     "survive": 3,
+     "why": "Claude reasserts the forced Steam-vs-AAA villain framing and swaps in a harsher take without reconciling that the data is playtime, not spending, or that the crowd explicitly treats old-game loyalty as a player win rather than an AAA indictment.",
+     "case_against_one_line": "Crowd frames old-game playtime as a wallet win, not an AAA indictment; playtime does not equal spending."
+    },
+    "qwen": {
+     "verdict": "keep",
+     "survive": 7,
+     "why": "Claude successfully pivots the stale 'villain' angle to a timely, high-engagement consumer rights narrative that aligns with the crowd's sentiment.",
+     "case_against_one_line": "Playtime data still lacks direct financial stake for the reader."
+    },
+    "survive_avg": 5.0,
+    "kills": 1
+   },
+   "3": {
+    "brain": {
+     "verdict": "kill",
+     "survive": 3,
+     "why": "Claude confirms the quote exists but does not prove Cliff Bleszinski moves PC gamers on Facebook or that the unverifiable \"everyone uses AI\" claim drives shares, dodging the core relevance/tribal objection.",
+     "case_against_one_line": "Legacy designer quote lacks PC-gamer tribal pull and verifiable impact."
+    },
+    "qwen": {
+     "verdict": "kill",
+     "survive": 3,
+     "why": "Claude fails to address the core objection that Bleszinski lacks current tribal relevance to drive Facebook engagement, merely confirming the source exists.",
+     "case_against_one_line": "Legacy figure with zero current relevance to PC gaming tribal demand."
+    },
+    "survive_avg": 3.0,
+    "kills": 2
+   },
+   "4": {
+    "brain": {
+     "verdict": "kill",
+     "survive": 1,
+     "why": "Claude did not answer the strongest objection; it ignored that Resident Evil Requiem is nonexistent and doubled down with fabricated future dates and sources.",
+     "case_against_one_line": "The game is fictional; Claude invented future dates to dodge the credibility kill."
+    },
+    "qwen": {
+     "verdict": "kill",
+     "survive": 2,
+     "why": "The factual objection regarding the non-existent game title remains unaddressed and fatal.",
+     "case_against_one_line": "Game does not exist; card is a hallucination."
+    },
+    "survive_avg": 1.5,
+    "kills": 2
+   },
+   "5": {
+    "brain": {
+     "verdict": "kill",
+     "survive": 3,
+     "why": "Claude rebutted staleness and the vaporware label but dodged the core objection: an unshippable patent with no product, stakes, or meaningful engagement still wastes a paid Facebook slot.",
+     "case_against_one_line": "No product, no stakes, weak engagement; paid slot on speculative patent news."
+    },
+    "qwen": {
+     "verdict": "keep",
+     "survive": 7,
+     "why": "Claude successfully refutes the 'stale/vaporware' objection by clarifying the timeline and headline clarity, though the inherent low demand of unconfirmed patents remains a risk.",
+     "case_against_one_line": "Unconfirmed patent with no product launch date or confirmed release."
+    },
+    "survive_avg": 5.0,
+    "kills": 1
+   }
   }
  },
- "round": 1,
- "at": "2026-12-23T22:03:38+00:00",
- "secs": 333.4
+ "round": 2,
+ "at": "2026-12-23T22:10:17+00:00",
+ "secs": 226.3
 }
