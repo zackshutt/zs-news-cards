@@ -1,0 +1,51 @@
+{
+ "id": "1223-2158-e61b",
+ "subject": "PlayStation 5 DualSense controller",
+ "rounds": [
+  {
+   "round": 1,
+   "searched": 30,
+   "sources": {
+    "outlet": 1,
+    "commons": 29,
+    "brave_down": "402 CREDIT_EXHAUSTED"
+   },
+   "passed_gate": 5,
+   "scored": 5,
+   "best_score": 8.9,
+   "secs": 5.6,
+   "direction": "white DualSense controller held in hands or close up, thumb over the buttons, dark background",
+   "candidates": [
+    {
+     "file": "assets/req/1223-2158-e61b/r1a.jpg",
+     "score": 8.9,
+     "match": 9,
+     "scroll_stop": 8,
+     "clean": 10,
+     "has_people": false,
+     "note": "Shows a PS5 DualSense controller and console in sharp detail, but no hands are visible, contradicting the 'held in hands' direction.",
+     "source": "https://automaton-media.com/en/news/sony-files-patent-for-a-controller-system-that-predicts-your-input-before-a-button-is-fully-pressed/",
+     "url": "https://automaton-media.com/en/wp-content/uploads/2026/12/20261223-77232-header.jpg",
+     "via": "outlet",
+     "size": "1629x911"
+    },
+    {
+     "file": "assets/req/1223-2158-e61b/r1b.jpg",
+     "score": 5.1,
+     "match": 4,
+     "scroll_stop": 5,
+     "clean": 8,
+     "has_people": false,
+     "note": "Shows the correct white PS5 controller on a dark background, but it is a static top-down shot without hands or thumbs, failing the specific 'held in hands' direction.",
+     "source": "https://commons.wikimedia.org/wiki/File:KontrolerDualSense.jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/KontrolerDualSense.jpg/1920px-KontrolerDualSense.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "via": "commons",
+     "size": "1920x1440"
+    }
+   ]
+  }
+ ],
+ "round": 1,
+ "status": "answered",
+ "at": "2026-12-23T22:03:53+00:00"
+}
