@@ -1,0 +1,149 @@
+{
+ "id": "1223-2157-b4f5",
+ "rounds": {
+  "1": {
+   "1": {
+    "brain": {
+     "against": "It’s a recirculated Steam Replay data card with no villain or direct PC/money stake, and the “voted with our wallets” take confuses playtime with spending, inviting corrections and scroll-pasts.",
+     "other_risks": [
+      "Steam stat is already being recirculated by TweakTown/pro-gamer and a modest 2.6K Reddit thread, so tomorrow lacks velocity",
+      "11:30am is a weak slot for non-velocity industry data; hits perform better when already taking off elsewhere"
+     ],
+     "kill": 4,
+     "better_angle": "Lead with a named 2026 flop/$80 broken release versus a specific 8+ year old game, using a Steam Replay screenshot as the receipt and framing day-one buyers as losers, not a wallet vote."
+    },
+    "qwen": {
+     "against": "The narrative is stale and contradicts the audience's actual behavior: the top comments explicitly frame this as a 'win' for players voting with their wallets, not a villainous indictment of AAA, making the 'Steam vs AAA' saga angle feel forced and out of touch with the crowd's current sentiment.",
+     "other_risks": [
+      "The '10%' stat is a recirculation of a known trend (similar stats appeared in Dec 2 '83% never had 10 players') and lacks the shock value of a new leak or specific company failure.",
+      "The headline starts with 'Steam' but the story is about player behavior, not a Steam policy change, creating a mismatch that lowers click-through intent for users expecting a platform update."
+     ],
+     "kill": 7,
+     "better_angle": "Headline: 'We voted with our wallets: 2026's new games got just 10% of Steam playtime while 8-year-old titles dominated.' Take: 'The industry's $80 broken releases are losing to the classics we actually play.'"
+    }
+   },
+   "2": {
+    "brain": {
+     "against": "It’s a niche, industry price-rumor with no villain or readable receipt, already recirculated across PCGamer/WCCFtech/Eteknix, and the 1:10pm afternoon slot is barred for niche stories capped at demand 4.",
+     "other_risks": [
+      "The January hike is reported, not confirmed, so a “buy before it rises” take can mislead or age badly if AMD/partners delay or cancel it",
+      "Lisa Su’s past card performance doesn’t carry a generic GPU price-hike business story with no face, screenshot, or receipt in the card"
+     ],
+     "kill": 7,
+     "better_angle": "Lead with a specific RX 9000 card and a screenshot of today’s price versus the rumored January hike: “RX 9070 XT still $X before the January price hike—buy now”"
+    },
+    "qwen": {
+     "against": "This is pure industry noise with no villain and no immediate action, violating the 'no business news without a villain' rule and failing the niche cap because it targets only PC builders waiting for a specific January hike rather than the mass audience.",
+     "other_risks": [
+      "The story is stale recirculation; the 'delay' was already widely reported, making it a 'yesterday's news' card that will score low on velocity.",
+      "The take 'So the sale is the good news' is weak and passive, failing to trigger the tribal anger needed for high engagement on Facebook."
+     ],
+     "kill": 8,
+     "better_angle": ""
+    }
+   },
+   "3": {
+    "brain": {
+     "against": "It’s unverifiable insider industry commentary with no receipt, screenshot, hardware, or direct PC/gamer stake, so it reads as business news and won’t drive the reactions/shares Facebook pays for.",
+     "other_risks": [
+      "Cliff’s “vast majority he knows” claim is vague and already recirculated AI discourse, easy to dismiss as old insider baseball",
+      "Top comment splits the crowd—some accept AI for code—so the anti-AI take may not unite reactions"
+     ],
+     "kill": 6,
+     "better_angle": "Drop Cliff and lead with a named game/Steam asset that has an AI-slop screenshot or disclosure failure; headline starts with the game/studio or a quote, caption no question, and make the take pro-disclosure."
+    },
+    "qwen": {
+     "against": "Cliff Bleszinski is a legacy figure with zero current relevance to the PC gaming community, making this a 'niche audience' story that fails the tribal demand test and will likely flop like the previous Roblox and Xerox flops.",
+     "other_risks": [
+      "The 'AI in games' saga is stale; the audience is fatigued by repetitive 'AI is bad' or 'AI is good' takes without a specific, actionable villain or immediate financial stake.",
+      "The headline relies on a quote rather than a named, active company or product, reducing the 'direct stakes' score and making it feel like industry gossip rather than gamer news."
+     ],
+     "kill": 8,
+     "better_angle": ""
+    }
+   },
+   "4": {
+    "brain": {
+     "against": "It is a single-game DRM removal for a title already cracked in April, so the “gamer win” is stale (barn door already open), the audience is narrow (RE Requiem / anti-Denuvo), and yesterday’s demand-6 Sweeney card flopped at 0.13x — a niche story also cannot fill the 2:30pm afternoon slot under the NICHE CAP.",
+     "other_risks": [
+      "Top comment engagement is thin (137 / 55 upvotes), below the ~100 mass-audience tell; the take ignores the crowd’s actual Enigma-replacement worry.",
+      "Load-bearing fact rests on Steam-file spotting via two secondary outlets, not Capcom, so a quiet reversal or misread would embarrass the desk."
+     ],
+     "kill": 6,
+     "better_angle": "Lead with the viewer’s own PC: “Capcom just dropped Denuvo from RE Requiem — here’s which Resident Evil PC games still have it,” turning the removal into a running Capcom/Denuvo list saga with a readable receipt screenshot."
+    },
+    "qwen": {
+     "against": "The headline is factually false because 'Resident Evil Requiem' does not exist, making the card a hallucination that will immediately destroy credibility and trigger mockery rather than engagement.",
+     "other_risks": [
+      "The source links (DSOGaming, Beebom) likely refer to a different title (e.g., RE4 Remake, RE Village, or a mod), meaning the card misattributes the Denuvo removal to a non-existent game.",
+      "Even if the title were corrected, Denuvo removals are routine industry news with low tribal stakes unless tied to a specific villain quote or massive player backlash, which is absent here."
+     ],
+     "kill": 10,
+     "better_angle": ""
+    }
+   },
+   "5": {
+    "brain": {
+     "against": "It is an unconfirmed patent application with no shipping product, no villain quote, and no readable receipt—speculative industry news whose only cited engagement is 371 likes and 77 replies, so it will not move the velocity needle and burns a paid Facebook slot.",
+     "other_risks": [
+      "Sony patent stories recirc constantly and read as vaporware outrage, so the take risks mocking something that may never ship."
+     ],
+     "kill": 6,
+     "better_angle": "Drop unless Sony confirms a shipping controller; otherwise lead with a hands-on input-lag mod/receipt video or a confirmed PlayStation feature instead."
+    },
+    "qwen": {
+     "against": "The story is a stale patent recirculation that lacks a concrete product or release date, making it fail the 'direct stakes' requirement because gamers cannot act on or buy anything, resulting in low tribal engagement.",
+     "other_risks": [
+      "The 'AI in controller' angle is a known rumor thread that has already been exhausted in recent weeks, leading to audience fatigue rather than fresh outrage.",
+      "The take 'So if I miss, that's on Sony' is weak and passive; it doesn't offer a clear villain quote or a 'gamer win' moment, reducing the likelihood of high-velocity sharing."
+     ],
+     "kill": 7,
+     "better_angle": ""
+    }
+   },
+   "6": {
+    "brain": {
+     "against": "It’s a Brotato-specific Steam Workshop closure in a 1:10pm afternoon slot, which the Dec 7 niche cap forbids (one-game audience max 4, no afternoon), so a demand-5 card is almost certain to underperform the 60.9K baseline.",
+     "other_risks": [
+      "The take “One auto update and you’re cooked” overstates a closure to new Workshop submissions that reopens with developer approval, risking a misleading correction.",
+      "Reliance on one Kotaku/Reddit cycle with no readable receipt clip or known hardware face makes it look like recirculated niche business news rather than a gamer win/PSA."
+     ],
+     "kill": 7,
+     "better_angle": "If platform-wide Steam Workshop malware scanning is confirmed, lead with Valve/Valve quote and a Workshop-closure screenshot; otherwise keep it to Brotato players only and drop the “you’re cooked” alarmism."
+    },
+    "qwen": {
+     "against": "The story is already stale news (Kotuka link is from Dec 4, 2026) and the 'malware' angle is overblown for a niche indie title, resulting in low tribal engagement and high risk of looking like clickbait on a resolved issue.",
+     "other_risks": [
+      "The 'Steam malware' saga has been covered repeatedly; audience fatigue is likely given the 'already old' nature of the source.",
+      "Brotato is a niche indie game, not a mass-market AAA title, limiting the 'direct stakes' for the general PC gaming audience."
+     ],
+     "kill": 7,
+     "better_angle": ""
+    }
+   },
+   "7": {
+    "brain": {
+     "against": "It’s publisher/SEO business news with no direct gamer/PC stake, rests on a single Reddit thread, and sits in a 2:30pm afternoon slot that the niche cap bars from filling, so it will likely underperform the 60.9K card baseline.",
+     "other_risks": [
+      "The “deleted it” claim is single-source and may be stale/recirculated or unverifiable, risking a correction or embarrassment.",
+      "Reddit upvotes don’t transfer to FB gamers; the top comment is about AI/IP theft, not PC or gaming, so the take won’t trigger reactions."
+     ],
+     "kill": 6,
+     "better_angle": "Reframe as AI search scraping game guides/wikis and keeping traffic from PC gaming sites, with a screenshot of an AI answer hiding the source and a quote from a known gaming site; headline starts with the site/quote, no question."
+    },
+    "qwen": {
+     "against": "The story is stale business news with no direct hardware or gaming stake, and the 'deleted' claim is likely a standard site refresh or A/B test rather than a malicious cover-up, making the 'villain' angle feel forced and low-engagement.",
+     "other_risks": [
+      "The top Reddit comment is meta-humor about IP theft, not outrage at Google, indicating the audience sees this as abstract industry noise rather than a personal grievance.",
+      "The 'deleted' narrative is fragile; if the post was simply updated or moved, the card looks like clickbait, damaging Zack's credibility with a tech-savvy audience."
+     ],
+     "kill": 8,
+     "better_angle": ""
+    }
+   }
+  }
+ },
+ "round": 1,
+ "at": "2026-12-23T22:03:38+00:00",
+ "secs": 333.4
+}
