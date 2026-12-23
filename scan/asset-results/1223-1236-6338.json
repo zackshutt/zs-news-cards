@@ -1,0 +1,64 @@
+{
+ "id": "1223-1236-6338",
+ "subject": "Hollow Knight: Silksong",
+ "rounds": [
+  {
+   "round": 1,
+   "searched": 18,
+   "sources": {
+    "browser": 1,
+    "steam": 17,
+    "brave_down": "402 CREDIT_EXHAUSTED"
+   },
+   "passed_gate": 16,
+   "scored": 16,
+   "best_score": 9.2,
+   "secs": 70.0,
+   "direction": "Hornet large in frame, readable, needle in hand, or the Steelslayer teaser art; dark background",
+   "candidates": [
+    {
+     "file": "assets/req/1223-1236-6338/r1a.jpg",
+     "score": 9.2,
+     "match": 10,
+     "scroll_stop": 8,
+     "clean": 9,
+     "has_people": false,
+     "note": "Perfect subject match with Hornet and needle, but the UI elements in the top-left corner must be removed before use.",
+     "source": "https://store.steampowered.com/app/1030300/",
+     "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1030300/dae3a0798c6c59a433b46de8f5ec18b21ad97fcd/ss_dae3a0798c6c59a433b46de8f5ec18b21ad97fcd.1920x1080.jpg",
+     "via": "steam",
+     "size": "1920x1080"
+    },
+    {
+     "file": "assets/req/1223-1236-6338/r1b.jpg",
+     "score": 9.1,
+     "match": 10,
+     "scroll_stop": 9,
+     "clean": 7,
+     "has_people": false,
+     "note": "Perfect subject match with Hornet and the Steelslayer, but the visible UI elements in the top-left corner violate the 'no UI' constraint.",
+     "source": "https://store.steampowered.com/app/1030300/",
+     "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1030300/856e33e755a0b9a785c645d116036516ea08812b/ss_856e33e755a0b9a785c645d116036516ea08812b.1920x1080.jpg",
+     "via": "steam",
+     "size": "1920x1080"
+    },
+    {
+     "file": "assets/req/1223-1236-6338/r1c.jpg",
+     "score": 7.1,
+     "match": 8,
+     "scroll_stop": 7,
+     "clean": 5,
+     "has_people": false,
+     "note": "Shows the correct game and a large clear subject, but the UI elements (health, charm icons) are baked into the image and must be cropped out.",
+     "source": "https://store.steampowered.com/app/1030300/",
+     "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1030300/d907d0cc2b10b5ea4788b8d502cc27787d520c1d/ss_d907d0cc2b10b5ea4788b8d502cc27787d520c1d.1920x1080.jpg",
+     "via": "steam",
+     "size": "1920x1080"
+    }
+   ]
+  }
+ ],
+ "round": 1,
+ "status": "answered",
+ "at": "2026-12-23T12:39:16+00:00"
+}
