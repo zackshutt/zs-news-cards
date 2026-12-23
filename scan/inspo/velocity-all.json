@@ -1,11 +1,51 @@
 {
- "at": "2026-12-23T11:35:34+00:00",
+ "at": "2026-12-23T12:35:04+00:00",
  "health": [
-  "velocity-latest.json: stale, 429 min old",
-  "social-velocity.json: stale, 421 min old",
   "fb-public.json: post Sixteen 50 Plays: The requested Facebook post or reel was not found. [x-request-id: 9cc72ee1-669a-"
  ],
  "stories": [
+  {
+   "story": "Another new Hollow Knight Silksong expansion, Steelslayer, will arrive in 2027.\n\nIt will be free for players. https://t.co/zPJ3BvDWmG",
+   "sources": [
+    "reddit",
+    "x"
+   ],
+   "outlets": 2,
+   "x_bar": 13.2,
+   "posts": [
+    {
+     "source": "x",
+     "page": "@geoffkeighley",
+     "id": "x-2135631806322106526",
+     "text_head": "Another new Hollow Knight Silksong expansion, Steelslayer, will arrive in 2027.\n\nIt will be free for players. https://t.co/zPJ3BvDWmG",
+     "url": "https://x.com/geoffkeighley/status/2135631806322106526",
+     "link": "",
+     "eng": 18418,
+     "comments": 88,
+     "age_h": 5.6,
+     "gain_4h": 13248,
+     "page_median": null,
+     "vel_x": null,
+     "followers": 4032414,
+     "x_bar": 13.2
+    },
+    {
+     "source": "reddit",
+     "page": "r/gaming",
+     "id": "rd-1yrlceu",
+     "text_head": "Hollow Knight: Silksong’s Second Expansion Announced: ‘Steelslayer’",
+     "url": "https://www.reddit.com/r/gaming/comments/1yrlceu/hollow_knight_silksongs_second_expansion/",
+     "link": "",
+     "eng": 1901,
+     "comments": 78,
+     "age_h": 7.2,
+     "gain_4h": 1057,
+     "page_median": 10,
+     "vel_x": 100.7,
+     "x_bar": 1.1
+    }
+   ]
+  },
   {
    "story": "PlayStation Germany's attempt at a Christmas-themed tweet backfired after an angry fan ratioed the post, leading to its removal 😬 The tweet originally asked fans to remember the excitement of finding ",
    "sources": [
@@ -40,6 +80,41 @@
    ]
   },
   {
+   "story": "Clint Eastwood has died at age 96.",
+   "sources": [
+    "fb"
+   ],
+   "outlets": 1,
+   "x_bar": 8.1,
+   "posts": [
+    {
+     "source": "fb",
+     "page": "IGN",
+     "url": "https://www.facebook.com/ign/posts/pfbid02ocWoAiwu5zYh8C5SfTFGh1WefdB7wugBXBYvQB9QMsXWrEfaf3yRJLtCUPhwUySbl",
+     "text_head": "Clint Eastwood, the actor best known for",
+     "eng": 28759,
+     "prev_eng": 20687,
+     "new_since_last_read": false,
+     "gain": 8072,
+     "gain_4h": 4033,
+     "page_median": 539,
+     "vel_x": 7.5,
+     "hit": true,
+     "id": "417448b344",
+     "image_local": "file:///desk/fbimg/417448b344.jpg",
+     "qwen_card_worthy": false,
+     "qwen_reason": "Celebrity news, not PC hardware or tech.",
+     "tags": [
+      "celebrity",
+      "obituary"
+     ],
+     "story": "Clint Eastwood has died at age 96.",
+     "sensitive": "death",
+     "x_bar": 8.1
+    }
+   ]
+  },
+  {
    "story": "Someone has modded GTA 6 to let you play as Thomas, Jason and Lucia’s son. 😂 I don't think this is quite what Rockstar had in mind for the family! #gta6 #gtavi #grandtheftauto6",
    "sources": [
     "public"
@@ -69,6 +144,43 @@
      "page_median": null,
      "vel_x": null,
      "x_bar": 5.4
+    }
+   ]
+  },
+  {
+   "story": "xQc clones indie game 'Basement' with AI, sparking industry debate.",
+   "sources": [
+    "fb"
+   ],
+   "outlets": 1,
+   "x_bar": 5.2,
+   "posts": [
+    {
+     "source": "fb",
+     "page": "PC Gamer",
+     "url": "https://www.facebook.com/pcgamermagazine#img-981319986_1181343694429462_8684487890712",
+     "text_head": "xQc streams himself cloning someone else",
+     "eng": 7560,
+     "prev_eng": 2314,
+     "new_since_last_read": false,
+     "gain": 5246,
+     "gain_4h": 2621,
+     "page_median": 170,
+     "vel_x": 15.4,
+     "hit": true,
+     "id": "95c08bc7bc",
+     "image_local": "file:///desk/fbimg/95c08bc7bc.jpg",
+     "qwen_card_worthy": true,
+     "qwen_reason": "AI cloning games sparks debate on indie developer protection.",
+     "tags": [
+      "AI",
+      "Indie Games",
+      "xQc",
+      "News"
+     ],
+     "story": "xQc clones indie game 'Basement' with AI, sparking industry debate.",
+     "sensitive": "none",
+     "x_bar": 5.2
     }
    ]
   },
@@ -108,6 +220,31 @@
    ]
   },
   {
+   "story": "US court finds FBI violated domestic surveillance rules",
+   "sources": [
+    "reddit"
+   ],
+   "outlets": 1,
+   "x_bar": 3.1,
+   "posts": [
+    {
+     "source": "reddit",
+     "page": "r/technology",
+     "id": "rd-1yrj8oo",
+     "text_head": "US court finds FBI violated domestic surveillance rules",
+     "url": "https://www.reddit.com/r/technology/comments/1yrj8oo/us_court_finds_fbi_violated_domestic_surveillance/",
+     "link": "",
+     "eng": 7068,
+     "comments": 113,
+     "age_h": 9.1,
+     "gain_4h": 3096,
+     "page_median": 424,
+     "vel_x": 7.3,
+     "x_bar": 3.1
+    }
+   ]
+  },
+  {
    "story": "*BREAKING* The PS6 is going to have to WAIT 😬 Sony reckons the PS5 is selling so well it doesn't need a successor yet. Fans are already saying this could mean a long wait for next-gen and more years o",
    "sources": [
     "public"
@@ -143,6 +280,166 @@
    ]
   },
   {
+   "story": "Sony has started sending security warnings to all PS5 players following an ongoing account hacking scandal.\n\nThe company is asking players to use passkeys and check their account security settings\n\nPa",
+   "sources": [
+    "x"
+   ],
+   "outlets": 1,
+   "x_bar": 2.4,
+   "posts": [
+    {
+     "source": "x",
+     "page": "@Pirat_Nation",
+     "id": "x-2135692897815011812",
+     "text_head": "Sony has started sending security warnings to all PS5 players following an ongoing account hacking scandal.\n\nThe company is asking players to use passkeys and check their account security settings\n\nPa",
+     "url": "https://x.com/Pirat_Nation/status/2135692897815011812",
+     "link": "",
+     "eng": 927,
+     "comments": 55,
+     "age_h": 1.5,
+     "gain_4h": 2447,
+     "page_median": null,
+     "vel_x": null,
+     "followers": 384461,
+     "x_bar": 2.4
+    }
+   ]
+  },
+  {
+   "story": "Google admits AI search is making ‘far fewer people’ visit websites",
+   "sources": [
+    "reddit"
+   ],
+   "outlets": 1,
+   "x_bar": 2.2,
+   "posts": [
+    {
+     "source": "reddit",
+     "page": "r/technology",
+     "id": "rd-1yreyj8",
+     "text_head": "Google admits AI search is making ‘far fewer people’ visit websites",
+     "url": "https://www.reddit.com/r/technology/comments/1yreyj8/google_admits_ai_search_is_making_far_fewer/",
+     "link": "",
+     "eng": 7003,
+     "comments": 322,
+     "age_h": 12.7,
+     "gain_4h": 2206,
+     "page_median": 424,
+     "vel_x": 5.2,
+     "x_bar": 2.2
+    }
+   ]
+  },
+  {
+   "story": "Simon Helberg cameo in The Legend of Zelda movie trailer.",
+   "sources": [
+    "fb"
+   ],
+   "outlets": 1,
+   "x_bar": 2.0,
+   "posts": [
+    {
+     "source": "fb",
+     "page": "Kotaku",
+     "url": "https://www.facebook.com/kotaku#img-982245531_1522462129755393_3913173220715",
+     "text_head": "Everyone’s Favorite Part Of The Zelda Mo",
+     "eng": 3900,
+     "prev_eng": 1916,
+     "new_since_last_read": false,
+     "gain": 1984,
+     "gain_4h": 991,
+     "page_median": 9,
+     "vel_x": 110.1,
+     "hit": true,
+     "id": "5274cb2d0a",
+     "image_local": "file:///desk/fbimg/5274cb2d0a.jpg",
+     "qwen_card_worthy": false,
+     "qwen_reason": "Celebrity cameo news, not hardware or industry news.",
+     "tags": [
+      "Zelda Movie",
+      "Simon Helberg",
+      "Cameo"
+     ],
+     "story": "Simon Helberg cameo in The Legend of Zelda movie trailer.",
+     "sensitive": "none",
+     "x_bar": 2.0
+    }
+   ]
+  },
+  {
+   "story": "MrBeast challenges a subscriber to survive a six-star police chase in GTA 6 for $100 per second.",
+   "sources": [
+    "fb"
+   ],
+   "outlets": 1,
+   "x_bar": 1.8,
+   "posts": [
+    {
+     "source": "fb",
+     "page": "Meme Extreme",
+     "url": "https://www.facebook.com/memeextremeofficial/posts/pfbid02PshgiTN5Hqaw4F9e8kVvtMSdX4Ga6FgDEw85A2nHPXnEGnXDEYxSH4faMk9uDMjhl",
+     "text_head": "Surviving a six-star police chase in GTA",
+     "eng": 3008,
+     "prev_eng": 1158,
+     "new_since_last_read": false,
+     "gain": 1850,
+     "gain_4h": 924,
+     "page_median": 264.5,
+     "vel_x": 3.5,
+     "hit": true,
+     "id": "3a4ea18afa",
+     "image_local": "file:///desk/fbimg/3a4ea18afa.jpg",
+     "qwen_card_worthy": true,
+     "qwen_reason": "GTA 6 launch event with MrBeast sparks debate on gaming culture.",
+     "tags": [
+      "GTA 6",
+      "MrBeast",
+      "PC Gaming",
+      "News"
+     ],
+     "story": "MrBeast challenges a subscriber to survive a six-star police chase in GTA 6 for $100 per second.",
+     "sensitive": "none",
+     "x_bar": 1.8
+    }
+   ]
+  },
+  {
+   "story": "Drunken Goddess Reflux sells 3 million copies despite AI controversy.",
+   "sources": [
+    "fb"
+   ],
+   "outlets": 1,
+   "x_bar": 1.6,
+   "posts": [
+    {
+     "source": "fb",
+     "page": "PC Gamer",
+     "url": "https://www.facebook.com/pcgamermagazine#img-980962716_1485969663012954_7944226420871",
+     "text_head": "After cancelling its planned demo over A",
+     "eng": 1683,
+     "prev_eng": 123,
+     "new_since_last_read": false,
+     "gain": 1560,
+     "gain_4h": 779,
+     "page_median": 170,
+     "vel_x": 4.6,
+     "hit": true,
+     "id": "f2e225e299",
+     "image_local": "file:///desk/fbimg/f2e225e299.jpg",
+     "qwen_card_worthy": false,
+     "qwen_reason": "Game sales news, not hardware, pricing, or tech policy.",
+     "tags": [
+      "gaming",
+      "sales",
+      "drunken goddess"
+     ],
+     "story": "Drunken Goddess Reflux sells 3 million copies despite AI controversy.",
+     "sensitive": "none",
+     "x_bar": 1.6
+    }
+   ]
+  },
+  {
    "story": "A former PlayStation boss has expressed concerns about the future of gaming, saying that a world without physical discs would be depressing. His comments highlight the ongoing debate surrounding the i",
    "sources": [
     "public"
@@ -172,6 +469,183 @@
      "page_median": null,
      "vel_x": null,
      "x_bar": 1.5
+    }
+   ]
+  },
+  {
+   "story": "NVIDIA App Bug Seemingly Re-Indexes Thousands Of Screenshots At Startup, Causing High CPU Usage And Increased SSD Writes For 40 Minutes",
+   "sources": [
+    "reddit"
+   ],
+   "outlets": 1,
+   "x_bar": 1.4,
+   "posts": [
+    {
+     "source": "reddit",
+     "page": "r/pcmasterrace",
+     "id": "rd-1yrp1ra",
+     "text_head": "NVIDIA App Bug Seemingly Re-Indexes Thousands Of Screenshots At Startup, Causing High CPU Usage And Increased SSD Writes For 40 Minutes",
+     "url": "https://www.reddit.com/r/pcmasterrace/comments/1yrp1ra/nvidia_app_bug_seemingly_reindexes_thousands_of/",
+     "link": "",
+     "eng": 1180,
+     "comments": 86,
+     "age_h": 3.3,
+     "gain_4h": 1411,
+     "page_median": 202,
+     "vel_x": 7.0,
+     "x_bar": 1.4
+    }
+   ]
+  },
+  {
+   "story": "Sam Altman builds $30M compound with possible doomsday bunker",
+   "sources": [
+    "reddit"
+   ],
+   "outlets": 1,
+   "x_bar": 1.3,
+   "posts": [
+    {
+     "source": "reddit",
+     "page": "r/technology",
+     "id": "rd-1yrm7qu",
+     "text_head": "Sam Altman builds $30M compound with possible doomsday bunker",
+     "url": "https://www.reddit.com/r/technology/comments/1yrm7qu/sam_altman_builds_30m_compound_with_possible/",
+     "link": "",
+     "eng": 2068,
+     "comments": 306,
+     "age_h": 6.3,
+     "gain_4h": 1304,
+     "page_median": 424,
+     "vel_x": 3.1,
+     "x_bar": 1.3
+    }
+   ]
+  },
+  {
+   "story": "Epic admits \"we messed something up\" as Palworld is pulled from store 3 days after launch, canceling Fortnite crossover last minute in the process",
+   "sources": [
+    "reddit"
+   ],
+   "outlets": 1,
+   "x_bar": 1.3,
+   "posts": [
+    {
+     "source": "reddit",
+     "page": "r/pcmasterrace",
+     "id": "rd-1yrmamo",
+     "text_head": "Epic admits \"we messed something up\" as Palworld is pulled from store 3 days after launch, canceling Fortnite crossover last minute in the process",
+     "url": "https://www.reddit.com/r/pcmasterrace/comments/1yrmamo/epic_admits_we_messed_something_up_as_palworld_is/",
+     "link": "",
+     "eng": 2011,
+     "comments": 196,
+     "age_h": 6.3,
+     "gain_4h": 1284,
+     "page_median": 202,
+     "vel_x": 6.4,
+     "x_bar": 1.3
+    }
+   ]
+  },
+  {
+   "story": "PlatinumGames suspends development on Project G.G. https://t.co/yneSx3mliK https://t.co/U5BoeuJqlq",
+   "sources": [
+    "x"
+   ],
+   "outlets": 1,
+   "x_bar": 1.3,
+   "posts": [
+    {
+     "source": "x",
+     "page": "@Wario64",
+     "id": "x-2135619603586068772",
+     "text_head": "PlatinumGames suspends development on Project G.G. https://t.co/yneSx3mliK https://t.co/U5BoeuJqlq",
+     "url": "https://x.com/Wario64/status/2135619603586068772",
+     "link": "",
+     "eng": 2095,
+     "comments": 62,
+     "age_h": 6.4,
+     "gain_4h": 1316,
+     "page_median": null,
+     "vel_x": null,
+     "followers": 1687932,
+     "x_bar": 1.3
+    }
+   ]
+  },
+  {
+   "story": "My new Super Steam Machine!",
+   "sources": [
+    "reddit"
+   ],
+   "outlets": 1,
+   "x_bar": 1.2,
+   "posts": [
+    {
+     "source": "reddit",
+     "page": "r/pcmasterrace",
+     "id": "rd-1yrq9eh",
+     "text_head": "My new Super Steam Machine!",
+     "url": "https://www.reddit.com/r/pcmasterrace/comments/1yrq9eh/my_new_super_steam_machine/",
+     "link": "",
+     "eng": 592,
+     "comments": 43,
+     "age_h": 2.0,
+     "gain_4h": 1160,
+     "page_median": 202,
+     "vel_x": 5.7,
+     "x_bar": 1.2
+    }
+   ]
+  },
+  {
+   "story": "Popular ROM site Vimm’s Lair has been hacked, with game downloads replaced by malware\n\nAnyone who opened an infected file is advised to reinstall Windows and change their passwords https://t.co/LKcMiU",
+   "sources": [
+    "x"
+   ],
+   "outlets": 1,
+   "x_bar": 1.2,
+   "posts": [
+    {
+     "source": "x",
+     "page": "@Dexerto",
+     "id": "x-2135691907929940231",
+     "text_head": "Popular ROM site Vimm’s Lair has been hacked, with game downloads replaced by malware\n\nAnyone who opened an infected file is advised to reinstall Windows and change their passwords https://t.co/LKcMiU",
+     "url": "https://x.com/Dexerto/status/2135691907929940231",
+     "link": "",
+     "eng": 459,
+     "comments": 22,
+     "age_h": 1.6,
+     "gain_4h": 1161,
+     "page_median": null,
+     "vel_x": null,
+     "followers": 1458337,
+     "x_bar": 1.2
+    }
+   ]
+  },
+  {
+   "story": "I regret not buying one when i had the opportunity",
+   "sources": [
+    "reddit"
+   ],
+   "outlets": 1,
+   "x_bar": 1.0,
+   "posts": [
+    {
+     "source": "reddit",
+     "page": "r/pcmasterrace",
+     "id": "rd-1yrfsb9",
+     "text_head": "I regret not buying one when i had the opportunity",
+     "url": "https://www.reddit.com/r/pcmasterrace/comments/1yrfsb9/i_regret_not_buying_one_when_i_had_the_opportunity/",
+     "link": "",
+     "eng": 3154,
+     "comments": 592,
+     "age_h": 12.1,
+     "gain_4h": 1043,
+     "page_median": 202,
+     "vel_x": 5.2,
+     "x_bar": 1.0
     }
    ]
   }
