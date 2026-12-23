@@ -12,7 +12,7 @@ A source that is missing or stale is named in `health`; the others still count.
 import datetime as dt, json, os, re
 
 ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..", "scan", "inspo")
-BAR = {"fb": 500, "feed": 1000, "reddit": 1000, "x": 1000}
+BAR = {"fb": 500, "feed": 1000, "public": 1000, "reddit": 1000, "x": 1000}
 MAX_AGE_MIN = 90
 STOP = set("the a an of to in on for and is are be by with your you it this that from at as now just new has have was its "
            "after over his her their they will can not but all out more than who what when how why about into game games "
@@ -21,6 +21,14 @@ STOP = set("the a an of to in on for and is are be by with your you it this that
 
 def words(t):
     return {w for w in re.findall(r"[a-z0-9]+", (t or "").lower()) if w not in STOP and (len(w) > 2 or w.isdigit())}
+
+
+def same_post(h, posts):
+    """The same Facebook post found by the logged-in read and the no-login one: keep one."""
+    f = {"fb", "feed", "public"}
+    a = h["text_head"][:32].lower()
+    return h["source"] in f and len(a) >= 20 and any(
+        p["source"] in f and outlet(p["page"]) == outlet(h["page"]) and p["text_head"][:32].lower() == a for p in posts)
 
 
 def load(name, health):
@@ -56,7 +64,9 @@ def merge(docs):
     for h in sorted(hits, key=lambda h: -h["x_bar"]):
         w = words(h.get("story")) | words(h.get("text_head"))
         for g in groups:
-            if any(same_story(w, o) for o in g["words"]):
+            if any(same_story(w, o) for o in g["words"]) or same_post(h, g["posts"]):
+                if same_post(h, g["posts"]):
+                    break
                 g["posts"].append(h)
                 g["words"].append(w)
                 break
@@ -74,6 +84,8 @@ def merge(docs):
 def main():
     health = []
     docs = [load("velocity-latest.json", health), load("social-velocity.json", health)]
+    if os.path.exists(os.path.join(ROOT, "fb-public.json")):   # Dec 22: hourly no-login page read (fb_public.py)
+        docs.append(load("fb-public.json", health))
     stories = merge(docs)
     json.dump({"at": dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds"), "health": health, "stories": stories},
               open(os.path.join(ROOT, "velocity-all.json"), "w"), ensure_ascii=False, indent=1)
