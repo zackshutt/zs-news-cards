@@ -42,9 +42,27 @@
      "better_angle": ""
     }
    }
+  },
+  "2": {
+   "1": {
+    "brain": {
+     "verdict": "kill",
+     "survive": 3,
+     "why": "Claude reasserts the deadline and crowd mockery but never answers the core risk: a year-old promise with no new receipt could ship late and make Zack look premature.",
+     "case_against_one_line": "No new receipt; last-minute xAI release would make Zack premature."
+    },
+    "qwen": {
+     "verdict": "kill",
+     "survive": 3,
+     "why": "Claude fails to address the core risk that the story is stale and the 'failure' is a non-event, leaving the high-boredom factor unmitigated.",
+     "case_against_one_line": "Stale narrative, no new receipt, high scroll-past risk."
+    },
+    "survive_avg": 3.0,
+    "kills": 2
+   }
   }
  },
- "round": 1,
- "at": "2026-12-23T22:17:17+00:00",
- "secs": 646.4
+ "round": 2,
+ "at": "2026-12-23T22:26:15+00:00",
+ "secs": 56.6
 }
