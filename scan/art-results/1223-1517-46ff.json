@@ -1,0 +1,139 @@
+{
+ "id": "1223-1517-46ff",
+ "subject": "extremely muscular shiba inu dog character, proud",
+ "rounds": [
+  {
+   "round": 1,
+   "model": "z-image-turbo",
+   "format": "x",
+   "generated": 8,
+   "scored": 8,
+   "eligible": 8,
+   "best_score": 9.3,
+   "brain": "ok",
+   "advice": "Next round: tighten the crop to leave headline room at top and exaggerate the smirk/pose for more meme punch.",
+   "secs": 235.1,
+   "gen_secs": 207.6,
+   "direction": "photorealistic, bodybuilder body with huge chest and arms, confident smirking shiba dog head, waist up, isolated on plain pure white background",
+   "concepts": [
+    "claude-1: Photorealistic waist-up portrait of an anthropomorphic shiba inu with an enormous bodybuilder physique, huge chest and arms covered in short tan and cream fur, confident proud smirk, both arms resting down in front, facing the  slightly turned right, studio lighting, isolated on a plain pure white background, cinematic photograph, shallow depth of field, dramatic lighting, high detail",
+    "claude-2: Photorealistic muscular shiba inu bodybuilder, dog head with a proud closed-mouth smile, gigantic shoulders and pecs in tan and cream fur, standing upright, cropped at the waist, centered, seamless pure white studio background, cinematic photograph, shallow depth of field, dramatic lighting, high detail"
+   ],
+   "all": [
+    {
+     "n": 1,
+     "score": 9.3,
+     "concept": "claude-1",
+     "note": "Perfect muscular Shiba Inu character with excellent white space, but the chest nipples are a slight anatomical oddity.",
+     "face": false
+    },
+    {
+     "n": 2,
+     "score": 8.7,
+     "concept": "claude-2",
+     "note": "The dog is muscular but lacks the extreme bodybuilder definition requested, and the paws appear slightly melted.",
+     "face": false
+    },
+    {
+     "n": 3,
+     "score": 9.2,
+     "concept": "claude-1",
+     "note": "Perfect muscular shiba concept with clean white background, but slight anatomical oddities in the chest area.",
+     "face": false
+    },
+    {
+     "n": 4,
+     "score": 9.3,
+     "concept": "claude-2",
+     "note": "Perfect muscular Shiba Inu with clean white background, but the paws are slightly fused and lack distinct toes.",
+     "face": false
+    },
+    {
+     "n": 5,
+     "score": 9.3,
+     "concept": "claude-1",
+     "note": "Perfect muscular Shiba Inu with clean white background, but the anthropomorphic anatomy (nipples on chest) is a slight AI tell.",
+     "face": false
+    },
+    {
+     "n": 6,
+     "score": 9.3,
+     "concept": "claude-2",
+     "note": "Perfect muscular Shiba Inu with excellent white space, though the fur texture is slightly too smooth for pure photorealism.",
+     "face": false
+    },
+    {
+     "n": 7,
+     "score": 9.3,
+     "concept": "claude-1",
+     "note": "Perfect muscular shiba character with clean white background, but minor AI texture smoothing on the fur.",
+     "face": false
+    },
+    {
+     "n": 8,
+     "score": 9.2,
+     "concept": "claude-2",
+     "note": "Perfect muscular shiba concept with clean white background, though the paws have minor AI artifacts.",
+     "face": false
+    }
+   ],
+   "sheet": "assets/art/1223-1517-46ff/r1-sheet.jpg",
+   "candidates": [
+    {
+     "file": "assets/art/1223-1517-46ff/r1a.jpg",
+     "rank": 1,
+     "score": 9.3,
+     "match": 10,
+     "scroll_stop": 9,
+     "clean": 9,
+     "headline_room": 8,
+     "note": "Perfect muscular Shiba Inu character with excellent white space, but the chest nipples are a slight anatomical oddity.",
+     "brain_why": "waist-up, pure white, huge chest/arms and a confident smirk reads instantly at phone size",
+     "concept": "claude-1",
+     "prompt": "Photorealistic waist-up portrait of an anthropomorphic shiba inu with an enormous bodybuilder physique, huge chest and arms covered in short tan and cream fur, confident proud smirk, both arms resting down in front, facing the  slightly turned right, studio lighting, isolated on a plain pure white background, cinematic photograph, shallow depth of field, dramatic lighting, high detail",
+     "seed": 6978516,
+     "option": 1,
+     "source": "ai:z-image-turbo",
+     "size": "1216x1216"
+    },
+    {
+     "file": "assets/art/1223-1517-46ff/r1b.jpg",
+     "rank": 2,
+     "score": 9.3,
+     "match": 10,
+     "scroll_stop": 9,
+     "clean": 9,
+     "headline_room": 8,
+     "note": "Perfect muscular Shiba Inu with clean white background, but the anthropomorphic anatomy (nipples on chest) is a slight AI tell.",
+     "brain_why": "clean waist-up white isolation with strong pec definition and a proud side glance",
+     "concept": "claude-1",
+     "prompt": "Photorealistic waist-up portrait of an anthropomorphic shiba inu with an enormous bodybuilder physique, huge chest and arms covered in short tan and cream fur, confident proud smirk, both arms resting down in front, facing the  slightly turned right, studio lighting, isolated on a plain pure white background, cinematic photograph, shallow depth of field, dramatic lighting, high detail",
+     "seed": 6994354,
+     "option": 5,
+     "source": "ai:z-image-turbo",
+     "size": "1216x1216"
+    },
+    {
+     "file": "assets/art/1223-1517-46ff/r1c.jpg",
+     "rank": 3,
+     "score": 9.3,
+     "match": 10,
+     "scroll_stop": 9,
+     "clean": 9,
+     "headline_room": 8,
+     "note": "Perfect muscular shiba character with clean white background, but minor AI texture smoothing on the fur.",
+     "brain_why": "dramatic lighting and smirking upward pose add meme drama while staying waist-up on white",
+     "concept": "claude-1",
+     "prompt": "Photorealistic waist-up portrait of an anthropomorphic shiba inu with an enormous bodybuilder physique, huge chest and arms covered in short tan and cream fur, confident proud smirk, both arms resting down in front, facing the  slightly turned right, studio lighting, isolated on a plain pure white background, cinematic photograph, shallow depth of field, dramatic lighting, high detail",
+     "seed": 7002273,
+     "option": 7,
+     "source": "ai:z-image-turbo",
+     "size": "1216x1216"
+    }
+   ]
+  }
+ ],
+ "round": 1,
+ "status": "answered",
+ "at": "2026-12-23T15:22:21+00:00"
+}
