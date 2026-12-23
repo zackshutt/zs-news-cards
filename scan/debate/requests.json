@@ -2531,6 +2531,81 @@
      "platform": "fb"
     }
    ]
+  },
+  {
+   "id": "1223-2206-43e4",
+   "round": 1,
+   "status": "open",
+   "created": "2026-12-23T22:06:02+00:00",
+   "dials": "# Daily dials for Wed Dec 23, 2026 (from the 3:17am review, written ~3:50am)\n\nVoyager scoreboard on time (pull 10:22Z, perfdesk matched). Card baseline 60.9K views (FB photo posts 48h-10.5d, n=30), down from 69.9K yesterday, so x values run higher than in yesterday's note. 28-day card $ median $8.27 (perfdesk, n=121). Dec 22 cards are 6-22h old, called early. Dec 21 day cards graded at 37-40h.\n\n## Yesterday in 3 lines\n- FB Tue Dec 22: 8 cards of 10 + 9 videos/clips. Cards $241.39 / 1.84M so far, the best card day since Dec 16 ($282). Videos $59.34 (Windows DIES LF $31.18 at 19h).\n- Two velocity cards made 76% of the card money: Meta pirated books $126.52 / 826K at 22h (13.6x) and PlayStation Santa Snake $57.52 / 482K at 9h (7.9x). Then Nvidia A30X + $5 Pico 292K / $32.38 at 13h (4.8x) and lab #39 xQc 166.8K / $14.44 at 6h (2.7x; #35 had 75.8K and #38 had 9.9K at about that age).\n- Losers, early: Sweeney AI ban 0.13x (lab score 6, gate 10), YouTube layout 0.26x, NoExcuse 6X mod 0.37x, PS5 Windows 11 0.44x. X: 4 posts, 1 of 3 non-video, 17.6K impressions.\n\n## Lean into (max 5, each with the evidence)\n1. Posts already taking off elsewhere, remade close and fast. Velocity cards: Amazon empty box $48.43 final, Meta 13.6x and Santa Snake 7.9x early. 3 for 3. Yesterday's two are both past 5K reactions, against 12 such cards in the 44 days before. A real hit goes out now, even in the evening: Santa Snake went live at 6:34pm.\n2. Big company caught doing what it punishes everyone else ",
+   "candidates": [
+    {
+     "n": 1,
+     "platform": "fb",
+     "slot": "11:30am",
+     "headline": "Elon Musk promised a \"great AI-generated game\" by the end of this year. He has a week left",
+     "story": "On October 6, 2025 Musk posted that xAI's game studio 'will release a great AI-generated game before the end of next year.' That deadline is December 31, 2026. PC Gamer asked today where it is; nothing has been released.",
+     "take": "It's right behind the Mars trip.",
+     "crowd": "Mocking: he promised, he didn't deliver, same as his other deadlines",
+     "top_comments": [
+      "(PC Gamer X post, 630 likes) replies: 'Elon made a claim, he failed to deliver, and a media outlet reported on it'",
+      "'It's right behind the Cybercabs and the Mission to Mars he's holding out of frame'"
+     ],
+     "sources": [
+      "https://www.pcgamer.com/software/ai/elon-musk-said-hed-produce-a-great-ai-generated-game-by-the-end-of-this-year-wheres-it-at/",
+      "https://www.nme.com/news/gaming-news/elon-musk-promises-to-release-great-ai-game-by-end-of-2026-3897708",
+      "https://en.3dmgame.com/news/14441"
+     ],
+     "demand": 6,
+     "saga": "AI in games",
+     "claude_case_for": "One of the most famous faces alive, his own dated words as the receipt, a deadline landing in 7 days, and gamers who already hate AI games. Exec-quote cards on AI are our best type (Altman RAM 913K and 991K, Musk RAM 98K).",
+     "age_h": 26,
+     "tags": {
+      "archetype": "villain-quote",
+      "stakes": "indirect",
+      "topic": "ai-in-games",
+      "subject_type": "face-known",
+      "emotion": "mockery"
+     },
+     "lab_score": 5,
+     "lab_miss": [
+      "L4"
+     ],
+     "inspo": "Gizmodo Jensen naughty-list (255x): tight exec face, one-line accusation in the bottom band"
+    },
+    {
+     "n": 2,
+     "platform": "fb",
+     "slot": "1:10pm",
+     "headline": "Oxford researcher says YouTube's Skip button is what keeps you watching the ad",
+     "story": "Tamim Mobayed, an Oxford PhD candidate, wrote in Psychology Today that because the Skip button's timing varies, you keep staring at the ad waiting for it. The article doesn't prove YouTube does it on purpose.",
+     "take": "So that's why I know every mattress ad by heart.",
+     "crowd": "Everyone hovers over the button; plenty say use an ad blocker",
+     "top_comments": [
+      "(Dexerto X post, 3.3K likes) 'I already have my finger or mouse hovering over the skip ad spot so I can click it right away'"
+     ],
+     "sources": [
+      "https://www.dexerto.com/youtube/youtubes-skip-ad-button-could-actually-be-tricking-you-into-watching-commercials-3439021/",
+      "https://tech.yahoo.com/social-media/articles/expert-says-psychology-behind-youtube-004824550.html"
+     ],
+     "demand": 5,
+     "saga": "YouTube ads",
+     "claude_case_for": "Every reader did this today; 3.3K likes and 176 replies on Dexerto within hours.",
+     "age_h": 50,
+     "tags": {
+      "archetype": "company-vs-gamers",
+      "stakes": "direct",
+      "topic": "youtube",
+      "subject_type": "screenshot",
+      "emotion": "anger"
+     },
+     "lab_score": 4,
+     "lab_miss": [
+      "L4",
+      "L2"
+     ]
+    }
+   ]
   }
  ]
 }
