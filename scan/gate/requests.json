@@ -4634,6 +4634,21 @@
    "status": "open",
    "mode": "enforce",
    "created": "2026-12-23T22:22:46+00:00"
+  },
+  {
+   "id": "1224-0128-adf4",
+   "platform": "fb",
+   "card": "2026-12-23-lab-nvidia-screenshot-bug-fb.png",
+   "slug": "nvidia-screenshot-bug",
+   "headline": "NVIDIA APP BUG CAN HAMMER YOUR CPU AT STARTUP BECAUSE YOU TOOK ONE SCREENSHOT",
+   "take": "Trillion dollar company. Beaten by a screenshot.",
+   "story": "Broke in the last 36 hours, 8+ outlets, 3.7K on r/pcmasterrace: a bug in the Nvidia App already on gamers' own PCs makes the overlay re-scan every capture you have at the next boot after one screenshot, 30-40 minutes of high CPU on a PC with 27,000 captures. Next chapter of the Nvidia App hurting the PC you own. Face is Nvidia CEO Jensen Huang.",
+   "bg_source": "face-lib",
+   "lane": "nvidia-gpu",
+   "round": 1,
+   "status": "open",
+   "mode": "enforce",
+   "created": "2026-12-24T01:28:32+00:00"
   }
  ]
 }
