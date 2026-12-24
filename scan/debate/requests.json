@@ -2487,7 +2487,7 @@
   },
   {
    "id": "1224-2159-07f1",
-   "round": 1,
+   "round": 2,
    "status": "open",
    "created": "2026-12-24T21:59:31+00:00",
    "dials": "# Daily dials for Thu Dec 24, 2026 (from the 3:17am review, written ~3:50am)\n\nVoyager scoreboard on time (pull 10:22Z, perfdesk matched). Card baseline 59.0K views (FB photo posts 48h-10.5d, n=32). 28-day card $ median $7.73 (perfdesk, 36h+, n=126). Dec 23 cards are 6-22h old, called early. Dec 22 day cards graded at 37-46h.\n\n## Yesterday in 3 lines\n- FB Wed Dec 23: 9 cards of 10 + 5 videos/clips. Cards $612.00 / 4.94M so far, the best card day in our history (since Oct 14). Tue Dec 22 grew from $241 to $568.56 and is now second. Old record: $417 on Dec 3.\n- Three cards made 97% of it: SteamOS on an RTX 4060 $271.32 / 2.09M (35x), Zelda beats GTA 6 $160.58 / 996K (17x), MFG unlocker $159.93 / 1.65M (28x at 13h). Lab #40 is at 70.5K / $6.50 at 6h.\n- Losers, early: Silksong 0.08x, GTA Tomas 0.18x, Jensen letter 0.25x, volume scroll 0.34x. X: 6 posts, 4 of 3 non-video, 18.2K impressions.\n\n## Lean into (max 5, each with the evidence)\n1. COMMUNITY UNLOCKS on Nvidia hardware: somebody outside Nvidia makes the card do what Nvidia wouldn't. All 7 graded cards since Oct 26 beat 2x, including the $5 Pico at 21.6x / $164.16 (37h). SteamOS (35x) and MFG (28x) are the early follow-ups. Now a rule in fb-rules. Hunt r/nvidia, r/pcmasterrace, r/linux_gaming and GitHub for the next one.\n2. Posts already taking off elsewhere, but only when anyone gets it. Velocity cards this week: Santa Snake 31x / $222.91 at 33h, Meta 15x / $134.40 final, SteamOS and Zelda early. The two misses, Silksong and ",
@@ -2525,7 +2525,8 @@
       "emotion": "mockery"
      },
      "inspo": "Gizmodo Jensen naughty list 256x: one tight smirking exec face, one accusation in the bottom band, warm color field",
-     "platform": "fb"
+     "platform": "fb",
+     "rebuttal": "Not single source: Microsoft's own engineering blog says it, and Windows Latest independently opened the shipped app and found the VibePhotos files. It is not a niche utility, it is the default photo app on every Windows 11 PC. Fair point on the web app: the card will carry it. The crowd laughs rather than rages, and the take matches that."
     },
     {
      "n": 2,
@@ -2560,7 +2561,8 @@
       "emotion": "triumph"
      },
      "inspo": "TweakTown RTX 4060 SteamOS card: big angled GPU render fills two thirds, number headline under it",
-     "platform": "fb"
+     "platform": "fb",
+     "rebuttal": "Fair: no display output yet, and the Phoronix break is 79 hours old. 46 of 63 and 73 percent are the same number, so there is no conflict. Still, it is too old for tomorrow, so I would drop it."
     },
     {
      "n": 3,
@@ -2595,7 +2597,8 @@
       "emotion": "outrage"
      },
      "inspo": "TweakTown laptop with Windows 11 wallpaper: device centered, big white headline on black third",
-     "platform": "fb"
+     "platform": "fb",
+     "rebuttal": "Nothing to do today is a fair hit. But the confirmation is hours old, not recirculated: Microsoft had not said client Windows was getting it. Nearly every gaming PC has an NVMe drive, and the villain is specific, Microsoft shut off the same speedup users had already switched on."
     },
     {
      "n": 4,
@@ -2630,7 +2633,8 @@
       "emotion": "triumph"
      },
      "inspo": "none taking off",
-     "platform": "fb"
+     "platform": "fb",
+     "rebuttal": "Fair on trust. Unsigned exe and mixed crowd. I would not lead with it."
     },
     {
      "n": 5,
@@ -2662,7 +2666,8 @@
       "emotion": "outrage"
      },
      "inspo": "Gizmodo Jensen naughty list 256x: tight smirk, one accusation in the bottom band",
-     "platform": "fb"
+     "platform": "fb",
+     "rebuttal": "Agreed that it is data center only, and the gamer rent fear is a leap. Dropping it unless nothing else passes."
     },
     {
      "n": 6,
@@ -2696,7 +2701,8 @@
       "emotion": "awe"
      },
      "inspo": "Wccftech modded A30X card: hands holding the modded hardware on the top 60%, dark lower third",
-     "platform": "fb"
+     "platform": "fb",
+     "rebuttal": "GTA 6 is out (Nov 19 2026) so that objection is false. TechSpot and Windows Central ran it Dec 23, not mid December. The unfinished controls and one hour battery are fair and the card will not hide them. The mod is a real object people want and 3.3K liked it today."
     },
     {
      "n": 7,
@@ -2726,7 +2732,8 @@
       "emotion": "triumph"
      },
      "inspo": "none taking off",
-     "platform": "fb"
+     "platform": "fb",
+     "rebuttal": "Agreed, one monitor brand and a bricking risk. Weak."
     },
     {
      "n": 8,
@@ -2759,7 +2766,8 @@
       "emotion": "disgust"
      },
      "inspo": "none taking off",
-     "platform": "fb"
+     "platform": "fb",
+     "rebuttal": "Agreed, one buyer and an old card."
     },
     {
      "n": 9,
@@ -2789,7 +2797,8 @@
       "emotion": "outrage"
      },
      "inspo": "none taking off",
-     "platform": "fb"
+     "platform": "fb",
+     "rebuttal": "Fair, one customer and one outlet, and we ran a Corsair RAM card ten days ago. Holding it back."
     }
    ]
   }
