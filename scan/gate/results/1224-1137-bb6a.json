@@ -1,0 +1,39 @@
+{
+ "id": "1224-1137-bb6a",
+ "card": "2026-12-24-motion-blur-C-fb.png",
+ "round": 1,
+ "mode": "enforce",
+ "at": "2026-12-24T11:37:39+00:00",
+ "checks": {
+  "story": [
+   2,
+   "Gamers vs a hated setting gives mild tribal feel and direct stakes (it's a toggle on the viewer's own PC), but it's just a poll result—a random one-off/industry card, not a winning kind like villain quote, PSA/fix, or company vs gamers."
+  ],
+  "subject": [
+   0,
+   "The top photo area is a blurry full-frame Witcher 3 screenshot (motion blur added) that fills the frame and is unreadable in half a second; game key art/screenshot filling the whole frame scores 0."
+  ],
+  "receipt": [
+   1,
+   "The PC Gamer poll bar (Motion blur 80% vs Chromatic aberration 20%) is readable proof, but there's only one receipt clip and the ON toggle isn't evidence."
+  ],
+  "headline": [
+   1,
+   "Big and readable at phone size, but it's a safe summary opening with generic 'Gamers'—no famous name/quote in the first words and no villain or stakes framed up."
+  ],
+  "punch": [
+   2,
+   "High-contrast yellow on black with the toggle and poll is bright and scroll-stopping, comparable in vitality to the reference cards."
+  ]
+ },
+ "score": 4.0,
+ "verdict": "miss",
+ "one_line": "It's a readable poll card with no face, no take, and a blurry full-frame game screenshot, so it scrolls past instead of stopping the thumb.",
+ "fixes": [
+  "pick a stronger story",
+  "replace the blurry full-frame background with a known face or clear hardware/subject occupying about half the frame",
+  "add a second readable receipt clip (e.g., ~7,000 votes or a top comment saying 'I turn it off first') and rewrite the headline as a take with a quote/villain first"
+ ],
+ "refs": 7,
+ "secs": 153.2
+}
