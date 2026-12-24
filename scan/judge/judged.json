@@ -2590,5 +2590,150 @@
   "had_image": true,
   "judged": "2026-12-22",
   "ratio_at_judge": 2.52
+ },
+ "fb:656551117547269_122212616432913141": {
+  "subject": "face",
+  "face_person": "xQc",
+  "subject_fill": "50%",
+  "what_it_shows": "xQc looking down with headphones on the right, next to a highlighted quote card reading \"what if I stole this guy's game?\" with a dev-work versus AI-prototype time comparison",
+  "verdict": "hit",
+  "why": "It uses a known face at about half the frame with a direct, scroll-stopping quote receipt and a 1+ year versus ~20 min contrast that creates tribal indie-dev-versus-AI stakes, driving 1471 reactions and 98 shares at 4.59x median engagement.",
+  "design_points": [
+   "xQc's face fills roughly half the photo area on the right, matching the known-face rule for bangers",
+   "The yellow-highlighted quote acts as a readable one-second receipt that sells the accusation",
+   "The 1+ year versus ~20 min AI prototype contrast gives direct stakes without price data or nostalgia",
+   "The Zack Shutt comment bubble at the bottom adds a voice layer but is small and secondary"
+  ],
+  "one_change": null,
+  "had_image": true,
+  "judged": "2026-12-23",
+  "ratio_at_judge": 4.59
+ },
+ "fb:656551117547269_122212601174913141": {
+  "subject": "logo",
+  "face_person": null,
+  "subject_fill": "unverifiable (no image available)",
+  "what_it_shows": "PlayStation Germany holiday post asking fans which game they found under the Christmas tree, using official PlayStation art",
+  "verdict": "hit",
+  "why": "It is a clear hit with 21,303 reactions, 1,183 shares and 22,834 total engagement, about 60 times the 14-day median card. The Christmas fan-question story carries direct tribal stakes for PlayStation owners and the clean official art reads instantly at phone size, matching the banger pattern of a strong brand hook plus a moment people want to react to.",
+  "design_points": [
+   "Official PlayStation art gives a clean, recognizable brand mark that works at small phone size",
+   "Holiday timing and a fan-question caption drive high reaction and comment volume",
+   "No famous face or receipt is logged, so it won on brand and moment rather than the face-story pattern",
+   "Posted in the velocity lane on a morning-consistent schedule, matching the strong-card timing rule"
+  ],
+  "one_change": null,
+  "had_image": false,
+  "judged": "2026-12-23",
+  "ratio_at_judge": 60.01
+ },
+ "fb:656551117547269_122212409960913141": {
+  "subject": "face",
+  "face_person": "Jensen Huang",
+  "subject_fill": "50%",
+  "what_it_shows": "Jensen Huang's face on the right half next to a big Nvidia A30X CUDA core receipt (3,584 vs 7,168, unlocked with a $5 Pico 2), a small server-card inset, and a bold headline about doubling cores on an Nvidia server card.",
+  "verdict": "hit",
+  "why": "It follows the binding design rules: a known face at about half the photo area and a readable receipt with direct stakes (a $5 chip unlocking 7,168 cores). The modder-versus-Nvidia story has tribal, David-and-Goliath demand, which drove 3,398 reactions and 237 shares, 9.96x the median engagement.",
+  "design_points": [
+   "Jensen face fills roughly half the frame and reads in one glance, matching the face rule.",
+   "The 3,584 vs 7,168 core receipt is large, high-contrast, and the clearest number on the card.",
+   "The small hardware inset grounds the claim without crowding the face.",
+   "No question in the caption and the Zack quote capsule add voice without clutter."
+  ],
+  "one_change": null,
+  "had_image": true,
+  "judged": "2026-12-23",
+  "ratio_at_judge": 9.96
+ },
+ "fb:656551117547269_122212409972913141": {
+  "subject": "face",
+  "face_person": "Lisa Su",
+  "subject_fill": "35%",
+  "what_it_shows": "AMD CEO Lisa Su smiling on the right next to a modder-test receipt box claiming 6X frame gen at 287 FPS on an RX 7800 XT, with a big mod announcement headline and a Zack Shutt quote bubble below.",
+  "verdict": "below",
+  "why": "It scored 0.53x the median engagement (201 vs 380.5) because it uses a recognizable face but only fills about a third of the frame, well under the half-frame face standard of the bangers, and the story is a dry mod/frame-gen spec announcement rather than a tribal or direct-stakes conflict. The receipt is a modder's own test instead of a strong official or quoted receipt, so it lacks the gamers-vs-exec hook that drives the top cards.",
+  "design_points": [
+   "Lisa Su is a known face but occupies only about a third of the photo area, missing the half-frame face rule that the bangers follow.",
+   "The 6X / 287 FPS receipt is readable and high-contrast, but it is labeled as a modder's own test, which weakens its authority compared to an official or highlighted receipt.",
+   "The headline is an informational mod announcement with no tribal villain or stake, so it has low story demand despite avoiding a caption question.",
+   "The Zack Shutt quote bubble adds personality at the bottom but is small and does not carry the main take.",
+   "The AMD logo in the corner is clean branding but does not compensate for the weak face framing and soft story hook."
+  ],
+  "one_change": "Enlarge Lisa Su's face to about half the photo area and reframe the receipt as a damning AMD quote or gamers-versus-AMD conflict to create tribal stakes.",
+  "had_image": true,
+  "judged": "2026-12-23",
+  "ratio_at_judge": 0.53
+ },
+ "fb:656551117547269_122212409996913141": {
+  "subject": "face",
+  "face_person": "Tim Sweeney",
+  "subject_fill": "45%",
+  "what_it_shows": "Tim Sweeney speaking with the Epic Games logo, a highlighted terms receipt, and a large hypocrisy headline about banning AI training on Fortnite",
+  "verdict": "below",
+  "why": "It follows the known-face plus receipt pattern of the bangers, but at 0.56x median engagement it underperforms; the hypocrisy take is present yet the neutral face and setup-style caption do not land the stakes as hard as the top cards.",
+  "design_points": [
+   "Tim Sweeney face fills roughly the right half of the frame, matching the banger face rule",
+   "Highlighted terms receipt gives a scannable evidence clip",
+   "Big yellow and white headline states the hypocrisy take clearly",
+   "No strong emotional expression on the face and the caption setup may weaken the hook"
+  ],
+  "one_change": "Swap the neutral speaking shot for a tighter more expressive Sweeney reaction and lead the caption with the stakes instead of a setup clause",
+  "had_image": true,
+  "judged": "2026-12-23",
+  "ratio_at_judge": 0.56
+ },
+ "fb:656551117547269_122212518734913141": {
+  "subject": "hardware",
+  "face_person": null,
+  "subject_fill": "45%",
+  "what_it_shows": "A PS5 console on the right with overlay cards claiming Windows 11 Pro and CoD: World at War at 1440p, plus a small Zack Shutt circle and quote bubble at the bottom.",
+  "verdict": "below",
+  "why": "Engagement is 258 versus the 380.5 median, or 0.68x, placing it in the below band and confirming hit=False. It relies on a hardware subject and small face circle instead of the known-face-at-half-frame pattern used by the bangers, and it lacks a real receipt clip of Windows actually running on the PS5, so the jailbreak story feels abstract rather than tribal.",
+  "design_points": [
+   "The PS5 hardware fills only part of the frame and is not a recognizable face, missing the face-driven banger formula.",
+   "Zack appears as a tiny bottom-left circle rather than a large subject, so his face does not carry the take.",
+   "The Windows 11 Pro and CoD cards are graphic overlays, not a photo receipt proving the mod works.",
+   "The layout is busy with multiple text boxes that compete for the one-second scroll read."
+  ],
+  "one_change": "Swap the small Zack circle and overlay cards for a large recognizable face or a real photo of Windows 11 booting on the PS5 at about half the frame to match the banger design pattern.",
+  "had_image": true,
+  "judged": "2026-12-23",
+  "ratio_at_judge": 0.68
+ },
+ "fb:656551117547269_122212490534913141": {
+  "subject": "face",
+  "face_person": "Sundar Pichai",
+  "subject_fill": "50%",
+  "what_it_shows": "Sundar Pichai smiling beside a YouTube mobile menu with the You tab highlighted and a r/YouTube top-post receipt reading STOP CHANGING THE UI",
+  "verdict": "miss",
+  "why": "The card follows the banger formula of a known face at about half the frame plus a UI receipt, but the story is a mild layout complaint with no tribal stakes and Pichai is smiling instead of looking annoyed, so the emotion does not match the stop-changing-the-UI take; at 141 engagement versus a 380.5 median, or 0.37x, it falls below the miss threshold.",
+  "design_points": [
+   "Sundar Pichai face fills about half the photo area, matching the known-face rule",
+   "YouTube UI receipt with highlighted You tab and r/YouTube top-post clip gives concrete evidence",
+   "Yellow all-caps headline on black is high-contrast and readable",
+   "Pichai is smiling, which clashes with the angry stop-changing-the-UI take"
+  ],
+  "one_change": "Replace the smiling Pichai photo with a serious or annoyed expression so the face mood matches the bad-news UI take",
+  "had_image": true,
+  "judged": "2026-12-23",
+  "ratio_at_judge": 0.37
+ },
+ "fb:656551117547269_122212447658913141": {
+  "subject": "face",
+  "face_person": "Mark Zuckerberg",
+  "subject_fill": "45%",
+  "what_it_shows": "Zuckerberg's face on the right next to a court-filing receipt card showing 333 TiB pirated and 82 TiB seeded, with Zack's \"Still a leecher\" quote at the bottom.",
+  "verdict": "hit",
+  "why": "It cleared the hit bar with 5,732 reactions and 1,356 shares because it follows the banger formula: a known exec face at about half the frame, a concrete receipt with big highlighted numbers, and a tribal anti-corporate take. The direct stakes and memorable zinger drove reactions and shares far above the 380.5 engagement median.",
+  "design_points": [
+   "Zuckerberg fills roughly half the photo area and reads in one glance.",
+   "The 333 TiB / 82 TiB receipt uses high-contrast yellow and red blocks that pop on the dark background.",
+   "The Zack quote avatar adds a personality hook and gives the card a clear voice.",
+   "The headline keeps the story direct with no question in the caption."
+  ],
+  "one_change": null,
+  "had_image": true,
+  "judged": "2026-12-23",
+  "ratio_at_judge": 20.31
  }
 }
