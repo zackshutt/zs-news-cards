@@ -1,0 +1,189 @@
+{
+ "id": "1224-2159-07f1",
+ "rounds": {
+  "1": {
+   "1": {
+    "brain": {
+     "against": "For a gamer/PC-builder desk the load-bearing hook is a general Windows consumer utility (the Photos app), not gaming hardware or a game, so direct stakes and tribal reaction are weak; the \"AI wrote it\" claim rests on one Microsoft engineering blog and the story has already been recirculated by Windows Latest/TechSpot and discussed on r/pcmasterrace/X, making it stale by tomorrow's 11:30am slot.",
+     "other_risks": [
+      "Single-source \"AI agents wrote it\" claim is easily nuanced or walked back by Microsoft, which could embarrass Zack",
+      "The top comment already identifies the real anger—WebView2 web app replacing native WinUI—which Claude's \"VibePhotos\" joke buries instead of leading with"
+     ],
+     "kill": 5,
+     "better_angle": "Lead with the betrayal, not the joke: Microsoft replaced the native Windows Photos app on every gaming PC with an AI-written WebView2 web app that keeps reintroducing bugs — headline: \"Your new gaming PC's Photos app is now an AI-written web app, and Microsoft admits it keeps breaking itself.\""
+    },
+    "qwen": {
+     "against": "The story is already stale by tomorrow morning because Windows Latest published the core 'VibePhotos' leak on Dec 24, meaning the Facebook card will be a day late to a story that has already peaked in engagement.",
+     "other_risks": [
+      "The 'VibePhotos' filename is a minor detail that doesn't change the user experience, making the 'direct stakes' score low despite the high tribal anger.",
+      "The take 'At least they're honest' is weak; the crowd prefers outrage over amusement, and the top comments show the engagement is already capped by the initial shock."
+     ],
+     "kill": 7,
+     "better_angle": "Drop the 'VibePhotos' angle entirely; pivot to the WebView2 dependency as a 'Microsoft is making Windows slower' story, which has higher direct stakes for performance-focused gamers."
+    }
+   },
+   "2": {
+    "brain": {
+     "against": "The load-bearing win is a single-source Linux compute benchmark (Phoronix says 46/63 while VideoCardz says 73) on a driver that still cannot output video and depends on Nvidia’s own CUDA, making it niche technical recirc with no direct gamer stakes in a morning slot.",
+     "other_risks": [
+      "Top comments mock the no-display limitation, undercutting the \"beat Nvidia\" take",
+      "The 46 vs 73 test-count conflict makes the headline easy to fact-check and embarrass"
+     ],
+     "kill": 7,
+     "better_angle": "Lead with the irony/limitation: it beat Nvidia in compute but still can’t show a picture and runs on Nvidia’s CUDA—or hold until there’s a hands-on Windows/gaming install receipt."
+    },
+    "qwen": {
+     "against": "The story is functionally broken because the driver 'could not output to a monitor yet,' making the performance claims irrelevant to the core gamer audience who need a working display, turning the 'win' into a technical curiosity rather than a usable product.",
+     "other_risks": [
+      "The 'AI help' and 'Rust' angles are already saturated in the community; without a tangible result (like a working game or desktop), the novelty has worn off and it reads as abstract dev news.",
+      "The headline claims it beat Nvidia in 46/63 tests, but the source title says 73/RTX 4080 compute tests; this discrepancy creates immediate credibility issues for a 'fast desk reader' persona that prides itself on accuracy."
+     ],
+     "kill": 7,
+     "better_angle": ""
+    }
+   },
+   "3": {
+    "brain": {
+     "against": "The load-bearing news is that a blocked registry trick from months ago will become official sometime in early 2027—there's nothing for a viewer to do today, no immediate PC or money stake, and the top comments show cynical fatigue rather than the outrage or excitement that drives Facebook engagement.",
+     "other_risks": [
+      "Recirc of Dec-2025 / March-2026 old news led by one outlet and posted on Christmas Eve when the audience is offline",
+      "Mass hardware but abstract driver detail; scrollers won't stop for a performance promise they can't actually use"
+     ],
+     "kill": 6,
+     "better_angle": "Lead with the still-working workaround: \"Microsoft blocked your SSD speed trick—here's the registry fix that still works now\" with a screenshot of the trick and a how-to, turning a future promise into an immediate PSA/fix."
+    },
+    "qwen": {
+     "against": "The story is a 'business/industry' update with no immediate actionable fix or villain quote, failing the 'winning kind' rule because the 'hack' is already dead and the 'fix' is months away, making it a passive news item rather than an active community unlock.",
+     "other_risks": [
+      "The 'villain' (Microsoft) is abstract here; the registry hack is gone, so the audience feels powerless rather than empowered, leading to low engagement.",
+      "The top comments show confusion rather than tribal outrage, indicating the 'users-had-it-first' twist is lost on the general PC builder audience who just want their drives to work now."
+     ],
+     "kill": 7,
+     "better_angle": ""
+    }
+   },
+   "4": {
+    "brain": {
+     "against": "It is a niche Windows-shell tool with a tiny, skeptical audience (top comments only 18/12/5 upvotes, under the ~100 crowd floor), an unsigned-exe \"try on a spare PC\" warning that kills trust, and unverified single-source 87%/185x claims, so under the niche cap it scores at most 4 and cannot fill the 2:30pm afternoon slot.",
+     "other_risks": [
+      "The take attacks Microsoft while the top comments urge Linux or distrust the unsigned exe, so it is not clearly on the crowd's side; WCCFTech + GitHub is a single-source recirc with no independent verification of the RAM/search numbers."
+     ],
+     "kill": 7,
+     "better_angle": "Reframe as a PSA/security warning: unsigned shell replacement disables Windows Search—do not install on your main gaming PC, test on a spare rig first."
+    },
+    "qwen": {
+     "against": "The story is a stale recirculation of a WCCFTech article that failed to gain traction when it first broke, meaning the 'villain' angle is exhausted and the audience has already seen the 'Microsoft is bloated' narrative without engagement.",
+     "other_risks": [
+      "The 'unsigned executable' warning in the source material triggers the 'trust/security' niche filter, which the Dec 6 review explicitly penalizes as a flop driver for general gaming audiences.",
+      "The top comments are purely tribal Linux vs Windows arguments with no actionable 'win' or hardware-specific hook, making it a low-value engagement trap that costs money per impression."
+     ],
+     "kill": 8,
+     "better_angle": ""
+    }
+   },
+   "5": {
+    "brain": {
+     "against": "The story’s own fact is about data-center chips, not GeForce, so the “you know what’s next” gaming-rent take is speculative slippery-slope editorializing on industry/business news with no direct stake to the viewer’s own PC — exactly the kind of misleading, already-recirculated CEO quote that reads as a dud to gamers.",
+     "other_risks": [
+      "Single-source podcast recirculated by i10x.ai and a crypto-adjacent tokenpost site, two days old and already topped on r/pcmasterrace with the same anti-rent comments, so there’s nothing new to add.",
+      "If read as applying to GeForce gamers, it misleads and could embarrass Zack when Nvidia clarifies it’s data-center only; business/price-with-no-villain and possibly niche-audience rules cap it and bar an afternoon slot."
+     ],
+     "kill": 7,
+     "better_angle": "Drop the CEO quote and hunt r/nvidia, r/pcmasterrace, r/linux_gaming and GitHub for a real hands-on Nvidia hardware mod/unlock where someone outside Nvidia makes a GeForce card do what Nvidia wouldn’t — that community-unlock angle has beaten 2x on all seven graded cards since Oct 26."
+    },
+    "qwen": {
+     "against": "The story is a stale business analysis of data center infrastructure that misapplies a 'rental' model to consumer hardware, ignoring that GeForce GPUs are sold as perpetual licenses with no subscription component, making the 'renting games' fear factually baseless and likely to trigger 'clickbait' backlash rather than engagement.",
+     "other_risks": [
+      "The top comments are already framing this as 'Nvidia desperation' and 'giving up PC gaming,' which signals audience fatigue with the 'you will own nothing' narrative rather than fresh outrage.",
+      "The sources are niche crypto/finance blogs (i10x, TokenPost) rather than major tech outlets, reducing the 'breaking news' credibility needed for a high-value slot."
+     ],
+     "kill": 7,
+     "better_angle": ""
+    }
+   },
+   "6": {
+    "brain": {
+     "against": "The load-bearing \"handheld plays GTA 6\" hook is undercut by its own caveats—controls unfinished, requires a wireless controller, ~1-hour battery—so scrollers see an unfinished one-off prototype with no payoff and no direct stakes, not a shareable community unlock or fix.",
+     "other_risks": [
+      "Already circulating on X, TechSpot and Windows Central today, so tomorrow's 2:30pm FB slot risks feeling like stale recirc rather than a fresh discovery",
+      "Subject is a private Redditor with no known face and the hardware is a cut-down console, so the card lacks the named-face/real-screenshot anchor that drives the top-performing mod cards"
+     ],
+     "kill": 4,
+     "better_angle": "Lead with the modder's name and the real screenshot as a community unlock on Xbox hardware: \"wewillmakeitnow crammed an Xbox Series S into a 7-inch handheld—Microsoft should hire him,\" dropping the shaky GTA-6-playing claim."
+    },
+    "qwen": {
+     "against": "The story is factually stale (TechSpot published the mod in mid-December, making it over two weeks old) and the 'GTA 6' hook is a lie—the game is not released, so the modder is playing a placeholder or a heavily modified existing title, which will trigger immediate, hostile correction in the comments rather than engagement.",
+     "other_risks": [
+      "The 'Microsoft should hire him' take is weak because the modder is an independent hobbyist, not a Microsoft employee, and the hardware is a Series S (a lower-tier device), making the 'hiring' angle feel like clickbait rather than industry news.",
+      "The 'one hour battery' detail is a negative that reduces the 'cool factor' for the average viewer who just wants to see a cool mod, turning the story into a 'look at this impractical thing' rather than a 'look at this amazing thing'."
+     ],
+     "kill": 8,
+     "better_angle": "Headline: 'Modder turns Xbox Series S into a handheld, but the battery life is a joke.' Take: 'This is the coolest thing I've seen all week, but I'd never actually use it.' This leans into the 'delightful but impractical' niche that performs well for hardware mods without the false GTA 6 claim."
+    }
+   },
+   "7": {
+    "brain": {
+     "against": "It’s a single-source, specific-Gigabyte-OLED firmware-byte hack placed in an afternoon slot, so the niche cap (≤4, no afternoon) and thin receipt make it likely to underperform while encouraging risky monitor flashing.",
+     "other_risks": [
+      "Wccftech-only sourcing with Tom’s Hardware bricking/burn-in warnings could mislead or age badly if the one-byte claim is wrong or oversimplified",
+      "No named face, real screenshot, or readable receipt clip; headline doesn’t open with a name or quote, and forced dimming is a narrow monitor-owner pain rather than mass PC/gamer stakes"
+     ],
+     "kill": 6,
+     "better_angle": "Use a verified community firmware fix with a named monitor, before/after screenshot, and a clear warning box: “Gigabyte OLED dimming killed by one byte—here’s the receipt and the bricking risk.”"
+    },
+    "qwen": {
+     "against": "The story is a one-off hardware mod with no tribal villain or mass-market stakes, and the 'single byte' claim is technically dubious (firmware updates are rarely single-byte edits), making it read like a niche tech blog post rather than a viral gamer win.",
+     "other_risks": [
+      "Tom's Hardware's warning of 'bricking and burn-in' directly contradicts the 'winning kind' narrative, turning the card into a PSA/avoidance post which performs poorly on Facebook.",
+      "Gigabyte OLEDs are a niche subset of the PC gaming audience; the top Reddit comments on similar threads are usually technical debates about PWM dimming, not mass outrage."
+     ],
+     "kill": 7,
+     "better_angle": ""
+    }
+   },
+   "8": {
+    "brain": {
+     "against": "It’s a niche, old-hardware one-off (used GTX 1650) from a single Wccftech recirc, so under the niche cap it scores at most 4 and cannot fill the 2:30pm afternoon slot, making it likely to flop against mass hardware/community-unlock cards.",
+     "other_risks": [
+      "Single-source/stale recirc risk with no readable receipt clip; headline doesn’t start with a name or quote, losing demand points.",
+      "Narrow audience: only used-GPU buyers care, and GTX 1650 is aging/discontinued hardware rather than a mass current GPU hero."
+     ],
+     "kill": 7,
+     "better_angle": ""
+    },
+    "qwen": {
+     "against": "The story is a stale, single-source WCCFTech recirculation of a known manufacturing defect that lacks a specific villain or actionable advice, failing the 'tribal' and 'winning kind' checks while triggering the 'niche/business' penalty.",
+     "other_risks": [
+      "The source link is a generic tech blog article, not a primary receipt or leak, making the 'readable receipt clip' rule weak.",
+      "The 'check before you pay' advice is impractical for online used markets (eBay/Mercari), rendering the take useless to the audience."
+     ],
+     "kill": 8,
+     "better_angle": ""
+    }
+   },
+   "9": {
+    "brain": {
+     "against": "It’s a single-customer, single-refurb-SKU Best Buy complaint with one source and no readable receipt, making it niche/US-specific and unverified enough to flop in a 2:30pm afternoon slot under the niche cap.",
+     "other_risks": [
+      "If the 64GB-vs-32GB claim is a listing error or user error, naming Corsair and the customer could embarrass Zack and invite blowback.",
+      "A different Corsair RAM customer card ran Dec 14, so this risks feeling like a repeat rather than a new chapter."
+     ],
+     "kill": 6,
+     "better_angle": "Broaden to verified Corsair/refurb RTX 5080 RAM shortages with screenshots/CPU-Z receipts and a fix-claim angle, aimed at a morning slot without naming one private buyer."
+    },
+    "qwen": {
+     "against": "The story is a single-source complaint about a refurbished unit's missing RAM that lacks a 'tribal' villain or a fixable PSA, making it a low-stakes business dispute that fails the niche-audience cap because it doesn't involve mass-market hardware mods or a recognizable brand failure pattern.",
+     "other_risks": [
+      "The headline starts with 'Corsair' but the story is about a Best Buy transaction, creating confusion about who the actual villain is (retailer vs manufacturer) and diluting the 'brand vs customer' angle.",
+      "The source (Wccftech) is a standard tech news outlet, not a leak or rumor, and the 'receipt' is likely just a customer service email or listing screenshot which is less engaging than the hardware mod screenshots that are currently driving 20x+ engagement."
+     ],
+     "kill": 7,
+     "better_angle": ""
+    }
+   }
+  }
+ },
+ "round": 1,
+ "at": "2026-12-24T22:07:04+00:00",
+ "secs": 419.6
+}
