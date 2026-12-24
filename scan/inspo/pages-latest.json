@@ -1,6 +1,6 @@
 {
- "at": "2026-12-23T20:26:13+00:00",
- "at_phoenix": "2026-12-23 13:26 MST",
+ "at": "2026-12-24T00:26:24+00:00",
+ "at_phoenix": "2026-12-23 17:26 MST",
  "by": "Voyager-1 webdesk (~/webdesk-src/fbpages.sh)",
  "note": "card_worthy is null: tools/inspo_fb.js has no card-worthy flag of its own; qwen_card_worthy is V1 qwen's call.",
  "pages": [
@@ -8,59 +8,43 @@
    "name": "RammCodes",
    "url": "https://www.facebook.com/rammcodes",
    "discovered": false,
-   "posts_read": 22,
-   "median_eng": 181,
+   "posts_read": 21,
+   "median_eng": 231,
    "login_wall": false,
    "error": null,
    "standouts": [
     {
-     "url": "https://www.facebook.com/rammcodes/posts/pfbid02c4cu3ZQLU1zXF9zzzAQeT7bCKtXtmGDW1aER9BSYpQC4p5dWrCRik29SqWjPbDKSl",
+     "url": "https://www.facebook.com/rammcodes/posts/pfbid0YWyi8PmycnwC3gKM9kpTYXhKYtZaxc8wzHQ8mEyqCqYBskpkByYNqJ6BcJG8KVLTl",
      "text_head": "Holy F*ck... We finally have a WinRAR alternative in Rust. \n… See more",
-     "eng": 1261,
-     "multiple_vs_median": 6.97,
+     "eng": 1323,
+     "multiple_vs_median": 5.73,
      "card_worthy": null,
      "qwen_card_worthy": false,
-     "qwen_reason": "Obscure GitHub project, not real news or a major event.",
+     "qwen_reason": "Obscure dev tool, not mainstream hardware or gaming news.",
      "tags": [
       "rust",
       "software"
      ],
-     "story": "A new Rust-based WinRAR alternative called RustyRAR.",
+     "story": "A niche Rust-based alternative to WinRAR is available.",
      "queued": false,
-     "image_url_local_if_any": "file:///desk/fbimg/e2e7133267.jpg"
+     "image_url_local_if_any": "file:///desk/fbimg/9f886123ec.jpg"
     },
     {
      "url": "https://www.facebook.com/rammcodes/posts/pfbid0ExhjRUzFfJ2kBhrGJ4kSJpoJaPcnYSPb2rmEJfzVDW3zd3HV6ejPopMTtn9QxnEol",
      "text_head": "Windows OS: \nWindows Community: \nThey'… See more",
-     "eng": 1025,
-     "multiple_vs_median": 5.66,
+     "eng": 1037,
+     "multiple_vs_median": 4.49,
      "card_worthy": null,
      "qwen_card_worthy": true,
-     "qwen_reason": "Win-Lite debunks Windows 11 bloatware claims with native Rust tools.",
+     "qwen_reason": "Win-Lite debunks Windows 11 bloat, sparking debate on OS optimization.",
      "tags": [
       "Windows 11",
-      "Software",
-      "Performance"
+      "Win-Lite",
+      "PC Optimization"
      ],
-     "story": "Win-Lite project offers lightweight Rust replacements for Windows 11 shell components.",
+     "story": "Win-Lite project offers lightweight Rust replacements for Windows 11 shell surfaces.",
      "queued": false,
      "image_url_local_if_any": "file:///desk/fbimg/d8540d7233.jpg"
-    },
-    {
-     "url": "https://www.facebook.com/rammcodes/posts/pfbid06vvRm73UAUCtd562FTxYrBr11jtvjdpLiZGScLv8NTzd6p7zpdqconvszuPzMfDQl",
-     "text_head": "Bruh... they finally grinded a Stremio alternative in Rust. \n… See more",
-     "eng": 654,
-     "multiple_vs_median": 3.61,
-     "card_worthy": null,
-     "qwen_card_worthy": false,
-     "qwen_reason": "Niche dev project, not PC hardware or major tech news.",
-     "tags": [
-      "Rust",
-      "Software"
-     ],
-     "story": "New Rust desktop client for Stremio addons released.",
-     "queued": true,
-     "image_url_local_if_any": "file:///desk/fbimg/c086772b63.jpg"
     }
    ]
   },
@@ -69,61 +53,62 @@
    "url": "https://www.facebook.com/TweakTown",
    "discovered": false,
    "posts_read": 26,
-   "median_eng": 12.5,
+   "median_eng": 10.5,
    "login_wall": false,
    "error": null,
    "standouts": [
     {
      "url": "https://www.facebook.com/TweakTown#img-938277721_1770441658460662_6289990518111",
      "text_head": "A fresh Windows 11 build is planned for Insiders in January 2027, with another round of performance and memory improveme",
-     "eng": 488,
-     "multiple_vs_median": 39.04,
+     "eng": 641,
+     "multiple_vs_median": 61.05,
      "card_worthy": null,
      "qwen_card_worthy": true,
-     "qwen_reason": "RAM optimization directly impacts PC gaming performance.",
+     "qwen_reason": "RAM optimization directly impacts gaming performance.",
      "tags": [
       "Windows 11",
       "RAM",
       "Microsoft",
-      "PC Gaming"
+      "Performance"
      ],
-     "story": "Microsoft plans a January 2027 update to optimize Windows 11 memory usage.",
-     "queued": true,
+     "story": "Microsoft plans a January 2027 Windows 11 update to optimize RAM usage.",
+     "queued": false,
      "image_url_local_if_any": "file:///desk/fbimg/7f3f78301f.jpg"
-    },
-    {
-     "url": "https://www.facebook.com/TweakTown#img-981525421_1770240591814102_1925991441000",
-     "text_head": "A new mod brings DirectX 12 path tracing to the original S.T.A.L.K.E.R., adding realistic lighting, soft shadows and ref",
-     "eng": 244,
-     "multiple_vs_median": 19.52,
-     "card_worthy": null,
-     "qwen_card_worthy": true,
-     "qwen_reason": "Old game modding tech sparks debate on PC hardware value.",
-     "tags": [
-      "PC Modding",
-      "DirectX 12",
-      "Graphics Tech"
-     ],
-     "story": "Modder adds DirectX 12 path tracing to original S.T.A.L.K.E.R.",
-     "queued": true,
-     "image_url_local_if_any": "file:///desk/fbimg/b67fa085a9.jpg"
     },
     {
      "url": "https://www.facebook.com/TweakTown#img-938411144_1770708538433974_5390331423589",
      "text_head": "An AORUS 15 XE4 owner found the keyboard warped and melted above the CPU/GPU area. The battery showed no physical damage",
-     "eng": 173,
-     "multiple_vs_median": 13.84,
+     "eng": 431,
+     "multiple_vs_median": 41.05,
      "card_worthy": null,
      "qwen_card_worthy": true,
-     "qwen_reason": "Gigabyte build quality failure sparks hardware debate.",
+     "qwen_reason": "Hardware failure sparks debate on build quality and thermal design.",
      "tags": [
-      "gigabyte",
-      "laptop",
-      "overheating"
+      "PC Hardware",
+      "Quality Control",
+      "Overheating"
      ],
-     "story": "AORUS 15 XE4 keyboard melted from overheating.",
-     "queued": true,
+     "story": "Gigabyte Aorus 15 XE4 keyboard melted from overheating.",
+     "queued": false,
      "image_url_local_if_any": "file:///desk/fbimg/50eab4485b.jpg"
+    },
+    {
+     "url": "https://www.facebook.com/TweakTown#img-938102206_1770362335135261_8360282341258",
+     "text_head": "Leaked Xbox Elite Series 3 renders show faceplates inspired by Fable, Halo and Xbox. The designs include a gold sword wi",
+     "eng": 379,
+     "multiple_vs_median": 36.1,
+     "card_worthy": null,
+     "qwen_card_worthy": true,
+     "qwen_reason": "Xbox Elite Series 3 leak sparks debate on design and pricing.",
+     "tags": [
+      "Xbox Elite Series 3",
+      "Gaming Hardware",
+      "Leaks",
+      "Customization"
+     ],
+     "story": "Leaked Xbox Elite Series 3 renders show Fable and Halo themed faceplates.",
+     "queued": true,
+     "image_url_local_if_any": "file:///desk/fbimg/7b0b7b3a01.jpg"
     }
    ]
   },
@@ -132,26 +117,44 @@
    "url": "https://www.facebook.com/VideoCardz/",
    "discovered": false,
    "posts_read": 30,
-   "median_eng": 15,
+   "median_eng": 17,
    "login_wall": false,
    "error": null,
    "standouts": [
     {
      "url": "https://www.facebook.com/VideoCardz/posts/pfbid02Q8mpyfA5FE345Qvrx1rEM9vDp72vi2Yc7TerPwqUi4AGnWvwrAY3Q4EGBxDCXfGql",
      "text_head": "Original 2007 S.T.A.L.K.E.R. gets native DX12 path tracing and DLSS Ray Reconstruction \nhttps://videocardz.com/.../origi",
-     "eng": 384,
-     "multiple_vs_median": 25.6,
+     "eng": 395,
+     "multiple_vs_median": 23.24,
      "card_worthy": null,
      "qwen_card_worthy": true,
-     "qwen_reason": "DLSS 4 on a 2007 game sparks massive debate.",
+     "qwen_reason": "DLSS 4 tech on a 2007 game sparks hardware debate.",
      "tags": [
       "DLSS 4",
       "Stalker",
-      "Modding"
+      "Path Tracing"
      ],
-     "story": "Modder adds DLSS 4 path tracing to 2007 S.T.A.L.K.E.R.",
+     "story": "Modder adds native DX12 path tracing and DLSS Ray Reconstruction to 2007 S.T.A.L.K.E.R.",
      "queued": false,
      "image_url_local_if_any": "file:///desk/fbimg/431cb06f5b.jpg"
+    },
+    {
+     "url": "https://www.facebook.com/VideoCardz/posts/pfbid022vrFGSyKnhzQN1BvKLByfqJzB7Y8KREzexPnbNnk6bKrexVbMjjGrfg3LCr2AYZFl",
+     "text_head": "Intel Core Ultra 9 4950K at 5.4 GHz trades blows with Core Ultra 7 270K Plus in Geekbench leak \nhttps://videocardz.com/.",
+     "eng": 152,
+     "multiple_vs_median": 8.94,
+     "card_worthy": null,
+     "qwen_card_worthy": true,
+     "qwen_reason": "Intel vs AMD benchmark leak sparks immediate brand wars.",
+     "tags": [
+      "Intel",
+      "AMD",
+      "Benchmarks",
+      "CPU"
+     ],
+     "story": "Intel Core Ultra 9 4950K leaks beating AMD Ryzen 200K in Geekbench.",
+     "queued": true,
+     "image_url_local_if_any": "file:///desk/fbimg/d50f6fd534.jpg"
     }
    ]
   },
@@ -159,36 +162,18 @@
    "name": "UFD Tech",
    "url": "https://www.facebook.com/UFDTech",
    "discovered": false,
-   "posts_read": 15,
-   "median_eng": 3,
+   "posts_read": 14,
+   "median_eng": 5,
    "login_wall": false,
    "error": null,
-   "standouts": [
-    {
-     "url": "https://www.facebook.com/UFDTech/posts/pfbid02AtUpwtbaAh3qRKj5h6Fep1Ect5d99FGDGfFStoYo3ouy3iFFg6ggAE2bV4DKXBFnl",
-     "text_head": "He picked an amount ending in 39, which can be read as \"Miku.\"… See more",
-     "eng": 605,
-     "multiple_vs_median": 201.67,
-     "card_worthy": null,
-     "qwen_card_worthy": false,
-     "qwen_reason": "Celebrity news, not PC hardware or tech industry news.",
-     "tags": [
-      "Hatsune Miku",
-      "Japan",
-      "Culture"
-     ],
-     "story": "A man who donated 5 million yen to his city receives an award while posing with a Hatsune Miku figure.",
-     "queued": true,
-     "image_url_local_if_any": "file:///desk/fbimg/276fe670ac.jpg"
-    }
-   ]
+   "standouts": []
   },
   {
    "name": "Meme Extreme",
    "url": "https://www.facebook.com/memeextremeofficial",
    "discovered": false,
-   "posts_read": 21,
-   "median_eng": 267,
+   "posts_read": 22,
+   "median_eng": 260,
    "login_wall": false,
    "error": null,
    "standouts": [
@@ -196,52 +181,52 @@
      "url": "https://www.facebook.com/memeextremeofficial/posts/pfbid0wKQM5GDqQUB7BUMonfGyEoJyPkgayhbZLZkfyr67M6dtcRD8xkAkgX6t23TNKdWQl",
      "text_head": "Since appearing as Cal Hampton in GTA 6, Bobby Moynihan has revealed that fans have been asking him to attend barbecues ",
      "eng": 35146,
-     "multiple_vs_median": 131.63,
+     "multiple_vs_median": 135.18,
      "card_worthy": null,
      "qwen_card_worthy": false,
-     "qwen_reason": "Celebrity news, not PC hardware or tech industry news.",
+     "qwen_reason": "Celebrity news, not PC hardware or gaming industry news.",
      "tags": [
       "GTA 6",
       "Bobby Moynihan",
-      "Rockstar"
+      "Actors"
      ],
-     "story": "GTA 6 actor Bobby Moynihan says fans invite him to real-life barbecues.",
+     "story": "GTA 6 actor Bobby Moynihan says fans invite him to barbecues in real life.",
      "queued": false,
      "image_url_local_if_any": "file:///desk/fbimg/63af24693e.jpg"
     },
     {
      "url": "https://www.facebook.com/memeextremeofficial/posts/pfbid02u6RcWgyqZysz294o4E633gaASMJ6CKgko3GTXpaXqr36rEbsmymLbARCBWH4KLgbl",
      "text_head": "With the PS5 still performing incredibly well, Sony sees little reason to hurry into the next console generation with th",
-     "eng": 11122,
-     "multiple_vs_median": 41.66,
+     "eng": 20571,
+     "multiple_vs_median": 79.12,
      "card_worthy": null,
      "qwen_card_worthy": true,
-     "qwen_reason": "Sony's PS6 delay strategy sparks debate on console cycles.",
+     "qwen_reason": "Sony delaying PS6 due to PS5 success sparks debate.",
      "tags": [
       "Sony",
+      "PS5",
       "PS6",
-      "Console News"
+      "Gaming"
      ],
-     "story": "Sony executive states PS5 success means no rush for PS6 release.",
-     "queued": true,
+     "story": "Sony claims strong PS5 sales mean no rush for PS6 release.",
+     "queued": false,
      "image_url_local_if_any": "file:///desk/fbimg/6d58a15ab1.jpg"
     },
     {
-     "url": "https://www.facebook.com/memeextremeofficial/posts/pfbid0Kr6yEeAWcxo6EsVw9yLo6T3JBioPkaX6dv7cEBgf6LN13L9817cvmm8SiBZsxvQQl",
-     "text_head": "Surviving a six-star police chase in GTA 6 was worth $100 per second for a subscriber taking part in MrBeast's latest ch",
-     "eng": 3114,
-     "multiple_vs_median": 11.66,
+     "url": "https://www.facebook.com/memeextremeofficial/posts/pfbid0WJL1kR4NAKk95K2cByZsc76stvwcUDsX8Pbb3ofse75MHvPySbWaqPgSYGeCQApul",
+     "text_head": "A new playable version of Asmongold has joined a Smash Bros-style fighting game, with opponents being sent straight to h",
+     "eng": 3167,
+     "multiple_vs_median": 12.18,
      "card_worthy": null,
-     "qwen_card_worthy": true,
-     "qwen_reason": "GTA 6 launch event with MrBeast fits gaming news lane.",
+     "qwen_card_worthy": false,
+     "qwen_reason": "Story is a meme, not real news or hardware.",
      "tags": [
-      "gta 6",
-      "mrbeast",
-      "gaming news"
+      "Asmongold",
+      "Gaming"
      ],
-     "story": "MrBeast paid a subscriber $100 per second to survive a 6-star police chase in GTA 6.",
-     "queued": false,
-     "image_url_local_if_any": "file:///desk/fbimg/dcd6dee23c.jpg"
+     "story": "Fan-made meme depicts Asmongold in a fighting game.",
+     "queued": true,
+     "image_url_local_if_any": "file:///desk/fbimg/9eb64d1f8d.jpg"
     }
    ]
   },
@@ -249,8 +234,8 @@
    "name": "eTeknix.com",
    "url": "https://www.facebook.com/eTeknix",
    "discovered": false,
-   "posts_read": 27,
-   "median_eng": 6,
+   "posts_read": 28,
+   "median_eng": 7,
    "login_wall": false,
    "error": null,
    "standouts": [
@@ -258,16 +243,16 @@
      "url": "https://www.facebook.com/eTeknix#img-937277891_1946000736761918_7836802155609",
      "text_head": "Microsoft Recommends Reinstalling Windows 11 for Error 0x800f081f \n… See more",
      "eng": 576,
-     "multiple_vs_median": 96.0,
+     "multiple_vs_median": 82.29,
      "card_worthy": null,
      "qwen_card_worthy": true,
-     "qwen_reason": "Microsoft's 'reinstall' fix for a major error sparks immediate user frustration.",
+     "qwen_reason": "Microsoft's fix is annoying and sparks debate.",
      "tags": [
-      "Windows 11",
       "Microsoft",
+      "Windows 11",
       "Tech Support"
      ],
-     "story": "Microsoft advises users to reinstall Windows 11 to resolve the persistent 0x800f081f error.",
+     "story": "Microsoft suggests reinstalling Windows 11 to fix error 0x800f081f.",
      "queued": false,
      "image_url_local_if_any": "file:///desk/fbimg/1bf10db566.jpg"
     }
@@ -277,8 +262,8 @@
    "name": "It's FOSS",
    "url": "https://www.facebook.com/itsfoss",
    "discovered": false,
-   "posts_read": 20,
-   "median_eng": 590,
+   "posts_read": 21,
+   "median_eng": 589,
    "login_wall": false,
    "error": null,
    "standouts": [
@@ -286,7 +271,7 @@
      "url": "https://www.facebook.com/itsfoss/posts/pfbid02wzwGBQY63W6Zho6WaAFiZAkjsP67FVt71iJqW9rRxsyNq8SYdHZXzZqSN51uamAel",
      "text_head": "You can now stop sending your data to Google just for translation. \n… See more",
      "eng": 3765,
-     "multiple_vs_median": 6.38,
+     "multiple_vs_median": 6.39,
      "card_worthy": null,
      "qwen_card_worthy": false,
      "qwen_reason": "Software privacy news, not PC hardware or gaming.",
@@ -294,7 +279,7 @@
       "privacy",
       "software"
      ],
-     "story": "Proton launches free privacy-focused alternative to Google Translate.",
+     "story": "Proton launches free, privacy-focused translation tool.",
      "queued": false,
      "image_url_local_if_any": "file:///desk/fbimg/a3e21c272b.jpg"
     },
@@ -309,27 +294,27 @@
      "tags": [
       "physical media",
       "streaming",
-      "ownership"
+      "consumer rights"
      ],
-     "story": "Gen Z drives sales of CDs, DVDs, and vinyl as streaming fatigue grows.",
+     "story": "Gen Z is buying physical CDs, DVDs, and vinyl as streaming costs rise.",
      "queued": false,
      "image_url_local_if_any": "file:///desk/fbimg/63d91c8d72.jpg"
     },
     {
-     "url": "https://www.facebook.com/itsfoss/posts/pfbid02q5G8Dzd1W8hVHfjPZgoxgU7rFDCNdu8ByrCn9XUvL2puiWjNb6CvauboM6CDgK4il",
+     "url": "https://www.facebook.com/itsfoss/posts/pfbid0mXcwJpzeetGQBbru1zsNGej3FW8AHkhMg5rxDL55fSVjGzxY2vVsHKvoHwpZ5uuUl",
      "text_head": "X11 is not dead... not just yet.… See more",
      "eng": 2474,
-     "multiple_vs_median": 4.19,
+     "multiple_vs_median": 4.2,
      "card_worthy": null,
      "qwen_card_worthy": false,
-     "qwen_reason": "Linux software news is outside Zack's PC hardware and gaming lane.",
+     "qwen_reason": "X11 is Linux software, not PC hardware or gaming news.",
      "tags": [
-      "linux",
-      "x11"
+      "Linux",
+      "Open Source"
      ],
-     "story": "X.Org Server 26.1 release removes legacy code and retires Autoconf.",
+     "story": "X.Org Server 26.1 release details.",
      "queued": false,
-     "image_url_local_if_any": "file:///desk/fbimg/7ef8f718f4.jpg"
+     "image_url_local_if_any": "file:///desk/fbimg/befbbce91e.jpg"
     }
    ]
   },
@@ -337,59 +322,59 @@
    "name": "Dexerto",
    "url": "https://www.facebook.com/Dexerto",
    "discovered": false,
-   "posts_read": 31,
-   "median_eng": 500,
+   "posts_read": 28,
+   "median_eng": 491.5,
    "login_wall": false,
    "error": null,
    "standouts": [
     {
-     "url": "https://www.facebook.com/Dexerto#img-938485134_1488494766752218_3927536803931",
-     "text_head": "Two YouTubers claim they hid an Apple AirTag on a $4.7 billion British warship before flying to China to try to sell its",
-     "eng": 3894,
-     "multiple_vs_median": 7.79,
-     "card_worthy": null,
-     "qwen_card_worthy": false,
-     "qwen_reason": "Completely outside PC hardware and gaming news lane.",
-     "tags": [
-      "military",
-      "unrelated"
-     ],
-     "story": "Image of a warship with futuristic aircraft.",
-     "queued": false,
-     "image_url_local_if_any": "file:///desk/fbimg/e79925cf96.jpg"
-    },
-    {
      "url": "https://www.facebook.com/Dexerto#img-979042861_4575887219344338_4281205207754",
      "text_head": "Clint Eastwood has died aged 96",
-     "eng": 3536,
-     "multiple_vs_median": 7.07,
+     "eng": 3538,
+     "multiple_vs_median": 7.2,
      "card_worthy": null,
      "qwen_card_worthy": false,
      "qwen_reason": "Celebrity news, not PC hardware or gaming.",
      "tags": [
-      "clint eastwood",
-      "celebrity"
+      "celebrity",
+      "clint eastwood"
      ],
-     "story": "Clint Eastwood has died aged 96",
+     "story": "Clint Eastwood has died aged 96.",
      "queued": false,
      "image_url_local_if_any": "file:///desk/fbimg/a926686619.jpg"
     },
     {
      "url": "https://www.facebook.com/Dexerto#img-980759031_1033372319830400_3258029308527",
      "text_head": "Tim Sweeney has warned that game studios that fail to adopt AI could face severe layoffs… See more",
-     "eng": 2193,
-     "multiple_vs_median": 4.39,
+     "eng": 2408,
+     "multiple_vs_median": 4.9,
      "card_worthy": null,
      "qwen_card_worthy": true,
      "qwen_reason": "Tim Sweeney's AI warning sparks debate on job security.",
      "tags": [
       "Epic Games",
       "AI",
-      "Layoffs"
+      "Gaming Industry"
      ],
-     "story": "Epic Games CEO Tim Sweeney warns studios not to adopt AI risk severe layoffs.",
+     "story": "Tim Sweeney warns game studios to adopt AI or face severe layoffs.",
      "queued": false,
      "image_url_local_if_any": "file:///desk/fbimg/a8f43303c8.jpg"
+    },
+    {
+     "url": "https://www.facebook.com/Dexerto#img-965613212_1166252369720216_4313467160280",
+     "text_head": "Roblox has been sued by the US government over “unlawful conduct” and “empty promises” on child safety… See more",
+     "eng": 2274,
+     "multiple_vs_median": 4.63,
+     "card_worthy": null,
+     "qwen_card_worthy": false,
+     "qwen_reason": "Roblox is not PC hardware, gaming news, or big tech.",
+     "tags": [
+      "Roblox",
+      "Legal"
+     ],
+     "story": "US government sues Roblox over child safety concerns.",
+     "queued": true,
+     "image_url_local_if_any": "file:///desk/fbimg/d0ae63ddcd.jpg"
     }
    ]
   },
@@ -397,58 +382,58 @@
    "name": "IGN",
    "url": "https://www.facebook.com/ign",
    "discovered": false,
-   "posts_read": 24,
-   "median_eng": 341.5,
+   "posts_read": 23,
+   "median_eng": 472,
    "login_wall": false,
    "error": null,
    "standouts": [
     {
      "url": "https://www.facebook.com/ign#img-939744430_1806036693838323_8382106166186",
      "text_head": "Werwulf is as dark and disturbing as you could get from a Hollywood horror film.… See more",
-     "eng": 4413,
-     "multiple_vs_median": 12.92,
+     "eng": 4992,
+     "multiple_vs_median": 10.58,
      "card_worthy": null,
      "qwen_card_worthy": false,
      "qwen_reason": "Movie review, not PC hardware or gaming news.",
      "tags": [
       "movies",
-      "review"
+      "horror"
      ],
-     "story": "Werwulf movie review by IGN.",
+     "story": "Werwulf movie review by Robert Eggers.",
      "queued": false,
      "image_url_local_if_any": "file:///desk/fbimg/8f0a712b84.jpg"
     },
     {
-     "url": "https://www.facebook.com/ign#img-981578211_1482202150151127_7959947933012",
-     "text_head": "GTA 6's Mike Forbs is the latest actor to receive hate messages over the actions of the fictional character he portrays.",
-     "eng": 945,
-     "multiple_vs_median": 2.77,
+     "url": "https://www.facebook.com/ign#img-977152528_1870650183981787_8396438419502",
+     "text_head": "The Avengers: Doomsday that is playing in theaters \"is the Director’s Cut. Every cut we’ve ever released of any Marvel f",
+     "eng": 1873,
+     "multiple_vs_median": 3.97,
      "card_worthy": null,
      "qwen_card_worthy": false,
-     "qwen_reason": "Celebrity gossip, not hardware or tech news.",
-     "tags": [
-      "GTA 6",
-      "Mike Faist"
-     ],
-     "story": "Actor Mike Faist receives hate messages over GTA 6 role.",
-     "queued": true,
-     "image_url_local_if_any": "file:///desk/fbimg/080be39f2b.jpg"
-    },
-    {
-     "url": "https://www.facebook.com/ign#img-969803804_1514332217496777_2525258621606",
-     "text_head": "Marvel Cinematic Universe figurehead Kevin Feige has admitted that, after almost 20 years of movies, the interconnectivi",
-     "eng": 922,
-     "multiple_vs_median": 2.7,
-     "card_worthy": null,
-     "qwen_card_worthy": false,
-     "qwen_reason": "Movie news, not PC hardware or gaming.",
+     "qwen_reason": "Movie news, not PC hardware or gaming industry news.",
      "tags": [
       "Marvel",
-      "Kevin Feige"
+      "Movies"
      ],
-     "story": "Kevin Feige discusses MCU interconnectivity challenges.",
+     "story": "Russo Brothers claim Avengers: Doomsday is the Director's Cut.",
      "queued": true,
-     "image_url_local_if_any": "file:///desk/fbimg/5ff28a683a.jpg"
+     "image_url_local_if_any": "file:///desk/fbimg/0e1c4769e4.jpg"
+    },
+    {
+     "url": "https://www.facebook.com/ign#img-937258131_1181388108183483_5506214336544",
+     "text_head": "With so many video games getting the Hollywood treatment lately, Inde Navarrette was asked about the games she’d most li",
+     "eng": 1281,
+     "multiple_vs_median": 2.71,
+     "card_worthy": null,
+     "qwen_card_worthy": false,
+     "qwen_reason": "Celebrity news, not hardware, gaming, or tech industry news.",
+     "tags": [
+      "celebrity",
+      "movies"
+     ],
+     "story": "Inde Navarrette wants to star in an Outlast movie adaptation.",
+     "queued": true,
+     "image_url_local_if_any": "file:///desk/fbimg/7c43838f88.jpg"
     }
    ]
   },
@@ -457,60 +442,60 @@
    "url": "https://www.facebook.com/pcgamermagazine",
    "discovered": false,
    "posts_read": 24,
-   "median_eng": 172.5,
+   "median_eng": 154,
    "login_wall": false,
    "error": null,
    "standouts": [
     {
      "url": "https://www.facebook.com/pcgamermagazine#img-981319986_1181343694429462_8684487890712",
      "text_head": "xQc streams himself cloning someone else's game with AI, demonstrating why some indies no longer release demos | News… S",
-     "eng": 10239,
-     "multiple_vs_median": 59.36,
+     "eng": 10360,
+     "multiple_vs_median": 67.27,
      "card_worthy": null,
      "qwen_card_worthy": true,
-     "qwen_reason": "AI cloning games sparks massive debate on developer rights.",
+     "qwen_reason": "AI cloning games sparks massive debate on indie dev safety.",
      "tags": [
       "AI",
       "Indie Games",
       "xQc",
       "Gaming News"
      ],
-     "story": "xQc uses AI to clone an indie game live, sparking debate on developer protection.",
+     "story": "xQc clones an indie game with AI, sparking debate on demo security.",
      "queued": false,
      "image_url_local_if_any": "file:///desk/fbimg/95c08bc7bc.jpg"
     },
     {
      "url": "https://www.facebook.com/pcgamermagazine#img-980962716_1485969663012954_7944226420871",
      "text_head": "After cancelling its planned demo over AI cloning fears, Drunken Goddess Reflux sells more than 3 million copies in just",
-     "eng": 1802,
-     "multiple_vs_median": 10.45,
+     "eng": 1804,
+     "multiple_vs_median": 11.71,
      "card_worthy": null,
      "qwen_card_worthy": true,
-     "qwen_reason": "AI controversy meets massive commercial success.",
+     "qwen_reason": "AI controversy driving massive sales. Perfect for comments.",
      "tags": [
       "AI",
-      "PC Gaming",
+      "Gaming News",
       "Sales"
      ],
-     "story": "Drunken Goddess Reflux sells 3M copies despite cancelling AI demo.",
+     "story": "Drunken Goddess Reflux sells 3M copies after cancelling AI demo.",
      "queued": false,
      "image_url_local_if_any": "file:///desk/fbimg/f2e225e299.jpg"
     },
     {
-     "url": "https://www.facebook.com/pcgamermagazine/posts/pfbid02hr1BdxCDVWY726kvocyAqcXAFsxxJWeAxKfVWoVuckRynH6vy2QuMyoa5TpaQNhpl",
+     "url": "https://www.facebook.com/pcgamermagazine/posts/pfbid0eJMzinZreDv291ffaaD1Jx8uPEkmPFfiNbap79D3WQinG5qunoQ5h42awNcuwzYxl",
      "text_head": "It's time to confess your videogame sins before 2027. None shall be judged for their actions.… See more",
-     "eng": 736,
-     "multiple_vs_median": 4.27,
+     "eng": 740,
+     "multiple_vs_median": 4.81,
      "card_worthy": null,
      "qwen_card_worthy": false,
-     "qwen_reason": "It is a meme post, not real news or an event.",
+     "qwen_reason": "It is a meme, not real news.",
      "tags": [
       "meme",
       "gaming"
      ],
-     "story": "A meme image of a priest with the caption 'confess your videogame sins before 2027'.",
+     "story": "A meme asking users to confess gaming sins before 2027.",
      "queued": false,
-     "image_url_local_if_any": "file:///desk/fbimg/20bfb58213.jpg"
+     "image_url_local_if_any": "file:///desk/fbimg/507cbf682e.jpg"
     }
    ]
   },
@@ -518,8 +503,8 @@
    "name": "Tom's Hardware",
    "url": "https://www.facebook.com/tomshardware",
    "discovered": false,
-   "posts_read": 27,
-   "median_eng": 8,
+   "posts_read": 28,
+   "median_eng": 9.5,
    "login_wall": false,
    "error": null,
    "standouts": []
@@ -528,54 +513,54 @@
    "name": "Wccftech",
    "url": "https://www.facebook.com/wccftech",
    "discovered": false,
-   "posts_read": 27,
-   "median_eng": 719,
+   "posts_read": 25,
+   "median_eng": 723,
    "login_wall": false,
    "error": null,
    "standouts": [
     {
      "url": "https://www.facebook.com/wccftech#img-939709501_2229085631011084_4651214536878",
      "text_head": "God of War Laufey is estimated to be the most pre-ordered PS5 game of 2027, generating around $20 million in pre-orders.",
-     "eng": 16116,
-     "multiple_vs_median": 22.41,
+     "eng": 16117,
+     "multiple_vs_median": 22.29,
      "card_worthy": null,
      "qwen_card_worthy": true,
-     "qwen_reason": "God of War pre-orders spark debate on Kratos' absence.",
+     "qwen_reason": "Kratos absence controversy drives massive engagement.",
      "tags": [
       "God of War",
       "PS5",
-      "Pre-orders"
+      "Controversy"
      ],
-     "story": "God of War Laufey is estimated to be the #1 most pre-ordered PS5 game of 2027 despite Kratos absence.",
+     "story": "God of War Laufey is the top PS5 pre-order of 2027 despite fan backlash over Kratos' absence.",
      "queued": false,
      "image_url_local_if_any": "file:///desk/fbimg/43815e5db5.jpg"
     },
     {
      "url": "https://www.facebook.com/wccftech#img-941123385_4773606802965995_5572878673268",
      "text_head": "Hardware enthusiasts continue to uncover the hidden potential of NVIDIA's datacenter Ampere-based GPUs, with the latest ",
-     "eng": 10860,
-     "multiple_vs_median": 15.1,
+     "eng": 11082,
+     "multiple_vs_median": 15.33,
      "card_worthy": null,
      "qwen_card_worthy": true,
-     "qwen_reason": "Nvidia modding, price gouging, and enthusiast hardware hacks.",
+     "qwen_reason": "Nvidia modding and A100 comparison sparks hardware debate.",
      "tags": [
       "Nvidia",
       "Modding",
-      "Ampere",
-      "Hack"
+      "A100",
+      "Ampere"
      ],
-     "story": "Modder uses a $5 Raspberry Pi to double the CUDA core count of an A30X GPU.",
+     "story": "Modder uses Raspberry Pi to double A30X CUDA cores, beating A100.",
      "queued": false,
      "image_url_local_if_any": "file:///desk/fbimg/5b43290d24.jpg"
     },
     {
      "url": "https://www.facebook.com/wccftech#img-932593731_987677747542099_71640416107356",
      "text_head": "With Christmas approaching, one Japanese retailer dropped the price of a popular RDNA 4 GPU to almost half of its MSRP.",
-     "eng": 7205,
-     "multiple_vs_median": 10.02,
+     "eng": 7206,
+     "multiple_vs_median": 9.97,
      "card_worthy": null,
      "qwen_card_worthy": false,
-     "qwen_reason": "RX 9060 XT does not exist; story is factually impossible.",
+     "qwen_reason": "RX 9060 XT does not exist; story is fake.",
      "tags": [
       "AMD",
       "GPU",
@@ -612,403 +597,387 @@
    "url": "https://www.facebook.com/kotaku",
    "discovered": false,
    "posts_read": 24,
-   "median_eng": 8,
+   "median_eng": 7,
    "login_wall": false,
    "error": null,
    "standouts": [
     {
      "url": "https://www.facebook.com/kotaku#img-939744133_1523272366341036_2957397081077",
      "text_head": "One Piece And Jujutsu Kaisen Director Politely Asks People Stop Using AI To Animate Anime, Or He’ll Quit ",
-     "eng": 7087,
-     "multiple_vs_median": 885.88,
+     "eng": 10697,
+     "multiple_vs_median": 1528.14,
      "card_worthy": null,
      "qwen_card_worthy": false,
-     "qwen_reason": "Anime news, not PC hardware or big tech.",
+     "qwen_reason": "Anime news is outside the PC hardware and big tech lane.",
      "tags": [
       "anime",
-      "one piece"
+      "ai"
      ],
-     "story": "Anime director asks people to stop using AI to animate anime.",
-     "queued": true,
+     "story": "One Piece and Jujutsu Kaisen director asks people to stop using AI to animate anime.",
+     "queued": false,
      "image_url_local_if_any": "file:///desk/fbimg/519f33dfb3.jpg"
     },
     {
      "url": "https://www.facebook.com/kotaku/posts/pfbid02x8oKjzsrtTKmvzJUpe3HhcSCWZYSMaFjvnnP4wkrTQsKLF1QNGR6HjAqvgKsxuBHl",
      "text_head": "29-Year-Old Video Game ROM Site Gets Taken Offline By AI Malware Attack \n https://l.kotaku.com/UVifEb",
-     "eng": 809,
-     "multiple_vs_median": 101.12,
+     "eng": 2282,
+     "multiple_vs_median": 326.0,
      "card_worthy": null,
      "qwen_card_worthy": true,
-     "qwen_reason": "AI attacks and piracy debates always spark intense community arguments.",
+     "qwen_reason": "AI attacks, piracy, and Nintendo are all high-engagement topics.",
      "tags": [
       "AI",
       "ROMs",
+      "Nintendo",
       "Cybersecurity"
      ],
-     "story": "A 29-year-old ROM site was taken offline by an AI-powered malware attack.",
-     "queued": true,
+     "story": "A 29-year-old video game ROM archive was taken offline by an AI-driven malware attack.",
+     "queued": false,
      "image_url_local_if_any": "file:///desk/fbimg/5d1ca8bba8.jpg"
     },
     {
      "url": "https://www.facebook.com/kotaku/posts/pfbid02DtTDByXeu5J7N55zsqVGA3bJcGPQxKuM8enbwfdbV3APuCJR3DPWvzAigWfPMxTwl",
      "text_head": "Avengers: Doomsday Director Says Relax, The Movie Is Meant For 10-Year-Olds, Pisses Everyone Off Even More \n https://l.k",
-     "eng": 365,
-     "multiple_vs_median": 45.62,
+     "eng": 1480,
+     "multiple_vs_median": 211.43,
      "card_worthy": null,
      "qwen_card_worthy": false,
-     "qwen_reason": "Movie news is explicitly excluded from the lane.",
+     "qwen_reason": "Movie news is explicitly excluded from the strict criteria.",
      "tags": [
-      "movies",
-      "marvel"
+      "Avengers",
+      "Marvel",
+      "Movies"
      ],
-     "story": "Avengers: Doomsday director claims the film is for 10-year-olds.",
-     "queued": true,
+     "story": "Avengers: Doomsday director claims the film is meant for 10-year-olds.",
+     "queued": false,
      "image_url_local_if_any": "file:///desk/fbimg/5e0a499a71.jpg"
     }
    ]
   },
   {
-   "name": "GameWatch",
-   "url": "https://www.facebook.com/GameWatch.Clips",
+   "name": "GameByte",
+   "url": "https://www.facebook.com/GameByte",
    "discovered": true,
-   "posts_read": 22,
-   "median_eng": 119.5,
+   "posts_read": 23,
+   "median_eng": 331,
    "login_wall": false,
    "error": null,
    "standouts": [
     {
-     "url": "https://www.facebook.com/GameWatch.Clips/posts/pfbid0v32mPFFKBrsZrWcN5cC5h44QpNZT6xQJrqAc7RThVaZx58UCtekHePgEovswY1oxl",
-     "text_head": "Drunken Goddess Reflux has sold over 3 million copies in just two weeks! The indie hit previously cancelled its public d",
-     "eng": 1469,
-     "multiple_vs_median": 12.29,
-     "card_worthy": null,
-     "qwen_card_worthy": true,
-     "qwen_reason": "AI fears vs indie success sparks debate.",
-     "tags": [
-      "AI",
-      "Indie Games",
-      "Sales"
-     ],
-     "story": "Drunken Goddess Reflux sells 3M copies despite cancelling demo over AI cloning fears.",
-     "queued": true,
-     "image_url_local_if_any": "file:///desk/fbimg/8b63eb9b72.jpg"
-    },
-    {
-     "url": "https://www.facebook.com/GameWatch.Clips/posts/pfbid024BamLxM2QKcsq4eKCUBvj1x3dWHqxNX78yfZhhiyaRmhLv1furqWTAye4SHE8DD2l",
-     "text_head": "The vibe coder who cloned a five-year-old game project in 20 minutes using ChatGPT says he deliberately targeted SPGP: S",
-     "eng": 1176,
-     "multiple_vs_median": 9.84,
-     "card_worthy": null,
-     "qwen_card_worthy": true,
-     "qwen_reason": "AI cloning game to spite developer sparks debate.",
-     "tags": [
-      "AI",
-      "Indie Games",
-      "ChatGPT"
-     ],
-     "story": "User cloned indie racer SPGP using ChatGPT to target anti-AI developer.",
-     "queued": false,
-     "image_url_local_if_any": "file:///desk/fbimg/9927031756.jpg"
-    },
-    {
-     "url": "https://www.facebook.com/GameWatch.Clips/posts/pfbid0gTWwyorUiJY79kYPjgcgMCvgw2p8pYEdWHAs82grFioLgHS6L9fZRk48MnynunaUl",
-     "text_head": "Rockstar Games has partnered with Sideshow Collectibles to produce officially licensed GTA 6 collectibles. The upcoming ",
-     "eng": 1006,
-     "multiple_vs_median": 8.42,
+     "url": "https://www.facebook.com/GameByte/posts/pfbid02JpFkZ82kc161iX9GanLwBG8nVuB2VPSpw1pAeyHDSCwpefg2vtQg8ZiqYunr7HH7l",
+     "text_head": " Hyrule is coming to the big screen, and we finally get to see it this week \nN… See more",
+     "eng": 18650,
+     "multiple_vs_median": 56.34,
      "card_worthy": null,
      "qwen_card_worthy": false,
-     "qwen_reason": "Collectibles are not hardware, gaming news, or big tech.",
+     "qwen_reason": "Movie trailer news is explicitly excluded from the card criteria.",
+     "tags": [
+      "Zelda",
+      "Nintendo",
+      "Movie"
+     ],
+     "story": "The first trailer for the live-action Zelda movie is dropping on Tuesday.",
+     "queued": false,
+     "image_url_local_if_any": "file:///desk/fbimg/76d63e83f8.jpg"
+    },
+    {
+     "url": "https://www.facebook.com/GameByte/posts/pfbid0FUdKkFRbsg3kDnvtCCVLYhuXQcE44s8emE8pnKwdLYdrsLP553We1832vzC72qXwl",
+     "text_head": " GTA 6 could be about to get a whole lot bigger \nA… See more",
+     "eng": 16074,
+     "multiple_vs_median": 48.56,
+     "card_worthy": null,
+     "qwen_card_worthy": true,
+     "qwen_reason": "Post-launch DLC controversy sparks debate on game value.",
      "tags": [
       "GTA 6",
-      "Collectibles",
+      "DLC",
       "Rockstar"
      ],
-     "story": "Rockstar Games partners with Sideshow Collectibles for GTA 6 figures.",
+     "story": "GTA 6 reportedly has 10 chapters with 5 more coming in January.",
      "queued": false,
-     "image_url_local_if_any": "file:///desk/fbimg/575117bc66.jpg"
-    }
-   ]
-  },
-  {
-   "name": "PC Master Race",
-   "url": "https://www.facebook.com/OfficialPCMasterRace",
-   "discovered": true,
-   "posts_read": 17,
-   "median_eng": 319,
-   "login_wall": false,
-   "error": null,
-   "standouts": [
-    {
-     "url": "https://www.facebook.com/OfficialPCMasterRace/posts/pfbid0Gda9yFSM8DAhtgyxDWWX9Mdhkp6QZA17aQAD9ifrsQRhjkYaytaVMh7QvkpqYSSFl",
-     "text_head": "Simping for Gaben… See more",
-     "eng": 976,
-     "multiple_vs_median": 3.06,
-     "card_worthy": null,
-     "qwen_card_worthy": false,
-     "qwen_reason": "Meme, not real news or event.",
-     "tags": [
-      "meme",
-      "steam",
-      "gaming"
-     ],
-     "story": "Gabe Newell meme comparing Steam to other tech giants.",
-     "queued": true,
-     "image_url_local_if_any": "file:///desk/fbimg/b0bb91cd6f.jpg"
+     "image_url_local_if_any": "file:///desk/fbimg/f9bd74622c.jpg"
     },
     {
-     "url": "https://www.facebook.com/OfficialPCMasterRace/posts/pfbid0NuEzi8hrbaxxJUxmzrQxQDPChhsX78JHBzAPW8NbyLWD4vMVdSvmYD4o36fmw1eSl",
-     "text_head": "Things went a little bit different than expected, it seems.",
-     "eng": 946,
-     "multiple_vs_median": 2.97,
+     "url": "https://www.facebook.com/GameByte/posts/pfbid0CBQ929F8TYgHbqdV2XgyTNEy3ZLyD3zgHJA5pZsQApumjyZUtNWHyBHYZicyrHTDl",
+     "text_head": " If Rockstar let you change ONE thing about GTA 6 tomorrow, what would it be? \nT… See more",
+     "eng": 10475,
+     "multiple_vs_median": 31.65,
      "card_worthy": null,
      "qwen_card_worthy": false,
-     "qwen_reason": "It is a meme, not real news or a factual event.",
+     "qwen_reason": "Engagement bait, not real news or hardware event.",
      "tags": [
       "GTA 6",
-      "PC Master Race",
-      "Gaming"
+      "Rockstar",
+      "Engagement Bait"
      ],
-     "story": "A meme comparing GTA 6 performance on PS5, Xbox, and PC.",
+     "story": "GameByte asks fans to change one thing about the released GTA 6.",
      "queued": true,
-     "image_url_local_if_any": "file:///desk/fbimg/393da6e727.jpg"
-    },
-    {
-     "url": "https://www.facebook.com/OfficialPCMasterRace/posts/pfbid02EbxBDkguqjg3sAaz8bns9fQKd5yUFdz9JHJNwi652Ux5h9fqgVaud9CZTGrm6LPvl",
-     "text_head": "Ah, to be young and dumb… See more",
-     "eng": 899,
-     "multiple_vs_median": 2.82,
-     "card_worthy": null,
-     "qwen_card_worthy": false,
-     "qwen_reason": "Engagement bait poll, not real news or industry event.",
-     "tags": [
-      "engagement bait",
-      "poll"
-     ],
-     "story": "Threads post asking users to guess age based on first PC RAM size.",
-     "queued": true,
-     "image_url_local_if_any": "file:///desk/fbimg/f7e7b5be2c.jpg"
+     "image_url_local_if_any": "file:///desk/fbimg/331aa5604c.jpg"
     }
    ]
   },
   {
-   "name": "Gaming memes",
-   "url": "https://www.facebook.com/gamingmemes2020",
-   "discovered": true,
-   "posts_read": 21,
-   "median_eng": 352,
-   "login_wall": false,
-   "error": null,
-   "standouts": [
-    {
-     "url": "https://www.facebook.com/gamingmemes2020/posts/pfbid07FbYnXTq5XozhWPgEBkaKvKHsnbCoHY3koMCJJ3KqzNrxb9xMPzAQruVBFrAxcVJl",
-     "text_head": "It’s Christmas morning, 1998. Which one are you hoping to find under the tree? \n#… See more",
-     "eng": 2129,
-     "multiple_vs_median": 6.05,
-     "card_worthy": null,
-     "qwen_card_worthy": false,
-     "qwen_reason": "Nostalgia meme, not real news or hardware pricing.",
-     "tags": [
-      "nostalgia",
-      "gaming history",
-      "console wars"
-     ],
-     "story": "Comparison of original PlayStation and Nintendo 64 consoles in a Christmas setting.",
-     "queued": true,
-     "image_url_local_if_any": "file:///desk/fbimg/1554860804.jpg"
-    },
-    {
-     "url": "https://www.facebook.com/gamingmemes2020/posts/pfbid02PkPKW7SGvwHoiQtU1kCSh9hwjmwseeEJcW4fUonQHxn3bD4h9ZCWLsDD1mKqqrEgl",
-     "text_head": "No toxic lobbies. No sweaty tryhards. Just me, a good story, and a peaceful life. \n2… See more",
-     "eng": 2002,
-     "multiple_vs_median": 5.69,
-     "card_worthy": null,
-     "qwen_card_worthy": false,
-     "qwen_reason": "Meme post, not real news or industry event.",
-     "tags": [
-      "meme",
-      "gaming"
-     ],
-     "story": "Meme comparing single-player games to multiplayer gaming.",
-     "queued": true,
-     "image_url_local_if_any": "file:///desk/fbimg/b94d3a819b.jpg"
-    },
-    {
-     "url": "https://www.facebook.com/gamingmemes2020/posts/pfbid0hw8vfTvgiaMcMyYSjS3Q8G8VBR4NXqdJtHX2obh4AD5jnFuquhJSqyPwip6gzM8jl",
-     "text_head": "You can only experience one of these games for the first time again. Which one are you choosing? \n… See more",
-     "eng": 1742,
-     "multiple_vs_median": 4.95,
-     "card_worthy": null,
-     "qwen_card_worthy": false,
-     "qwen_reason": "This is a meme, not real news or a factual event.",
-     "tags": [
-      "gaming",
-      "zelda",
-      "ff7"
-     ],
-     "story": "Fan art comparing Hyrule and Midgar.",
-     "queued": true,
-     "image_url_local_if_any": "file:///desk/fbimg/27481d1dee.jpg"
-    }
-   ]
-  },
-  {
-   "name": "KitGuru",
-   "url": "https://www.facebook.com/KitGuru.net",
-   "discovered": true,
-   "posts_read": 28,
-   "median_eng": 11,
-   "login_wall": false,
-   "error": null,
-   "standouts": [
-    {
-     "url": "https://www.facebook.com/KitGuru.net#img-980987044_1538099228186954_1478574449566",
-     "text_head": "For Day 22 of the KitGuru Advent Calendar, we have teamed up with Corsair to give one lucky reader a HUGE prize bundle. ",
-     "eng": 1948,
-     "multiple_vs_median": 177.09,
-     "card_worthy": null,
-     "qwen_card_worthy": false,
-     "qwen_reason": "Giveaway content is explicitly excluded from card-worthy criteria.",
-     "tags": [
-      "Corsair",
-      "Giveaway"
-     ],
-     "story": "KitGuru and Corsair are running a giveaway for a mouse and other PC gear.",
-     "queued": true,
-     "image_url_local_if_any": "file:///desk/fbimg/36dadc660f.jpg"
-    },
-    {
-     "url": "https://www.facebook.com/KitGuru.net#img-939744268_973245055872018_25693505696662",
-     "text_head": "For Day 21 of the KitGuru Advent Calendar we have teamed up with GSKILL to give away THREE prizes. Each winner for today",
-     "eng": 1784,
-     "multiple_vs_median": 162.18,
-     "card_worthy": null,
-     "qwen_card_worthy": false,
-     "qwen_reason": "Giveaway post, not news or debate.",
-     "tags": [
-      "gskill",
-      "giveaway",
-      "peripherals"
-     ],
-     "story": "G.Skill giving away Wigidash displays in an advent calendar contest.",
-     "queued": true,
-     "image_url_local_if_any": "file:///desk/fbimg/beb651645d.jpg"
-    },
-    {
-     "url": "https://www.facebook.com/KitGuru.net/posts/pfbid027E4qPhdvVHud2cygSRntzUQmaCf1CRMaDzNq7XmKTt428zWzUtj33ZRJY4J47maVl",
-     "text_head": "For Day 23 of the KitGuru Advent Calendar, we have teamed up with AMD to give one lucky reader a new graphics card! One ",
-     "eng": 1438,
-     "multiple_vs_median": 130.73,
-     "card_worthy": null,
-     "qwen_card_worthy": false,
-     "qwen_reason": "Giveaways are explicitly excluded from the criteria.",
-     "tags": [
-      "AMD",
-      "Giveaway",
-      "PC Hardware"
-     ],
-     "story": "KitGuru and AMD are giving away a Gigabyte Radeon graphics card.",
-     "queued": false,
-     "image_url_local_if_any": "file:///desk/fbimg/75273eb299.jpg"
-    }
-   ]
-  },
-  {
-   "name": "The Game Collection",
-   "url": "https://www.facebook.com/thegamecollection",
-   "discovered": true,
-   "posts_read": 21,
-   "median_eng": 14,
-   "login_wall": false,
-   "error": null,
-   "standouts": [
-    {
-     "url": "https://www.facebook.com/thegamecollection/posts/pfbid02dHVnV6E4yjZf2gjynWCmRhGrUZXi6t7DA18tZoPihUyoyw3vSamG2hYa1FmYdgBVl",
-     "text_head": "Shoutout to Sam Neill in his final role, ever. \n… See more",
-     "eng": 1308,
-     "multiple_vs_median": 93.43,
-     "card_worthy": null,
-     "qwen_card_worthy": false,
-     "qwen_reason": "Celebrity news, not PC hardware or tech industry news.",
-     "tags": [
-      "Sam Neill",
-      "Celebrity"
-     ],
-     "story": "Sam Neill's final acting role.",
-     "queued": false,
-     "image_url_local_if_any": "file:///desk/fbimg/ec0522c6df.jpg"
-    },
-    {
-     "url": "https://www.facebook.com/thegamecollection/posts/pfbid02QzntJUprSTpMYgWNDMtnEcRXQNPkajkuT36zfPTh8kBVDCKWBJq9g1bDhWHLwPerl",
-     "text_head": "LORDS OF THE FALLEN II - PRE-ORDERS NOW LIVE! \n… See more",
-     "eng": 182,
-     "multiple_vs_median": 13.0,
-     "card_worthy": null,
-     "qwen_card_worthy": false,
-     "qwen_reason": "Standard game pre-order announcement, not a controversy.",
-     "tags": [
-      "Lords of the Fallen 2",
-      "Pre-orders",
-      "PC Gaming"
-     ],
-     "story": "Lords of the Fallen 2 pre-orders are now live for April 2027 release.",
-     "queued": true,
-     "image_url_local_if_any": "file:///desk/fbimg/529743468d.jpg"
-    }
-   ]
-  },
-  {
-   "name": "Wolf Data",
-   "url": "https://www.facebook.com/profile.php?id=61579696985331",
-   "discovered": true,
-   "posts_read": 3,
-   "median_eng": 1842,
-   "login_wall": false,
-   "error": null,
-   "standouts": [
-    {
-     "url": "https://www.facebook.com/profile.php#img-962251859_122187558698989899_49589627773",
-     "text_head": "Most Streamed Metal Songs on Spotify",
-     "eng": 17326,
-     "multiple_vs_median": 9.41,
-     "card_worthy": null,
-     "qwen_card_worthy": false,
-     "qwen_reason": "Music charts are not PC hardware, gaming, or big tech news.",
-     "tags": [
-      "music",
-      "spotify",
-      "metal"
-     ],
-     "story": "Spotify lifetime stream counts for top metal songs.",
-     "queued": false,
-     "image_url_local_if_any": "file:///desk/fbimg/f17675799b.jpg"
-    }
-   ]
-  },
-  {
-   "name": "Fstoppers",
-   "url": "https://www.facebook.com/thefstoppers",
+   "name": "Game Rant",
+   "url": "https://www.facebook.com/GameRant",
    "discovered": true,
    "posts_read": 25,
-   "median_eng": 12,
+   "median_eng": 5,
+   "login_wall": false,
+   "error": null,
+   "standouts": []
+  },
+  {
+   "name": "UNILAD Tech",
+   "url": "https://www.facebook.com/UNILADTech",
+   "discovered": true,
+   "posts_read": 19,
+   "median_eng": 122,
    "login_wall": false,
    "error": null,
    "standouts": [
     {
-     "url": "https://www.facebook.com/thefstoppers#img-981029996_1618850160279527_5309799749340",
-     "text_head": "Adobe's new AI kill switch promises to keep generative AI out of your edits, but it won't necessarily stop your images f",
-     "eng": 653,
-     "multiple_vs_median": 54.42,
+     "url": "https://www.facebook.com/UNILADTech/posts/pfbid02KXD5784EjxeYEcwLzyCGAu8eyXUTvD8pZh3k4C6EC8ogeuSpLhH7NjLHvPV54x1Yl",
+     "text_head": "Jared Isaacman has said that flights to the moon were now impossible without ‘guardians’ provided by Space Force ",
+     "eng": 2369,
+     "multiple_vs_median": 19.42,
+     "card_worthy": null,
+     "qwen_card_worthy": false,
+     "qwen_reason": "Space news is outside PC hardware and gaming lane.",
+     "tags": [
+      "Space Force",
+      "NASA"
+     ],
+     "story": "NASA chief warns space is no longer peaceful and needs protection.",
+     "queued": true,
+     "image_url_local_if_any": "file:///desk/fbimg/998c6d1bc6.jpg"
+    },
+    {
+     "url": "https://www.facebook.com/UNILADTech#img-979708911_1216822991290819_8082348461891",
+     "text_head": "PlayStation fans have called out the company for a rather ironic Christmas post, and it's safe to say it didn't go down ",
+     "eng": 1530,
+     "multiple_vs_median": 12.54,
      "card_worthy": null,
      "qwen_card_worthy": true,
-     "qwen_reason": "AI detection controversy sparks debate on photo authenticity.",
+     "qwen_reason": "PS deletes nostalgic tweet amid physical game backlash.",
      "tags": [
-      "AI",
-      "Photography",
-      "Controversy"
+      "PlayStation",
+      "Physical Games",
+      "Backlash"
      ],
-     "story": "Starlight photo of train car flagged as AI by detection tool.",
+     "story": "PlayStation Germany deleted a nostalgic tweet about physical games after backlash over their 2028 digital-only plans.",
      "queued": true,
-     "image_url_local_if_any": "file:///desk/fbimg/121c46a30f.jpg"
+     "image_url_local_if_any": "file:///desk/fbimg/629b9d7e55.jpg"
+    },
+    {
+     "url": "https://www.facebook.com/UNILADTech#img-980735608_1156844060442436_1351456862724",
+     "text_head": "He described the ordeal as a ‘nightmare’  ",
+     "eng": 1291,
+     "multiple_vs_median": 10.58,
+     "card_worthy": null,
+     "qwen_card_worthy": false,
+     "qwen_reason": "Medical drama, not PC hardware or gaming news.",
+     "tags": [
+      "medical",
+      "influencer",
+      "health"
+     ],
+     "story": "Influencer receives breast implants instead of pec implants.",
+     "queued": true,
+     "image_url_local_if_any": "file:///desk/fbimg/62e8bdbbdf.jpg"
+    }
+   ]
+  },
+  {
+   "name": "Droid Life",
+   "url": "https://www.facebook.com/DroidLife",
+   "discovered": true,
+   "posts_read": 30,
+   "median_eng": 42,
+   "login_wall": false,
+   "error": null,
+   "standouts": [
+    {
+     "url": "https://www.facebook.com/DroidLife#img-961466622_2112202702795499_4843023999439",
+     "text_head": "Google releases Android 17 QPR3 Beta 6 for supported Pixel devices. … See more",
+     "eng": 5959,
+     "multiple_vs_median": 141.88,
+     "card_worthy": null,
+     "qwen_card_worthy": true,
+     "qwen_reason": "Android 17 QPR3 Beta 6 release sparks debate on Google's update pace.",
+     "tags": [
+      "Google",
+      "Android 17",
+      "Pixel",
+      "Software"
+     ],
+     "story": "Google releases Android 17 QPR3 Beta 6 for supported Pixel devices.",
+     "queued": true,
+     "image_url_local_if_any": "file:///desk/fbimg/fd6feebef1.jpg"
+    },
+    {
+     "url": "https://www.facebook.com/DroidLife#img-974524536_30195450410041512_766770252446",
+     "text_head": "Pixel 11a: Everything We Know About Google’s Next Phone.",
+     "eng": 1224,
+     "multiple_vs_median": 29.14,
+     "card_worthy": null,
+     "qwen_card_worthy": false,
+     "qwen_reason": "Mobile phone news is outside PC hardware and gaming lane.",
+     "tags": [
+      "Google",
+      "Pixel",
+      "Mobile"
+     ],
+     "story": "Google Pixel 11a leak and rumors.",
+     "queued": true,
+     "image_url_local_if_any": "file:///desk/fbimg/d85aae19f2.jpg"
+    },
+    {
+     "url": "https://www.facebook.com/DroidLife#img-937259416_1804636447500252_3029864702399",
+     "text_head": "Here’s the Pixel 11 Pro at 68% Off - That's $750 Off.",
+     "eng": 657,
+     "multiple_vs_median": 15.64,
+     "card_worthy": null,
+     "qwen_card_worthy": false,
+     "qwen_reason": "Mobile deal, not PC hardware or gaming news.",
+     "tags": [
+      "mobile",
+      "deal"
+     ],
+     "story": "Google Pixel 11 Pro is on sale for $750 off.",
+     "queued": true,
+     "image_url_local_if_any": "file:///desk/fbimg/1a798d9dee.jpg"
+    }
+   ]
+  },
+  {
+   "name": "Helldivers 2 Updates",
+   "url": "https://www.facebook.com/Helldivers2Updates",
+   "discovered": true,
+   "posts_read": 22,
+   "median_eng": 446,
+   "login_wall": false,
+   "error": null,
+   "standouts": []
+  },
+  {
+   "name": "Computer Hardware Software & Networking",
+   "url": "https://www.facebook.com/computerhardwaresoftwarenetwork",
+   "discovered": true,
+   "posts_read": 21,
+   "median_eng": 119,
+   "login_wall": false,
+   "error": null,
+   "standouts": [
+    {
+     "url": "https://www.facebook.com/computerhardwaresoftwarenetwork#img-936038773_1680067813612166_6388482779635",
+     "text_head": " OSI Model: 7 Layers Explained with Protocol Examples..… See more",
+     "eng": 625,
+     "multiple_vs_median": 5.25,
+     "card_worthy": null,
+     "qwen_card_worthy": false,
+     "qwen_reason": "Educational meme, not real news or a debate.",
+     "tags": [
+      "networking",
+      "education"
+     ],
+     "story": "Image explaining the OSI model layers and protocols.",
+     "queued": true,
+     "image_url_local_if_any": "file:///desk/fbimg/d72da94e90.jpg"
+    },
+    {
+     "url": "https://www.facebook.com/computerhardwaresoftwarenetwork#img-975310760_1703561351268639_2757897356576",
+     "text_head": " 15 Common Types of Cybersecurity Attacks Everyone Should Know...… See more",
+     "eng": 621,
+     "multiple_vs_median": 5.22,
+     "card_worthy": null,
+     "qwen_card_worthy": false,
+     "qwen_reason": "Generic educational list, not real news or a debate.",
+     "tags": [
+      "cybersecurity",
+      "education",
+      "no-news"
+     ],
+     "story": "A generic infographic listing common cybersecurity attack types.",
+     "queued": true,
+     "image_url_local_if_any": "file:///desk/fbimg/4f10df4ded.jpg"
+    },
+    {
+     "url": "https://www.facebook.com/computerhardwaresoftwarenetwork#img-938646017_29872428789060021_686222654826",
+     "text_head": " Private IP Address Ranges Every Networking Student Should Know...… See more",
+     "eng": 388,
+     "multiple_vs_median": 3.26,
+     "card_worthy": null,
+     "qwen_card_worthy": false,
+     "qwen_reason": "Educational reference, not real news or a debate.",
+     "tags": [
+      "Networking",
+      "Education"
+     ],
+     "story": "A static infographic listing standard private IP address ranges.",
+     "queued": true,
+     "image_url_local_if_any": "file:///desk/fbimg/b1e93fcd47.jpg"
+    }
+   ]
+  },
+  {
+   "name": "HaXstar",
+   "url": "https://www.facebook.com/HaXstarStreaming",
+   "discovered": true,
+   "posts_read": 17,
+   "median_eng": 325,
+   "login_wall": false,
+   "error": null,
+   "standouts": [
+    {
+     "url": "https://www.facebook.com/HaXstarStreaming/posts/pfbid02DzgEaHuhyZo8JcYGTWiaAwMtrnLkskH9yRrcGBen96dXe9bKKesWiEHLG73WKoERl",
+     "text_head": " RESIDENT EVIL – CODE: VERONICA (2000) vs REMAKE (2027)\n 27 YEARS OF CLAIRE REDFIELD’S CHARACTER DESIGN & GRAPHICAL EVOL",
+     "eng": 14447,
+     "multiple_vs_median": 44.45,
+     "card_worthy": null,
+     "qwen_card_worthy": false,
+     "qwen_reason": "Fake 2027 release date and non-existent remake.",
+     "tags": [
+      "Resident Evil",
+      "Fake News",
+      "Remake"
+     ],
+     "story": "A fake image claiming a 2027 Resident Evil Code: Veronica remake exists.",
+     "queued": false,
+     "image_url_local_if_any": "file:///desk/fbimg/636977d009.jpg"
+    },
+    {
+     "url": "https://www.facebook.com/HaXstarStreaming/posts/pfbid02rrnw887MbYEzfctPMfL4xtpw5mujnwS6YQR5nmK8p8jc5iJJ932WdVStJmfPewpal",
+     "text_head": " Best Upcoming Horror Games of 2027 \nG… See more",
+     "eng": 1464,
+     "multiple_vs_median": 4.5,
+     "card_worthy": null,
+     "qwen_card_worthy": false,
+     "qwen_reason": "Pure listicle and trailer content; no controversy or debate.",
+     "tags": [
+      "gaming",
+      "horror",
+      "listicle"
+     ],
+     "story": "Zack Shutt's audience ignores generic 'best of' lists without a specific controversy.",
+     "queued": true,
+     "image_url_local_if_any": "file:///desk/fbimg/9c04ca15a2.jpg"
+    },
+    {
+     "url": "https://www.facebook.com/HaXstarStreaming/posts/pfbid02DTt24NiN1rRYLR8DSr2bWMvzCu9A9j87t34Vy1JXsv4uodn3QtYktTrWiG4kF7Qbl",
+     "text_head": "CAPCOM REALLY GAVE US LEON FROM WISH! \nR… See more",
+     "eng": 858,
+     "multiple_vs_median": 2.64,
+     "card_worthy": null,
+     "qwen_card_worthy": false,
+     "qwen_reason": "Trailer drop and meme reaction, not real news.",
+     "tags": [
+      "Resident Evil",
+      "Capcom",
+      "Gaming News"
+     ],
+     "story": "Resident Evil Requiem DLC character Canine sparks 'Temu Leon' memes.",
+     "queued": true,
+     "image_url_local_if_any": "file:///desk/fbimg/2d89edbe18.jpg"
     }
    ]
   }
@@ -1016,210 +985,174 @@
  "totals": {
   "pages": 22,
   "pages_read": 22,
-  "posts_read": 508,
-  "standouts": 46,
-  "newly_queued": 22,
+  "posts_read": 524,
+  "standouts": 44,
+  "newly_queued": 18,
   "qwen_card_worthy": 18,
   "login_wall": false
  },
  "newly_queued": [
   {
-   "id": "c086772b63",
-   "page": "RammCodes",
-   "url": "https://www.facebook.com/rammcodes/posts/pfbid06vvRm73UAUCtd562FTxYrBr11jtvjdpLiZGScLv8NTzd6p7zpdqconvszuPzMfDQl",
-   "eng": 654,
-   "ratio": 3.61,
-   "qwen_card_worthy": false,
-   "story": "New Rust desktop client for Stremio addons released."
-  },
-  {
-   "id": "7f3f78301f",
+   "id": "7b0b7b3a01",
    "page": "TweakTown",
-   "url": "https://www.facebook.com/TweakTown#img-938277721_1770441658460662_6289990518111",
-   "eng": 488,
-   "ratio": 39.04,
+   "url": "https://www.facebook.com/TweakTown#img-938102206_1770362335135261_8360282341258",
+   "eng": 379,
+   "ratio": 36.1,
    "qwen_card_worthy": true,
-   "story": "Microsoft plans a January 2027 update to optimize Windows 11 memory usage."
+   "story": "Leaked Xbox Elite Series 3 renders show Fable and Halo themed faceplates."
   },
   {
-   "id": "b67fa085a9",
-   "page": "TweakTown",
-   "url": "https://www.facebook.com/TweakTown#img-981525421_1770240591814102_1925991441000",
-   "eng": 244,
-   "ratio": 19.52,
+   "id": "d50f6fd534",
+   "page": "VideoCardz",
+   "url": "https://www.facebook.com/VideoCardz/posts/pfbid022vrFGSyKnhzQN1BvKLByfqJzB7Y8KREzexPnbNnk6bKrexVbMjjGrfg3LCr2AYZFl",
+   "eng": 152,
+   "ratio": 8.94,
    "qwen_card_worthy": true,
-   "story": "Modder adds DirectX 12 path tracing to original S.T.A.L.K.E.R."
+   "story": "Intel Core Ultra 9 4950K leaks beating AMD Ryzen 200K in Geekbench."
   },
   {
-   "id": "50eab4485b",
-   "page": "TweakTown",
-   "url": "https://www.facebook.com/TweakTown#img-938411144_1770708538433974_5390331423589",
-   "eng": 173,
-   "ratio": 13.84,
-   "qwen_card_worthy": true,
-   "story": "AORUS 15 XE4 keyboard melted from overheating."
-  },
-  {
-   "id": "276fe670ac",
-   "page": "UFD Tech",
-   "url": "https://www.facebook.com/UFDTech/posts/pfbid02AtUpwtbaAh3qRKj5h6Fep1Ect5d99FGDGfFStoYo3ouy3iFFg6ggAE2bV4DKXBFnl",
-   "eng": 605,
-   "ratio": 201.67,
-   "qwen_card_worthy": false,
-   "story": "A man who donated 5 million yen to his city receives an award while posing with a Hatsune Miku figure."
-  },
-  {
-   "id": "6d58a15ab1",
+   "id": "9eb64d1f8d",
    "page": "Meme Extreme",
-   "url": "https://www.facebook.com/memeextremeofficial/posts/pfbid02u6RcWgyqZysz294o4E633gaASMJ6CKgko3GTXpaXqr36rEbsmymLbARCBWH4KLgbl",
-   "eng": 11122,
-   "ratio": 41.66,
-   "qwen_card_worthy": true,
-   "story": "Sony executive states PS5 success means no rush for PS6 release."
+   "url": "https://www.facebook.com/memeextremeofficial/posts/pfbid0WJL1kR4NAKk95K2cByZsc76stvwcUDsX8Pbb3ofse75MHvPySbWaqPgSYGeCQApul",
+   "eng": 3167,
+   "ratio": 12.18,
+   "qwen_card_worthy": false,
+   "story": "Fan-made meme depicts Asmongold in a fighting game."
   },
   {
-   "id": "080be39f2b",
+   "id": "d0ae63ddcd",
+   "page": "Dexerto",
+   "url": "https://www.facebook.com/Dexerto#img-965613212_1166252369720216_4313467160280",
+   "eng": 2274,
+   "ratio": 4.63,
+   "qwen_card_worthy": false,
+   "story": "US government sues Roblox over child safety concerns."
+  },
+  {
+   "id": "0e1c4769e4",
    "page": "IGN",
-   "url": "https://www.facebook.com/ign#img-981578211_1482202150151127_7959947933012",
-   "eng": 945,
-   "ratio": 2.77,
+   "url": "https://www.facebook.com/ign#img-977152528_1870650183981787_8396438419502",
+   "eng": 1873,
+   "ratio": 3.97,
    "qwen_card_worthy": false,
-   "story": "Actor Mike Faist receives hate messages over GTA 6 role."
+   "story": "Russo Brothers claim Avengers: Doomsday is the Director's Cut."
   },
   {
-   "id": "5ff28a683a",
+   "id": "7c43838f88",
    "page": "IGN",
-   "url": "https://www.facebook.com/ign#img-969803804_1514332217496777_2525258621606",
-   "eng": 922,
-   "ratio": 2.7,
+   "url": "https://www.facebook.com/ign#img-937258131_1181388108183483_5506214336544",
+   "eng": 1281,
+   "ratio": 2.71,
    "qwen_card_worthy": false,
-   "story": "Kevin Feige discusses MCU interconnectivity challenges."
+   "story": "Inde Navarrette wants to star in an Outlast movie adaptation."
   },
   {
-   "id": "519f33dfb3",
-   "page": "Kotaku",
-   "url": "https://www.facebook.com/kotaku#img-939744133_1523272366341036_2957397081077",
-   "eng": 7087,
-   "ratio": 885.88,
+   "id": "331aa5604c",
+   "page": "GameByte",
+   "url": "https://www.facebook.com/GameByte/posts/pfbid0CBQ929F8TYgHbqdV2XgyTNEy3ZLyD3zgHJA5pZsQApumjyZUtNWHyBHYZicyrHTDl",
+   "eng": 10475,
+   "ratio": 31.65,
    "qwen_card_worthy": false,
-   "story": "Anime director asks people to stop using AI to animate anime."
+   "story": "GameByte asks fans to change one thing about the released GTA 6."
   },
   {
-   "id": "5d1ca8bba8",
-   "page": "Kotaku",
-   "url": "https://www.facebook.com/kotaku/posts/pfbid02x8oKjzsrtTKmvzJUpe3HhcSCWZYSMaFjvnnP4wkrTQsKLF1QNGR6HjAqvgKsxuBHl",
-   "eng": 809,
-   "ratio": 101.12,
+   "id": "998c6d1bc6",
+   "page": "UNILAD Tech",
+   "url": "https://www.facebook.com/UNILADTech/posts/pfbid02KXD5784EjxeYEcwLzyCGAu8eyXUTvD8pZh3k4C6EC8ogeuSpLhH7NjLHvPV54x1Yl",
+   "eng": 2369,
+   "ratio": 19.42,
+   "qwen_card_worthy": false,
+   "story": "NASA chief warns space is no longer peaceful and needs protection."
+  },
+  {
+   "id": "629b9d7e55",
+   "page": "UNILAD Tech",
+   "url": "https://www.facebook.com/UNILADTech#img-979708911_1216822991290819_8082348461891",
+   "eng": 1530,
+   "ratio": 12.54,
    "qwen_card_worthy": true,
-   "story": "A 29-year-old ROM site was taken offline by an AI-powered malware attack."
+   "story": "PlayStation Germany deleted a nostalgic tweet about physical games after backlash over their 2028 digital-only plans."
   },
   {
-   "id": "5e0a499a71",
-   "page": "Kotaku",
-   "url": "https://www.facebook.com/kotaku/posts/pfbid02DtTDByXeu5J7N55zsqVGA3bJcGPQxKuM8enbwfdbV3APuCJR3DPWvzAigWfPMxTwl",
-   "eng": 365,
-   "ratio": 45.62,
+   "id": "62e8bdbbdf",
+   "page": "UNILAD Tech",
+   "url": "https://www.facebook.com/UNILADTech#img-980735608_1156844060442436_1351456862724",
+   "eng": 1291,
+   "ratio": 10.58,
    "qwen_card_worthy": false,
-   "story": "Avengers: Doomsday director claims the film is for 10-year-olds."
+   "story": "Influencer receives breast implants instead of pec implants."
   },
   {
-   "id": "8b63eb9b72",
-   "page": "GameWatch",
-   "url": "https://www.facebook.com/GameWatch.Clips/posts/pfbid0v32mPFFKBrsZrWcN5cC5h44QpNZT6xQJrqAc7RThVaZx58UCtekHePgEovswY1oxl",
-   "eng": 1469,
-   "ratio": 12.29,
+   "id": "fd6feebef1",
+   "page": "Droid Life",
+   "url": "https://www.facebook.com/DroidLife#img-961466622_2112202702795499_4843023999439",
+   "eng": 5959,
+   "ratio": 141.88,
    "qwen_card_worthy": true,
-   "story": "Drunken Goddess Reflux sells 3M copies despite cancelling demo over AI cloning fears."
+   "story": "Google releases Android 17 QPR3 Beta 6 for supported Pixel devices."
   },
   {
-   "id": "b0bb91cd6f",
-   "page": "PC Master Race",
-   "url": "https://www.facebook.com/OfficialPCMasterRace/posts/pfbid0Gda9yFSM8DAhtgyxDWWX9Mdhkp6QZA17aQAD9ifrsQRhjkYaytaVMh7QvkpqYSSFl",
-   "eng": 976,
-   "ratio": 3.06,
+   "id": "d85aae19f2",
+   "page": "Droid Life",
+   "url": "https://www.facebook.com/DroidLife#img-974524536_30195450410041512_766770252446",
+   "eng": 1224,
+   "ratio": 29.14,
    "qwen_card_worthy": false,
-   "story": "Gabe Newell meme comparing Steam to other tech giants."
+   "story": "Google Pixel 11a leak and rumors."
   },
   {
-   "id": "393da6e727",
-   "page": "PC Master Race",
-   "url": "https://www.facebook.com/OfficialPCMasterRace/posts/pfbid0NuEzi8hrbaxxJUxmzrQxQDPChhsX78JHBzAPW8NbyLWD4vMVdSvmYD4o36fmw1eSl",
-   "eng": 946,
-   "ratio": 2.97,
+   "id": "1a798d9dee",
+   "page": "Droid Life",
+   "url": "https://www.facebook.com/DroidLife#img-937259416_1804636447500252_3029864702399",
+   "eng": 657,
+   "ratio": 15.64,
    "qwen_card_worthy": false,
-   "story": "A meme comparing GTA 6 performance on PS5, Xbox, and PC."
+   "story": "Google Pixel 11 Pro is on sale for $750 off."
   },
   {
-   "id": "f7e7b5be2c",
-   "page": "PC Master Race",
-   "url": "https://www.facebook.com/OfficialPCMasterRace/posts/pfbid02EbxBDkguqjg3sAaz8bns9fQKd5yUFdz9JHJNwi652Ux5h9fqgVaud9CZTGrm6LPvl",
-   "eng": 899,
-   "ratio": 2.82,
+   "id": "d72da94e90",
+   "page": "Computer Hardware Software & Networking",
+   "url": "https://www.facebook.com/computerhardwaresoftwarenetwork#img-936038773_1680067813612166_6388482779635",
+   "eng": 625,
+   "ratio": 5.25,
    "qwen_card_worthy": false,
-   "story": "Threads post asking users to guess age based on first PC RAM size."
+   "story": "Image explaining the OSI model layers and protocols."
   },
   {
-   "id": "1554860804",
-   "page": "Gaming memes",
-   "url": "https://www.facebook.com/gamingmemes2020/posts/pfbid07FbYnXTq5XozhWPgEBkaKvKHsnbCoHY3koMCJJ3KqzNrxb9xMPzAQruVBFrAxcVJl",
-   "eng": 2129,
-   "ratio": 6.05,
+   "id": "4f10df4ded",
+   "page": "Computer Hardware Software & Networking",
+   "url": "https://www.facebook.com/computerhardwaresoftwarenetwork#img-975310760_1703561351268639_2757897356576",
+   "eng": 621,
+   "ratio": 5.22,
    "qwen_card_worthy": false,
-   "story": "Comparison of original PlayStation and Nintendo 64 consoles in a Christmas setting."
+   "story": "A generic infographic listing common cybersecurity attack types."
   },
   {
-   "id": "b94d3a819b",
-   "page": "Gaming memes",
-   "url": "https://www.facebook.com/gamingmemes2020/posts/pfbid02PkPKW7SGvwHoiQtU1kCSh9hwjmwseeEJcW4fUonQHxn3bD4h9ZCWLsDD1mKqqrEgl",
-   "eng": 2002,
-   "ratio": 5.69,
+   "id": "b1e93fcd47",
+   "page": "Computer Hardware Software & Networking",
+   "url": "https://www.facebook.com/computerhardwaresoftwarenetwork#img-938646017_29872428789060021_686222654826",
+   "eng": 388,
+   "ratio": 3.26,
    "qwen_card_worthy": false,
-   "story": "Meme comparing single-player games to multiplayer gaming."
+   "story": "A static infographic listing standard private IP address ranges."
   },
   {
-   "id": "27481d1dee",
-   "page": "Gaming memes",
-   "url": "https://www.facebook.com/gamingmemes2020/posts/pfbid0hw8vfTvgiaMcMyYSjS3Q8G8VBR4NXqdJtHX2obh4AD5jnFuquhJSqyPwip6gzM8jl",
-   "eng": 1742,
-   "ratio": 4.95,
+   "id": "9c04ca15a2",
+   "page": "HaXstar",
+   "url": "https://www.facebook.com/HaXstarStreaming/posts/pfbid02rrnw887MbYEzfctPMfL4xtpw5mujnwS6YQR5nmK8p8jc5iJJ932WdVStJmfPewpal",
+   "eng": 1464,
+   "ratio": 4.5,
    "qwen_card_worthy": false,
-   "story": "Fan art comparing Hyrule and Midgar."
+   "story": "Zack Shutt's audience ignores generic 'best of' lists without a specific controversy."
   },
   {
-   "id": "36dadc660f",
-   "page": "KitGuru",
-   "url": "https://www.facebook.com/KitGuru.net#img-980987044_1538099228186954_1478574449566",
-   "eng": 1948,
-   "ratio": 177.09,
+   "id": "2d89edbe18",
+   "page": "HaXstar",
+   "url": "https://www.facebook.com/HaXstarStreaming/posts/pfbid02DTt24NiN1rRYLR8DSr2bWMvzCu9A9j87t34Vy1JXsv4uodn3QtYktTrWiG4kF7Qbl",
+   "eng": 858,
+   "ratio": 2.64,
    "qwen_card_worthy": false,
-   "story": "KitGuru and Corsair are running a giveaway for a mouse and other PC gear."
-  },
-  {
-   "id": "beb651645d",
-   "page": "KitGuru",
-   "url": "https://www.facebook.com/KitGuru.net#img-939744268_973245055872018_25693505696662",
-   "eng": 1784,
-   "ratio": 162.18,
-   "qwen_card_worthy": false,
-   "story": "G.Skill giving away Wigidash displays in an advent calendar contest."
-  },
-  {
-   "id": "529743468d",
-   "page": "The Game Collection",
-   "url": "https://www.facebook.com/thegamecollection/posts/pfbid02QzntJUprSTpMYgWNDMtnEcRXQNPkajkuT36zfPTh8kBVDCKWBJq9g1bDhWHLwPerl",
-   "eng": 182,
-   "ratio": 13.0,
-   "qwen_card_worthy": false,
-   "story": "Lords of the Fallen 2 pre-orders are now live for April 2027 release."
-  },
-  {
-   "id": "121c46a30f",
-   "page": "Fstoppers",
-   "url": "https://www.facebook.com/thefstoppers#img-981029996_1618850160279527_5309799749340",
-   "eng": 653,
-   "ratio": 54.42,
-   "qwen_card_worthy": true,
-   "story": "Starlight photo of train car flagged as AI by detection tool."
+   "story": "Resident Evil Requiem DLC character Canine sparks 'Temu Leon' memes."
   }
  ]
 }
