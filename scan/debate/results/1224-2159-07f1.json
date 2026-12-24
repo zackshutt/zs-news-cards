@@ -181,9 +181,155 @@
      "better_angle": ""
     }
    }
+  },
+  "2": {
+   "1": {
+    "brain": {
+     "verdict": "kill",
+     "survive": 3,
+     "why": "Claude never rebutted the staleness kill—the Dec 24 Windows Latest leak makes the 11:30am Facebook card day-old, and “default app on every PC” does not fix weak gaming-desk stakes.",
+     "case_against_one_line": "Day-old leak with no gaming hook for a PC-builder desk."
+    },
+    "qwen": {
+     "verdict": "kill",
+     "survive": 3,
+     "why": "Claude only refutes the single-source objection but completely fails to address the critical stalemate argument regarding the story's peak engagement having already passed.",
+     "case_against_one_line": "Story peaked Dec 24, making 11:30am slot stale and low-demand."
+    },
+    "survive_avg": 3.0,
+    "kills": 2
+   },
+   "2": {
+    "brain": {
+     "verdict": "kill",
+     "survive": 2,
+     "why": "Claude concedes the no-display flaw but never answers why a CUDA-dependent, headless compute driver matters to a morning general audience, instead retreating to story age.",
+     "case_against_one_line": "No monitor output and CUDA dependence make it irrelevant to gamers."
+    },
+    "qwen": {
+     "verdict": "kill",
+     "survive": 2,
+     "why": "Claude conceded the story is too old and should be dropped, failing to defend its viability.",
+     "case_against_one_line": "Story is stale and lacks immediate utility for the core audience."
+    },
+    "survive_avg": 2.0,
+    "kills": 2
+   },
+   "3": {
+    "brain": {
+     "verdict": "kill",
+     "survive": 3,
+     "why": "Claude proved the confirmation and villain are new, but never answered the core objection: viewers have nothing to do today and the benefit arrives years later, so it drives fatigue rather than Facebook engagement.",
+     "case_against_one_line": "No present action or stake; payoff is years away, driving fatigue not clicks."
+    },
+    "qwen": {
+     "verdict": "kill",
+     "survive": 4,
+     "why": "Claude admits the core engagement problem (no immediate action/outrage) and only reframes the timeline, failing to address the cynical fatigue.",
+     "case_against_one_line": "Cynical audience fatigue and zero immediate utility for viewers."
+    },
+    "survive_avg": 3.5,
+    "kills": 2
+   },
+   "4": {
+    "brain": {
+     "verdict": "kill",
+     "survive": 2,
+     "why": "Claude concedes the trust problem and suggests not leading with it rather than rebutting the niche audience, stale recirculation, and unverified-claims objections, so it dodges the strongest case against filling the slot.",
+     "case_against_one_line": "Niche, stale, unsigned-exe tool with unverified claims cannot carry the 2:30pm slot."
+    },
+    "qwen": {
+     "verdict": "kill",
+     "survive": 2,
+     "why": "Claude merely concedes the objection by refusing to lead with the story, which fails to salvage its viability for the 2:30pm slot.",
+     "case_against_one_line": "Unsigned executable and low engagement make it unsafe and irrelevant for prime time."
+    },
+    "survive_avg": 2.0,
+    "kills": 2
+   },
+   "5": {
+    "brain": {
+     "verdict": "kill",
+     "survive": 1,
+     "why": "Claude conceded the core objection rather than answering it, effectively agreeing the gaming-rent take is an unsupported slippery slope.",
+     "case_against_one_line": "Speculative gaming-rent fear misrepresents data-center-only story as consumer threat."
+    },
+    "qwen": {
+     "verdict": "kill",
+     "survive": 2,
+     "why": "Claude conceded the core factual flaw and abandoned the story rather than defending it.",
+     "case_against_one_line": "Speculative leap from data center to consumer gaming lacks factual basis."
+    },
+    "survive_avg": 1.5,
+    "kills": 2
+   },
+   "6": {
+    "brain": {
+     "verdict": "kill",
+     "survive": 2,
+     "why": "Claude asserts an unverified GTA 6 release date and never fixes the unfinished-controls/one-hour-battery problem that makes it a prototype, not a shareable story.",
+     "case_against_one_line": "Unfinished prototype, dead battery, and a GTA 6 hook that may not exist."
+    },
+    "qwen": {
+     "verdict": "kill",
+     "survive": 2,
+     "why": "Claude's rebuttal relies on a hallucinated future release date for GTA 6, failing to address the actual factual error regarding the story's age.",
+     "case_against_one_line": "Story is stale (2+ weeks old) and GTA 6 hook is factually false."
+    },
+    "survive_avg": 2.0,
+    "kills": 2
+   },
+   "7": {
+    "brain": {
+     "verdict": "kill",
+     "survive": 2,
+     "why": "Claude conceded the objections instead of answering the strongest one about single-source, niche, risky firmware hacking in a weak slot.",
+     "case_against_one_line": "Single-source niche OLED byte hack with bricking risk and no mass appeal."
+    },
+    "qwen": {
+     "verdict": "kill",
+     "survive": 2,
+     "why": "Claude merely concedes the fatal flaws rather than refuting the niche cap or technical inaccuracy.",
+     "case_against_one_line": "Niche hardware hack with no mass appeal or tribal stakes."
+    },
+    "survive_avg": 2.0,
+    "kills": 2
+   },
+   "8": {
+    "brain": {
+     "verdict": "kill",
+     "survive": 2,
+     "why": "Claude conceded the niche, single-source weakness instead of rebutting it, leaving the 2:30pm slot unaddressed.",
+     "case_against_one_line": "Single-source old-card niche story can't carry a prime afternoon slot."
+    },
+    "qwen": {
+     "verdict": "kill",
+     "survive": 2,
+     "why": "Claude merely concedes the niche limitation without refuting the fatal lack of mass appeal or actionable value required for the slot.",
+     "case_against_one_line": "Single-source niche story lacks mass appeal and actionable advice for general audience."
+    },
+    "survive_avg": 2.0,
+    "kills": 2
+   },
+   "9": {
+    "brain": {
+     "verdict": "kill",
+     "survive": 2,
+     "why": "Claude concedes the single-source, single-customer, niche concerns and agrees to hold it rather than rebutting them.",
+     "case_against_one_line": "One unverified refurb complaint from a single outlet is too niche for a 2:30pm slot."
+    },
+    "qwen": {
+     "verdict": "kill",
+     "survive": 2,
+     "why": "Claude explicitly concedes the objection and agrees to hold the story back, effectively killing the pitch.",
+     "case_against_one_line": "Single-source, low-demand, niche refurbished complaint lacks mass appeal."
+    },
+    "survive_avg": 2.0,
+    "kills": 2
+   }
   }
  },
- "round": 1,
- "at": "2026-12-24T22:07:04+00:00",
- "secs": 419.6
+ "round": 2,
+ "at": "2026-12-24T22:11:23+00:00",
+ "secs": 166.0
 }
