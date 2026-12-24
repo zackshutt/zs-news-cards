@@ -1,49 +1,16 @@
 {
- "at": "2026-12-24T17:35:45+00:00",
- "health": [],
+ "at": "2026-12-24T18:35:24+00:00",
+ "health": [
+  "velocity-latest.json: stale, 129 min old"
+ ],
  "stories": [
-  {
-   "story": "Russo brothers say Avengers: Doomsday is for kids.",
-   "sources": [
-    "fb"
-   ],
-   "outlets": 1,
-   "x_bar": 19.5,
-   "posts": [
-    {
-     "source": "fb",
-     "page": "IGN",
-     "url": "https://www.facebook.com/ign#img-983537194_2087296325265186_3022041124983",
-     "text_head": "Directors Anthony and Joe Russo spoke ab",
-     "eng": 43131,
-     "prev_eng": 33373,
-     "new_since_last_read": false,
-     "gain": 9758,
-     "gain_4h": 9761,
-     "page_median": 290,
-     "vel_x": 33.7,
-     "hit": true,
-     "id": "b15e9f1cf5",
-     "image_local": "file:///desk/fbimg/b15e9f1cf5.jpg",
-     "qwen_card_worthy": false,
-     "qwen_reason": "Movie news, not PC hardware or gaming industry news.",
-     "tags": [
-      "Marvel",
-      "Movies"
-     ],
-     "story": "Russo brothers say Avengers: Doomsday is for kids.",
-     "sensitive": "none",
-     "x_bar": 19.5
-    }
-   ]
-  },
   {
    "story": "Judge bans sale of Meta camera glasses in the Netherlands",
    "sources": [
     "reddit"
    ],
    "outlets": 1,
-   "x_bar": 12.3,
+   "x_bar": 11.7,
    "posts": [
     {
      "source": "reddit",
@@ -52,38 +19,13 @@
      "text_head": "Judge bans sale of Meta camera glasses in the Netherlands",
      "url": "https://www.reddit.com/r/technology/comments/1ysjd6z/judge_bans_sale_of_meta_camera_glasses_in_the/",
      "link": "",
-     "eng": 16697,
-     "comments": 696,
-     "age_h": 5.4,
-     "gain_4h": 12337,
-     "page_median": 557,
-     "vel_x": 22.1,
-     "x_bar": 12.3
-    }
-   ]
-  },
-  {
-   "story": "u/EnermaxUSA replaced 4 of our old PSUs for our community project in Yemen. Happy holidays",
-   "sources": [
-    "reddit"
-   ],
-   "outlets": 1,
-   "x_bar": 9.4,
-   "posts": [
-    {
-     "source": "reddit",
-     "page": "r/pcmasterrace",
-     "id": "rd-1ysm0m8",
-     "text_head": "u/EnermaxUSA replaced 4 of our old PSUs for our community project in Yemen. Happy holidays",
-     "url": "https://www.reddit.com/r/pcmasterrace/comments/1ysm0m8/uenermaxusa_replaced_4_of_our_old_psus_for_our/",
-     "link": "",
-     "eng": 6696,
-     "comments": 98,
-     "age_h": 2.8,
-     "gain_4h": 9421,
-     "page_median": 122,
-     "vel_x": 77.2,
-     "x_bar": 9.4
+     "eng": 19181,
+     "comments": 786,
+     "age_h": 6.6,
+     "gain_4h": 11687,
+     "page_median": 662,
+     "vel_x": 17.7,
+     "x_bar": 11.7
     }
    ]
   },
@@ -93,7 +35,7 @@
     "reddit"
    ],
    "outlets": 1,
-   "x_bar": 9.0,
+   "x_bar": 9.1,
    "posts": [
     {
      "source": "reddit",
@@ -102,102 +44,38 @@
      "text_head": "CD and DVD sales soar as buyers get ‘fed up’ with streaming / More people appear to be going back to physical media",
      "url": "https://www.reddit.com/r/technology/comments/1ysmssl/cd_and_dvd_sales_soar_as_buyers_get_fed_up_with/",
      "link": "",
-     "eng": 4936,
-     "comments": 320,
-     "age_h": 2.2,
-     "gain_4h": 8961,
-     "page_median": 557,
-     "vel_x": 16.1,
-     "x_bar": 9.0
+     "eng": 7657,
+     "comments": 469,
+     "age_h": 3.4,
+     "gain_4h": 9131,
+     "page_median": 662,
+     "vel_x": 13.8,
+     "x_bar": 9.1
     }
    ]
   },
   {
-   "story": "VirtualBox development slows and key engineers leave, raising doubts about its future.",
+   "story": "u/EnermaxUSA replaced 4 of our old PSUs for our community project in Yemen. Happy holidays",
    "sources": [
-    "fb"
+    "reddit"
    ],
    "outlets": 1,
-   "x_bar": 7.8,
+   "x_bar": 8.4,
    "posts": [
     {
-     "source": "fb",
-     "page": "It's FOSS",
-     "url": "https://www.facebook.com/itsfoss/posts/pfbid0e53E24VMP6gzP4Lpayka8RXXgSYtTQYemTPcKmbvwcwyeyoFbEvEyVwwj5EBK38kl",
-     "text_head": "Is this the beginning of the end for Vir",
-     "eng": 3880,
-     "prev_eng": null,
-     "new_since_last_read": true,
-     "gain": 3880,
-     "gain_4h": 3881,
-     "page_median": 669,
-     "vel_x": 5.8,
-     "hit": true,
-     "id": "3c4ec9b542",
-     "image_local": "file:///desk/fbimg/3c4ec9b542.jpg",
-     "qwen_card_worthy": true,
-     "qwen_reason": "VirtualBox crisis sparks Linux vs proprietary debate.",
-     "tags": [
-      "VirtualBox",
-      "Linux",
-      "Open Source",
-      "Oracle"
-     ],
-     "story": "VirtualBox development slows and key engineers leave, raising doubts about its future.",
-     "sensitive": "none",
-     "x_bar": 7.8
-    }
-   ]
-  },
-  {
-   "story": "Sea of Stars: Sunset Edition is free on Epic Games Store for the next 24 hours https://t.co/DYD3jjNGTS https://t.co/ycn69pZMEA",
-   "sources": [
-    "x"
-   ],
-   "outlets": 1,
-   "x_bar": 5.1,
-   "posts": [
-    {
-     "source": "x",
-     "page": "@Wario64",
-     "id": "x-2136129780147945721",
-     "text_head": "Sea of Stars: Sunset Edition is free on Epic Games Store for the next 24 hours https://t.co/DYD3jjNGTS https://t.co/ycn69pZMEA",
-     "url": "https://x.com/Wario64/status/2136129780147945721",
+     "source": "reddit",
+     "page": "r/pcmasterrace",
+     "id": "rd-1ysm0m8",
+     "text_head": "u/EnermaxUSA replaced 4 of our old PSUs for our community project in Yemen. Happy holidays",
+     "url": "https://www.reddit.com/r/pcmasterrace/comments/1ysm0m8/uenermaxusa_replaced_4_of_our_old_psus_for_our/",
      "link": "",
-     "eng": 1274,
-     "comments": 38,
-     "age_h": 1,
-     "gain_4h": 5096,
-     "page_median": null,
-     "vel_x": null,
-     "followers": 1687855,
-     "x_bar": 5.1
-    }
-   ]
-  },
-  {
-   "story": "Meta has been banned from selling its Ray-Ban smart glasses in the Netherlands\n\nA Dutch court ruled that it will be fined €100,000 ($107,000) daily from January 18 for not complying https://t.co/xar74",
-   "sources": [
-    "x"
-   ],
-   "outlets": 1,
-   "x_bar": 4.2,
-   "posts": [
-    {
-     "source": "x",
-     "page": "@Dexerto",
-     "id": "x-2136107131669742069",
-     "text_head": "Meta has been banned from selling its Ray-Ban smart glasses in the Netherlands\n\nA Dutch court ruled that it will be fined €100,000 ($107,000) daily from January 18 for not complying https://t.co/xar74",
-     "url": "https://x.com/Dexerto/status/2136107131669742069",
-     "link": "",
-     "eng": 2172,
-     "comments": 56,
-     "age_h": 2.1,
-     "gain_4h": 4169,
-     "page_median": null,
-     "vel_x": null,
-     "followers": 1458464,
-     "x_bar": 4.2
+     "eng": 8434,
+     "comments": 106,
+     "age_h": 4.0,
+     "gain_4h": 8446,
+     "page_median": 128,
+     "vel_x": 66.0,
+     "x_bar": 8.4
     }
    ]
   },
@@ -216,99 +94,38 @@
      "text_head": "Built a gingerbread version of Jason’s Key Lento house 🎄",
      "url": "https://www.reddit.com/r/GTA6/comments/1ysdp4e/built_a_gingerbread_version_of_jasons_key_lento/",
      "link": "",
-     "eng": 9256,
-     "comments": 193,
-     "age_h": 11.3,
-     "gain_4h": 3273,
-     "page_median": 584,
-     "vel_x": 5.6,
+     "eng": 10235,
+     "comments": 213,
+     "age_h": 12.5,
+     "gain_4h": 3285,
+     "page_median": 381,
+     "vel_x": 8.6,
      "x_bar": 3.3
     }
    ]
   },
   {
-   "story": "A food reviewer says a restaurant made him pay and tip before being served, then never gave him any food\n\n“I’ve never had a weirder experience at a restaurant” https://t.co/eLAkn1AhLl",
-   "sources": [
-    "x"
-   ],
-   "outlets": 1,
-   "x_bar": 3.2,
-   "posts": [
-    {
-     "source": "x",
-     "page": "@Dexerto",
-     "id": "x-2136114717408051404",
-     "text_head": "A food reviewer says a restaurant made him pay and tip before being served, then never gave him any food\n\n“I’ve never had a weirder experience at a restaurant” https://t.co/eLAkn1AhLl",
-     "url": "https://x.com/Dexerto/status/2136114717408051404",
-     "link": "",
-     "eng": 1259,
-     "comments": 39,
-     "age_h": 1.6,
-     "gain_4h": 3184,
-     "page_median": null,
-     "vel_x": null,
-     "followers": 1458464,
-     "x_bar": 3.2
-    }
-   ]
-  },
-  {
-   "story": "Merry Christmas y’all",
+   "story": "Huang: Nvidia Will Now Be a Frontier AI Model Company and Will Rent Chips",
    "sources": [
     "reddit"
    ],
    "outlets": 1,
-   "x_bar": 3.0,
+   "x_bar": 2.8,
    "posts": [
     {
      "source": "reddit",
      "page": "r/pcmasterrace",
-     "id": "rd-1ysnwbn",
-     "text_head": "Merry Christmas y’all",
-     "url": "https://www.reddit.com/r/pcmasterrace/comments/1ysnwbn/merry_christmas_yall/",
+     "id": "rd-1ysou6n",
+     "text_head": "Huang: Nvidia Will Now Be a Frontier AI Model Company and Will Rent Chips",
+     "url": "https://www.reddit.com/r/pcmasterrace/comments/1ysou6n/huang_nvidia_will_now_be_a_frontier_ai_model/",
      "link": "",
-     "eng": 1002,
-     "comments": 42,
-     "age_h": 1.3,
-     "gain_4h": 3000,
-     "page_median": 122,
-     "vel_x": 24.6,
-     "x_bar": 3.0
-    }
-   ]
-  },
-  {
-   "story": "🍒 The people have spoken, and motion blur has lost 🫠 PC Gamer held a knockout tournament between graphics settings, with around 7,000 votes cast. Vignette and film grain went out in the semi finals, s",
-   "sources": [
-    "public"
-   ],
-   "outlets": 1,
-   "x_bar": 2.7,
-   "posts": [
-    {
-     "source": "public",
-     "page": "GameByte",
-     "id": "fp-1593864052548413",
-     "url": "https://www.facebook.com/GameByte/posts/pfbid02E2eGuB8kXWRoar1DoTrYrccrFW3urQUFYvTHrtC5BN7JVJTR3pVvxcs3dsRM5qb3l",
-     "text_head": "🍒 The people have spoken, and motion blur has lost 🫠 PC Gamer held a knockout tournament between graphics settings, with around 7,000 votes cast. Vignette and film grain went out in the semi finals, s",
-     "text": "🍒 The people have spoken, and motion blur has lost 🫠 PC Gamer held a knockout tournament between graphics settings, with around 7,000 votes cast. Vignette and film grain went out in the semi finals, setting up a final between motion blur and chromatic aberration. Motion blur \"won\" with roughly 80% of the final vote 💀 It does have fans, especially in racing games and at lower frame rates, but for most players it's the first thing they switch off. @gamebyte has a few words for whoever keeps turning it on by default 🍒🍒 🗞️: PC Gamer",
-     "image": "https://scontent-phl2-1.xx.fbcdn.net/v/t39.30808-6/933497969_1587130493221769_3184934581374474974_n.jpg?_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=LDIUmwT4-BQQ7kNvwFMeZRv&_nc_oc=Adr-fd12zAwRPdjc6VKv1b4JVKukKbFXbrGpvzBJMpsswUkFyXLM9s1wi9EbgdvFbRw&_nc_zt=23&_nc_ht=scontent-phl2-1.xx&_nc_gid=yt80G5YO0WM4ru-yZ5B41A&_nc_ss=78389&oh=00_AQXGIm4AHFdUP5DwQA0pEXBLixISL_evQwDzlwLlGWQOUA&oe=6B332165",
-     "top_comments": [
-      "Motion blur off, Chromatic aberration off, bloom off, depth of field off. \n\nPeak experience"
-     ],
-     "reactions": 12191,
-     "comments": 939,
-     "shares": 569,
-     "eng": 13699,
-     "posted_at": "2026-12-23T21:00:04.000Z",
-     "age_h": 20.6,
-     "gain_4h": 2660,
-     "gain_1h": 653,
-     "fast": true,
-     "new_hit": false,
-     "page_median": null,
-     "vel_x": null,
-     "x_bar": 2.7
+     "eng": 1219,
+     "comments": 340,
+     "age_h": 1.8,
+     "gain_4h": 2769,
+     "page_median": 128,
+     "vel_x": 21.6,
+     "x_bar": 2.8
     }
    ]
   },
@@ -318,7 +135,7 @@
     "reddit"
    ],
    "outlets": 1,
-   "x_bar": 2.5,
+   "x_bar": 2.7,
    "posts": [
     {
      "source": "reddit",
@@ -327,18 +144,53 @@
      "text_head": "I got bored and tested fuel consumption so you don't have to",
      "url": "https://www.reddit.com/r/GTA6/comments/1ysn01o/i_got_bored_and_tested_fuel_consumption_so_you/",
      "link": "",
-     "eng": 1253,
-     "comments": 153,
-     "age_h": 2.0,
-     "gain_4h": 2456,
-     "page_median": 584,
-     "vel_x": 4.2,
-     "x_bar": 2.5
+     "eng": 2173,
+     "comments": 221,
+     "age_h": 3.2,
+     "gain_4h": 2723,
+     "page_median": 381,
+     "vel_x": 7.1,
+     "x_bar": 2.7
     }
    ]
   },
   {
-   "story": "Dev of the gta 6 Vodka build is discontinuing the project",
+   "story": "🍒 The people have spoken, and motion blur has lost 🫠 PC Gamer held a knockout tournament between graphics settings, with around 7,000 votes cast. Vignette and film grain went out in the semi finals, s",
+   "sources": [
+    "public"
+   ],
+   "outlets": 1,
+   "x_bar": 2.6,
+   "posts": [
+    {
+     "source": "public",
+     "page": "GameByte",
+     "id": "fp-1593864052548413",
+     "url": "https://www.facebook.com/GameByte/posts/pfbid02E2eGuB8kXWRoar1DoTrYrccrFW3urQUFYvTHrtC5BN7JVJTR3pVvxcs3dsRM5qb3l",
+     "text_head": "🍒 The people have spoken, and motion blur has lost 🫠 PC Gamer held a knockout tournament between graphics settings, with around 7,000 votes cast. Vignette and film grain went out in the semi finals, s",
+     "text": "🍒 The people have spoken, and motion blur has lost 🫠 PC Gamer held a knockout tournament between graphics settings, with around 7,000 votes cast. Vignette and film grain went out in the semi finals, setting up a final between motion blur and chromatic aberration. Motion blur \"won\" with roughly 80% of the final vote 💀 It does have fans, especially in racing games and at lower frame rates, but for most players it's the first thing they switch off. @gamebyte has a few words for whoever keeps turning it on by default 🍒🍒 🗞️: PC Gamer",
+     "image": "https://scontent-lga3-2.xx.fbcdn.net/v/t39.30808-6/933497969_1587130493221769_3184934581374474974_n.jpg?_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=LDIUmwT4-BQQ7kNvwHhZHUY&_nc_oc=AdrwsO-wqaQqNBNR3XGsUM61egG6bvaPrr4BbBgQpvKSu_6ihP_m3WziXFJoNwRowI8&_nc_zt=23&_nc_ht=scontent-lga3-2.xx&_nc_gid=x5c4xq4XCuMoF_TNmgM3mw&_nc_ss=70389&oh=00_AQUzGBVUUWcfdtqLECtmFNE-GtTLtLHeyapXdn4za5fvEQ&oe=6B332165",
+     "top_comments": [
+      "Motion blur off, Chromatic aberration off, bloom off, depth of field off. \n\nPeak experience"
+     ],
+     "reactions": 12678,
+     "comments": 972,
+     "shares": 576,
+     "eng": 14226,
+     "posted_at": "2026-12-23T21:00:04.000Z",
+     "age_h": 21.6,
+     "gain_4h": 2634,
+     "gain_1h": 525,
+     "fast": true,
+     "new_hit": false,
+     "page_median": null,
+     "vel_x": null,
+     "x_bar": 2.6
+    }
+   ]
+  },
+  {
+   "story": "Merry Christmas y’all",
    "sources": [
     "reddit"
    ],
@@ -348,16 +200,16 @@
     {
      "source": "reddit",
      "page": "r/pcmasterrace",
-     "id": "rd-1yskeq6",
-     "text_head": "Dev of the gta 6 Vodka build is discontinuing the project",
-     "url": "https://www.reddit.com/r/pcmasterrace/comments/1yskeq6/dev_of_the_gta_6_vodka_build_is_discontinuing_the/",
+     "id": "rd-1ysnwbn",
+     "text_head": "Merry Christmas y’all",
+     "url": "https://www.reddit.com/r/pcmasterrace/comments/1ysnwbn/merry_christmas_yall/",
      "link": "",
-     "eng": 2572,
-     "comments": 281,
-     "age_h": 4.3,
-     "gain_4h": 2367,
-     "page_median": 122,
-     "vel_x": 19.4,
+     "eng": 1493,
+     "comments": 48,
+     "age_h": 2.5,
+     "gain_4h": 2401,
+     "page_median": 128,
+     "vel_x": 18.8,
      "x_bar": 2.4
     }
    ]
@@ -377,48 +229,37 @@
      "text_head": "Utility sues 14 landowners in Lincoln Parish to force high-voltage power line for Meta's $50 billion Hyperion AI data center — Entergy initially offered farmers less than $2,000 for power lines",
      "url": "https://www.reddit.com/r/technology/comments/1ysl3he/utility_sues_14_landowners_in_lincoln_parish_to/",
      "link": "",
-     "eng": 2154,
-     "comments": 176,
-     "age_h": 3.7,
-     "gain_4h": 2340,
-     "page_median": 557,
-     "vel_x": 4.2,
+     "eng": 2834,
+     "comments": 215,
+     "age_h": 4.8,
+     "gain_4h": 2345,
+     "page_median": 662,
+     "vel_x": 3.5,
      "x_bar": 2.3
     }
    ]
   },
   {
-   "story": "A fan-made mod puts Asmongold in a fighting game with a bathroom finisher.",
+   "story": "Dev of the gta 6 Vodka build is discontinuing the project",
    "sources": [
-    "fb"
+    "reddit"
    ],
    "outlets": 1,
    "x_bar": 2.1,
    "posts": [
     {
-     "source": "fb",
-     "page": "Meme Extreme",
-     "url": "https://www.facebook.com/memeextremeofficial/posts/pfbid02ZfpCNSQzBzaJjFP62CgghMgihtjiKpSHQecaECEUeN8VgKwvJdbUt6fynATgrdirl",
-     "text_head": "A new playable version of Asmongold has",
-     "eng": 7412,
-     "prev_eng": 6372,
-     "new_since_last_read": false,
-     "gain": 1040,
-     "gain_4h": 1040,
-     "page_median": 307,
-     "vel_x": 3.4,
-     "hit": true,
-     "id": "c7bcc5bccc",
-     "image_local": "file:///desk/fbimg/c7bcc5bccc.jpg",
-     "qwen_card_worthy": false,
-     "qwen_reason": "Fan-made meme, not real news or industry event.",
-     "tags": [
-      "Asmongold",
-      "Gaming",
-      "Meme"
-     ],
-     "story": "A fan-made mod puts Asmongold in a fighting game with a bathroom finisher.",
-     "sensitive": "none",
+     "source": "reddit",
+     "page": "r/pcmasterrace",
+     "id": "rd-1yskeq6",
+     "text_head": "Dev of the gta 6 Vodka build is discontinuing the project",
+     "url": "https://www.reddit.com/r/pcmasterrace/comments/1yskeq6/dev_of_the_gta_6_vodka_build_is_discontinuing_the/",
+     "link": "",
+     "eng": 2891,
+     "comments": 313,
+     "age_h": 5.5,
+     "gain_4h": 2104,
+     "page_median": 128,
+     "vel_x": 16.4,
      "x_bar": 2.1
     }
    ]
@@ -429,7 +270,7 @@
     "reddit"
    ],
    "outlets": 1,
-   "x_bar": 2.0,
+   "x_bar": 1.9,
    "posts": [
     {
      "source": "reddit",
@@ -438,100 +279,38 @@
      "text_head": "I think Rockstar showing us Brian picking up and throwing our cup in the trash at the very beginning was a subtle way of letting us know he was gonna be a good dude.",
      "url": "https://www.reddit.com/r/GTA6/comments/1ysccur/i_think_rockstar_showing_us_brian_picking_up_and/",
      "link": "",
-     "eng": 6175,
-     "comments": 189,
-     "age_h": 12.6,
-     "gain_4h": 1964,
-     "page_median": 584,
-     "vel_x": 3.4,
-     "x_bar": 2.0
-    }
-   ]
-  },
-  {
-   "story": "GTA 6's Ernesto actor says he’d “love” to do a story DLC, as fan speculation heats up\n\n“It’s all secretive, and all I can say is hopefully there will be,” he told Anderson Burak https://t.co/VbpW5Z8sy",
-   "sources": [
-    "x"
-   ],
-   "outlets": 1,
-   "x_bar": 2.0,
-   "posts": [
-    {
-     "source": "x",
-     "page": "@Dexerto",
-     "id": "x-2136100212980486241",
-     "text_head": "GTA 6's Ernesto actor says he’d “love” to do a story DLC, as fan speculation heats up\n\n“It’s all secretive, and all I can say is hopefully there will be,” he told Anderson Burak https://t.co/VbpW5Z8sy",
-     "url": "https://x.com/Dexerto/status/2136100212980486241",
-     "link": "",
-     "eng": 1287,
-     "comments": 47,
-     "age_h": 2.5,
-     "gain_4h": 2025,
-     "page_median": null,
-     "vel_x": null,
-     "followers": 1458464,
-     "x_bar": 2.0
-    }
-   ]
-  },
-  {
-   "story": "Saskatoon Police viral post unrelated to tech.",
-   "sources": [
-    "fb"
-   ],
-   "outlets": 1,
-   "x_bar": 1.9,
-   "posts": [
-    {
-     "source": "fb",
-     "page": "IGN",
-     "url": "https://www.facebook.com/ign#img-981835690_4700107313610377_3448887832079",
-     "text_head": "The Saskatoon Police are going viral aft",
-     "eng": 2168,
-     "prev_eng": 1224,
-     "new_since_last_read": false,
-     "gain": 944,
-     "gain_4h": 944,
-     "page_median": 290,
-     "vel_x": 3.3,
-     "hit": true,
-     "id": "83de1d0a98",
-     "image_local": null,
-     "qwen_card_worthy": false,
-     "qwen_reason": "Crime story, not PC hardware or gaming news.",
-     "tags": [
-      "crime",
-      "police"
-     ],
-     "story": "Saskatoon Police viral post unrelated to tech.",
-     "sensitive": "crime",
+     "eng": 6537,
+     "comments": 191,
+     "age_h": 13.7,
+     "gain_4h": 1905,
+     "page_median": 381,
+     "vel_x": 5.0,
      "x_bar": 1.9
     }
    ]
   },
   {
-   "story": "Ace Combat Live Music Fest. 2026 https://t.co/IFxO3iwQR2\n\n'“LIVE MUSIC FEST. 2026” is the first-ever streamed band concert featuring music from the ACE COMBAT series.  Enjoy iconic tracks from across ",
+   "story": "Had to come into work today for “overtime”",
    "sources": [
-    "x"
+    "reddit"
    ],
    "outlets": 1,
-   "x_bar": 1.8,
+   "x_bar": 1.7,
    "posts": [
     {
-     "source": "x",
-     "page": "@Wario64",
-     "id": "x-2136118978737238294",
-     "text_head": "Ace Combat Live Music Fest. 2026 https://t.co/IFxO3iwQR2\n\n'“LIVE MUSIC FEST. 2026” is the first-ever streamed band concert featuring music from the ACE COMBAT series.  Enjoy iconic tracks from across ",
-     "url": "https://x.com/Wario64/status/2136118978737238294",
+     "source": "reddit",
+     "page": "r/GTA6",
+     "id": "rd-1ysm7ma",
+     "text_head": "Had to come into work today for “overtime”",
+     "url": "https://www.reddit.com/r/GTA6/comments/1ysm7ma/had_to_come_into_work_today_for_overtime/",
      "link": "",
-     "eng": 573,
-     "comments": 6,
-     "age_h": 1.3,
-     "gain_4h": 1764,
-     "page_median": null,
-     "vel_x": null,
-     "followers": 1687855,
-     "x_bar": 1.8
+     "eng": 1608,
+     "comments": 75,
+     "age_h": 3.8,
+     "gain_4h": 1681,
+     "page_median": 381,
+     "vel_x": 4.4,
+     "x_bar": 1.7
     }
    ]
   },
@@ -550,195 +329,13 @@
      "text_head": "gifting games to people you're in a steam family with",
      "url": "https://www.reddit.com/r/Steam/comments/1ysftys/gifting_games_to_people_youre_in_a_steam_family/",
      "link": "",
-     "eng": 3607,
-     "comments": 29,
-     "age_h": 9.2,
-     "gain_4h": 1565,
-     "page_median": 6,
-     "vel_x": 260.8,
-     "x_bar": 1.6
-    }
-   ]
-  },
-  {
-   "story": "Rockstar explained why GTA 6 players are stuck with the “worst” safe house even after beating the game and getting the best ending\n\nThey considered a different post-game experience, but it “didn’t wor",
-   "sources": [
-    "x"
-   ],
-   "outlets": 1,
-   "x_bar": 1.6,
-   "posts": [
-    {
-     "source": "x",
-     "page": "@Dexerto",
-     "id": "x-2136129778986164582",
-     "text_head": "Rockstar explained why GTA 6 players are stuck with the “worst” safe house even after beating the game and getting the best ending\n\nThey considered a different post-game experience, but it “didn’t wor",
-     "url": "https://x.com/Dexerto/status/2136129778986164582",
-     "link": "",
-     "eng": 410,
-     "comments": 23,
-     "age_h": 1,
-     "gain_4h": 1640,
-     "page_median": null,
-     "vel_x": null,
-     "followers": 1458464,
-     "x_bar": 1.6
-    }
-   ]
-  },
-  {
-   "story": "Love And Deepspace Studio Bans The Word",
-   "sources": [
-    "fb"
-   ],
-   "outlets": 1,
-   "x_bar": 1.5,
-   "posts": [
-    {
-     "source": "fb",
-     "page": "Kotaku",
-     "url": "https://www.facebook.com/kotaku#img-939745327_1523697276298545_8137448598403",
-     "text_head": "Love And Deepspace Studio Bans The Word",
-     "eng": 2541,
-     "prev_eng": 1795,
-     "new_since_last_read": false,
-     "gain": 746,
-     "gain_4h": 746,
-     "page_median": 13,
-     "vel_x": 57.4,
-     "hit": true,
-     "id": "f638699151",
-     "image_local": null,
-     "qwen_card_worthy": false,
-     "qwen_reason": "Mobile game studio ban is not PC hardware or big tech news.",
-     "tags": [
-      "gaming",
-      "mobile"
-     ],
-     "story": "Love And Deepspace Studio Bans The Word",
-     "sensitive": "none",
-     "x_bar": 1.5
-    }
-   ]
-  },
-  {
-   "story": "Manni Perez appears in Travis Scott video as GTA 6 character Lucia.",
-   "sources": [
-    "fb"
-   ],
-   "outlets": 1,
-   "x_bar": 1.1,
-   "posts": [
-    {
-     "source": "fb",
-     "page": "Kotaku",
-     "url": "https://www.facebook.com/kotaku/posts/pfbid02uBfgKer7yNPedz2VmbpBHZQic5FyPeZvJ3VQnLaaUey7NQ8kYY475daQuSx2oEn3l",
-     "text_head": "Lucia Actor Manni Perez Kicks Ass While",
-     "eng": 2896,
-     "prev_eng": 2336,
-     "new_since_last_read": false,
-     "gain": 560,
-     "gain_4h": 560,
-     "page_median": 13,
-     "vel_x": 43.1,
-     "hit": true,
-     "id": "f130eaf627",
-     "image_local": "file:///desk/fbimg/f130eaf627.jpg",
-     "qwen_card_worthy": false,
-     "qwen_reason": "Celebrity news and music video, not PC hardware or tech industry news.",
-     "tags": [
-      "GTA 6",
-      "Travis Scott",
-      "Celebrity"
-     ],
-     "story": "Manni Perez appears in Travis Scott video as GTA 6 character Lucia.",
-     "sensitive": "none",
-     "x_bar": 1.1
-    }
-   ]
-  },
-  {
-   "story": "Me as Arthas Menethil and my wife as Jaina Proudmoore from Warcraft",
-   "sources": [
-    "reddit"
-   ],
-   "outlets": 1,
-   "x_bar": 1.1,
-   "posts": [
-    {
-     "source": "reddit",
-     "page": "r/gaming",
-     "id": "rd-1yshtpc",
-     "text_head": "Me as Arthas Menethil and my wife as Jaina Proudmoore from Warcraft",
-     "url": "https://www.reddit.com/r/gaming/comments/1yshtpc/me_as_arthas_menethil_and_my_wife_as_jaina/",
-     "link": "",
-     "eng": 1879,
-     "comments": 85,
-     "age_h": 7.1,
-     "gain_4h": 1061,
-     "page_median": 23,
-     "vel_x": 46.1,
-     "x_bar": 1.1
-    }
-   ]
-  },
-  {
-   "story": "PC users risk their personal data as hundreds of 'free' retro games get replaced with malware",
-   "sources": [
-    "reddit"
-   ],
-   "outlets": 1,
-   "x_bar": 1.1,
-   "posts": [
-    {
-     "source": "reddit",
-     "page": "r/pcmasterrace",
-     "id": "rd-1ysmiga",
-     "text_head": "PC users risk their personal data as hundreds of 'free' retro games get replaced with malware",
-     "url": "https://www.reddit.com/r/pcmasterrace/comments/1ysmiga/pc_users_risk_their_personal_data_as_hundreds_of/",
-     "link": "",
-     "eng": 642,
-     "comments": 104,
-     "age_h": 2.4,
-     "gain_4h": 1054,
-     "page_median": 122,
-     "vel_x": 8.6,
-     "x_bar": 1.1
-    }
-   ]
-  },
-  {
-   "story": "Someone found the Ninja Turtles hanging out by the canal in GTA VI 🎥: X / terrenoviral",
-   "sources": [
-    "public"
-   ],
-   "outlets": 1,
-   "x_bar": 0.3,
-   "posts": [
-    {
-     "source": "public",
-     "page": "Dexerto",
-     "id": "fp-1802980325160939",
-     "url": "https://www.facebook.com/reel/1668409628635541/",
-     "text_head": "Someone found the Ninja Turtles hanging out by the canal in GTA VI 🎥: X / terrenoviral",
-     "text": "Someone found the Ninja Turtles hanging out by the canal in GTA VI 🎥: X / terrenoviral",
-     "image": "https://scontent-lga3-3.xx.fbcdn.net/v/t15.5256-10/981804731_1211911481416248_1508445112173811303_n.jpg?stp=dst-jpg_p565x565_tt6&_nc_cat=1&ccb=1-7&_nc_sid=5fad0e&_nc_ohc=66Te4tqk9goQ7kNvwHmKerg&_nc_oc=AdpBW7q86P3uzRxHK_6Bxc7_Rj5vEyN_Ke-NxLBNR1Ly3dRgg6EfEmKcL3Ww4WXPFhU&_nc_zt=23&_nc_ht=scontent-lga3-3.xx&_nc_gid=NS7CRb9CbrGUJCP81SkzkA&_nc_ss=78389&oh=00_AQUZAomtMzxS21IkV3ToWIwEo1MpFF63mI937uYtXVde5Q&oe=6B3326B3",
-     "top_comments": [
-      "Is there a rat around somewhere? Can't have the Turtles without Master Splinter."
-     ],
-     "reactions": 1500,
+     "eng": 4093,
      "comments": 37,
-     "shares": 59,
-     "eng": 1596,
-     "posted_at": "2026-12-23T22:04:55.000Z",
-     "age_h": 19.5,
-     "gain_4h": 327,
-     "gain_1h": 406,
-     "fast": true,
-     "new_hit": true,
-     "page_median": null,
-     "vel_x": null,
-     "x_bar": 0.3
+     "age_h": 10.4,
+     "gain_4h": 1579,
+     "page_median": 1,
+     "vel_x": 1579.0,
+     "x_bar": 1.6
     }
    ]
   }
