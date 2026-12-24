@@ -1,0 +1,40 @@
+{
+ "id": "1224-2044-10b2",
+ "card": "2026-12-25-ps-ai-data-v1-fb.png",
+ "round": 1,
+ "mode": "enforce",
+ "at": "2026-12-24T20:45:23+00:00",
+ "checks": {
+  "story": [
+   4,
+   "Gamers vs Sony villain; direct stakes (your personal data, AI training); company vs gamers winning kind; not a loser category"
+  ],
+  "subject": [
+   1,
+   "Generic cartoon robot is not a known face/real hardware and reads like clip art; email screenshot is small and competes with the mascot"
+  ],
+  "receipt": [
+   1,
+   "One email screenshot with yellow highlights proves the claim, but body text is too small to read at phone size and there's no second clip"
+  ],
+  "headline": [
+   2,
+   "Starts with PlayStation, names Sony as villain, stakes are 'your personal data,' all-caps and phone-readable"
+  ],
+  "punch": [
+   1,
+   "High saturation and yellow highlights help, but the split layout with a generic robot feels quieter and more homemade than the full-bleed real-face references"
+  ]
+ },
+ "score": 7.5,
+ "verdict": "maybe",
+ "one_line": "Strong story and headline, but the generic robot subject and small email receipt make it scroll past instead of stop.",
+ "fixes": [
+  "Replace the generic robot with a real Sony exec face (e.g., Hiroki Totoki) filling half the frame per the face-sourcing order",
+  "Enlarge the PlayStation email highlight into a single readable receipt clip showing 'personal information' + 'AI' + 'No action is needed from you'",
+  "Keep the headline; consider leading with 'SONY' so the villain hits first at phone size"
+ ],
+ "closest_reference": "Image 4 (Epic/Daniel Vogel AI banger) — same gamers-vs-company AI story shape, but weaker because it uses a generic robot instead of a known exec face and a smaller receipt.",
+ "refs": 7,
+ "secs": 147.5
+}
