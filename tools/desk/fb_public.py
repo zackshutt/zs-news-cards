@@ -15,11 +15,13 @@ PER_CALL = 3
 RAW = "https://raw.githubusercontent.com/zackshutt/zs-news-cards/main/"
 FB = "https://www.facebook.com/"
 # (name, page link, calls per run). 2 calls for the pages that post several times an hour.
+# Dec 24: Apex Gaming, Gamer Things, TCMFGames (found in the home feed) replaced eTeknix, Tom's Hardware, Insider Gaming, which had
+# no hits in the log; those three are still in the 5 logged-in reads. Sixteen 50 Plays returns nothing without a login.
 PAGES = [("IGN", "ign", 2), ("Dexerto", "Dexerto", 2), ("Wccftech", "wccftech", 2), ("Kotaku", "kotaku", 2),
          ("Meme Extreme", "memeextremeofficial", 1), ("Crippling Things", "cripplingthings", 1), ("RammCodes", "rammcodes", 1),
-         ("TweakTown", "TweakTown", 1), ("VideoCardz", "VideoCardz", 1), ("UFD Tech", "UFDTech", 1), ("eTeknix.com", "eTeknix", 1),
-         ("It's FOSS", "itsfoss", 1), ("PC Gamer", "pcgamermagazine", 1), ("Tom's Hardware", "tomshardware", 1),
-         ("Insider Gaming", "InsiderGamingNews", 1), ("The Verge", "verge", 1), ("SXVXN", "sxvxnplays", 1),
+         ("TweakTown", "TweakTown", 1), ("VideoCardz", "VideoCardz", 1), ("UFD Tech", "UFDTech", 1), ("Apex Gaming", "apexclipz", 1),
+         ("It's FOSS", "itsfoss", 1), ("PC Gamer", "pcgamermagazine", 1), ("Gamer Things", "verybestgamers", 1),
+         ("TCMFGames", "TCMFGames", 1), ("The Verge", "verge", 1), ("SXVXN", "sxvxnplays", 1),
          ("Ali-A", "AliAarmy", 1), ("GameByte", "GameByte", 1)]
 MAX_AGE_H, MIN_GAIN_4H, MIN_ENG, MIN_GAIN_1H = 24, 1000, 500, 400
 fp_now = dt.datetime.now(dt.timezone.utc)
