@@ -2484,6 +2484,314 @@
      "rebuttal": "The promise and the deadline are both dated and both current: Musk's X post of Oct 6 2025 (VGC, NME, PC Gamer) says before the end of next year, and today is Dec 23 2026 with eight days left. PC Gamer ran it today, and nothing has shipped. It isn't tech-business news, it's gamers versus AI slop with the most recognizable face alive and his own words as the receipt. The crowd side is unanimous mockery ('right behind the Mission to Mars')."
     }
    ]
+  },
+  {
+   "id": "1224-2159-07f1",
+   "round": 1,
+   "status": "open",
+   "created": "2026-12-24T21:59:31+00:00",
+   "dials": "# Daily dials for Thu Dec 24, 2026 (from the 3:17am review, written ~3:50am)\n\nVoyager scoreboard on time (pull 10:22Z, perfdesk matched). Card baseline 59.0K views (FB photo posts 48h-10.5d, n=32). 28-day card $ median $7.73 (perfdesk, 36h+, n=126). Dec 23 cards are 6-22h old, called early. Dec 22 day cards graded at 37-46h.\n\n## Yesterday in 3 lines\n- FB Wed Dec 23: 9 cards of 10 + 5 videos/clips. Cards $612.00 / 4.94M so far, the best card day in our history (since Oct 14). Tue Dec 22 grew from $241 to $568.56 and is now second. Old record: $417 on Dec 3.\n- Three cards made 97% of it: SteamOS on an RTX 4060 $271.32 / 2.09M (35x), Zelda beats GTA 6 $160.58 / 996K (17x), MFG unlocker $159.93 / 1.65M (28x at 13h). Lab #40 is at 70.5K / $6.50 at 6h.\n- Losers, early: Silksong 0.08x, GTA Tomas 0.18x, Jensen letter 0.25x, volume scroll 0.34x. X: 6 posts, 4 of 3 non-video, 18.2K impressions.\n\n## Lean into (max 5, each with the evidence)\n1. COMMUNITY UNLOCKS on Nvidia hardware: somebody outside Nvidia makes the card do what Nvidia wouldn't. All 7 graded cards since Oct 26 beat 2x, including the $5 Pico at 21.6x / $164.16 (37h). SteamOS (35x) and MFG (28x) are the early follow-ups. Now a rule in fb-rules. Hunt r/nvidia, r/pcmasterrace, r/linux_gaming and GitHub for the next one.\n2. Posts already taking off elsewhere, but only when anyone gets it. Velocity cards this week: Santa Snake 31x / $222.91 at 33h, Meta 15x / $134.40 final, SteamOS and Zelda early. The two misses, Silksong and ",
+   "candidates": [
+    {
+     "n": 1,
+     "slot": "11:30am",
+     "headline": "Microsoft let AI write your new Windows Photos app. The code is literally called VibePhotos",
+     "story": "Microsoft's own engineering blog (Dec 22) says the front end of the new Windows 11 Photos app, the default since Nov 16, was 'written primarily by AI agents', and that the agents 'kept reintroducing bugs we had just fixed'. Windows Latest opened the app and found source files named VibePhotosUtilities.cpp. It also runs as a web app in WebView2.",
+     "take": "VibePhotos. At least they're honest.",
+     "crowd": "Laughing at Microsoft: the name is the most honest thing it has done, and it did not even start in its own Copilot.",
+     "top_comments": [
+      "(487) naming the code vibephotos is the most honest thing microsoft has done in years",
+      "(326) Proof that even Microsoft doesn't even trust it's own Bing AI/Copilot",
+      "(87) Didn't Satya recently tell us they're now wanting to move away from web apps and use native WinUI"
+     ],
+     "sources": [
+      "https://commandline.microsoft.com/photos-app-front-end-rebuilt-with-ai-agents/",
+      "https://www.windowslatest.com/2026/12/24/microsoft-used-claude-to-rebuild-a-built-in-windows-11-app-as-a-web-app-not-native-winui-and-part-of-its-code-is-called-vibephotos/",
+      "https://www.techspot.com/news/115109-new-windows-11-photos-app-vibecoded-microsoft.html"
+     ],
+     "demand": 7,
+     "saga": "Microsoft breaking your PC",
+     "age_h": 23,
+     "lab_score": 5,
+     "lab_miss": [
+      "L4"
+     ],
+     "claude_case_for": "It is already on every reader's Windows 11 PC, Microsoft admits it in its own words, and the file name is a joke anyone gets. Two r/pcmasterrace and X threads are laughing the same way.",
+     "tags": {
+      "archetype": "company-vs-gamers",
+      "stakes": "your-pc",
+      "topic": "windows",
+      "subject_type": "face-known",
+      "emotion": "mockery"
+     },
+     "inspo": "Gizmodo Jensen naughty list 256x: one tight smirking exec face, one accusation in the bottom band, warm color field",
+     "platform": "fb"
+    },
+    {
+     "n": 2,
+     "slot": "11:30am",
+     "headline": "An open-source Nvidia driver just beat Nvidia's own driver in 46 of 63 tests",
+     "story": "Phoronix independently tested NVDRIVER, a free community Linux kernel driver written in Rust with AI help, on an RTX 4080. It led Nvidia's official 620 driver in 46 of 63 compute tests. It is built with none of Nvidia's software locks. Most leads were small, it still uses Nvidia's own CUDA libraries, and it could not output to a monitor yet. Benchmarks Dec 21, VideoCardz Dec 23, installer site launched Dec 24.",
+     "take": "Nvidia's best competition is some guys on GitHub.",
+     "crowd": "Impressed that a side project beat Nvidia on its own card, with jokes that it cannot show a picture yet.",
+     "top_comments": [
+      "(3) nvidia beaten on its own gpu by a rust side project",
+      "(32) a driver for gamers who prefer to imagine the graphics",
+      "(9) It still runs Nvidia's own CUDA untouched, so they kinda lost to themselves"
+     ],
+     "sources": [
+      "https://phoronix.com/review/nvdriver-benchmarks",
+      "https://videocardz.com/newz/open-source-nvdriver-outperforms-nvidias-official-linux-driver-in-73-of-rtx-4080-compute-tests",
+      "https://www.tweaktown.com/news/115427/nvdriver-an-open-source-linux-driver-matches-nvidias-driver-in-performance-but-functionality-remains-limited/index.html"
+     ],
+     "demand": 6,
+     "saga": "Nvidia locks vs the people unlocking them",
+     "age_h": 79,
+     "lab_score": 5,
+     "lab_miss": [
+      "L4"
+     ],
+     "claude_case_for": "Outsiders beating Nvidia on Nvidia hardware is the page's best story type right now (9 of 9 cards above 2x the median, Pico 1.27M and MFG 1.65M views). The driver's first card did well in early December and this is a new chapter with independent numbers.",
+     "tags": {
+      "archetype": "gamer-win",
+      "stakes": "hardware",
+      "topic": "nvidia-gpu",
+      "subject_type": "hardware",
+      "emotion": "triumph"
+     },
+     "inspo": "TweakTown RTX 4060 SteamOS card: big angled GPU render fills two thirds, number headline under it",
+     "platform": "fb"
+    },
+    {
+     "n": 3,
+     "slot": "2:30pm",
+     "headline": "Microsoft killed the trick that made your SSD faster. Now it's selling it as a new feature",
+     "story": "Windows 11 users found a registry trick in December 2025 that turned on a faster native NVMe driver already hidden in Windows. Microsoft blocked it in March 2026. Now Microsoft confirms the same native NVMe support is coming to Windows 11, probably early 2027. In its server tests random reads were 34% faster.",
+     "take": "We had it working a year ago.",
+     "crowd": "Stunned Windows still talks to NVMe drives through an old SCSI layer, and that it took this long.",
+     "top_comments": [
+      "(675) Are you saying that all this time we didn't have native NVMe support?",
+      "(179) We didn't have that already?",
+      "(12) They've let us down way too many times to get us excited when they make a basic improvement that Linux put into place 14 years ago."
+     ],
+     "sources": [
+      "https://www.windowslatest.com/2026/12/24/windows-11-to-get-a-free-ssd-speed-boost-with-a-native-nvme-driver-that-made-reads-34-faster-in-microsofts-windows-server-tests/",
+      "https://www.tomshardware.com/software/windows/microsoft-blocks-the-registry-hack-trick-that-unlocked-native-nvme-performance-on-windows-11",
+      "https://www.techpowerup.com/356102/windows-11-could-get-native-nvme-support-in-early-2027"
+     ],
+     "demand": 6,
+     "saga": "your PC isn't yours",
+     "age_h": 9,
+     "lab_score": 5,
+     "lab_miss": [
+      "L4"
+     ],
+     "claude_case_for": "Mass hardware: nearly every gaming PC has an NVMe SSD. Fresh today on every outlet and r/pcmasterrace, and the users-had-it-first twist gives it a villain the other pages missed.",
+     "tags": {
+      "archetype": "company-vs-gamers",
+      "stakes": "your-pc",
+      "topic": "windows",
+      "subject_type": "hardware",
+      "emotion": "outrage"
+     },
+     "inspo": "TweakTown laptop with Windows 11 wallpaper: device centered, big white headline on black third",
+     "platform": "fb"
+    },
+    {
+     "n": 4,
+     "slot": "2:30pm",
+     "headline": "One developer rebuilt the Windows taskbar and File Explorer. It uses 87% less RAM",
+     "story": "WinRust is a free open-source replacement for the Windows 11 taskbar, File Explorer, search and Task Manager. Its developer measured the whole shell at 46 MB of memory versus 366 MB for explorer.exe, and says file search is up to 185x faster. The exe is unsigned and it turns off Windows Search, so its own README says try it on a spare PC first.",
+     "take": "Microsoft has a trillion dollars and couldn't do this.",
+     "crowd": "Split: people love showing up Microsoft, others say just use Linux or do not trust an unsigned exe.",
+     "top_comments": [
+      "(18) Make Linux desktop run and do everything windows does and give up that windows os",
+      "(12) Linux already has plenty of windows shell replacements that are running faster and lighter",
+      "(5) tool isn't signed. i wouldn't touch it unless they get a certificate"
+     ],
+     "sources": [
+      "https://github.com/HuhDept/WinRust",
+      "https://wccftech.com/developer-rebuilds-windows-shell-in-rust-slashing-ram-usage-by-87-and-delivering-up-to-185x-faster-file-searches/"
+     ],
+     "demand": 6,
+     "saga": "your PC isn't yours",
+     "age_h": 15,
+     "lab_score": 4,
+     "lab_miss": [
+      "L2",
+      "L4"
+     ],
+     "claude_case_for": "A free tool that works on hardware most readers own, with a before and after number, during a RAM price crunch.",
+     "tags": {
+      "archetype": "gamer-win",
+      "stakes": "your-pc",
+      "topic": "windows",
+      "subject_type": "screenshot",
+      "emotion": "triumph"
+     },
+     "inspo": "none taking off",
+     "platform": "fb"
+    },
+    {
+     "n": 5,
+     "slot": "2:30pm",
+     "headline": "Jensen Huang on Nvidia's AI chips: \"we're essentially going to be renting the product\"",
+     "story": "On the No Priors podcast (Dec 22) Nvidia's CEO said that where there are questions about a buyer, Nvidia will keep ownership of its AI chips and rent them, and he hopes it becomes one of the largest recurring revenue businesses in the world. Trusted partners can still buy. It is about data center chips, not GeForce.",
+     "take": "Today it's the AI chips. You know what's next.",
+     "crowd": "Angry and worried that gamers will have to rent GPU power by the hour next.",
+     "top_comments": [
+      "(1995) Just wait until you have to rent GPU power by the hour to play games.",
+      "(1934) News like this makes nvidia sound more and more desperate to keep the party going.",
+      "(1031) The day that happens is the day I give up PC gaming"
+     ],
+     "sources": [
+      "https://i10x.ai/news/jensen-huang-nvidia-rent-ai-chips-frontier-models-no-priors",
+      "https://www.tokenpost.com/news/business/80849"
+     ],
+     "demand": 6,
+     "saga": "you will own nothing",
+     "age_h": 48,
+     "lab_score": 6,
+     "lab_miss": [],
+     "claude_case_for": "4,700 upvotes in six hours on r/pcmasterrace with every top comment on one side, a face everyone knows and an exact quote.",
+     "tags": {
+      "archetype": "villain-quote",
+      "stakes": "ownership",
+      "topic": "nvidia-gpu",
+      "subject_type": "face-known",
+      "emotion": "outrage"
+     },
+     "inspo": "Gizmodo Jensen naughty list 256x: tight smirk, one accusation in the bottom band",
+     "platform": "fb"
+    },
+    {
+     "n": 6,
+     "slot": "2:30pm",
+     "headline": "A guy spent 7 months turning an Xbox Series S into a handheld that plays GTA 6",
+     "story": "Redditor wewillmakeitnow cut down a real Xbox Series S and rebuilt it as a handheld with a 7-inch AMOLED screen, two SSDs, custom cooling and a battery that lasts about an hour in GTA 6. It still runs the real Xbox system. The built-in controls are not finished yet, so it needs a wireless controller.",
+     "take": "Microsoft should just hire this guy.",
+     "crowd": "Delighted, and telling Microsoft to hire him.",
+     "top_comments": [
+      "(97) God praise modders",
+      "(34) Microsoft should just hire this guy",
+      "(28) one hour of gta 6 battery life is basically just the loading screen and one trip to the barber"
+     ],
+     "sources": [
+      "https://www.techspot.com/news/115098-modder-builds-handheld-xbox-series-s-7-inch.html",
+      "https://www.windowscentral.com/gaming/xbox/xbox-series-s-transforms-into-a-modded-gaming-handheld"
+     ],
+     "demand": 6,
+     "saga": null,
+     "age_h": 35,
+     "lab_score": 5,
+     "lab_miss": [
+      "L4"
+     ],
+     "claude_case_for": "A real object people want, 3.3K likes in five hours on X today, and the take is the crowd's own line about a company that only sells a rebadged ROG Ally.",
+     "tags": {
+      "archetype": "gamer-win",
+      "stakes": "console",
+      "topic": "xbox",
+      "subject_type": "hardware",
+      "emotion": "awe"
+     },
+     "inspo": "Wccftech modded A30X card: hands holding the modded hardware on the top 60%, dark lower third",
+     "platform": "fb"
+    },
+    {
+     "n": 7,
+     "slot": "2:30pm",
+     "headline": "Gigabyte's OLED kept dimming his game, so he changed one byte and fixed it",
+     "story": "A gamer annoyed by his Gigabyte OLED monitor automatically dimming dark games used AI to find and change a single byte in the firmware, which turns the dimming off. Tom's Hardware warns of bricking and burn-in risk.",
+     "take": "One byte. Gigabyte had years.",
+     "crowd": "OLED owners hate forced dimming.",
+     "top_comments": [],
+     "sources": [
+      "https://wccftech.com/gamer-uses-ai-to-develop-custom-firmware-for-gigabyte-oled-that-let-him-disable-static-control-dimming/"
+     ],
+     "demand": 5,
+     "saga": null,
+     "age_h": 12,
+     "lab_score": 4,
+     "lab_miss": [
+      "L4",
+      "L1"
+     ],
+     "claude_case_for": "Outsider fixes what the brand would not, with a tiny number people remember.",
+     "tags": {
+      "archetype": "gamer-win",
+      "stakes": "hardware",
+      "topic": "monitors",
+      "subject_type": "hardware",
+      "emotion": "triumph"
+     },
+     "inspo": "none taking off",
+     "platform": "fb"
+    },
+    {
+     "n": 8,
+     "slot": "2:30pm",
+     "headline": "He opened a used GTX 1650 and found double-sided tape where the thermal pads should be",
+     "story": "A buyer opened a used MSI GTX 1650 and found strips of double-sided tape cooling the VRAM chips on top of worn thermal pads.",
+     "take": "This is why you open it before you pay.",
+     "crowd": "Never buy used without checking.",
+     "top_comments": [
+      "(150) This is why you never buy used GPUs without checking the thermal pads first."
+     ],
+     "sources": [
+      "https://wccftech.com/double-sided-tape-used-as-thermal-pads-msi-gtx-1650/"
+     ],
+     "demand": 5,
+     "saga": "used GPU scams",
+     "age_h": 24,
+     "lab_score": 3,
+     "lab_miss": [
+      "L1",
+      "L4",
+      "L5"
+     ],
+     "claude_case_for": "Gross-out hardware photo and used GPUs are what people are buying right now.",
+     "tags": {
+      "archetype": "absurd-funny",
+      "stakes": "hardware",
+      "topic": "used-gpu",
+      "subject_type": "hardware",
+      "emotion": "disgust"
+     },
+     "inspo": "none taking off",
+     "platform": "fb"
+    },
+    {
+     "n": 9,
+     "slot": "2:30pm",
+     "headline": "Corsair sold a 64GB gaming PC through Best Buy. It showed up with 32GB",
+     "story": "A customer bought a refurbished Corsair Vengeance a7500 with an RTX 5080, listed with 64GB of DDR5, and only 32GB was inside. They want the missing RAM or a partial refund.",
+     "take": "Half the RAM, full price.",
+     "crowd": "Send him the RAM.",
+     "top_comments": [],
+     "sources": [
+      "https://wccftech.com/refurbished-corsair-vengeance-a7500-ships-half-advertised-ddr5-ram/"
+     ],
+     "demand": 6,
+     "saga": "brand vs customer",
+     "age_h": 12,
+     "lab_score": 4,
+     "lab_miss": [
+      "L4",
+      "L2"
+     ],
+     "claude_case_for": "Brand vs one customer over the most expensive part in the PC. The last Corsair RAM card was Dec 14 and a different customer.",
+     "tags": {
+      "archetype": "brand-vs-customer",
+      "stakes": "money",
+      "topic": "ram",
+      "subject_type": "hardware",
+      "emotion": "outrage"
+     },
+     "inspo": "none taking off",
+     "platform": "fb"
+    }
+   ]
   }
  ]
 }
