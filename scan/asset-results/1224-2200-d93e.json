@@ -1,0 +1,38 @@
+{
+ "id": "1224-2200-d93e",
+ "subject": "Windows 11 Photos app",
+ "rounds": [
+  {
+   "round": 1,
+   "searched": 8,
+   "sources": {
+    "outlet": 1,
+    "commons": 7,
+    "brave_down": "402 CREDIT_EXHAUSTED"
+   },
+   "passed_gate": 3,
+   "scored": 3,
+   "best_score": 5.8,
+   "secs": 5.5,
+   "direction": "the new Photos app gallery",
+   "candidates": [
+    {
+     "file": "assets/req/1224-2200-d93e/r1a.jpg",
+     "score": 5.8,
+     "match": 10,
+     "scroll_stop": 2,
+     "clean": 1,
+     "has_people": false,
+     "note": "Shows the Windows 11 Photos app gallery as requested, but the heavy UI overlays and text make it unusable for a clean background.",
+     "source": "https://www.windowslatest.com/2026/12/24/microsoft-used-claude-to-rebuild-a-built-in-windows-11-app-as-a-web-app-not-native-winui-and-part-of-its-code-is-called-vibephotos/",
+     "url": "https://www.windowslatest.com/wp-content/uploads/2026/12/Two-Photos-app-on-Windows-11.jpg",
+     "via": "outlet",
+     "size": "1920x1080"
+    }
+   ]
+  }
+ ],
+ "round": 1,
+ "status": "answered",
+ "at": "2026-12-24T22:07:18+00:00"
+}
