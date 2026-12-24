@@ -1,0 +1,40 @@
+{
+ "id": "1224-0128-adf4",
+ "card": "2026-12-23-lab-nvidia-screenshot-bug-fb.png",
+ "round": 1,
+ "mode": "enforce",
+ "at": "2026-12-24T01:29:29+00:00",
+ "checks": {
+  "story": [
+   4,
+   "Gamers vs Nvidia (tribal villain), direct stakes on the viewer's own PC/CPU at startup, and a new chapter of the running Nvidia App-hurts-your-PC saga; none of the losing categories."
+  ],
+  "subject": [
+   2,
+   "Jensen Huang is a known face filling the frame, large enough to read instantly, with the log window left as receipt space rather than a full-frame meme/key art."
+  ],
+  "receipt": [
+   2,
+   "The overlay log is readable at phone size and proves the bug: 'Folder CRC mismatch / rebuilding from GalleryPath' plus '30-40 MIN of high CPU after boot on a PC with 27,000 captures.'"
+  ],
+  "headline": [
+   2,
+   "Opens with the famous name/villain 'NVIDIA' and states the stakes ('hammer your CPU at startup') in big, scannable type."
+  ],
+  "punch": [
+   2,
+   "High-contrast yellow/red on dark, NEWS tag, and bright log window match the reference cards' scroll-stop saturation; not quieter or busier."
+  ]
+ },
+ "score": 10.0,
+ "verdict": "banger",
+ "one_line": "It lands every winning story beat—Nvidia villain, direct PC stakes, running saga, known face, readable proof—so it scroll-stops like the best references.",
+ "fixes": [
+  "tighten the log crop so '30-40 MIN' and '27,000 captures' are the only readable text and nothing else competes",
+  "consider adding a second tiny receipt clip showing the Nvidia App/overlay to reinforce the culprit",
+  "keep Jensen's face unobscured and the headline left-aligned for the half-second feed read"
+ ],
+ "closest_reference": "most like reference image 5 (Jensen face + Nvidia bug receipt); about equal, slightly weaker on visual drama since the receipt is a log window rather than a dead laptop, but the headline is punchier.",
+ "refs": 7,
+ "secs": 48.4
+}
