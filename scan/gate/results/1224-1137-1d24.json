@@ -1,0 +1,40 @@
+{
+ "id": "1224-1137-1d24",
+ "card": "2026-12-24-motion-blur-B-fb.png",
+ "round": 1,
+ "mode": "enforce",
+ "at": "2026-12-24T11:37:39+00:00",
+ "checks": {
+  "story": [
+   1,
+   "Direct stakes only (it's a toggle on the viewer's own PC), but it's a poll/data card with no villain, no tribal company or person, and not a listed winning kind, so it fails the 'none of the losers' check."
+  ],
+  "subject": [
+   0,
+   "A motion-blurred Witcher screenshot fills the frame; it's not a known face or hardware and isn't readable in half a second, which the rules score as 0."
+  ],
+  "receipt": [
+   1,
+   "One readable poll receipt (Motion blur 80% vs Chromatic aberration 20%) proves the vote, but there's only one clip and no second proof."
+  ],
+  "headline": [
+   1,
+   "Big and readable at phone size, but it opens with 'Gamers voted' rather than a famous name, quote, villain, or clear stakes in the first words."
+  ],
+  "punch": [
+   1,
+   "Text has yellow/white contrast, but the blurred, muddy background is quieter and less scroll-stopping than the face-heavy, high-saturation references."
+  ]
+ },
+ "score": 3.3,
+ "verdict": "miss",
+ "one_line": "It's a blurry, villain-free poll data card with no face or take, so it scrolls past instead of stopping.",
+ "fixes": [
+  "pick a stronger story",
+  "replace the blurred full-frame background with a recognizable face or clear hardware/game screenshot that leaves room for receipts",
+  "add a take/jab in the headline (e.g., 'Turn motion blur off') and a second readable receipt clip, like a top comment saying 'I turn it off first'"
+ ],
+ "closest_reference": "Weaker than the GameHero and Kotaku bangers; it most resembles a low-stakes data card but lacks their face, villain, and take.",
+ "refs": 7,
+ "secs": 180.8
+}
