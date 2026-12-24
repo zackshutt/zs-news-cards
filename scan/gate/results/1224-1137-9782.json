@@ -1,0 +1,40 @@
+{
+ "id": "1224-1137-9782",
+ "card": "2026-12-24-motion-blur-A-fb.png",
+ "round": 1,
+ "mode": "enforce",
+ "at": "2026-12-24T11:37:39+00:00",
+ "checks": {
+  "story": [
+   1,
+   "Only direct stakes (a toggle in the viewer's own games); no villain, no tribal target, not a clear winning kind—just a reader poll about a setting"
+  ],
+  "subject": [
+   0,
+   "The frame is a heavily blurred DOOM screenshot filling the whole area; unreadable at half a second and key-art/meme-full-frame = 0"
+  ],
+  "receipt": [
+   1,
+   "The 80/20 poll bar is present and vaguely readable but small, with no second clip and no clear source branding"
+  ],
+  "headline": [
+   0,
+   "No famous name, quote, or villain in the first words; just a plain summary of a poll"
+  ],
+  "punch": [
+   0,
+   "The image is literally blurry, low-contrast, and homemade ('blur added by us'), so it is quieter and less scroll-stopping than every reference"
+  ]
+ },
+ "score": 1.7,
+ "verdict": "miss",
+ "one_line": "It is blurred, faceless, villain-free, and receipt-thin, so it scrolls past exactly like the effect it is complaining about.",
+ "fixes": [
+  "pick a stronger story",
+  "replace the blur with a known face or readable hardware filling half the frame",
+  "add one large readable receipt clip and put a villain/quote in the first words of the headline"
+ ],
+ "closest_reference": "weakest version of the competitor GameHero/Kotaku data cards and far weaker than the 9.3K-engagement PC Gamer motion-blur post",
+ "refs": 7,
+ "secs": 91.9
+}
