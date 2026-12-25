@@ -1,0 +1,374 @@
+{
+ "date": "2026-12-24",
+ "base": {
+  "pulled_at": "2026-12-25T05:09Z",
+  "fb_eng_med14": 428,
+  "fb_views_med14": 61935,
+  "fb_n14": 51,
+  "x_likes_med7": null,
+  "x_n7": 0,
+  "errors": 0,
+  "fb_views_missing": 0
+ },
+ "summary": {
+  "headline": "A face at half the frame plus one receipt and tribal stakes hits; dry stories miss even with a face",
+  "lessons": [
+   {
+    "text": "A known face at about half the frame with one readable receipt and tribal stakes is a hit: mfg-unlocker reached 12.41x and steamos-nvidia-4060 reached 23x.",
+    "cards": [
+     "mfg-unlocker",
+     "steamos-nvidia-4060"
+    ],
+    "n": 2,
+    "lead": true
+   },
+   {
+    "text": "A face at half the frame still misses when the story is dry, non-tribal, or an internal apology: nvidia-screenshot-bug at 0.49x, volume-scroll at 0.29x, and jensen-letter at 0.29x.",
+    "cards": [
+     "nvidia-screenshot-bug",
+     "volume-scroll",
+     "jensen-letter"
+    ],
+    "n": 3,
+    "lead": false
+   },
+   {
+    "text": "Scene and key-art cards miss without a known face at about half the frame and one clean receipt: gta6-tomas at 0.33x and silksong-steelslayer at 0.25x.",
+    "cards": [
+     "gta6-tomas",
+     "silksong-steelslayer"
+    ],
+    "n": 2,
+    "lead": true
+   }
+  ],
+  "photo_sources": "face-req n=5 median 2.25 beats face-lib n=12 median 0.93 and logo n=9 median 1.02, but face-req is still a small sample.",
+  "watch_next": "Check whether adding a known face at about half the frame and one boxed receipt lifts flat FB hardware and face cards past the 1.3x hit band."
+ },
+ "table": [
+  {
+   "platform": "fb",
+   "photo_source": "face (source not logged)",
+   "n": 20,
+   "median_ratio": 1.29,
+   "best": 20.27,
+   "worst": 0.1
+  },
+  {
+   "platform": "fb",
+   "photo_source": "face-lib",
+   "n": 12,
+   "median_ratio": 0.93,
+   "best": 13.81,
+   "worst": 0.35
+  },
+  {
+   "platform": "fb",
+   "photo_source": "face-req",
+   "n": 5,
+   "median_ratio": 2.25,
+   "best": 4.26,
+   "worst": 0.67
+  },
+  {
+   "platform": "fb",
+   "photo_source": "hardware",
+   "n": 38,
+   "median_ratio": 1.04,
+   "best": 8.29,
+   "worst": 0.07
+  },
+  {
+   "platform": "fb",
+   "photo_source": "infographic",
+   "n": 8,
+   "median_ratio": 0.89,
+   "best": 3.08,
+   "worst": 0.11
+  },
+  {
+   "platform": "fb",
+   "photo_source": "key-art",
+   "n": 10,
+   "median_ratio": 0.82,
+   "best": 8.98,
+   "worst": 0.06
+  },
+  {
+   "platform": "fb",
+   "photo_source": "logo",
+   "n": 9,
+   "median_ratio": 1.02,
+   "best": 61.13,
+   "worst": 0.17
+  },
+  {
+   "platform": "fb",
+   "photo_source": "meme",
+   "n": 2,
+   "median_ratio": 3.21,
+   "best": 5.91,
+   "worst": 0.51
+  },
+  {
+   "platform": "fb",
+   "photo_source": "scene",
+   "n": 14,
+   "median_ratio": 0.36,
+   "best": 2.61,
+   "worst": 0.07
+  },
+  {
+   "platform": "fb",
+   "photo_source": "text",
+   "n": 3,
+   "median_ratio": 0.7,
+   "best": 1.21,
+   "worst": 0.17
+  },
+  {
+   "platform": "fb",
+   "photo_source": "unknown",
+   "n": 2,
+   "median_ratio": 5.6,
+   "best": 10.98,
+   "worst": 0.22
+  },
+  {
+   "platform": "x",
+   "photo_source": "face-req",
+   "n": 1,
+   "median_ratio": 6.17,
+   "best": 6.17,
+   "worst": 6.17
+  },
+  {
+   "platform": "x",
+   "photo_source": "hardware",
+   "n": 11,
+   "median_ratio": 1.31,
+   "best": 36.35,
+   "worst": 0.17
+  },
+  {
+   "platform": "x",
+   "photo_source": "infographic",
+   "n": 1,
+   "median_ratio": 0.93,
+   "best": 0.93,
+   "worst": 0.93
+  },
+  {
+   "platform": "x",
+   "photo_source": "key-art",
+   "n": 5,
+   "median_ratio": 0.72,
+   "best": 2.04,
+   "worst": 0.31
+  },
+  {
+   "platform": "x",
+   "photo_source": "logo",
+   "n": 6,
+   "median_ratio": 0.88,
+   "best": 1.98,
+   "worst": 0.34
+  },
+  {
+   "platform": "x",
+   "photo_source": "meme",
+   "n": 1,
+   "median_ratio": 0.61,
+   "best": 0.61,
+   "worst": 0.61
+  },
+  {
+   "platform": "x",
+   "photo_source": "scene",
+   "n": 3,
+   "median_ratio": 0.49,
+   "best": 0.96,
+   "worst": 0.35
+  },
+  {
+   "platform": "x",
+   "photo_source": "text",
+   "n": 3,
+   "median_ratio": 0.39,
+   "best": 0.93,
+   "worst": 0.17
+  },
+  {
+   "platform": "x",
+   "photo_source": "unknown",
+   "n": 2,
+   "median_ratio": 1.04,
+   "best": 1.78,
+   "worst": 0.31
+  }
+ ],
+ "cards": {
+  "fb:656551117547269_122212788692913141": {
+   "subject": "face",
+   "face_person": "Jensen Huang",
+   "subject_fill": "50%",
+   "what_it_shows": "A large close-up of Jensen Huang on the right with an Nvidia overlay log on the left reading \"30-40 MIN of high CPU after boot\" under a yellow NEWS chip and an all-caps headline about the Nvidia App hammering CPU at startup from one screenshot.",
+   "verdict": "below",
+   "why": "Engagement is 210 (177 reactions, 16 comments, 17 shares), which is 0.49x the 14-day median card of 428, placing it in the below band. It follows the banger face-at-half-frame pattern and includes a receipt-style log, but the story is a dry driver-bug PSA with no tribal stakes or saga chapter, the log text is small and split from the face, and the caption is cut off mid-sentence, so it fails to stop a scroll or provoke comment.",
+   "design_points": [
+    "Jensen's face is big and clean on the right, matching the known-face banger layout.",
+    "The overlay log acts as a receipt but competes with the face for attention in the upper left.",
+    "The long all-caps headline and yellow NEWS chip are dense for a one-second phone read.",
+    "The caption starts mid-sentence (\"Taking one s\"), weakening the hook and violating the no-cut-off caption guidance."
+   ],
+   "one_change": "Tighten the headline and caption so the take lands complete in one second, with the one-screenshot cause stated up front and the receipt log made larger and single rather than split beside the face.",
+   "had_image": true,
+   "judged": "2026-12-24",
+   "ratio_at_judge": 0.49
+  },
+  "fb:656551117547269_122212580120913141": {
+   "subject": "face",
+   "face_person": "Jensen Huang",
+   "subject_fill": "50%",
+   "what_it_shows": "Jensen Huang holding an RTX GPU on the right with a Multi Frame Generation receipt table overlaid on the left, Nvidia logo top-left, NEWS pill, and a Zack Shutt quote bubble at bottom saying Jensen hates this free mod.",
+   "verdict": "hit",
+   "why": "It got 4712 reactions, 225 comments and 373 shares for 5310 engagement, 12.41x the 14-day median of 428, so it clears the hit bar of 1K reactions or 100 shares. The design follows the banger pattern: a known face at about half the frame, a readable receipt proving Nvidia charges for what a free mod gives, and a tribal Jensen-hates-this hook with direct stakes for old-card owners.",
+   "design_points": [
+    "Jensen's face fills roughly half the photo area and reads instantly as the subject, matching the face rule from the bangers",
+    "The receipt table contrasts RTX 20/30/40/50 with red X for Nvidia and green checks for Free mod, making the take scannable in one second",
+    "High-contrast yellow NEWS pill and highlighted OLD CARDS AND OLD GAMES draw the eye against the dark background",
+    "The Zack Shutt quote bubble personalizes the story and gives commenters a clear stance to react to"
+   ],
+   "one_change": null,
+   "had_image": true,
+   "judged": "2026-12-24",
+   "ratio_at_judge": 12.41
+  },
+  "fb:656551117547269_122212580144913141": {
+   "subject": "face",
+   "face_person": "Satya Nadella",
+   "subject_fill": "about 50%",
+   "what_it_shows": "Satya Nadella in a thoughtful pose on the right next to a Reddit receipt about scrolling the volume icon, with big HOVER. SCROLL. text and a Windows logo",
+   "verdict": "miss",
+   "why": "The card follows the face-at-half-frame pattern that worked for the Nadella Outlook banger, but the story is a low-stakes 2022 feature discovery rather than tribal or direct-stakes news, so it only drew 92 reactions and 3 shares for 0.29x median engagement. The Reddit receipt is readable and relatable, but the caveman joke is self-deprecating instead of an anger or scandal hook, so it did not stop scrolls the way the bangers did.",
+   "design_points": [
+    "Nadella's face fills roughly half the frame and reads clearly at phone size, matching the binding face rule",
+    "The Reddit receipt with 37K upvotes and the highlighted scroll-the-volume-icon line is concrete and legible",
+    "HOVER. SCROLL. is a strong, scannable two-word hook with high contrast",
+    "The 2022 just-found-out framing lacks urgency or stakes, so the good design did not convert into engagement"
+   ],
+   "one_change": "Reframe the take around a current Windows annoyance or Microsoft hiding a basic feature so the Nadella face is tied to direct stakes instead of an old soft discovery",
+   "had_image": true,
+   "judged": "2026-12-24",
+   "ratio_at_judge": 0.29
+  },
+  "fb:656551117547269_122212580180913141": {
+   "subject": "face",
+   "face_person": "Jensen Huang",
+   "subject_fill": "about 50%",
+   "what_it_shows": "Jensen Huang looking down beside a quote card reading \"I let you down\" with a receipt showing GeForce mentioned zero times",
+   "verdict": "miss",
+   "why": "It follows the face-and-receipt design with Jensen at half the frame and a readable GeForce 0 receipt, but the story is an internal staff apology with no gamer-versus-exec stakes, so it earned only 125 engagement versus the 428 median, a 0.29x miss.",
+   "design_points": [
+    "Jensen face fills about half the photo area, matching the known-face rule",
+    "Receipt clip shows \"Times it says GeForce 0\" in red, a readable numbered receipt",
+    "Headline leads with the apology quote rather than a gamer stake, so the take lacks tribal conflict",
+    "The Zack Shutt comment \"Cool. Now do gamers\" is tacked on at the bottom instead of driving the hook"
+   ],
+   "one_change": "Reframe the hook around gamers being excluded so the story has direct gamer stakes instead of an internal apology",
+   "had_image": true,
+   "judged": "2026-12-24",
+   "ratio_at_judge": 0.29
+  },
+  "fb:656551117547269_122212678856913141": {
+   "subject": "face",
+   "face_person": "Kim Kardashian",
+   "subject_fill": "15%",
+   "what_it_shows": "pc gamers be like: Kim Kardashian standing center in a confused pose, surrounded by repeating GPU/CPU/overclock monitoring readouts",
+   "verdict": "hit",
+   "why": "It scored as a hit with 1041 reactions and 77 shares (3.07x median engagement) because the recognizable Kim Kardashian meme face plus the PC monitoring overlay instantly sells the tribal pc-gamer joke in one second. The busy overlay competes for attention and the face is small, but the meme format still stopped scrolls enough to clear the hit threshold.",
+   "design_points": [
+    "The centered Kim Kardashian face gives a recognizable anchor but fills only about 15% of the frame, below the roughly half-frame face rule seen in FB bangers.",
+    "The repeating GPU/CPU/overclock overlay fills the photo area and reads immediately as PC performance monitoring, matching the pc gamers be like take.",
+    "The tweet header and caption add context, but the image carries the meme; high reactions show the format worked despite visual clutter.",
+    "No single highlighted receipt stat is present, unlike top bangers that use one number or alert to focus the take."
+   ],
+   "one_change": "Enlarge the face to roughly half the frame and simplify the background to one highlighted monitoring stat so the read is faster and closer to banger design.",
+   "had_image": true,
+   "judged": "2026-12-24",
+   "ratio_at_judge": 3.07
+  },
+  "fb:656551117547269_122212617638913141": {
+   "subject": "scene",
+   "face_person": null,
+   "subject_fill": "30%",
+   "what_it_shows": "A street photo with a man on the left, a Santa-hat child holding a prop gun in the center, and a woman in the background, overlaid with a viral tweet and a big yellow headline about a GTA 6 toddler mod.",
+   "verdict": "miss",
+   "why": "It earned 142 engagement, which is 0.33x the 14-day median of 428, putting it below the miss threshold of 0.4x with only 132 reactions and 5 shares. The busy real-life scene lacks a known face at half the frame and a single clean receipt, so it does not match the banger pattern that drives reactions and shares.",
+   "design_points": [
+    "The large man on the left is not a recognizable famous face, so it misses the face-story bump seen in top cards.",
+    "The tweet receipt is readable but competes with the NEWS badge and headline for a scroller's attention.",
+    "The Santa hat and prop gun read as a meme rather than a clean game or hardware receipt.",
+    "The full-bleed street scene is cluttered and low-contrast against the heavy yellow text block."
+   ],
+   "one_change": "Swap the cluttered street photo for a known face filling about half the frame with one clean mod clip or tweet receipt as the hero.",
+   "had_image": true,
+   "judged": "2026-12-24",
+   "ratio_at_judge": 0.33
+  },
+  "fb:656551117547269_122212667690913141": {
+   "subject": "key-art",
+   "face_person": null,
+   "subject_fill": "40%",
+   "what_it_shows": "Hollow Knight character art on the right with a left-side receipt box listing Silksong at $19.99 and both expansions as FREE, under a big yellow-and-white headline that the second expansion is free.",
+   "verdict": "miss",
+   "why": "It earned 108 engagement (101 reactions, 2 comments, 5 shares), which is 0.25x the 14-day FB median of 428 and below the 0.4x miss threshold, with nowhere near the 1K reactions or 100 shares needed for a hit. The card breaks the binding design rules by using game key art instead of a known face at about half the frame, and its free-expansion story reads as price-data/nostalgia rather than tribal stakes, so it fails to trigger the scroll-stopping reaction that the bangers get from faces and direct gamer-vs-company conflict.",
+   "design_points": [
+    "The receipt clip is readable and follows the one-or-two-receipts rule, showing $19.99 base price versus FREE expansions.",
+    "The main subject is Hollow Knight key art filling roughly 40% of the frame, violating the no-game-key-art and known-face rules that the bangers rely on.",
+    "The high-contrast yellow and white headline is scannable at phone size, which helps the one-second read.",
+    "The Zack Shutt quote bubble is small and sits low in the frame, so it does not carry the story the way a big face or insulting quote receipt does in the top cards."
+   ],
+   "one_change": "Replace the Hollow Knight key art with a recognizable face at about half the photo area and reframe the story around direct gamer stakes (for example, a developer or community figure reacting to the long wait and free expansion), matching the face-plus-receipt structure of the 6K-reaction bangers.",
+   "had_image": true,
+   "judged": "2026-12-24",
+   "ratio_at_judge": 0.25
+  },
+  "fb:656551117547269_122212593974913141": {
+   "subject": "face",
+   "face_person": "Gabe Newell",
+   "subject_fill": "50%",
+   "what_it_shows": "Gabe Newell smiling large on the left with an RTX 4060 inset and big FPS stats on the right",
+   "verdict": "hit",
+   "why": "It follows the banger pattern of a known face filling about half the frame, and the 140-160 FPS receipt plus Zack's Windows-is-cooked quote give it tribal stakes. The 9085 reactions and 344 shares clear the hit threshold, matching the 23x engagement multiple.",
+   "design_points": [
+    "Gabe Newell face reads in one glance and takes roughly half the photo area",
+    "Yellow 140-160 FPS block acts as a high-contrast receipt against the dark background",
+    "Zack Shutt quote at the bottom adds a strong take and personality hook",
+    "Steam logo and RTX 4060 inset ground the hardware story without cluttering the face"
+   ],
+   "one_change": null,
+   "had_image": true,
+   "judged": "2026-12-24",
+   "ratio_at_judge": 23.0
+  },
+  "fb:656551117547269_122212528976913141": {
+   "subject": "key-art",
+   "face_person": null,
+   "subject_fill": "cannot verify from caption; press-og typically fills the frame",
+   "what_it_shows": "official GTA 6 press art with a caption that GTA 6 won Game of the Year but Famitsu asked about Zelda",
+   "verdict": "hit",
+   "why": "It cleared the hit bar with 20,883 reactions and 766 shares, 54.87x the FB median, because the GTA 6 versus Zelda/Famitsu framing creates tribal stakes that drive comments and shares. The press-og source gives clean recognizable art, but it lacks the known face at about half the frame and a clear receipt clip that the top bangers share, so it is a hit rather than a top card.",
+   "design_points": [
+    "press-og art is official and readable at phone size",
+    "caption leads with GTA 6 GOTY then pivots to Zelda/Famitsu for console-war stakes",
+    "no question in the caption follows the FB rule",
+    "no visible face or receipt clip means it misses the top-banger formula"
+   ],
+   "one_change": null,
+   "had_image": false,
+   "judged": "2026-12-24",
+   "ratio_at_judge": 54.87
+  }
+ }
+}
