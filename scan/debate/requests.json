@@ -2801,6 +2801,259 @@
      "rebuttal": "Fair, one customer and one outlet, and we ran a Corsair RAM card ten days ago. Holding it back."
     }
    ]
+  },
+  {
+   "id": "1225-2159-6b87",
+   "round": 1,
+   "status": "open",
+   "created": "2026-12-25T21:59:38+00:00",
+   "dials": "# Daily dials for Fri Dec 25, 2026 (from the 3:17am review, written ~3:45am)\n\nVoyager scoreboard on time (pull 10:22Z, perfdesk matched). Card baseline 58.0K views (FB photo posts 48h-10.5d, n=35). 28-day card $ median $8.13 (perfdesk, 36h+, n=132). Dec 24 cards are 6-22h old, so those calls are early. Dec 23 day cards are graded at 37-46h.\n\n## Yesterday in 3 lines\n- FB Thu Dec 24: 9 cards of 10 + 8 videos/clips. Cards $230.94 / 2.12M so far. Wed Dec 23 grew from $612 to $864.32 / 7.11M and is still the record card day.\n- Two cards made 84% of it, and Zack personally picked both: the N64 \"devs then vs now\" meme they dropped in ($130.86 / 1.44M, 25x at 18h) and the PS6-can-wait remake they ordered ($63.37 / 418K, 7.2x at 19h, gate 7.5, and a repeat of a Dec 19 card).\n- Losers, early: iCloud tweet 0.05x, Elon AI game 0.26x, Requiem Denuvo 0.39x, GTA best-by-game 0.48x. X: 6 posts, 3 of 3 non-video, 82.2K impressions, 72.2K of them from one personal post.\n\n## Lean into (max 5, each with the evidence)\n1. COMMUNITY UNLOCKS on Nvidia hardware. Both Dec 23 cards are now graded: SteamOS on an RTX 4060 47.8x / $363.50, MFG unlocker 47.3x / $268.90. That makes 9 for 9 at 2x+ since Oct 26. Rule updated in fb-rules. Keep one in a prime slot whenever a real new one exists. AMD is not proven: NoExcuse finished 0.92x.\n2. Posts already taking off elsewhere that anyone gets. Velocity cards graded this week: 4 of 6 beat 15x (SteamOS, Santa Snake 33.5x, Zelda 22.0x, Meta 15.5x). The two misses,",
+   "candidates": [
+    {
+     "slot": "11:30am",
+     "headline": "Nintendo's Zelda remake needs a Switch 2. A gamer has it running on a 2012 AMD chip",
+     "story": "The Ocarina of Time remake is a Switch 2 exclusive that came out in 2026. Longshot, a free fan project, converts your own dumped copy into a native PC program, no emulator. On Dec 24 2026 a Redditor showed it running on an AMD FX-6300 from 2012 with an RX 580, about 57 to 61 fps in Kokiri Forest and 30s to 40s in heavier areas, at 540p upscaled to 1080p.",
+     "take": "Nintendo said you needed a Switch 2.",
+     "crowd": "Amazed that a chip this old can run it. Fans did what Nintendo won't.",
+     "top_comments": [
+      "(611) Wait there's a Christmas event? That's nuts.",
+      "(142) That's wizardry right there",
+      "(33) FX6300 used to heat my entire house during the winter"
+     ],
+     "sources": [
+      "https://www.makeuseof.com/how-play-zelda-ocarina-of-time-remake-on-pc/",
+      "https://debuggarden.com/gaming/oot-recomp-hookshot-longshot",
+      "https://www.reddit.com/r/pcmasterrace/comments/1yt1kbv/"
+     ],
+     "demand": 7,
+     "saga": "Nintendo locks vs fans",
+     "claude_case_for": "Fans unlocking big-company stuff on old hardware is the page's best story type, it's a day old, and Zelda is the most known name on the board after GTA.",
+     "age_h": 19,
+     "tags": {
+      "archetype": "gamer-win",
+      "stakes": "hardware",
+      "topic": "nintendo",
+      "subject_type": "game",
+      "emotion": "triumph"
+     },
+     "lab_score": 5,
+     "lab_miss": [
+      "L2"
+     ],
+     "inspo": "hardware unlock hits: famous thing on hardware it isn't supposed to run on",
+     "n": 1,
+     "platform": "fb"
+    },
+    {
+     "slot": "2:30pm",
+     "headline": "A free app turns your Switch games into native Steam Deck games. Mario Odyssey hits 60 fps",
+     "story": "Homeport is a free open-source tool that converts Switch games you dumped from your own console into native Linux or Windows programs instead of emulating them. Its own table lists Super Mario Odyssey and 3D World at 60 fps on Steam Deck, Smash Ultimate at 52 to 60, Breath of the Wild at 25 to 30. First setup can take hours on a Deck.",
+     "take": "Steam Deck is the best Switch Nintendo never made.",
+     "crowd": "Excited: one app instead of a separate port for every game.",
+     "top_comments": [
+      "(255) So you can use this instead of a different 'Recomp' per game?"
+     ],
+     "sources": [
+      "https://github.com/maplerouteadmin-dev/homeport",
+      "https://www.alextech.ai/en/news/homeport-rebuilds-switch-games-as-steam-deck-programs"
+     ],
+     "demand": 6,
+     "saga": "Nintendo locks vs fans",
+     "claude_case_for": "Free thing on hardware the audience owns with Mario's face on it.",
+     "age_h": 18,
+     "tags": {
+      "archetype": "gamer-win",
+      "stakes": "hardware",
+      "topic": "steam-deck",
+      "subject_type": "hardware",
+      "emotion": "triumph"
+     },
+     "lab_score": 5,
+     "lab_miss": [
+      "L1"
+     ],
+     "inspo": "free tool cards 3 for 3",
+     "n": 2,
+     "platform": "fb"
+    },
+    {
+     "slot": "2:30pm",
+     "headline": "Windows 11 still treats your SSD like a 1980s drive. Microsoft just admitted the fix is coming",
+     "story": "Microsoft confirmed a native NVMe driver is in the works for Windows 11. Today Windows translates NVMe requests into SCSI commands, a standard from 1986. A StorageReview test on Windows Server showed 4K random reads up 64.89% with the native driver. Users had unlocked it early with a registry hack and Microsoft blocked it.",
+     "take": "So my fast SSD was never fast?",
+     "crowd": "Shocked Windows never had a native NVMe driver.",
+     "top_comments": [
+      "(2187) so you're telling me this entire time there wasnt any native drivers?"
+     ],
+     "sources": [
+      "https://www.tomshardware.com/pc-components/ssds/microsoft-to-bring-native-nvme-driver-to-windows-11-dramatically-improving-ssd-performance-and-reducing-cpu-usage-new-driver-ships-alongside-improvements-for-slc-drives-to-windows-insiders",
+      "https://www.windowslatest.com/2026/12/24/windows-11-to-get-a-free-ssd-speed-boost-with-a-native-nvme-driver-that-made-reads-34-faster-in-microsofts-windows-server-tests/"
+     ],
+     "demand": 6,
+     "saga": "your PC isn't yours",
+     "claude_case_for": "Nearly every PC owner has an NVMe SSD, and the top comment is pure disbelief.",
+     "age_h": 33,
+     "tags": {
+      "archetype": "villain-company",
+      "stakes": "your-pc",
+      "topic": "windows",
+      "subject_type": "hardware",
+      "emotion": "disbelief"
+     },
+     "lab_score": 5,
+     "lab_miss": [
+      "L2"
+     ],
+     "inspo": "old tech vs new tech",
+     "n": 3,
+     "platform": "fb"
+    },
+    {
+     "slot": "2:30pm",
+     "headline": "The French voice of D.Va stopped recording. The contract didn't protect her voice from AI",
+     "story": "Genevieve Doang, the French voice of D.Va in Overwatch, says French recording sessions are on hold because the contracts don't protect actors from AI training. Blizzard said in April it has not used and is not using AI voices, and that digital replicas would be opt-in.",
+     "take": "Pay the humans.",
+     "crowd": "On the actors' side.",
+     "top_comments": [
+      "(594) The only reason Blizzard could want to use their voices for AI training is because it intends to replace them with AI."
+     ],
+     "sources": [
+      "https://www.voiceoverherald.com/overwatch-french-voice-actors-pause-recording-ai-cloning-dva/"
+     ],
+     "demand": 6,
+     "saga": "AI replacing people in games",
+     "claude_case_for": "12K likes on X, clean villain and a character everyone knows.",
+     "age_h": 30,
+     "tags": {
+      "archetype": "villain-company",
+      "stakes": "jobs",
+      "topic": "ai",
+      "subject_type": "game",
+      "emotion": "outrage"
+     },
+     "lab_score": 5,
+     "lab_miss": [
+      "L4"
+     ],
+     "inspo": "character face + quote",
+     "n": 4,
+     "platform": "fb"
+    },
+    {
+     "slot": "2:30pm",
+     "headline": "His Gigabyte OLED kept dimming his games. He changed one byte and it stopped",
+     "story": "A MO27Q28G owner used AI to find the single firmware byte that greys out the Static Control setting, flipped it, and turned the forced dimming off. Gigabyte had locked the switch. One monitor tested, and it risks bricking, warranty and burn-in.",
+     "take": "One byte. They locked it with one byte.",
+     "crowd": "OLED owners hate forced dimming.",
+     "top_comments": [],
+     "sources": [
+      "https://wccftech.com/gamer-uses-ai-to-develop-custom-firmware-for-gigabyte-oled-that-let-him-disable-static-control-dimming/"
+     ],
+     "demand": 5,
+     "saga": "locked features",
+     "claude_case_for": "Same shape as the Nvidia unlocks: the feature is there, the company locked it.",
+     "age_h": 30,
+     "tags": {
+      "archetype": "gamer-win",
+      "stakes": "hardware",
+      "topic": "monitors",
+      "subject_type": "hardware",
+      "emotion": "triumph"
+     },
+     "lab_score": 4,
+     "lab_miss": [
+      "L4",
+      "L2"
+     ],
+     "inspo": "Nvidia unlock cards",
+     "n": 5,
+     "platform": "fb"
+    },
+    {
+     "slot": "2:30pm",
+     "headline": "Notepad was free for 40 years. Now its new features cost $9.99 a month",
+     "story": "Microsoft is putting Notepad's AI tools and Paint's Image Creator behind a Microsoft 365 subscription. The basic text editor stays free. Notepad has shipped with Windows since 1985.",
+     "take": "They put a subscription on Notepad.",
+     "crowd": "Laughing at Microsoft.",
+     "top_comments": [],
+     "sources": [],
+     "demand": 6,
+     "saga": "you will own nothing",
+     "claude_case_for": "Everyone knows Notepad and the joke needs no setup.",
+     "age_h": 30,
+     "tags": {
+      "archetype": "villain-company",
+      "stakes": "money",
+      "topic": "windows",
+      "subject_type": "face-known",
+      "emotion": "outrage"
+     },
+     "lab_score": 5,
+     "lab_miss": [
+      "L4"
+     ],
+     "inspo": "Nadella face cards",
+     "n": 6,
+     "platform": "fb"
+    },
+    {
+     "slot": "2:30pm",
+     "headline": "Only 10% of Steam playtime this year went to new games",
+     "story": "Valve's Steam Replay 2026 says 10% of playtime went to games released in 2026, 46% to games eight or more years old. In 2025 the new-game share was 14%.",
+     "take": "My backlog agrees.",
+     "crowd": "New games cost too much and the old ones are better.",
+     "top_comments": [],
+     "sources": [],
+     "demand": 5,
+     "saga": null,
+     "claude_case_for": "Anyone who plays gets it, Gabe's face is free, and it invites people to name their old game.",
+     "age_h": 240,
+     "tags": {
+      "archetype": "absurd-number",
+      "stakes": "gaming",
+      "topic": "steam",
+      "subject_type": "face-known",
+      "emotion": "agreement"
+     },
+     "lab_score": 4,
+     "lab_miss": [
+      "L1",
+      "L4"
+     ],
+     "inspo": "big number + known face",
+     "n": 7,
+     "platform": "fb"
+    },
+    {
+     "slot": "2:30pm",
+     "headline": "His Samsung SSD said 0% health. It kept writing for months",
+     "story": "A Samsung 980 Pro owner shared a drive reporting 0% health after 129 TB of writes that still works.",
+     "take": "Back it up anyway.",
+     "crowd": "Swapping their own worn drive stories.",
+     "top_comments": [],
+     "sources": [],
+     "demand": 5,
+     "saga": null,
+     "claude_case_for": "People compare their own drive numbers in the comments.",
+     "age_h": 24,
+     "tags": {
+      "archetype": "absurd-number",
+      "stakes": "hardware",
+      "topic": "ssd",
+      "subject_type": "hardware",
+      "emotion": "awe"
+     },
+     "lab_score": 3,
+     "lab_miss": [
+      "L1",
+      "L4",
+      "L2"
+     ],
+     "inspo": "none",
+     "n": 8,
+     "platform": "fb"
+    }
+   ]
   }
  ]
 }
