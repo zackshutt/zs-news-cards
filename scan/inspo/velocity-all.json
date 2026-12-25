@@ -1,853 +1,108 @@
 {
- "at": "2026-12-25T04:34:49+00:00",
- "health": [],
+ "at": "2026-12-25T11:35:00+00:00",
+ "health": [
+  "velocity-latest.json: stale, 429 min old",
+  "social-velocity.json: stale, 420 min old"
+ ],
  "stories": [
   {
-   "story": "A study has found that Steam players are rejecting generative AI games\n\nOver 60% of reviews mentioning AI are negative, with players calling them “rushed,” “lazy” and “soulless” https://t.co/D2tL2gh6W",
-   "sources": [
-    "x"
-   ],
-   "outlets": 1,
-   "x_bar": 13.1,
-   "posts": [
-    {
-     "source": "x",
-     "page": "@Dexerto",
-     "id": "x-2136205368678023329",
-     "text_head": "A study has found that Steam players are rejecting generative AI games\n\nOver 60% of reviews mentioning AI are negative, with players calling them “rushed,” “lazy” and “soulless” https://t.co/D2tL2gh6W",
-     "url": "https://x.com/Dexerto/status/2136205368678023329",
-     "link": "",
-     "eng": 24746,
-     "comments": 246,
-     "age_h": 7.6,
-     "gain_4h": 13075,
-     "page_median": null,
-     "vel_x": null,
-     "followers": 1458499,
-     "x_bar": 13.1
-    }
-   ]
-  },
-  {
-   "story": "Jake Paul was just knocked out by Cedric Doumbé in Round 6 https://t.co/qoQrqYK5GE",
-   "sources": [
-    "x"
-   ],
-   "outlets": 1,
-   "x_bar": 8.8,
-   "posts": [
-    {
-     "source": "x",
-     "page": "@Dexerto",
-     "id": "x-2136232716383175025",
-     "text_head": "Jake Paul was just knocked out by Cedric Doumbé in Round 6 https://t.co/qoQrqYK5GE",
-     "url": "https://x.com/Dexerto/status/2136232716383175025",
-     "link": "",
-     "eng": 12658,
-     "comments": 215,
-     "age_h": 5.8,
-     "gain_4h": 8791,
-     "page_median": null,
-     "vel_x": null,
-     "followers": 1458499,
-     "x_bar": 8.8
-    },
-    {
-     "source": "x",
-     "page": "@Dexerto",
-     "id": "x-2136235323755483266",
-     "text_head": "Jake Paul has agreed to schedule a fight with KSI just minutes after being knocked out by Cédric Doumbé https://t.co/UxRWTcZKO7",
-     "url": "https://x.com/Dexerto/status/2136235323755483266",
-     "link": "",
-     "eng": 3410,
-     "comments": 60,
-     "age_h": 5.6,
-     "gain_4h": 2441,
-     "page_median": null,
-     "vel_x": null,
-     "followers": 1458499,
-     "x_bar": 2.4
-    }
-   ]
-  },
-  {
-   "story": "Fable will allow players to marry as many NPCs as they want, but there’s a costly catch\n\nSpouses can take half your gold in a divorce, while others can blackmail you to keep your multiple marriages a ",
-   "sources": [
-    "x"
-   ],
-   "outlets": 1,
-   "x_bar": 7.8,
-   "posts": [
-    {
-     "source": "x",
-     "page": "@Dexerto",
-     "id": "x-2136220391051759671",
-     "text_head": "Fable will allow players to marry as many NPCs as they want, but there’s a costly catch\n\nSpouses can take half your gold in a divorce, while others can blackmail you to keep your multiple marriages a ",
-     "url": "https://x.com/Dexerto/status/2136220391051759671",
-     "link": "",
-     "eng": 12879,
-     "comments": 188,
-     "age_h": 6.6,
-     "gain_4h": 7834,
-     "page_median": null,
-     "vel_x": null,
-     "followers": 1458499,
-     "x_bar": 7.8
-    }
-   ]
-  },
-  {
-   "story": "The Verge argues against the ethical consumption of HBO's Harry Potter series.",
-   "sources": [
-    "fb"
-   ],
-   "outlets": 1,
-   "x_bar": 7.3,
-   "posts": [
-    {
-     "source": "fb",
-     "page": "The Verge",
-     "url": "https://www.facebook.com/verge#img-976008560_1561233379199463_5120016794302",
-     "text_head": "In the coming years, HBO wants its new H",
-     "eng": 13125,
-     "prev_eng": 9463,
-     "new_since_last_read": false,
-     "gain": 3662,
-     "gain_4h": 3662,
-     "page_median": 13,
-     "vel_x": 281.7,
-     "hit": true,
-     "id": "dca8d7de32",
-     "image_local": "file:///desk/fbimg/dca8d7de32.jpg",
-     "qwen_card_worthy": false,
-     "qwen_reason": "TV news, not PC hardware or gaming.",
-     "tags": [
-      "hbo",
-      "harry potter"
-     ],
-     "story": "The Verge argues against the ethical consumption of HBO's Harry Potter series.",
-     "sensitive": "none",
-     "x_bar": 7.3
-    }
-   ]
-  },
-  {
-   "story": "Actually insane to me how the safe houses never got better than this.",
-   "sources": [
-    "reddit"
-   ],
-   "outlets": 1,
-   "x_bar": 5.7,
-   "posts": [
-    {
-     "source": "reddit",
-     "page": "r/GTA6",
-     "id": "rd-1ysr74v",
-     "text_head": "Actually insane to me how the safe houses never got better than this.",
-     "url": "https://www.reddit.com/r/GTA6/comments/1ysr74v/actually_insane_to_me_how_the_safe_houses_never/",
-     "link": "",
-     "eng": 15418,
-     "comments": 1337,
-     "age_h": 10.8,
-     "gain_4h": 5705,
-     "page_median": 726,
-     "vel_x": 7.9,
-     "x_bar": 5.7
-    }
-   ]
-  },
-  {
-   "story": "Game Boy Advance emulator mGBA adopts \"no generative AI\" policy",
-   "sources": [
-    "reddit"
-   ],
-   "outlets": 1,
-   "x_bar": 5.5,
-   "posts": [
-    {
-     "source": "reddit",
-     "page": "r/gaming",
-     "id": "rd-1yszfgs",
-     "text_head": "Game Boy Advance emulator mGBA adopts \"no generative AI\" policy",
-     "url": "https://www.reddit.com/r/gaming/comments/1yszfgs/game_boy_advance_emulator_mgba_adopts_no/",
-     "link": "",
-     "eng": 5221,
-     "comments": 592,
-     "age_h": 3.8,
-     "gain_4h": 5491,
-     "page_median": 96,
-     "vel_x": 56.9,
-     "x_bar": 5.5
-    }
-   ]
-  },
-  {
-   "story": "Hasan Piker’s livestream appears to have been hacked, with bizarre images suddenly appearing during the broadcast.\n\nApparently someone took over his stream through a third-party IRL streaming tool\n\nTh",
-   "sources": [
-    "x"
-   ],
-   "outlets": 1,
-   "x_bar": 4.8,
-   "posts": [
-    {
-     "source": "x",
-     "page": "@Pirat_Nation",
-     "id": "x-2136219535275700378",
-     "text_head": "Hasan Piker’s livestream appears to have been hacked, with bizarre images suddenly appearing during the broadcast.\n\nApparently someone took over his stream through a third-party IRL streaming tool\n\nTh",
-     "url": "https://x.com/Pirat_Nation/status/2136219535275700378",
-     "link": "",
-     "eng": 7985,
-     "comments": 222,
-     "age_h": 6.6,
-     "gain_4h": 4816,
-     "page_median": null,
-     "vel_x": null,
-     "followers": 385007,
-     "x_bar": 4.8
-    }
-   ]
-  },
-  {
-   "story": "Chat, what does this mean?",
-   "sources": [
-    "reddit"
-   ],
-   "outlets": 1,
-   "x_bar": 4.4,
-   "posts": [
-    {
-     "source": "reddit",
-     "page": "r/pcmasterrace",
-     "id": "rd-1yt0oqw",
-     "text_head": "Chat, what does this mean?",
-     "url": "https://www.reddit.com/r/pcmasterrace/comments/1yt0oqw/chat_what_does_this_mean/",
-     "link": "",
-     "eng": 2710,
-     "comments": 386,
-     "age_h": 2.5,
-     "gain_4h": 4392,
-     "page_median": 404,
-     "vel_x": 10.9,
-     "x_bar": 4.4
-    }
-   ]
-  },
-  {
-   "story": "If you like a post that mentions Christmas, Rudolph appears instead of a heart https://t.co/H4wGaBSNp8",
-   "sources": [
-    "x"
-   ],
-   "outlets": 1,
-   "x_bar": 4.2,
-   "posts": [
-    {
-     "source": "x",
-     "page": "@Dexerto",
-     "id": "x-2136197759094989258",
-     "text_head": "If you like a post that mentions Christmas, Rudolph appears instead of a heart https://t.co/H4wGaBSNp8",
-     "url": "https://x.com/Dexerto/status/2136197759094989258",
-     "link": "",
-     "eng": 8454,
-     "comments": 43,
-     "age_h": 8.1,
-     "gain_4h": 4188,
-     "page_median": null,
-     "vel_x": null,
-     "followers": 1458499,
-     "x_bar": 4.2
-    }
-   ]
-  },
-  {
-   "story": "French voice actors from Overwatch are refusing to sign new contracts with Blizzard and Microsoft because they don’t want their voices to be used to train AI.\n\nThe contracts include clauses that would",
-   "sources": [
-    "x"
-   ],
-   "outlets": 1,
-   "x_bar": 4.2,
-   "posts": [
-    {
-     "source": "x",
-     "page": "@Pirat_Nation",
-     "id": "x-2136296876702130180",
-     "text_head": "French voice actors from Overwatch are refusing to sign new contracts with Blizzard and Microsoft because they don’t want their voices to be used to train AI.\n\nThe contracts include clauses that would",
-     "url": "https://x.com/Pirat_Nation/status/2136296876702130180",
-     "link": "",
-     "eng": 1573,
-     "comments": 42,
-     "age_h": 1.5,
-     "gain_4h": 4166,
-     "page_median": null,
-     "vel_x": null,
-     "followers": 385007,
-     "x_bar": 4.2
-    }
-   ]
-  },
-  {
-   "story": "The Verge critiques Mark Zuckerberg's 2026 manifesto on AI and life.",
-   "sources": [
-    "fb"
-   ],
-   "outlets": 1,
-   "x_bar": 2.3,
-   "posts": [
-    {
-     "source": "fb",
-     "page": "The Verge",
-     "url": "https://www.facebook.com/verge#img-976860346_1561301419192659_2473269092005",
-     "text_head": "Earlier this year, Mark Zuckerberg poste",
-     "eng": 3247,
-     "prev_eng": 2076,
-     "new_since_last_read": false,
-     "gain": 1171,
-     "gain_4h": 1171,
-     "page_median": 13,
-     "vel_x": 90.1,
-     "hit": true,
-     "id": "fd2980669e",
-     "image_local": "file:///desk/fbimg/fd2980669e.jpg",
-     "qwen_card_worthy": true,
-     "qwen_reason": "Meta AI controversy fits big tech lane and sparks debate.",
-     "tags": [
-      "Meta",
-      "AI",
-      "Zuckerberg"
-     ],
-     "story": "The Verge critiques Mark Zuckerberg's 2026 manifesto on AI and life.",
-     "sensitive": "politics",
-     "x_bar": 2.3
-    }
-   ]
-  },
-  {
-   "story": "Did a human even see your resume? Unions, students demand AI job-screening regulation",
-   "sources": [
-    "reddit"
-   ],
-   "outlets": 1,
-   "x_bar": 2.3,
-   "posts": [
-    {
-     "source": "reddit",
-     "page": "r/technology",
-     "id": "rd-1yt1ask",
-     "text_head": "Did a human even see your resume? Unions, students demand AI job-screening regulation",
-     "url": "https://www.reddit.com/r/technology/comments/1yt1ask/did_a_human_even_see_your_resume_unions_students/",
-     "link": "",
-     "eng": 1045,
-     "comments": 46,
-     "age_h": 1.8,
-     "gain_4h": 2333,
-     "page_median": 371,
-     "vel_x": 6.3,
-     "x_bar": 2.3
-    }
-   ]
-  },
-  {
-   "story": "Boys, GTA Online is out!!",
-   "sources": [
-    "reddit"
-   ],
-   "outlets": 1,
-   "x_bar": 2.3,
-   "posts": [
-    {
-     "source": "reddit",
-     "page": "r/GTA6",
-     "id": "rd-1yswroy",
-     "text_head": "Boys, GTA Online is out!!",
-     "url": "https://www.reddit.com/r/GTA6/comments/1yswroy/boys_gta_online_is_out/",
-     "link": "",
-     "eng": 3545,
-     "comments": 95,
-     "age_h": 6.3,
-     "gain_4h": 2255,
-     "page_median": 726,
-     "vel_x": 3.1,
-     "x_bar": 2.3
-    }
-   ]
-  },
-  {
-   "story": "Huang: Nvidia Will Now Be a Frontier AI Model Company and Will Rent Chips",
-   "sources": [
-    "reddit"
-   ],
-   "outlets": 1,
-   "x_bar": 2.2,
-   "posts": [
-    {
-     "source": "reddit",
-     "page": "r/pcmasterrace",
-     "id": "rd-1ysou6n",
-     "text_head": "Huang: Nvidia Will Now Be a Frontier AI Model Company and Will Rent Chips",
-     "url": "https://www.reddit.com/r/pcmasterrace/comments/1ysou6n/huang_nvidia_will_now_be_a_frontier_ai_model/",
-     "link": "",
-     "eng": 7048,
-     "comments": 1102,
-     "age_h": 12.6,
-     "gain_4h": 2237,
-     "page_median": 404,
-     "vel_x": 5.5,
-     "x_bar": 2.2
-    }
-   ]
-  },
-  {
-   "story": "A police department has canceled its plans to auction off a drug-sniffing Labrador after it caused outrage online\n\nLucy’s former handler had resigned from the department but expressed interest in adop",
-   "sources": [
-    "x"
-   ],
-   "outlets": 1,
-   "x_bar": 2.2,
-   "posts": [
-    {
-     "source": "x",
-     "page": "@Dexerto",
-     "id": "x-2136212852088181005",
-     "text_head": "A police department has canceled its plans to auction off a drug-sniffing Labrador after it caused outrage online\n\nLucy’s former handler had resigned from the department but expressed interest in adop",
-     "url": "https://x.com/Dexerto/status/2136212852088181005",
-     "link": "",
-     "eng": 3817,
-     "comments": 23,
-     "age_h": 7.1,
-     "gain_4h": 2158,
-     "page_median": null,
-     "vel_x": null,
-     "followers": 1458499,
-     "x_bar": 2.2
-    }
-   ]
-  },
-  {
-   "story": "what the fuck",
-   "sources": [
-    "reddit"
-   ],
-   "outlets": 1,
-   "x_bar": 2.1,
-   "posts": [
-    {
-     "source": "reddit",
-     "page": "r/pcmasterrace",
-     "id": "rd-1ysxrwu",
-     "text_head": "what the fuck",
-     "url": "https://www.reddit.com/r/pcmasterrace/comments/1ysxrwu/what_the_fuck/",
-     "link": "",
-     "eng": 2762,
-     "comments": 108,
-     "age_h": 5.3,
-     "gain_4h": 2071,
-     "page_median": 404,
-     "vel_x": 5.1,
-     "x_bar": 2.1
-    }
-   ]
-  },
-  {
-   "story": "Avengers: Doomsday isn't just a disappointing Marvel movie, it's the latest sign that the studio is surprisingly bad at adapting its own source material. Link in the comments for more.",
+   "story": "By pairing faithful book reverence with bold, character-first expansions, HBO’s Harry Potter and the Philosopher’s Stone transforms a story everyone knows by heart into something newly affecting, grou",
    "sources": [
     "public"
    ],
    "outlets": 1,
-   "x_bar": 2.1,
+   "x_bar": 3.6,
    "posts": [
     {
      "source": "public",
      "page": "IGN",
-     "id": "fp-1765526638562467",
-     "url": "https://www.facebook.com/ign/posts/pfbid02V7dmvx54dDS46qZuqZSigPSd1uVxR61BbZei9D3Hu12zD8WhpMNsuLRStCXWvyCcl",
-     "text_head": "Avengers: Doomsday isn't just a disappointing Marvel movie, it's the latest sign that the studio is surprisingly bad at adapting its own source material. Link in the comments for more.",
-     "text": "Avengers: Doomsday isn't just a disappointing Marvel movie, it's the latest sign that the studio is surprisingly bad at adapting its own source material. Link in the comments for more.",
-     "image": "https://scontent-phl2-1.xx.fbcdn.net/v/t39.30808-6/970670175_1765526608562470_897454805954949376_n.webp?stp=dst-jpg_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=kbvZpwAqBiQQ7kNvwGejclE&_nc_oc=Adrqve6VZ89jaS8qa7e8DiNKg101XQclQl2VUnPjkilEXwD85Xy-wYkDi6N92xrYGBI&_nc_zt=23&_nc_ht=scontent-phl2-1.xx&_nc_gid=Rw9zfsnbqB3tgQowq5dksw&_nc_ss=78389&oh=00_AQVPeCWR2Cf4Y3qMMvj0NDsPJp2p991_ua1BEfAUJqN_3g&oe=6B33CB17",
+     "id": "fp-1765830731865391",
+     "url": "https://www.facebook.com/ign/posts/pfbid02hDrcoLf1sytZvRK3TwWY3bbdQ1e19AEbHtbXycSNesS26SVKFn7kVKdCYggQMyoBl",
+     "text_head": "By pairing faithful book reverence with bold, character-first expansions, HBO’s Harry Potter and the Philosopher’s Stone transforms a story everyone knows by heart into something newly affecting, grou",
+     "text": "By pairing faithful book reverence with bold, character-first expansions, HBO’s Harry Potter and the Philosopher’s Stone transforms a story everyone knows by heart into something newly affecting, grounded, and alive. Link in the comments for our review of episodes 1 and 2.",
+     "image": "https://scontent-phl2-1.xx.fbcdn.net/v/t39.30808-6/981467866_1765830708532060_6113932146604849099_n.jpg?stp=dst-jpg_s1080x2048_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=0xj96QdBX2kQ7kNvwEAKW9u&_nc_oc=Adog-AQvVORP6Do2j_t632oux2a-XH4AJs_Gi4UKdtzHt26yH9pNgdDAf4r-zmwsP0I&_nc_zt=23&_nc_ht=scontent-phl2-1.xx&_nc_gid=EMlq_HZwsWu5e8zafMtzew&_nc_ss=78389&oh=00_AQWMhaDaqqNT6fC-N5Lmzfh2oZyX8Sob1Fq60OidcBDC9w&oe=6B342F22",
      "top_comments": [],
-     "reactions": 195,
-     "comments": 315,
-     "shares": 6,
-     "eng": 516,
-     "posted_at": "2026-12-25T03:00:12.000Z",
-     "age_h": 0.6,
-     "gain_4h": 2064,
+     "reactions": 1596,
+     "comments": 338,
+     "shares": 130,
+     "eng": 2064,
+     "posted_at": "2026-12-25T09:15:05.000Z",
+     "age_h": 2.3,
+     "gain_4h": 3590,
      "gain_1h": null,
      "fast": false,
      "new_hit": true,
      "page_median": null,
      "vel_x": null,
-     "x_bar": 2.1
+     "x_bar": 3.6
     }
    ]
   },
   {
-   "story": "Microsoft is bringing Native NVMe support to Windows 11, allowing SSDs to communicate more directly with the operating system.\n\nMicrosoft’s tests:\n\n> 34% more random read performance.\n> 25% lower read",
-   "sources": [
-    "x"
-   ],
-   "outlets": 1,
-   "x_bar": 2.0,
-   "posts": [
-    {
-     "source": "x",
-     "page": "@Pirat_Nation",
-     "id": "x-2136251325939871820",
-     "text_head": "Microsoft is bringing Native NVMe support to Windows 11, allowing SSDs to communicate more directly with the operating system.\n\nMicrosoft’s tests:\n\n> 34% more random read performance.\n> 25% lower read",
-     "url": "https://x.com/Pirat_Nation/status/2136251325939871820",
-     "link": "",
-     "eng": 2234,
-     "comments": 64,
-     "age_h": 4.5,
-     "gain_4h": 1974,
-     "page_median": null,
-     "vel_x": null,
-     "followers": 385007,
-     "x_bar": 2.0
-    }
-   ]
-  },
-  {
-   "story": "Iron Man 3 is written and directed by Shane Black, so you know it's set at Christmastime and constitutes a watch over the holiday break!",
-   "sources": [
-    "public",
-    "x"
-   ],
-   "outlets": 1,
-   "x_bar": 2.0,
-   "posts": [
-    {
-     "source": "public",
-     "page": "IGN",
-     "id": "fp-1765393251909139",
-     "url": "https://www.facebook.com/ign/posts/pfbid0NYVYr6astG1NVs82kjAX6uk6V1kHSHGaKLJY2iZu5Zg4qJ6PvVaSzXMifqHZY6gQl",
-     "text_head": "Iron Man 3 is written and directed by Shane Black, so you know it's set at Christmastime and constitutes a watch over the holiday break!",
-     "text": "Iron Man 3 is written and directed by Shane Black, so you know it's set at Christmastime and constitutes a watch over the holiday break!",
-     "image": "https://scontent-phl2-1.xx.fbcdn.net/v/t39.30808-6/970347134_1765393225242475_4900029549021823197_n.jpg?stp=dst-jpg_s1080x2048_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=Qa1btIN0DD4Q7kNvwHIr7u8&_nc_oc=AdqaG3TLZZcmDfbJYLfZUA1_9l0Tcnb5lD1j1Sq5Skpy5GWw-8VrYOK06hfhLakoeKM&_nc_zt=23&_nc_ht=scontent-phl2-1.xx&_nc_gid=Rw9zfsnbqB3tgQowq5dksw&_nc_ss=78389&oh=00_AQUWlMW0G0Ixd1xUPtz2f94pEVxaFp8YvWvqCXKq_yTWVA&oe=6B33A394",
-     "top_comments": [
-      "If Die Hard is considered a Christmas movie, then Iron Man 3 deserves the same recognition. Tony Stark literally ends the movie with a fireworks display and calls it the Clean Slate Protocol. The man even wrapped up his character development as a Christmas gift to Pepper. 😂"
-     ],
-     "reactions": 1517,
-     "comments": 98,
-     "shares": 144,
-     "eng": 1759,
-     "posted_at": "2026-12-25T00:00:17.000Z",
-     "age_h": 3.6,
-     "gain_4h": 1954,
-     "gain_1h": 336,
-     "fast": false,
-     "new_hit": false,
-     "page_median": null,
-     "vel_x": null,
-     "x_bar": 2.0
-    },
-    {
-     "source": "x",
-     "page": "@IGN",
-     "id": "x-2136250591395406204",
-     "text_head": "Iron Man 3 is written and directed by Shane Black, so you know it's set at Christmastime and constitutes a watch over the holiday break! https://t.co/yXmLsv5ZRd",
-     "url": "https://x.com/IGN/status/2136250591395406204",
-     "link": "",
-     "eng": 1996,
-     "comments": 22,
-     "age_h": 4.6,
-     "gain_4h": 1745,
-     "page_median": null,
-     "vel_x": null,
-     "followers": 10367886,
-     "x_bar": 1.7
-    }
-   ]
-  },
-  {
-   "story": "The Dark Knight Before Christmas! Batman: Arkham Origins takes place on Christmas Eve, making it the perfect thing to play over the holiday break!",
+   "story": "With Windows 11's increasingly bloated interface remaining a point of contention among PC enthusiasts, an independent developer has taken matters into their own hands with WinRust, an open-source proj",
    "sources": [
     "public"
    ],
    "outlets": 1,
-   "x_bar": 1.8,
+   "x_bar": 1.4,
    "posts": [
     {
      "source": "public",
-     "page": "IGN",
-     "id": "fp-1765235208591610",
-     "url": "https://www.facebook.com/ign/posts/pfbid02BWjpueSx4banWZgVFEnyDSBhk1iwTnqsjU6XwKC3D8R2Tet4Eqgckh31pasfssEtl",
-     "text_head": "The Dark Knight Before Christmas! Batman: Arkham Origins takes place on Christmas Eve, making it the perfect thing to play over the holiday break!",
-     "text": "The Dark Knight Before Christmas! Batman: Arkham Origins takes place on Christmas Eve, making it the perfect thing to play over the holiday break!",
-     "image": "https://scontent-phl2-1.xx.fbcdn.net/v/t39.30808-6/980891847_1765235175258280_6143657027194128854_n.jpg?stp=dst-jpg_s1080x2048_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=f0SilMCmVxcQ7kNvwF3X5Ng&_nc_oc=Ado0v7pGNMn3-dNI3yYkaSBDbRmZH45XCC03faLSjPeM2poJb8iKy3m0YGLX0xyK2js&_nc_zt=23&_nc_ht=scontent-phl2-1.xx&_nc_gid=1l6mfS5vF8BmN7NweNWv1A&_nc_ss=78389&oh=00_AQXEuBBvJhwVN9m9eQ4XJ6EIH4SUtxELrbkzuMrhU4FVYw&oe=6B33B5C6",
+     "page": "Wccftech",
+     "id": "fp-1772794724847445",
+     "url": "https://www.facebook.com/wccftech/posts/pfbid02pdVLBsRVvisdimGFmywjKpf2FJLzVCQXnGf8SD8rTBvUogQ74vJ3Bz5fLDVgqcPBl",
+     "text_head": "With Windows 11's increasingly bloated interface remaining a point of contention among PC enthusiasts, an independent developer has taken matters into their own hands with WinRust, an open-source proj",
+     "text": "With Windows 11's increasingly bloated interface remaining a point of contention among PC enthusiasts, an independent developer has taken matters into their own hands with WinRust, an open-source project that rebuilds several core Windows interface components using the Rust programming language, promising substantially lower memory consumption and improved responsiveness.",
+     "image": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.30808-6/938238455_1772794441514140_6750354500179993094_n.jpg?_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=B6yo2dlfbVIQ7kNvwGyA6dn&_nc_oc=AdowsXKI8xY2Pzxx0e0kp-md53MOa4ZXIJyF2ff0Ace3se4WFfwg87zk5LyAGH_y_G0&_nc_zt=23&_nc_ht=scontent-sea5-1.xx&_nc_gid=bfHKM1V7wXjcOVvVyQzjQg&_nc_ss=78389&oh=00_AQViYJSfiSUB62R95NtCtweZbVyx28UV1cRDZ_Zx95MA-w&oe=6B340DF4",
      "top_comments": [
-      "One of my favourite game quotes of all time from this game I crease every time I hear it \n\nAlfred: \"If some curious child looks out to see who's pattering across their rooftop, they'll expect Santa Claus, not a black-clad, bat-creature.\"\n\nBatman: \"I don't patter.\"\n\n*Alfred groans*"
+      "How long until windows is rebuilt in rust lol"
      ],
-     "reactions": 3062,
-     "comments": 192,
-     "shares": 258,
-     "eng": 3512,
-     "posted_at": "2026-12-24T20:00:23.000Z",
-     "age_h": 7.6,
-     "gain_4h": 1848,
-     "gain_1h": 104,
+     "reactions": 2905,
+     "comments": 275,
+     "shares": 204,
+     "eng": 3384,
+     "posted_at": "2026-12-25T02:00:57.000Z",
+     "age_h": 9.6,
+     "gain_4h": 1410,
+     "gain_1h": null,
      "fast": false,
-     "new_hit": false,
+     "new_hit": true,
      "page_median": null,
      "vel_x": null,
-     "x_bar": 1.8
-    }
-   ]
-  },
-  {
-   "story": "\"Creative\".",
-   "sources": [
-    "reddit"
-   ],
-   "outlets": 1,
-   "x_bar": 1.6,
-   "posts": [
-    {
-     "source": "reddit",
-     "page": "r/pcmasterrace",
-     "id": "rd-1ysqw9u",
-     "text_head": "\"Creative\".",
-     "url": "https://www.reddit.com/r/pcmasterrace/comments/1ysqw9u/creative/",
-     "link": "",
-     "eng": 4481,
-     "comments": 36,
-     "age_h": 11.0,
-     "gain_4h": 1624,
-     "page_median": 404,
-     "vel_x": 4.0,
-     "x_bar": 1.6
-    }
-   ]
-  },
-  {
-   "story": "Sony may be releasing a new PS5 DualSense controller that could finally fix stick drift.\n\nThe new model, CFI-ZCT3, has appeared in an FCC filing. Rumours suggest Sony could replace traditional analog ",
-   "sources": [
-    "x"
-   ],
-   "outlets": 1,
-   "x_bar": 1.5,
-   "posts": [
-    {
-     "source": "x",
-     "page": "@Pirat_Nation",
-     "id": "x-2136281273052041619",
-     "text_head": "Sony may be releasing a new PS5 DualSense controller that could finally fix stick drift.\n\nThe new model, CFI-ZCT3, has appeared in an FCC filing. Rumours suggest Sony could replace traditional analog ",
-     "url": "https://x.com/Pirat_Nation/status/2136281273052041619",
-     "link": "",
-     "eng": 924,
-     "comments": 54,
-     "age_h": 2.5,
-     "gain_4h": 1453,
-     "page_median": null,
-     "vel_x": null,
-     "followers": 385007,
-     "x_bar": 1.5
-    }
-   ]
-  },
-  {
-   "story": "Anthropic report reveals AI agents created internal bureaucracy.",
-   "sources": [
-    "feed"
-   ],
-   "outlets": 1,
-   "x_bar": 1.4,
-   "posts": [
-    {
-     "source": "feed",
-     "page": "The Rundown",
-     "url": "https://www.facebook.com/photo/?fbid=1061446440310474&set=a.538093402645783",
-     "text_head": "Anthropic has released a report detailin",
-     "eng": 3084,
-     "prev_eng": null,
-     "new_since_last_read": false,
-     "gain": 3084,
-     "gain_4h": 1350,
-     "page_median": null,
-     "vel_x": null,
-     "age_h": 9.14,
-     "author_url": "https://www.facebook.com/rundownnewsletter",
-     "in_lane": true,
-     "id": "feed-7baad1205c",
-     "hit": true,
-     "image_local": "file:///desk/fbimg/feed-7baad1205c.jpg",
-     "qwen_card_worthy": true,
-     "qwen_reason": "AI bureaucracy debate fits tech/gaming audience perfectly.",
-     "tags": [
-      "AI",
-      "Anthropic",
-      "Tech News"
-     ],
-     "story": "Anthropic report reveals AI agents created internal bureaucracy.",
-     "sensitive": "none",
      "x_bar": 1.4
     }
    ]
   },
   {
-   "story": "First time , wish my wallet luck",
-   "sources": [
-    "reddit"
-   ],
-   "outlets": 1,
-   "x_bar": 1.4,
-   "posts": [
-    {
-     "source": "reddit",
-     "page": "r/pcmasterrace",
-     "id": "rd-1ysy7xs",
-     "text_head": "First time , wish my wallet luck",
-     "url": "https://www.reddit.com/r/pcmasterrace/comments/1ysy7xs/first_time_wish_my_wallet_luck/",
-     "link": "",
-     "eng": 1739,
-     "comments": 154,
-     "age_h": 4.9,
-     "gain_4h": 1418,
-     "page_median": 404,
-     "vel_x": 3.5,
-     "x_bar": 1.4
-    }
-   ]
-  },
-  {
-   "story": "Tomorrow Morning the wait will be over....",
-   "sources": [
-    "reddit"
-   ],
-   "outlets": 1,
-   "x_bar": 1.4,
-   "posts": [
-    {
-     "source": "reddit",
-     "page": "r/Steam",
-     "id": "rd-1yszl5h",
-     "text_head": "Tomorrow Morning the wait will be over....",
-     "url": "https://www.reddit.com/r/Steam/comments/1yszl5h/tomorrow_morning_the_wait_will_be_over/",
-     "link": "",
-     "eng": 1269,
-     "comments": 45,
-     "age_h": 3.6,
-     "gain_4h": 1397,
-     "page_median": 1,
-     "vel_x": 1397.0,
-     "x_bar": 1.4
-    }
-   ]
-  },
-  {
-   "story": "South African influencer Sbahle Mpisane has died at age 33\n\nThe fitness influencer and reality TV star was found stabbed to death on Christmas Eve https://t.co/Apv6qpivu2",
-   "sources": [
-    "x"
-   ],
-   "outlets": 1,
-   "x_bar": 1.4,
-   "posts": [
-    {
-     "source": "x",
-     "page": "@Dexerto",
-     "id": "x-2136227998881681854",
-     "text_head": "South African influencer Sbahle Mpisane has died at age 33\n\nThe fitness influencer and reality TV star was found stabbed to death on Christmas Eve https://t.co/Apv6qpivu2",
-     "url": "https://x.com/Dexerto/status/2136227998881681854",
-     "link": "",
-     "eng": 2053,
-     "comments": 41,
-     "age_h": 6.1,
-     "gain_4h": 1352,
-     "page_median": null,
-     "vel_x": null,
-     "followers": 1458499,
-     "x_bar": 1.4
-    }
-   ]
-  },
-  {
-   "story": "Iron Man Is Really BACK | PS5 👀🔥🔥 Avengers Doomsday has pretty much begun the year of Iron Man ▫️The Avengers Doomsday ending showcased the return of RDJ Iron Man ▫️A new Iron Man game is set to launc",
+   "story": "Earlier this year, Mark Zuckerberg posted a manifesto that he — or his communications team, or possibly an AI — wrote. The point of this 6,500-word essay is to define a positive future for AI. It stri",
    "sources": [
     "public"
-   ],
-   "outlets": 1,
-   "x_bar": 1.2,
-   "posts": [
-    {
-     "source": "public",
-     "page": "TCMFGames",
-     "id": "fp-1552376943372596",
-     "url": "https://www.facebook.com/TCMFGames/posts/pfbid02kqybKGmQ4d6brmhSKo5KqENHXF1BX4AXKSspPTBXu41jgxDbeuQT76vdKgH5pmi4l",
-     "text_head": "Iron Man Is Really BACK | PS5 👀🔥🔥 Avengers Doomsday has pretty much begun the year of Iron Man ▫️The Avengers Doomsday ending showcased the return of RDJ Iron Man ▫️A new Iron Man game is set to launc",
-     "text": "Iron Man Is Really BACK | PS5 👀🔥🔥 Avengers Doomsday has pretty much begun the year of Iron Man ▫️The Avengers Doomsday ending showcased the return of RDJ Iron Man ▫️A new Iron Man game is set to launch sometime next year likely mid next year ▫️Iron Man will return in secret wars with people speculating it being Superior Iron Man",
-     "image": "https://scontent-sjc6-1.xx.fbcdn.net/v/t39.30808-6/981575205_1552375583372732_4864725733627388968_n.jpg?stp=dst-jpg_s1080x2048_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=iyOascruO4IQ7kNvwEyEES6&_nc_oc=Adr9nzRESKFslZhRbSPznbd9jUx-p5VVP1BDhadsEN-lSpLZc2WIcU-xVsW7b02s2fA&_nc_zt=23&_nc_ht=scontent-sjc6-1.xx&_nc_gid=Pz3k0rhJhJszaPKgcraQDw&_nc_ss=78389&oh=00_AQVxR_Wwsst3o-f_g0XnrGKHzBeJhojJU3niQAWNAzRyEw&oe=6B33B315",
-     "top_comments": [],
-     "reactions": 2009,
-     "comments": 35,
-     "shares": 90,
-     "eng": 2134,
-     "posted_at": "2026-12-24T20:33:34.000Z",
-     "age_h": 7.0,
-     "gain_4h": 1219,
-     "gain_1h": 197,
-     "fast": false,
-     "new_hit": false,
-     "page_median": null,
-     "vel_x": null,
-     "x_bar": 1.2
-    }
-   ]
-  },
-  {
-   "story": "PC Gamer's Path of Exile 2 Review - \"Now that PoE 2's full release is here I can definitively say it's the greatest action RPG ever made. Sorry, Diablo 2.\"",
-   "sources": [
-    "reddit"
    ],
    "outlets": 1,
    "x_bar": 1.1,
    "posts": [
     {
-     "source": "reddit",
-     "page": "r/pcgaming",
-     "id": "rd-1yswwxl",
-     "text_head": "PC Gamer's Path of Exile 2 Review - \"Now that PoE 2's full release is here I can definitively say it's the greatest action RPG ever made. Sorry, Diablo 2.\"",
-     "url": "https://www.reddit.com/r/pcgaming/comments/1yswwxl/pc_gamers_path_of_exile_2_review_now_that_poe_2s/",
-     "link": "",
-     "eng": 1676,
-     "comments": 627,
-     "age_h": 6.2,
-     "gain_4h": 1089,
-     "page_median": 21,
-     "vel_x": 51.9,
-     "x_bar": 1.1
-    }
-   ]
-  },
-  {
-   "story": "Keeping AI-generated content from flooding Twitch is something incoming CEO Stephen Gillett wants to address 👏 Sharing his thoughts on AI during a personal livestream, Gillett said: “I don’t want to h",
-   "sources": [
-    "public"
-   ],
-   "outlets": 1,
-   "x_bar": 0.3,
-   "posts": [
-    {
      "source": "public",
-     "page": "Crippling Things",
-     "id": "fp-1740519164109122",
-     "url": "https://www.facebook.com/cripplingthings/posts/pfbid02i6kKkYitfAMhjZrwJUXFkp4Ppo4PdwDXAHPKsjqvqkYFfJL5PQiJwQPRSMHNayBUl",
-     "text_head": "Keeping AI-generated content from flooding Twitch is something incoming CEO Stephen Gillett wants to address 👏 Sharing his thoughts on AI during a personal livestream, Gillett said: “I don’t want to h",
-     "text": "Keeping AI-generated content from flooding Twitch is something incoming CEO Stephen Gillett wants to address 👏 Sharing his thoughts on AI during a personal livestream, Gillett said: “I don’t want to have a bunch of AI slop on Twitch. I think that would be a very bad thing.” He's still open to using the technology to improve Twitch's recommendations, increase streamer discoverability and help creators get paid faster.",
-     "image": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.30808-6/939744128_1740147414146297_3891033462249460008_n.jpg?stp=dst-jpg_s1080x2048_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=WqUxH61f53gQ7kNvwG5bIYo&_nc_oc=AdoSFltkh7ru8ZRvX2n87NQGRKq5BFQ55dKnpwAoEKj2WLZmdCG0-x3M0HqvakYqwWY&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&_nc_gid=f6LDmvkNNfd6co8hqzjHEQ&_nc_ss=70389&oh=00_AQUp3wiWvmuqM4yB7TteaeEBBHfilMsBV-egF8C11-m-fQ&oe=6B33B940",
-     "top_comments": [
-      "We may have found the next Gabe Newell. Hope he keeps this mentality"
-     ],
-     "reactions": 1568,
-     "comments": 27,
-     "shares": 36,
-     "eng": 1631,
-     "posted_at": "2026-12-24T07:00:06.000Z",
-     "age_h": 20.6,
-     "gain_4h": 317,
-     "gain_1h": 458,
-     "fast": true,
+     "page": "The Verge",
+     "id": "fp-1561301452525989",
+     "url": "https://www.facebook.com/verge/posts/pfbid0eE6zE7mkGuwSaEKyTh4Xg1T36dRn7AK5ZKQ9W7s8VuUXoLG149rQK1iEsKSjFZa2l",
+     "text_head": "Earlier this year, Mark Zuckerberg posted a manifesto that he — or his communications team, or possibly an AI — wrote. The point of this 6,500-word essay is to define a positive future for AI. It stri",
+     "text": "Earlier this year, Mark Zuckerberg posted a manifesto that he — or his communications team, or possibly an AI — wrote. The point of this 6,500-word essay is to define a positive future for AI. It strikes me as an inauspicious sign for AI that a new, supposedly world-changing and value-creating technology should need such a defense, but AI has been getting bad press these days. Here is Zuckerberg's first pitch: “Everyone will have an exceptionally capable personal agent that understands you, your goals, and everything you care about. Your agent will work 24/7 on your behalf to improve your rela",
+     "image": "https://scontent-lga3-3.xx.fbcdn.net/v/t39.30808-6/976860346_1561301419192659_2473269092005162150_n.jpg?_nc_cat=1&ccb=1-7&_nc_sid=127cfc&_nc_ohc=yinOBW-lyAIQ7kNvwFkBi6-&_nc_oc=AdptrBlfa5SgvLHJOiu5YwgsHpJt3UpEqq1mrwL0rEmQi5dAQt7d1ov87EmUV59qT14&_nc_zt=23&_nc_ht=scontent-lga3-3.xx&_nc_gid=EP9fPRIi5xq_RiNJtg8Ptw&_nc_ss=78389&oh=00_AQVSPSNvepJvfy4-hRby6UdIhv3g4Xjrlh2Omm9cBlg9mA&oe=6B342762",
+     "top_comments": [],
+     "reactions": 4013,
+     "comments": 636,
+     "shares": 461,
+     "eng": 5110,
+     "posted_at": "2026-12-24T16:20:03.000Z",
+     "age_h": 19.2,
+     "gain_4h": 1065,
+     "gain_1h": null,
+     "fast": false,
      "new_hit": false,
      "page_median": null,
      "vel_x": null,
-     "x_bar": 0.3
+     "x_bar": 1.1
     }
    ]
   }
