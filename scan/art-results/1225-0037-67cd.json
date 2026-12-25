@@ -1,0 +1,116 @@
+{
+ "id": "1225-0037-67cd",
+ "subject": "a badly made generic 3D cartoon game character with dead wide eyes, a forced crooked grin and a hand with six fingers waving at the camera",
+ "rounds": [
+  {
+   "round": 1,
+   "model": "z-image-turbo",
+   "format": "fb",
+   "generated": 12,
+   "scored": 12,
+   "eligible": 0,
+   "best_score": 1.0,
+   "brain": "off",
+   "advice": "",
+   "secs": 401.3,
+   "gen_secs": 381.5,
+   "direction": "it should instantly read as cheap soulless AI slop: plastic skin, empty stare, lopsided teeth, too many fingers, big head and shoulders filling the right two thirds, simple dull city street behind, dark enough to put a white receipt on the left",
+   "concepts": [
+    "claude-1: cheap 3D cartoon video game character, big round head, blond plastic hair, huge dead staring eyes looking in slightly different directions, crooked forced grin, raising a hand with six fingers toward the , plastic skin, low quality game render, dull city street background, character on the right side, head and shoulders, cinematic photograph, shallow depth of field, dramatic lighting, high detail",
+    "claude-2: uncanny low budget 3D render of a smiling cartoon knight mascot with lifeless wide eyes and misaligned teeth, waving a six fingered hand, waxy plastic skin, flat lighting, blurry grey-blue background, close up, right side of frame, cinematic photograph, shallow depth of field, dramatic lighting, high detail",
+    "claude-3: generic mobile game hero character, glossy plastic face, vacant bulging eyes, awkward toothy smile, extra fingers on the hand gripping a steering wheel, sitting in a car, cheap 3D animation still, dark interior, face large on the right, cinematic photograph, shallow depth of field, dramatic lighting, high detail"
+   ],
+   "all": [
+    {
+     "n": 1,
+     "score": 1.0,
+     "concept": "claude-1",
+     "note": "Perfectly captures the requested 'cheap AI slop' aesthetic with the six-fingered hand and plastic look, though the background is slightly too bright for the requested dark left side.",
+     "face": true
+    },
+    {
+     "n": 2,
+     "score": 1.0,
+     "concept": "claude-2",
+     "note": "Perfectly captures the requested 'cheap soulless AI slop' aesthetic with the six-fingered hand and plastic look, while leaving the top left clear for the headline.",
+     "face": true
+    },
+    {
+     "n": 3,
+     "score": 1.0,
+     "concept": "claude-3",
+     "note": "Perfectly captures the requested 'cheap AI slop' character with the specific six-fingered hand and dead-eyed grin, though the lighting is slightly too polished to be truly 'soulless'.",
+     "face": true
+    },
+    {
+     "n": 4,
+     "score": 1.0,
+     "concept": "claude-1",
+     "note": "Perfectly captures the requested cheap AI aesthetic with the six-fingered hand and plastic look, but the background is too dark and busy to easily place a white headline.",
+     "face": true
+    },
+    {
+     "n": 5,
+     "score": 1.0,
+     "concept": "claude-2",
+     "note": "Perfectly captures the requested 'soulless AI slop' aesthetic with the six-fingered hand and plastic look, but the hand is placed too low to effectively block the headline area.",
+     "face": true
+    },
+    {
+     "n": 6,
+     "score": 1.0,
+     "concept": "claude-3",
+     "note": "Perfectly captures the requested cheap AI character and composition, but the subject is smiling and driving rather than waving, and the image is too clean to be convincing as 'slop'.",
+     "face": true
+    },
+    {
+     "n": 7,
+     "score": 1.0,
+     "concept": "claude-1",
+     "note": "Perfectly captures the requested 'soulless AI slop' aesthetic with the six-fingered hand and plastic look, providing a clean background for the headline.",
+     "face": true
+    },
+    {
+     "n": 8,
+     "score": 1.0,
+     "concept": "claude-2",
+     "note": "Perfectly captures the requested creepy AI character with the extra finger, but the hand anatomy is too clean and the background is too dark to be a 'cheap' scroll-stopper.",
+     "face": true
+    },
+    {
+     "n": 9,
+     "score": 1.0,
+     "concept": "claude-3",
+     "note": "Perfectly captures the requested cheap AI character with the six-fingered hand, but the lighting is too warm and the background is slightly too detailed to be 'dark enough' for the prompt.",
+     "face": true
+    },
+    {
+     "n": 10,
+     "score": 1.0,
+     "concept": "claude-1",
+     "note": "Perfectly captures the requested 'soulless AI slop' aesthetic with the correct anatomy errors, but the lighting is surprisingly polished rather than dull.",
+     "face": true
+    },
+    {
+     "n": 11,
+     "score": 1.0,
+     "concept": "claude-2",
+     "note": "Perfectly captures the requested 'soulless AI slop' aesthetic with the six-fingered hand and plastic texture, but the background is too dark and busy to easily place a white headline.",
+     "face": true
+    },
+    {
+     "n": 12,
+     "score": 1.0,
+     "concept": "claude-3",
+     "note": "Perfectly captures the requested 'soulless AI slop' aesthetic with the six-fingered hand and plastic look, but the background is too dark and busy to easily place a white headline on the left.",
+     "face": true
+    }
+   ],
+   "sheet": "assets/art/1225-0037-67cd/r1-sheet.jpg",
+   "candidates": []
+  }
+ ],
+ "round": 1,
+ "status": "nothing-good",
+ "at": "2026-12-25T00:44:42+00:00"
+}
