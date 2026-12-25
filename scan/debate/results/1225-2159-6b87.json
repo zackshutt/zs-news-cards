@@ -1,0 +1,169 @@
+{
+ "id": "1225-2159-6b87",
+ "rounds": {
+  "1": {
+   "1": {
+    "brain": {
+     "against": "The card sells a mislabeled \"Ocarina of Time Switch 2 remake\" and a Nintendo \"you need Switch 2\" claim that the sources don't support; it's really an older Longshot fan port of the 1998 game shown by one Redditor on an FX-6300/RX 580, so it misleads and risks a correction.",
+     "other_risks": [
+      "Single Redditor performance claim with no readable receipt clip; top comments are thin and partly off-topic.",
+      "Old-hardware fan port is niche/recirculated, niche-capped at 4 and ineligible for the 11:30am prime slot."
+     ],
+     "kill": 7,
+     "better_angle": "Drop the remake/Switch-2 framing; run \"Ocarina of Time fan port runs on a 2012 AMD chip—no Switch 2 needed\" with the FX-6300/RX 580 footage as the receipt and Zack's take aimed at Nintendo lockouts."
+    },
+    "qwen": {
+     "against": "The story is factually broken: 'Longshot' is a PC port of the original OoT (not the 2026 remake), and the 'Switch 2 exclusive' claim is false, making the headline 'Nintendo's Zelda remake needs a Switch 2' a misleading lie that will trigger immediate mockery and low engagement.",
+     "other_risks": [
+      "The '2012 AMD chip' hardware is niche/legacy; the 'Hardware-Mod Exemption' requires a named GPU/CPU hero, but the FX-6300 is a 'dead' CPU with no current buyer interest, failing the mass-audience test.",
+      "The top comments are generic praise ('wizardry'), not tribal anger or community unlocks, indicating a 'soft' story that won't drive the high-velocity engagement needed for the 11:30am slot."
+     ],
+     "kill": 9,
+     "better_angle": "Drop the 'remake' lie; pivot to 'Zelda PC Port Runs on 2012 AMD CPU' if the performance data is real, but even then, it's a niche legacy hardware story with low mass appeal."
+    }
+   },
+   "2": {
+    "brain": {
+     "against": "It is a niche Steam Deck/Switch homebrew story in a 2:30pm afternoon slot, and under the Dec 7 niche cap it scores at most 4 and cannot fill an afternoon, so it will likely fall below the 58.0K card baseline and waste paid spend.",
+     "other_risks": [
+      "The 60 fps claims come from Homeport's own GitHub table plus one secondary article, not an independent receipt, and setup requires dumped games plus hours, so scrollers won't stop or share.",
+      "Nintendo locks vs fans framing is piracy-adjacent and the top comment shows confusion with Recomp, inviting brand-safety and credibility risk."
+     ],
+     "kill": 7,
+     "better_angle": "Video-first Steam Deck hardware-hero demo: \"Mario Odyssey runs native on Steam Deck via Homeport—here's the actual fps and setup,\" with a readable Deck screen receipt and a Homeport vs Recomp comparison, no question in the headline."
+    },
+    "qwen": {
+     "against": "The story is already stale news (Homeport has been circulating since mid-December) and the 'native' claim is technically misleading (it's a recompilation layer, not a true native port), which risks embarrassing Zack when commenters correct the terminology.",
+     "other_risks": [
+      "The demand score of 6 is capped by the 'niche' rule for specific hardware tools, but the 'free app' angle might trick the algorithm into expecting mass appeal, leading to a performance miss if the audience is actually just the ~5% of Deck owners who dump Switch games.",
+      "The top comment asks a technical question about 'Recomp' vs Homeport, indicating the audience is already deep in the weeds and likely to debate the nuance rather than engage with the headline, lowering the engagement velocity."
+     ],
+     "kill": 7,
+     "better_angle": "Focus on the 'time vs money' trade-off: 'Homeport saves you $60 on Mario Odyssey but costs 4 hours of setup—here’s who actually needs to bother.'"
+    }
+   },
+   "3": {
+    "brain": {
+     "against": "It’s a mid-demand, single-source server-test story recirculated the day before with no readable receipt clip and a question caption, so scrollers won’t stop and the top comment already delivers the entire take.",
+     "other_risks": [
+      "Overstates a Windows Server 4K random-read result as a gaming/SSD speed fix most viewers will feel",
+      "2:30pm afternoon slot is reserved for proven high-demand cards; this is demand 6 and technically dry"
+     ],
+     "kill": 6,
+     "better_angle": "Microsoft blocked your SSD speed hack—here’s the registry/Insider receipt and what the native NVMe driver actually changes for game load times"
+    },
+    "qwen": {
+     "against": "The core premise is factually stale and misleading: Windows 11 has included a native NVMe driver since version 21H2 (released late 2021), so framing this as a current admission that 'Windows 11 still treats your SSD like a 1980s drive' is a rehash of a 5-year-old fix that will trigger immediate, hostile corrections in the comments rather than engagement.",
+     "other_risks": [
+      "The 'registry hack' narrative is outdated; the official native driver is already the standard for modern Windows 11 builds, making the 'blocked hack' angle look like clickbait misinformation.",
+      "The performance delta (64% on Server vs consumer) is likely negligible for average users, making the 'direct stakes' argument weak and inviting 'why should I care' replies instead of tribal outrage."
+     ],
+     "kill": 8,
+     "better_angle": "Drop the 'admission' frame. If the new driver is truly distinct (e.g., a specific optimization for SLC/QLC or a new CPU usage reduction feature not present in the 2021 driver), headline it as a specific performance tweak for specific hardware, not a fundamental OS flaw correction. Example: 'Windows 11 just got a new NVMe driver that cuts CPU usage—here’s how to test it.' (Only if the source explicitly distinguishes this from the existing native driver)."
+    }
+   },
+   "4": {
+    "brain": {
+     "against": "It's a single-source, French voice-actor contract dispute for one game (Overwatch) with no receipt clip, so it reads as niche industry/business news and can't fill the 2:30pm afternoon slot under the niche cap.",
+     "other_risks": [
+      "The load-bearing 'sessions on hold' claim rests on one outlet (VoiceOver Herald) plus a stale April Blizzard statement—stale-recirc risk.",
+      "D.Va is known but Genevieve Doang isn't a known face and there's no screenshot/receipt, so scroll-stopping proof is weak."
+     ],
+     "kill": 6,
+     "better_angle": "Reframe as Blizzard vs. voice actors with the actual opt-in statement/receipt screenshot, or replace with a proven community-unlock hardware story."
+    },
+    "qwen": {
+     "against": "The story is stale business news (April statement) recirculated via a niche trade outlet (Voiceover Herald) with no new evidence, failing the 'winning kind' rule because it offers no actionable fix or new villain quote, only a rehash of a settled debate.",
+     "other_risks": [
+      "Low tribal engagement: Gamers generally support voice actors but are indifferent to union contract specifics, making this a 'niche audience' story (industry/legal) rather than a 'gamers vs company' battle.",
+      "Source credibility: Voiceover Herald is a trade publication, not a primary source; the 'French voice of D.Va' is a minor regional detail compared to the global English cast, reducing mass appeal."
+     ],
+     "kill": 8,
+     "better_angle": ""
+    }
+   },
+   "5": {
+    "brain": {
+     "against": "It rests on a single WCCFTech source about one specific monitor (MO27Q28G) and asks readers to flash firmware that can brick, void warranty, or worsen burn-in on a niche OLED audience—so it can mislead, blow back on Zack, and hits the niche cap (max 4) anyway, ruling out the 2:30pm afternoon slot.",
+     "other_risks": [
+      "single-source/stale recirc with no independent verification",
+      "bricking/warranty/burn-in liability if a reader tries it and trashes an expensive panel"
+     ],
+     "kill": 6,
+     "better_angle": "Pivot from 'how to flash one byte' to a company-vs-gamers PSA: Gigabyte locked the dimming switch on its OLEDs—don't flash your firmware to fix it (brick/burn-in risk)."
+    },
+    "qwen": {
+     "against": "The story is a single-source anecdote about a specific monitor model (MO27Q28G) with a high risk of bricking, which violates the 'direct stakes' rule by offering no actionable fix for the mass audience and instead serves as a cautionary tale about warranty voiding.",
+     "other_risks": [
+      "Niche hardware: Only owners of this specific Gigabyte OLED model are affected, failing the mass-audience test.",
+      "Negative sentiment: Advising users to brick their hardware or void warranties creates backlash rather than the 'gamer win' tribal joy required for high engagement."
+     ],
+     "kill": 8,
+     "better_angle": ""
+    }
+   },
+   "6": {
+    "brain": {
+     "against": "The headline falsely implies Notepad itself now costs $9.99/month when the basic editor stays free and only optional AI/Paint features need Microsoft 365, so the card will be corrected and ratioed in comments as stale business/price news with no villain and almost no gamer stake.",
+     "other_risks": [
+      "Recirculated Microsoft 365 AI pricing story already widely covered; the \"you will own nothing\" saga is played out",
+      "No readable receipt clip or screenshot of the actual paywall, violating the receipt rule"
+     ],
+     "kill": 6,
+     "better_angle": "Drop for a proven 2x+ slot like an Nvidia/SteamOS hardware unlock; if running it, correct the take to \"Notepad stays free—only the AI extras need Microsoft 365\" with a real screenshot of the 365 prompt."
+    },
+    "qwen": {
+     "against": "The story is factually inverted and misleading: Microsoft has not put Notepad's core features behind a paywall, nor have they introduced a $9.99/month subscription for the app; this is a misinterpretation of optional Copilot+ AI features or third-party ad-supported versions, making the card a 'fake news' trap that will trigger immediate backlash from the tech-savvy gamer audience who will call out the error in the comments, destroying engagement and trust.",
+     "other_risks": [
+      "The 'subscription' angle is stale business news with no tribal villainy for gamers (Notepad is a utility, not a game or platform they love/hate), resulting in low emotional resonance.",
+      "The headline implies a total paywall which is false, risking a 'clickbait' penalty from Facebook's algorithm if users report the post for misinformation."
+     ],
+     "kill": 9,
+     "better_angle": ""
+    }
+   },
+   "7": {
+    "brain": {
+     "against": "It is single-source industry data (Valve's \"Steam Replay 2026\" 10%/46%/14% figures) with no villain, no named receipt screenshot, a headline that opens with a stat rather than a name or quote, and a bland \"My backlog agrees\" take — exactly the data-without-stakes profile that scores 5 and has repeatedly flopped this month.",
+     "other_risks": [
+      "If the Steam Replay figures are not an official Valve release or are already stale recirc by Dec 25, Zack risks publishing unverified/attribution-shaky stats; the 2:30pm Christmas slot also suppresses scrolling engagement."
+     ],
+     "kill": 6,
+     "better_angle": "Drop the abstract stat and run a named-game/hardware-hero angle instead — e.g. a reader's actual Steam Replay screenshot with a \"post your most-played game\" callout, or a proven Nvidia community-unlock/mod story — which fits the hardware-mod exemption and the 9-for-9 2x+ pattern."
+    },
+    "qwen": {
+     "against": "The headline is a passive statistic that lacks a villain or actionable stakes, and the 'take' ('My backlog agrees') is a weak, non-controversial observation that fails to trigger the tribal engagement required for a paid slot.",
+     "other_risks": [
+      "The 'niche audience' rule applies: this is purely industry/data news with no specific hardware, company, or person to blame, capping its potential score at 4 regardless of other factors.",
+      "The narrative is stale and negative; gamers are already fatigued by 'new games are bad' takes, and without a specific game or developer to attack, it invites apathy rather than debate."
+     ],
+     "kill": 8,
+     "better_angle": ""
+    }
+   },
+   "8": {
+    "brain": {
+     "against": "It’s a single-source, older SSD SMART anecdote about one Samsung 980 Pro with no verified receipt clip, no villain, and a generic “back it up” take, so it fits the niche-audience cap and cannot fill the 2:30pm afternoon slot.",
+     "other_risks": [
+      "Paid FB card with low expected engagement burns budget and a prime afternoon slot",
+      "Presenting a one-off SMART glitch as typical could mislead readers even though the advice itself is harmless"
+     ],
+     "kill": 6,
+     "better_angle": "Run only as a mass-hardware receipt PSA with a readable screenshot/video of the SMART readout, headline starting with the drive/model or a quote, no question, and outside afternoon—or swap in a proven Nvidia community-unlock/velocity story."
+    },
+    "qwen": {
+     "against": "The story is a stale, single-source anecdote that fails the 'tribal' and 'direct stakes' tests because it lacks a villain (Samsung isn't being sued or shamed here) and offers no actionable fix beyond the obvious 'back it up,' making it a low-velocity niche hardware story that will flop in a mass-audience slot.",
+     "other_risks": [
+      "The '0% health' claim is technically ambiguous (SMART error vs. capacity wear), risking immediate correction comments from power users that kill engagement velocity.",
+      "Samsung SSDs are not a 'tribal' enemy for the general gamer audience like Nvidia/AMD driver issues or Denuvo are, leading to low emotional investment."
+     ],
+     "kill": 7,
+     "better_angle": ""
+    }
+   }
+  }
+ },
+ "round": 1,
+ "at": "2026-12-25T22:05:55+00:00",
+ "secs": 367.0
+}
