@@ -1,6 +1,43 @@
 # How we post on X (playbook, Dec 3, 2026)
 
-> **Dec 15 2026 (Zack OK'd): text takes are the X default; no image posts unless Zack asks. See "TEXT TAKES ARE THE DEFAULT" near the end. The image sections below are history.**
+> **X RULES v2 (Dec 26 2026) comes first and wins over everything below it.** Zack asked for a "full recalibration of our Twitter strategy based on what's worked in last 60 days". The Dec 15 "text takes are the default, no image posts" rule is retired.
+
+## X RULES v2 (Dec 26 2026, from all 340 posts Oct 27 to Dec 25)
+
+| Type | Posts | Median views | Over 10K | Over 50K |
+|---|---|---|---|---|
+| Video | 174 | 6.2K | 55 | 8 |
+| Image | 116 | 3.6K | 32 | 12 |
+| Text or quote | 50 | 2.5K | 8 | 2 |
+| Text or quote since Dec 15 | 21 | 1.6K | 0 | 0 |
+
+X is hit-driven: the top 10 posts are 44% of all views. Chase hits, never fill slots. No minimum per day. Max 6 a day counting the 3 videos.
+
+**What we post besides video:** at most one PC hardware image post a day (a second only for a big same-day break). Every one needs Zack's tap.
+
+**FOUR CHECKS, all yes or it doesn't go out:**
+1. YOUR PC. Hardware, drivers, Windows, Steam or Discord that a normal PC gamer has at home right now. GPU and RAM image posts passed 10K 16 of 33 times; the same topics as text 2 of 10.
+2. RECEIPT. A quote, number, forum post, filing or GitHub page on the image with the key words highlighted.
+3. DO OR SIDE. Something to check, fix or get free, or a clear side to cheer. Check-your-PC images passed 10K 6 of 11 times; famous-quote images 4 of 7.
+4. NO-JOKE TEST. Cut the last line. If it isn't worth sharing without it, kill it.
+
+**Copy these:** Nvidia driver writing to your SSD (137K, 1,580 bookmarks), AMD driver same bug (69K), RAM makers "hawks flying in formation" (140K), Lisa Su "data center first" (111K), Altman on RAM (106K), INT8 DLSS mod for RTX 20/30 (85K), Memory Integrity (56K), Gabe "gates of Hell" (578K).
+
+**Build:** two 1080x1080 images. Image 1 = logo, product or the receipt itself, no headline. Image 2 = the square card: hero, highlighted receipt, headline, Zack's take row. Text = what happened, the detail that matters, what to do about it, then one short plain line. Normal capitalization. Under 280 characters, or longer with a short bullet list when there are real steps or numbers (posts of 290+ characters had the best median, 8.7K, n=29). No link, hashtag or em dash in the main post. Tools and mods still get the FIND-IT REPLY.
+
+**Don't post:**
+- Jokes quoting news accounts (Dexerto, IGN, Polymarket and the like): 20 posts, 1.8K median; the 15 since Dec 6 never passed 5K.
+- GTA 6 as text or image: 3.7K median vs 25K as video. GTA stays video.
+- Console news: 12 posts, none over 5K.
+- Lowercase auto-written takes: 7 posts, none over 5K.
+- Batches of mirrored FB cards: ten on Dec 3, 1.9K median.
+- Basic tips his followers already know.
+- Invented opinions, memories or facts about Zack. His own posts (Outdoor Boys 201K, own your local PC 69K) work because they're his. Clean up what he sends; never make one up.
+
+**Unproven, worth a test when a real one shows up:** the one-image real-life dilemma with "What would you do?" (Hogwarts 5090, 505K, n=1).
+
+**Caveat:** reach fell on everything after Dec 15, video included (median 9.1K to 4.5K), so format isn't the whole story. T14 runs to Jan 9: keep if a third or more of the new image posts pass 10K, n of 8 or more.
+
 
 **Read first (Dec 6, 2026):** zackshutt/voyager `library/INPUTS.md` section 4 (X): the writing pack and `library/comments/latest.md` X rows (which of Zack's takes drew replies and what the replies argued). Run `python3 library/search.py <topic> --comments` before writing a take.
 
@@ -201,7 +238,7 @@ Shrek 2 looked better 22 years ago.
 
 ## Volume and topic (Dec 4 review)
 Don't mirror every FB card to X. The Dec 3 batch (10 news cards, 2-image format) did a median 1.5K impressions vs 9.7K for the week before. Post 3-4 X image posts a day max: the strongest hardware/PC story plus PSA, tool or "here's how to fix it" posts, which earn the bookmarks X rewards. Skip X for non-PC one-offs (Xerox, Shrek, Twitch exec news).
-- TEXT TAKES ARE THE DEFAULT (Zack OK'd Dec 15 2026, dropping the image exception; 28d images 3.3K median n=28 vs text takes ~7K n=5, and the best non-video post of Dec 13 was a text take): the 3 non-video X posts a day are Zack-voice text takes or QRTs (one flat claim plus his reaction, lowercase, no image). No image posts on X, PSA/tool and exec-quote receipts included: write the PSA as a text take. FB-to-X promotions also go out as a text take. Never a GTA image or a news-card mirror. The two-image format sections above are kept for history and for when Zack asks for an image post himself.
+- RETIRED Dec 26 2026, see X RULES v2 at the top. Was: TEXT TAKES ARE THE DEFAULT (Zack OK'd Dec 15 2026, dropping the image exception; 28d images 3.3K median n=28 vs text takes ~7K n=5, and the best non-video post of Dec 13 was a text take): the 3 non-video X posts a day are Zack-voice text takes or QRTs (one flat claim plus his reaction, lowercase, no image). No image posts on X, PSA/tool and exec-quote receipts included: write the PSA as a text take. FB-to-X promotions also go out as a text take. Never a GTA image or a news-card mirror. The two-image format sections above are kept for history and for when Zack asks for an image post himself.
 - FIND-IT REPLY (Zack Dec 20 2026 10:34am, msg cmsg_01JhYixg2uPGv5xjQo7JUW7MXaVQD5htn1q2CWkDRagULK: "how do people find it if we dont mention it in at least follow up reply"): any X text take about a tool, fix, mod, download, extension, setting or app people can go get gets a self-reply right after it (TWITTER_CREATION_OF_A_POST with reply_in_reply_to_tweet_id = the take id) that names the thing and links it: the primary page first (GitHub repo, official download or support page), else the go.zackshutt.com link. Lowercase, one or two lines, no hashtag or emoji, add one honest caveat if the source has one (workaround, beta, Windows only). The main take still has no link. Log it as its own pending-log line (platform x, posted_by "findit", reply_to <id>); it does not count toward the X 6/day cap (replies never do). Why: the Dec 20 Nvidia 210 MHz text take named a free tool but never said what it was called or where to get it.
 
 ## Crowd side + cadence (Dec 4, 2026 night)
