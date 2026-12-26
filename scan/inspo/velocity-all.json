@@ -1,19 +1,49 @@
 {
- "at": "2026-12-26T20:35:06+00:00",
+ "at": "2026-12-26T21:35:12+00:00",
  "health": [
-  "social-velocity.json: r/Games: Reddit API error for subreddit 'Games': HTTP 429 [x-request-id: 265436c7-3beb-4d",
-  "social-velocity.json: r/pcgaming: Reddit API error for subreddit 'pcgaming': HTTP 429 [x-request-id: d9a0bf00-2f66",
-  "social-velocity.json: r/pcmasterrace: Reddit API error for subreddit 'pcmasterrace': HTTP 429 [x-request-id: 6aedce76-",
-  "social-velocity.json: r/intel: Reddit API error for subreddit 'intel': HTTP 429 [x-request-id: 8fa2b8c1-b2a6-4f",
-  "social-velocity.json: r/xbox: Reddit API error for subreddit 'xbox': HTTP 429 [x-request-id: 95a50237-9230-425",
-  "social-velocity.json: r/Amd: Reddit API error for subreddit 'Amd': HTTP 429 [x-request-id: 41a6926c-630e-481b",
-  "social-velocity.json: r/nvidia: Reddit API error for subreddit 'nvidia': HTTP 429 [x-request-id: 71485f5e-7a94-4",
-  "social-velocity.json: r/hardware: Reddit API error for subreddit 'hardware': HTTP 429 [x-request-id: 062c53e1-7155",
-  "social-velocity.json: r/buildapc: Reddit API error for subreddit 'buildapc': HTTP 429 [x-request-id: 1d1e6666-f827",
-  "social-velocity.json: r/Steam: Reddit API error for subreddit 'Steam': HTTP 429 [x-request-id: a07ec6e6-33f2-4c",
-  "fb-public.json: post The Guardian: The requested Facebook post or reel was not found. [x-request-id: 8cdda8b8-709c-"
+  "fb-public.json: post The Guardian: The requested Facebook post or reel was not found. [x-request-id: 98fa48f8-2afd-"
  ],
  "stories": [
+  {
+   "story": "Steam Deck sales reportedly plunge 76% in 2026, with an estimated 270,000 units sold after a steep price hike",
+   "sources": [
+    "reddit"
+   ],
+   "outlets": 2,
+   "x_bar": 2.6,
+   "posts": [
+    {
+     "source": "reddit",
+     "page": "r/pcmasterrace",
+     "id": "rd-1yu2u56",
+     "text_head": "Steam Deck sales reportedly plunge 76% in 2026, with an estimated 270,000 units sold after a steep price hike",
+     "url": "https://www.reddit.com/r/pcmasterrace/comments/1yu2u56/steam_deck_sales_reportedly_plunge_76_in_2026/",
+     "link": "",
+     "eng": 3468,
+     "comments": 396,
+     "age_h": 5.3,
+     "gain_4h": 2625,
+     "page_median": 198,
+     "vel_x": 13.3,
+     "x_bar": 2.6
+    },
+    {
+     "source": "reddit",
+     "page": "r/technology",
+     "id": "rd-1yu3q2y",
+     "text_head": "Steam Deck sales reportedly plunge 76% in 2026, with an estimated 270,000 units sold after a steep price hike",
+     "url": "https://www.reddit.com/r/technology/comments/1yu3q2y/steam_deck_sales_reportedly_plunge_76_in_2026/",
+     "link": "",
+     "eng": 2089,
+     "comments": 209,
+     "age_h": 4.6,
+     "gain_4h": 1813,
+     "page_median": 456,
+     "vel_x": 4.0,
+     "x_bar": 1.8
+    }
+   ]
+  },
   {
    "story": "GTA 6 is playable on a pregnancy test before it's even out on PC\n\nA YouTuber got it past 12 FPS, calling it \"quite possibly the least practical gaming setup I've ever created\" https://t.co/hjSlboInOg",
    "sources": [
@@ -104,6 +134,31 @@
    ]
   },
   {
+   "story": "\"I wish there was a way to know you're in the good old days\"",
+   "sources": [
+    "reddit"
+   ],
+   "outlets": 1,
+   "x_bar": 9.3,
+   "posts": [
+    {
+     "source": "reddit",
+     "page": "r/pcmasterrace",
+     "id": "rd-1yu8f4o",
+     "text_head": "\"I wish there was a way to know you're in the good old days\"",
+     "url": "https://www.reddit.com/r/pcmasterrace/comments/1yu8f4o/i_wish_there_was_a_way_to_know_youre_in_the_good/",
+     "link": "",
+     "eng": 2766,
+     "comments": 86,
+     "age_h": 1.2,
+     "gain_4h": 9281,
+     "page_median": 198,
+     "vel_x": 46.9,
+     "x_bar": 9.3
+    }
+   ]
+  },
+  {
    "story": "Valve is trying to cancel two Steam users’ legal victories after they won a case against the company.\n\nThe users were awarded $6,917 in compensation, plus more than $175,000 in legal fees.\n\nValve now ",
    "sources": [
     "x"
@@ -130,12 +185,37 @@
    ]
   },
   {
+   "story": "Experts Warn The Internet Will Go Down In A Big Way — And You'd Better Be Ready",
+   "sources": [
+    "reddit"
+   ],
+   "outlets": 1,
+   "x_bar": 6.5,
+   "posts": [
+    {
+     "source": "reddit",
+     "page": "r/technology",
+     "id": "rd-1yu5caw",
+     "text_head": "Experts Warn The Internet Will Go Down In A Big Way — And You'd Better Be Ready",
+     "url": "https://www.reddit.com/r/technology/comments/1yu5caw/experts_warn_the_internet_will_go_down_in_a_big/",
+     "link": "",
+     "eng": 5537,
+     "comments": 1399,
+     "age_h": 3.4,
+     "gain_4h": 6468,
+     "page_median": 456,
+     "vel_x": 14.2,
+     "x_bar": 6.5
+    }
+   ]
+  },
+  {
    "story": "Nintendo throwing shade at PlayStation on Christmas is hilarious 😂 After PlayStation deleted its Christmas post, Nintendo shared a nostalgic reminder of what it's like to unwrap physical games on Chri",
    "sources": [
     "public"
    ],
    "outlets": 1,
-   "x_bar": 6.7,
+   "x_bar": 6.1,
    "posts": [
     {
      "source": "public",
@@ -144,21 +224,21 @@
      "url": "https://www.facebook.com/photo/?fbid=1753889399435661&set=a.282841756540440",
      "text_head": "Nintendo throwing shade at PlayStation on Christmas is hilarious 😂 After PlayStation deleted its Christmas post, Nintendo shared a nostalgic reminder of what it's like to unwrap physical games on Chri",
      "text": "Nintendo throwing shade at PlayStation on Christmas is hilarious 😂 After PlayStation deleted its Christmas post, Nintendo shared a nostalgic reminder of what it's like to unwrap physical games on Christmas morning. Nothing beats the feeling of unwrapping a physical game. I hope we never lose that experience! Physical media forever ❤",
-     "image": "https://scontent-lga3-1.xx.fbcdn.net/v/t39.99422-6/982817123_1769723281438971_7874936570589201480_n.png?stp=dst-jpg_tt6&cstp=mx1080x1350&ctp=s1080x1350&_nc_cat=1&ccb=1-7&_nc_sid=833d8c&_nc_ohc=36hn-7aKwtAQ7kNvwHJvkMN&_nc_oc=Adr5c0RO61Uz_RsUQTfE0Sz-6balduR3ZuTKDQfEZBVZC5msTQ4JguoxKzG5bg0S0ZM&_nc_zt=14&_nc_ht=scontent-lga3-1.xx&_nc_gid=bL5kAy3vCPUMunTqvUAdLQ&_nc_ss=78389&oh=00_AQXKICQLrAxonh4-jjLFxlXQFlrPz9uEksGNtMEVSsrD4w&oe=6B35F3E6",
+     "image": "https://scontent-lga3-3.xx.fbcdn.net/v/t39.99422-6/982817123_1769723281438971_7874936570589201480_n.png?stp=dst-jpg_tt6&cstp=mx1080x1350&ctp=s1080x1350&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=36hn-7aKwtAQ7kNvwEFLZQf&_nc_oc=AdqcQsl5d-Di5yzyxxW53aZktZTVtshDvukZ2dCMU71Iip_zUCasBwwQ4hL9VZIlDaA&_nc_zt=14&_nc_ht=scontent-lga3-3.xx&_nc_gid=CvLqFoBN0SebSX51AmWQ7Q&_nc_ss=78389&oh=00_AQYuO-h30tkT_jUIf9OXQApw_L8UaNtrQAQwgDBKDGVF8w&oe=6B35F3E6",
      "top_comments": [],
-     "reactions": 31311,
-     "comments": 1068,
-     "shares": 1530,
-     "eng": 33909,
+     "reactions": 31523,
+     "comments": 1084,
+     "shares": 1543,
+     "eng": 34150,
      "posted_at": "2026-12-25T23:15:20.000Z",
-     "age_h": 20.3,
-     "gain_4h": 6682,
-     "gain_1h": 213,
+     "age_h": 22.3,
+     "gain_4h": 6126,
+     "gain_1h": 122,
      "fast": false,
      "new_hit": false,
      "page_median": null,
      "vel_x": null,
-     "x_bar": 6.7
+     "x_bar": 6.1
     }
    ]
   },
@@ -194,7 +274,7 @@
     "public"
    ],
    "outlets": 1,
-   "x_bar": 4.6,
+   "x_bar": 4.3,
    "posts": [
     {
      "source": "public",
@@ -203,23 +283,23 @@
      "url": "https://www.facebook.com/EpicWarzYT/posts/pfbid02JvNZjQrXx1tn6PQc7jcEMYvXjdZKjdpd3jVt97drLeVh9uhgy232uFwz5CWuDePJl",
      "text_head": "Kevin Feige says Avengers: Secret Wars will wrap up the Multiverse Saga and return the MCU to one single universe. After years of alternate timelines and variants, he wants choices to carry weight in ",
      "text": "Kevin Feige says Avengers: Secret Wars will wrap up the Multiverse Saga and return the MCU to one single universe. After years of alternate timelines and variants, he wants choices to carry weight in one clear world again. The comment came during a December 2026 interview looking ahead past the Secret Wars release. Upcoming 2028 titles like X-Men, Ghost Rider, and Black Panther III are set to follow in that reset direction. Fans have debated for years whether endless multiverse rules raise or lower the stakes in big team-ups. Comic editors and franchise watchers often note that a single shared",
-     "image": "https://scontent-phl2-1.xx.fbcdn.net/v/t39.30808-6/939744671_1205833612196693_2724381089228117409_n.jpg?_nc_cat=1&ccb=1-7&_nc_sid=127cfc&_nc_ohc=G-PDWn6RbzIQ7kNvwH5Ef0U&_nc_oc=AdrDmmlBM6Fbq4lq989XDDJZZoACUWez6ALWGIpALNwPhMoxUc-cvCq-o1S_L4kEiI8&_nc_zt=23&_nc_ht=scontent-phl2-1.xx&_nc_gid=u8v3-rzA041jMFcfLLBZQQ&_nc_ss=78389&oh=00_AQUNhaGZtiqV4CNADqA0fvny9toAzF2lnAGMdWVEzwX8RQ&oe=6B35F0CC",
+     "image": "https://scontent-phl2-1.xx.fbcdn.net/v/t39.30808-6/939744671_1205833612196693_2724381089228117409_n.jpg?_nc_cat=1&ccb=1-7&_nc_sid=127cfc&_nc_ohc=G-PDWn6RbzIQ7kNvwHvHjN_&_nc_oc=AdpbDoGdWRxxcfb-g9kkLktKNKWDCBaxn2YzvKknL_KgfIEdZnK3at06FTmMLIQHwR4&_nc_zt=23&_nc_ht=scontent-phl2-1.xx&_nc_gid=PQeiYedDm4nxdmCcZNtUMQ&_nc_ss=70389&oh=00_AQYZYSROg8-YB8ZErbeoA6-VdsWrTrXGNcD7QRlzaQswbQ&oe=6B35F0CC",
      "top_comments": [
       "Until Disney buys Warner Bros and DC."
      ],
-     "reactions": 21162,
-     "comments": 1484,
-     "shares": 498,
-     "eng": 23144,
+     "reactions": 21699,
+     "comments": 1547,
+     "shares": 513,
+     "eng": 23759,
      "posted_at": "2026-12-25T23:35:02.000Z",
-     "age_h": 20.0,
-     "gain_4h": 4629,
-     "gain_1h": 572,
-     "fast": true,
+     "age_h": 22.0,
+     "gain_4h": 4320,
+     "gain_1h": 311,
+     "fast": false,
      "new_hit": false,
      "page_median": null,
      "vel_x": null,
-     "x_bar": 4.6
+     "x_bar": 4.3
     }
    ]
   },
@@ -250,6 +330,156 @@
    ]
   },
   {
+   "story": "‘An insane gamble’: Insiders at Microsoft, Anthropic, and Google warn AI is on the verge of exceeding humanity’s ability to control it",
+   "sources": [
+    "reddit"
+   ],
+   "outlets": 1,
+   "x_bar": 3.9,
+   "posts": [
+    {
+     "source": "reddit",
+     "page": "r/technology",
+     "id": "rd-1yu1cjj",
+     "text_head": "‘An insane gamble’: Insiders at Microsoft, Anthropic, and Google warn AI is on the verge of exceeding humanity’s ability to control it",
+     "url": "https://www.reddit.com/r/technology/comments/1yu1cjj/an_insane_gamble_insiders_at_microsoft_anthropic/",
+     "link": "",
+     "eng": 6327,
+     "comments": 1689,
+     "age_h": 6.5,
+     "gain_4h": 3896,
+     "page_median": 456,
+     "vel_x": 8.5,
+     "x_bar": 3.9
+    }
+   ]
+  },
+  {
+   "story": "I feel like this is a great moment of how Game Devs make sure the player is against an antagonistic force.",
+   "sources": [
+    "reddit"
+   ],
+   "outlets": 1,
+   "x_bar": 3.2,
+   "posts": [
+    {
+     "source": "reddit",
+     "page": "r/gaming",
+     "id": "rd-1ytywvv",
+     "text_head": "I feel like this is a great moment of how Game Devs make sure the player is against an antagonistic force.",
+     "url": "https://www.reddit.com/r/gaming/comments/1ytywvv/i_feel_like_this_is_a_great_moment_of_how_game/",
+     "link": "",
+     "eng": 6973,
+     "comments": 312,
+     "age_h": 8.7,
+     "gain_4h": 3196,
+     "page_median": 9,
+     "vel_x": 355.1,
+     "x_bar": 3.2
+    }
+   ]
+  },
+  {
+   "story": "So rockstar made a whole golfing mechanic,a whole fully fledged out golf course and we can’t golf here??",
+   "sources": [
+    "reddit"
+   ],
+   "outlets": 1,
+   "x_bar": 3.1,
+   "posts": [
+    {
+     "source": "reddit",
+     "page": "r/GTA6",
+     "id": "rd-1yu5xze",
+     "text_head": "So rockstar made a whole golfing mechanic,a whole fully fledged out golf course and we can’t golf here??",
+     "url": "https://www.reddit.com/r/GTA6/comments/1yu5xze/so_rockstar_made_a_whole_golfing_mechanica_whole/",
+     "link": "",
+     "eng": 2298,
+     "comments": 406,
+     "age_h": 3.0,
+     "gain_4h": 3075,
+     "page_median": 421,
+     "vel_x": 7.3,
+     "x_bar": 3.1
+    }
+   ]
+  },
+  {
+   "story": "If AI Bites, Then Its Owners Must Pay the Price: It’s called liability. And it would be a great start.",
+   "sources": [
+    "reddit"
+   ],
+   "outlets": 1,
+   "x_bar": 2.8,
+   "posts": [
+    {
+     "source": "reddit",
+     "page": "r/technology",
+     "id": "rd-1yu59as",
+     "text_head": "If AI Bites, Then Its Owners Must Pay the Price: It’s called liability. And it would be a great start.",
+     "url": "https://www.reddit.com/r/technology/comments/1yu59as/if_ai_bites_then_its_owners_must_pay_the_price/",
+     "link": "",
+     "eng": 2468,
+     "comments": 83,
+     "age_h": 3.5,
+     "gain_4h": 2832,
+     "page_median": 456,
+     "vel_x": 6.2,
+     "x_bar": 2.8
+    }
+   ]
+  },
+  {
+   "story": "GTA VI made me rethink representation a little bit",
+   "sources": [
+    "reddit"
+   ],
+   "outlets": 1,
+   "x_bar": 2.7,
+   "posts": [
+    {
+     "source": "reddit",
+     "page": "r/GTA6",
+     "id": "rd-1yu6vv7",
+     "text_head": "GTA VI made me rethink representation a little bit",
+     "url": "https://www.reddit.com/r/GTA6/comments/1yu6vv7/gta_vi_made_me_rethink_representation_a_little_bit/",
+     "link": "",
+     "eng": 1544,
+     "comments": 164,
+     "age_h": 2.3,
+     "gain_4h": 2666,
+     "page_median": 421,
+     "vel_x": 6.3,
+     "x_bar": 2.7
+    }
+   ]
+  },
+  {
+   "story": "My wife got me the Hawaiian-Cow shirt and I can not be happier!",
+   "sources": [
+    "reddit"
+   ],
+   "outlets": 1,
+   "x_bar": 2.5,
+   "posts": [
+    {
+     "source": "reddit",
+     "page": "r/GTA6",
+     "id": "rd-1yu82a0",
+     "text_head": "My wife got me the Hawaiian-Cow shirt and I can not be happier!",
+     "url": "https://www.reddit.com/r/GTA6/comments/1yu82a0/my_wife_got_me_the_hawaiiancow_shirt_and_i_can/",
+     "link": "",
+     "eng": 913,
+     "comments": 38,
+     "age_h": 1.5,
+     "gain_4h": 2503,
+     "page_median": 421,
+     "vel_x": 5.9,
+     "x_bar": 2.5
+    }
+   ]
+  },
+  {
    "story": "Use our interactive GTA 6 map to find everything in Leonida\n\nIf you just got the game for Christmas, this is the place to start: https://t.co/nXPF54NeZV https://t.co/0r4fAnNjsn",
    "sources": [
     "x"
@@ -272,6 +502,31 @@
      "vel_x": null,
      "followers": 1458573,
      "x_bar": 2.2
+    }
+   ]
+  },
+  {
+   "story": "9 years of Riley's TechLinked Christmas Specials",
+   "sources": [
+    "reddit"
+   ],
+   "outlets": 1,
+   "x_bar": 1.9,
+   "posts": [
+    {
+     "source": "reddit",
+     "page": "r/LinusTechTips",
+     "id": "rd-1yu6px6",
+     "text_head": "9 years of Riley's TechLinked Christmas Specials",
+     "url": "https://www.reddit.com/r/LinusTechTips/comments/1yu6px6/9_years_of_rileys_techlinked_christmas_specials/",
+     "link": "",
+     "eng": 1163,
+     "comments": 45,
+     "age_h": 2.4,
+     "gain_4h": 1908,
+     "page_median": 4,
+     "vel_x": 545.1,
+     "x_bar": 1.9
     }
    ]
   },
@@ -338,37 +593,27 @@
    ]
   },
   {
-   "story": "The toughest decision a gamer could ever make. You can only choose ONE for the rest of your life. Which path are you taking? 🎮 #Gaming #GamingNostalgia #ConsoleWars",
+   "story": "'My heart sank': Family loses $7k in Booking.com scam",
    "sources": [
-    "public"
+    "reddit"
    ],
    "outlets": 1,
-   "x_bar": 1.7,
+   "x_bar": 1.6,
    "posts": [
     {
-     "source": "public",
-     "page": "Gaming memes",
-     "id": "fp-1184059637322907",
-     "url": "https://www.facebook.com/gamingmemes2020/posts/pfbid02Bm3evfbdMnJqcHk8KVem8qvuVUCbn5K9qT1fhgyvAaFCeqk7vXeAQNjDcQ6B6gTHl",
-     "text_head": "The toughest decision a gamer could ever make. You can only choose ONE for the rest of your life. Which path are you taking? 🎮 #Gaming #GamingNostalgia #ConsoleWars",
-     "text": "The toughest decision a gamer could ever make. You can only choose ONE for the rest of your life. Which path are you taking? 🎮 #Gaming #GamingNostalgia #ConsoleWars",
-     "image": "https://scontent-bos5-1.xx.fbcdn.net/v/t39.30808-6/984438567_1184059437322927_4948639029213188008_n.jpg?stp=dst-jpg_s1080x2048_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=rvOx2ZGjwHYQ7kNvwHe3CjU&_nc_oc=AdqY2i6otfiVfTS9fRfG2XiAM_YbjSt_EkOmzgffaDkptBvA8ztdfN7v5zyT5FeIbCs&_nc_zt=23&_nc_ht=scontent-bos5-1.xx&_nc_gid=YUa01A8Ht9kx2z9pqBBQag&_nc_ss=78389&oh=00_AQViOUV9T1bQkllI7c7i2dnaZ4D3tSDaZFxMDzdSSZK--g&oe=6B360136",
-     "top_comments": [
-      "Ps is for peasants. Xbox is royalty."
-     ],
-     "reactions": 3120,
-     "comments": 255,
-     "shares": 23,
-     "eng": 3398,
-     "posted_at": "2026-12-26T11:49:13.000Z",
-     "age_h": 7.8,
-     "gain_4h": 1743,
-     "gain_1h": 74,
-     "fast": false,
-     "new_hit": false,
-     "page_median": null,
-     "vel_x": null,
-     "x_bar": 1.7
+     "source": "reddit",
+     "page": "r/technology",
+     "id": "rd-1yu86r5",
+     "text_head": "'My heart sank': Family loses $7k in Booking.com scam",
+     "url": "https://www.reddit.com/r/technology/comments/1yu86r5/my_heart_sank_family_loses_7k_in_bookingcom_scam/",
+     "link": "",
+     "eng": 554,
+     "comments": 84,
+     "age_h": 1.4,
+     "gain_4h": 1623,
+     "page_median": 456,
+     "vel_x": 3.6,
+     "x_bar": 1.6
     }
    ]
   },
@@ -378,7 +623,7 @@
     "public"
    ],
    "outlets": 1,
-   "x_bar": 1.5,
+   "x_bar": 1.6,
    "posts": [
     {
      "source": "public",
@@ -387,23 +632,93 @@
      "url": "https://www.facebook.com/EpicWarzYT/posts/pfbid0ZxCS8XoYZDKhjFHjb1AkQDXxqPLfV1h3NiwHEi2TJxqXJweEUy3iduKnDH6nGfcBl",
      "text_head": "Ian McKellen is officially returning to play Gandalf in The Lord of the Rings: The Hunt for Gollum. The news follows earlier remarks in which he said he would take on the role again if he were still a",
      "text": "Ian McKellen is officially returning to play Gandalf in The Lord of the Rings: The Hunt for Gollum. The news follows earlier remarks in which he said he would take on the role again if he were still alive. With the first trailer out and production updates rolling in, fans are getting a fresh look at Middle-earth ahead of the December 2027 release. Andy Serkis directs the film and returns as Gollum alongside other familiar and new cast members. More than two decades after The Fellowship of the Ring first arrived, legacy actors stepping back into iconic roles always draws huge attention. Are you",
-     "image": "https://scontent-phl2-1.xx.fbcdn.net/v/t39.30808-6/980986760_1205833735530014_5915943224810474126_n.jpg?_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=7xXmV6HZqM8Q7kNvwHxdw7M&_nc_oc=AdrsC2uKsRshSgNnSLdJtbvK2lbzpcfYN1fOMGtRBOdOlZKGtkryZy_MdFw0m9LQhGo&_nc_zt=23&_nc_ht=scontent-phl2-1.xx&_nc_gid=u8v3-rzA041jMFcfLLBZQQ&_nc_ss=78389&oh=00_AQUfBdKkXT_uE6mszS1FLmTQ9jJNQ8YfFQymS1xZecSjDw&oe=6B35D8F6",
+     "image": "https://scontent-phl2-1.xx.fbcdn.net/v/t39.30808-6/980986760_1205833735530014_5915943224810474126_n.jpg?_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=7xXmV6HZqM8Q7kNvwE_lo6C&_nc_oc=AdrlM9z8Vx6OImfGERZy6D0EOmUa1485uT93TdGx6KQZK0nVEh_niGBaPvygfuvifYI&_nc_zt=23&_nc_ht=scontent-phl2-1.xx&_nc_gid=PQeiYedDm4nxdmCcZNtUMQ&_nc_ss=70389&oh=00_AQYNb2oUDx9tKDOYerdTt5PBujwp4H9uxnWTh8XDblVTCA&oe=6B361136",
      "top_comments": [
       "I was gonna make the joke that we'd have him until he's 90, because Deadpool joke, but seeing as he's 87, I'd love seeing how far beyond he can push it, it'll be sad once we see him go"
      ],
-     "reactions": 5650,
-     "comments": 107,
-     "shares": 104,
-     "eng": 5861,
+     "reactions": 6626,
+     "comments": 129,
+     "shares": 117,
+     "eng": 6872,
      "posted_at": "2026-12-26T03:56:03.000Z",
-     "age_h": 15.7,
-     "gain_4h": 1493,
-     "gain_1h": 641,
+     "age_h": 17.6,
+     "gain_4h": 1562,
+     "gain_1h": 511,
      "fast": true,
      "new_hit": false,
      "page_median": null,
      "vel_x": null,
-     "x_bar": 1.5
+     "x_bar": 1.6
+    }
+   ]
+  },
+  {
+   "story": "The toughest decision a gamer could ever make. You can only choose ONE for the rest of your life. Which path are you taking? 🎮 #Gaming #GamingNostalgia #ConsoleWars",
+   "sources": [
+    "public"
+   ],
+   "outlets": 1,
+   "x_bar": 1.4,
+   "posts": [
+    {
+     "source": "public",
+     "page": "Gaming memes",
+     "id": "fp-1184059637322907",
+     "url": "https://www.facebook.com/gamingmemes2020/posts/pfbid02Bm3evfbdMnJqcHk8KVem8qvuVUCbn5K9qT1fhgyvAaFCeqk7vXeAQNjDcQ6B6gTHl",
+     "text_head": "The toughest decision a gamer could ever make. You can only choose ONE for the rest of your life. Which path are you taking? 🎮 #Gaming #GamingNostalgia #ConsoleWars",
+     "text": "The toughest decision a gamer could ever make. You can only choose ONE for the rest of your life. Which path are you taking? 🎮 #Gaming #GamingNostalgia #ConsoleWars",
+     "image": "https://scontent-sjc6-1.xx.fbcdn.net/v/t39.30808-6/984438567_1184059437322927_4948639029213188008_n.jpg?stp=dst-jpg_s1080x2048_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=rvOx2ZGjwHYQ7kNvwHRCm9b&_nc_oc=AdrNZrQDMCJVlw5q3orkDvQiBZs5ul_yjNb8eFSM1bLbC6m13PatKYUhXOYY-w3BYEc&_nc_zt=23&_nc_ht=scontent-sjc6-1.xx&_nc_gid=7TSOHz1eDAg8KWVvMNTsXw&_nc_ss=78389&oh=00_AQb9apJG_5c0u2KKB-tnjUepFzl1kthGHA1rQUaQQruSkA&oe=6B360136",
+     "top_comments": [
+      "Ps is for peasants. Xbox is royalty."
+     ],
+     "reactions": 3225,
+     "comments": 267,
+     "shares": 24,
+     "eng": 3516,
+     "posted_at": "2026-12-26T11:49:13.000Z",
+     "age_h": 9.7,
+     "gain_4h": 1450,
+     "gain_1h": 60,
+     "fast": false,
+     "new_hit": false,
+     "page_median": null,
+     "vel_x": null,
+     "x_bar": 1.4
+    }
+   ]
+  },
+  {
+   "story": "You bought the phone. Shouldn't you decide what runs on it? 🤔 Google's upcoming developer verification rules threaten the openness that made Android special. Let's keep Android open before it's too la",
+   "sources": [
+    "public"
+   ],
+   "outlets": 1,
+   "x_bar": 1.0,
+   "posts": [
+    {
+     "source": "public",
+     "page": "It's FOSS",
+     "id": "fp-1474919394749109",
+     "url": "https://www.facebook.com/itsfoss/posts/pfbid0iv9VfS6YXD7beVBqTqe9F2bNLDEKwa5RK8Hj7To82vCmJMEvQ4GCPQjKZqWahr9hl",
+     "text_head": "You bought the phone. Shouldn't you decide what runs on it? 🤔 Google's upcoming developer verification rules threaten the openness that made Android special. Let's keep Android open before it's too la",
+     "text": "You bought the phone. Shouldn't you decide what runs on it? 🤔 Google's upcoming developer verification rules threaten the openness that made Android special. Let's keep Android open before it's too late. ✊ 🔗 keepandroidopen.org",
+     "image": "https://scontent-phl2-1.xx.fbcdn.net/v/t51.82787-15/982390239_18504863929110468_3138971837255559964_n.jpg?stp=dst-jpg_s1080x2048_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=3JzPNYd1rtEQ7kNvwFOTyH8&_nc_oc=Adr4COoe3KsE1HAEnkkN_yEVBNi1zRitG5t-PqBp2INmIJeneaZut8q5B5Bq_5FKJ3o&_nc_zt=23&_nc_ht=scontent-phl2-1.xx&_nc_gid=jj2xlToi2aD7HFlTkOMjWg&_nc_ss=78389&oh=00_AQZ9HBuqA6mu0rtMBGpZNmPpLPFKTe5dCo3lflohLf-U3A&oe=6B3618E3",
+     "top_comments": [
+      "Lineage or Graphene. Buy a phone with an unlockable bootloader and reliably supported by custom ROMs. Ironically enough, the Pixel."
+     ],
+     "reactions": 480,
+     "comments": 124,
+     "shares": 135,
+     "eng": 739,
+     "posted_at": "2026-12-26T18:40:37.000Z",
+     "age_h": 2.9,
+     "gain_4h": 1019,
+     "gain_1h": 307,
+     "fast": false,
+     "new_hit": true,
+     "page_median": null,
+     "vel_x": null,
+     "x_bar": 1.0
     }
    ]
   }
