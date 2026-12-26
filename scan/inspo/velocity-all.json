@@ -1,11 +1,134 @@
 {
- "at": "2026-12-26T19:35:46+00:00",
+ "at": "2026-12-26T20:35:06+00:00",
  "health": [
-  "velocity-latest.json: stale, 189 min old",
-  "social-velocity.json: stale, 112 min old",
+  "social-velocity.json: r/Games: Reddit API error for subreddit 'Games': HTTP 429 [x-request-id: 265436c7-3beb-4d",
+  "social-velocity.json: r/pcgaming: Reddit API error for subreddit 'pcgaming': HTTP 429 [x-request-id: d9a0bf00-2f66",
+  "social-velocity.json: r/pcmasterrace: Reddit API error for subreddit 'pcmasterrace': HTTP 429 [x-request-id: 6aedce76-",
+  "social-velocity.json: r/intel: Reddit API error for subreddit 'intel': HTTP 429 [x-request-id: 8fa2b8c1-b2a6-4f",
+  "social-velocity.json: r/xbox: Reddit API error for subreddit 'xbox': HTTP 429 [x-request-id: 95a50237-9230-425",
+  "social-velocity.json: r/Amd: Reddit API error for subreddit 'Amd': HTTP 429 [x-request-id: 41a6926c-630e-481b",
+  "social-velocity.json: r/nvidia: Reddit API error for subreddit 'nvidia': HTTP 429 [x-request-id: 71485f5e-7a94-4",
+  "social-velocity.json: r/hardware: Reddit API error for subreddit 'hardware': HTTP 429 [x-request-id: 062c53e1-7155",
+  "social-velocity.json: r/buildapc: Reddit API error for subreddit 'buildapc': HTTP 429 [x-request-id: 1d1e6666-f827",
+  "social-velocity.json: r/Steam: Reddit API error for subreddit 'Steam': HTTP 429 [x-request-id: a07ec6e6-33f2-4c",
   "fb-public.json: post The Guardian: The requested Facebook post or reel was not found. [x-request-id: 8cdda8b8-709c-"
  ],
  "stories": [
+  {
+   "story": "GTA 6 is playable on a pregnancy test before it's even out on PC\n\nA YouTuber got it past 12 FPS, calling it \"quite possibly the least practical gaming setup I've ever created\" https://t.co/hjSlboInOg",
+   "sources": [
+    "x"
+   ],
+   "outlets": 1,
+   "x_bar": 11.1,
+   "posts": [
+    {
+     "source": "x",
+     "page": "@Dexerto",
+     "id": "x-2136915017542852948",
+     "text_head": "GTA 6 is playable on a pregnancy test before it's even out on PC\n\nA YouTuber got it past 12 FPS, calling it \"quite possibly the least practical gaming setup I've ever created\" https://t.co/hjSlboInOg",
+     "url": "https://x.com/Dexerto/status/2136915017542852948",
+     "link": "",
+     "eng": 2784,
+     "comments": 49,
+     "age_h": 1,
+     "gain_4h": 11136,
+     "page_median": null,
+     "vel_x": null,
+     "followers": 1458573,
+     "x_bar": 11.1
+    }
+   ]
+  },
+  {
+   "story": "A VTuber with the flu posted her positive test after viewers accused her of faking it for a Christmas date\n\nOne viewer told her: \"Sorry, I don't want to doubt my favorite, so please show a doctor's no",
+   "sources": [
+    "x"
+   ],
+   "outlets": 1,
+   "x_bar": 10.3,
+   "posts": [
+    {
+     "source": "x",
+     "page": "@Dexerto",
+     "id": "x-2136892142547312829",
+     "text_head": "A VTuber with the flu posted her positive test after viewers accused her of faking it for a Christmas date\n\nOne viewer told her: \"Sorry, I don't want to doubt my favorite, so please show a doctor's no",
+     "url": "https://x.com/Dexerto/status/2136892142547312829",
+     "link": "",
+     "eng": 5387,
+     "comments": 126,
+     "age_h": 2.1,
+     "gain_4h": 10301,
+     "page_median": null,
+     "vel_x": null,
+     "followers": 1458573,
+     "x_bar": 10.3
+    }
+   ]
+  },
+  {
+   "story": "GTA 6 players demand Rockstar add mission replay feature from GTA 5.",
+   "sources": [
+    "fb"
+   ],
+   "outlets": 1,
+   "x_bar": 10.0,
+   "posts": [
+    {
+     "source": "fb",
+     "page": "Meme Extreme",
+     "url": "https://www.facebook.com/memeextremeofficial/posts/pfbid02Kc1rFkBd7CWbR589paThr8dH2Jejxq9Mk4g1n7odCLC3mYeEftd1aqQBBqqPrKf6l",
+     "text_head": "Players want the freedom to jump back in",
+     "eng": 10717,
+     "prev_eng": 5711,
+     "new_since_last_read": false,
+     "gain": 5006,
+     "gain_4h": 5006,
+     "page_median": 262.5,
+     "vel_x": 19.1,
+     "hit": true,
+     "id": "b2e65a5704",
+     "image_local": "file:///desk/fbimg/b2e65a5704.jpg",
+     "qwen_card_worthy": true,
+     "qwen_reason": "GTA 6 controversy pits player convenience against game design.",
+     "tags": [
+      "gta 6",
+      "rockstar",
+      "pc gaming",
+      "console"
+     ],
+     "story": "GTA 6 players demand Rockstar add mission replay feature from GTA 5.",
+     "sensitive": "none",
+     "x_bar": 10.0
+    }
+   ]
+  },
+  {
+   "story": "Valve is trying to cancel two Steam users’ legal victories after they won a case against the company.\n\nThe users were awarded $6,917 in compensation, plus more than $175,000 in legal fees.\n\nValve now ",
+   "sources": [
+    "x"
+   ],
+   "outlets": 1,
+   "x_bar": 8.7,
+   "posts": [
+    {
+     "source": "x",
+     "page": "@Pirat_Nation",
+     "id": "x-2136884750631788877",
+     "text_head": "Valve is trying to cancel two Steam users’ legal victories after they won a case against the company.\n\nThe users were awarded $6,917 in compensation, plus more than $175,000 in legal fees.\n\nValve now ",
+     "url": "https://x.com/Pirat_Nation/status/2136884750631788877",
+     "link": "",
+     "eng": 5645,
+     "comments": 104,
+     "age_h": 2.6,
+     "gain_4h": 8748,
+     "page_median": null,
+     "vel_x": null,
+     "followers": 385413,
+     "x_bar": 8.7
+    }
+   ]
+  },
   {
    "story": "Nintendo throwing shade at PlayStation on Christmas is hilarious 😂 After PlayStation deleted its Christmas post, Nintendo shared a nostalgic reminder of what it's like to unwrap physical games on Chri",
    "sources": [
@@ -36,6 +159,32 @@
      "page_median": null,
      "vel_x": null,
      "x_bar": 6.7
+    }
+   ]
+  },
+  {
+   "story": "GTA 6 reportedly has a hidden setting to tone down the dark border around the screen, but players can't use it yet\n\nRockstar previously defended the effect as \"an artistic choice\" https://t.co/ZumlqgP",
+   "sources": [
+    "x"
+   ],
+   "outlets": 1,
+   "x_bar": 5.1,
+   "posts": [
+    {
+     "source": "x",
+     "page": "@Dexerto",
+     "id": "x-2136881080427028801",
+     "text_head": "GTA 6 reportedly has a hidden setting to tone down the dark border around the screen, but players can't use it yet\n\nRockstar previously defended the effect as \"an artistic choice\" https://t.co/ZumlqgP",
+     "url": "https://x.com/Dexerto/status/2136881080427028801",
+     "link": "",
+     "eng": 3616,
+     "comments": 88,
+     "age_h": 2.8,
+     "gain_4h": 5121,
+     "page_median": null,
+     "vel_x": null,
+     "followers": 1458573,
+     "x_bar": 5.1
     }
    ]
   },
@@ -71,6 +220,120 @@
      "page_median": null,
      "vel_x": null,
      "x_bar": 4.6
+    }
+   ]
+  },
+  {
+   "story": "A dentist in Mexico is letting patients pay for fillings and tooth extractions with Pokemon cards\n\nOne patient knocked $30 off a $75 extraction with a single Japanese card https://t.co/kI0jmHVWix",
+   "sources": [
+    "x"
+   ],
+   "outlets": 1,
+   "x_bar": 4.1,
+   "posts": [
+    {
+     "source": "x",
+     "page": "@Dexerto",
+     "id": "x-2136899674971709773",
+     "text_head": "A dentist in Mexico is letting patients pay for fillings and tooth extractions with Pokemon cards\n\nOne patient knocked $30 off a $75 extraction with a single Japanese card https://t.co/kI0jmHVWix",
+     "url": "https://x.com/Dexerto/status/2136899674971709773",
+     "link": "",
+     "eng": 1634,
+     "comments": 51,
+     "age_h": 1.6,
+     "gain_4h": 4103,
+     "page_median": null,
+     "vel_x": null,
+     "followers": 1458573,
+     "x_bar": 4.1
+    }
+   ]
+  },
+  {
+   "story": "Use our interactive GTA 6 map to find everything in Leonida\n\nIf you just got the game for Christmas, this is the place to start: https://t.co/nXPF54NeZV https://t.co/0r4fAnNjsn",
+   "sources": [
+    "x"
+   ],
+   "outlets": 1,
+   "x_bar": 2.2,
+   "posts": [
+    {
+     "source": "x",
+     "page": "@Dexerto",
+     "id": "x-2136870960590438690",
+     "text_head": "Use our interactive GTA 6 map to find everything in Leonida\n\nIf you just got the game for Christmas, this is the place to start: https://t.co/nXPF54NeZV https://t.co/0r4fAnNjsn",
+     "url": "https://x.com/Dexerto/status/2136870960590438690",
+     "link": "",
+     "eng": 1936,
+     "comments": 49,
+     "age_h": 3.5,
+     "gain_4h": 2216,
+     "page_median": null,
+     "vel_x": null,
+     "followers": 1458573,
+     "x_bar": 2.2
+    }
+   ]
+  },
+  {
+   "story": "The Verge argues against ethically consuming HBO's Harry Potter series.",
+   "sources": [
+    "fb"
+   ],
+   "outlets": 1,
+   "x_bar": 1.7,
+   "posts": [
+    {
+     "source": "fb",
+     "page": "The Verge",
+     "url": "https://www.facebook.com/verge#img-976008560_1561233379199463_5120016794302",
+     "text_head": "In the coming years, HBO wants its new H",
+     "eng": 32048,
+     "prev_eng": 31179,
+     "new_since_last_read": false,
+     "gain": 869,
+     "gain_4h": 869,
+     "page_median": 13,
+     "vel_x": 66.8,
+     "hit": true,
+     "id": "dca8d7de32",
+     "image_local": "file:///desk/fbimg/dca8d7de32.jpg",
+     "qwen_card_worthy": false,
+     "qwen_reason": "TV/movie news, not PC hardware or gaming.",
+     "tags": [
+      "HBO",
+      "Harry Potter",
+      "Streaming"
+     ],
+     "story": "The Verge argues against ethically consuming HBO's Harry Potter series.",
+     "sensitive": "none",
+     "x_bar": 1.7
+    }
+   ]
+  },
+  {
+   "story": "A dog saved its owner from her ex-husband by getting between them as he tried to stab her\n\nHe had been stalking her since getting out of prison, but the dog intervened by barking and lunging at him ht",
+   "sources": [
+    "x"
+   ],
+   "outlets": 1,
+   "x_bar": 1.7,
+   "posts": [
+    {
+     "source": "x",
+     "page": "@Dexerto",
+     "id": "x-2136900485495824427",
+     "text_head": "A dog saved its owner from her ex-husband by getting between them as he tried to stab her\n\nHe had been stalking her since getting out of prison, but the dog intervened by barking and lunging at him ht",
+     "url": "https://x.com/Dexerto/status/2136900485495824427",
+     "link": "",
+     "eng": 669,
+     "comments": 14,
+     "age_h": 1.5,
+     "gain_4h": 1739,
+     "page_median": null,
+     "vel_x": null,
+     "followers": 1458573,
+     "x_bar": 1.7
     }
    ]
   },
