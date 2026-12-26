@@ -1,57 +1,18 @@
 {
- "at": "2026-12-26T18:35:11+00:00",
+ "at": "2026-12-26T19:35:46+00:00",
  "health": [
-  "velocity-latest.json: stale, 129 min old",
-  "fb-public.json: post The Guardian: The requested Facebook post or reel was not found. [x-request-id: c58bd0e4-a506-"
+  "velocity-latest.json: stale, 189 min old",
+  "social-velocity.json: stale, 112 min old",
+  "fb-public.json: post The Guardian: The requested Facebook post or reel was not found. [x-request-id: 8cdda8b8-709c-"
  ],
  "stories": [
-  {
-   "story": "Steam Deck sales reportedly plunge 76% in 2026, with an estimated 270,000 units sold after a steep price hike",
-   "sources": [
-    "reddit"
-   ],
-   "outlets": 2,
-   "x_bar": 2.8,
-   "posts": [
-    {
-     "source": "reddit",
-     "page": "r/pcmasterrace",
-     "id": "rd-1yu2u56",
-     "text_head": "Steam Deck sales reportedly plunge 76% in 2026, with an estimated 270,000 units sold after a steep price hike",
-     "url": "https://www.reddit.com/r/pcmasterrace/comments/1yu2u56/steam_deck_sales_reportedly_plunge_76_in_2026/",
-     "link": "",
-     "eng": 1623,
-     "comments": 217,
-     "age_h": 2.3,
-     "gain_4h": 2818,
-     "page_median": 159,
-     "vel_x": 17.7,
-     "x_bar": 2.8
-    },
-    {
-     "source": "reddit",
-     "page": "r/technology",
-     "id": "rd-1yu3q2y",
-     "text_head": "Steam Deck sales reportedly plunge 76% in 2026, with an estimated 270,000 units sold after a steep price hike",
-     "url": "https://www.reddit.com/r/technology/comments/1yu3q2y/steam_deck_sales_reportedly_plunge_76_in_2026/",
-     "link": "",
-     "eng": 899,
-     "comments": 105,
-     "age_h": 1.6,
-     "gain_4h": 2209,
-     "page_median": 331,
-     "vel_x": 6.7,
-     "x_bar": 2.2
-    }
-   ]
-  },
   {
    "story": "Nintendo throwing shade at PlayStation on Christmas is hilarious 😂 After PlayStation deleted its Christmas post, Nintendo shared a nostalgic reminder of what it's like to unwrap physical games on Chri",
    "sources": [
     "public"
    ],
    "outlets": 1,
-   "x_bar": 7.0,
+   "x_bar": 6.7,
    "posts": [
     {
      "source": "public",
@@ -60,21 +21,21 @@
      "url": "https://www.facebook.com/photo/?fbid=1753889399435661&set=a.282841756540440",
      "text_head": "Nintendo throwing shade at PlayStation on Christmas is hilarious 😂 After PlayStation deleted its Christmas post, Nintendo shared a nostalgic reminder of what it's like to unwrap physical games on Chri",
      "text": "Nintendo throwing shade at PlayStation on Christmas is hilarious 😂 After PlayStation deleted its Christmas post, Nintendo shared a nostalgic reminder of what it's like to unwrap physical games on Christmas morning. Nothing beats the feeling of unwrapping a physical game. I hope we never lose that experience! Physical media forever ❤",
-     "image": "https://scontent-phl2-1.xx.fbcdn.net/v/t39.99422-6/982817123_1769723281438971_7874936570589201480_n.png?stp=dst-jpg_tt6&cstp=mx1080x1350&ctp=s1080x1350&_nc_cat=1&ccb=1-7&_nc_sid=833d8c&_nc_ohc=36hn-7aKwtAQ7kNvwHp7Fy4&_nc_oc=AdreZqS_E2zy03ie7u_04oZC4erOEMQYuDLkv8ZwpJvoMothXw2v_U5xsJY7KM2lVKI&_nc_zt=14&_nc_ht=scontent-phl2-1.xx&_nc_gid=BgfIfVepPuKm2AYWgOpMNQ&_nc_ss=78389&oh=00_AQVgGxZBotJ5_Fk72lBeLk5QiRLRfzv1ZIqT1HYv416Slw&oe=6B35F3E6",
+     "image": "https://scontent-lga3-1.xx.fbcdn.net/v/t39.99422-6/982817123_1769723281438971_7874936570589201480_n.png?stp=dst-jpg_tt6&cstp=mx1080x1350&ctp=s1080x1350&_nc_cat=1&ccb=1-7&_nc_sid=833d8c&_nc_ohc=36hn-7aKwtAQ7kNvwHJvkMN&_nc_oc=Adr5c0RO61Uz_RsUQTfE0Sz-6balduR3ZuTKDQfEZBVZC5msTQ4JguoxKzG5bg0S0ZM&_nc_zt=14&_nc_ht=scontent-lga3-1.xx&_nc_gid=bL5kAy3vCPUMunTqvUAdLQ&_nc_ss=78389&oh=00_AQXKICQLrAxonh4-jjLFxlXQFlrPz9uEksGNtMEVSsrD4w&oe=6B35F3E6",
      "top_comments": [],
-     "reactions": 31120,
-     "comments": 1057,
-     "shares": 1515,
-     "eng": 33692,
+     "reactions": 31311,
+     "comments": 1068,
+     "shares": 1530,
+     "eng": 33909,
      "posted_at": "2026-12-25T23:15:20.000Z",
-     "age_h": 19.3,
-     "gain_4h": 6983,
-     "gain_1h": 414,
-     "fast": true,
+     "age_h": 20.3,
+     "gain_4h": 6682,
+     "gain_1h": 213,
+     "fast": false,
      "new_hit": false,
      "page_median": null,
      "vel_x": null,
-     "x_bar": 7.0
+     "x_bar": 6.7
     }
    ]
   },
@@ -84,7 +45,7 @@
     "public"
    ],
    "outlets": 1,
-   "x_bar": 4.7,
+   "x_bar": 4.6,
    "posts": [
     {
      "source": "public",
@@ -93,131 +54,23 @@
      "url": "https://www.facebook.com/EpicWarzYT/posts/pfbid02JvNZjQrXx1tn6PQc7jcEMYvXjdZKjdpd3jVt97drLeVh9uhgy232uFwz5CWuDePJl",
      "text_head": "Kevin Feige says Avengers: Secret Wars will wrap up the Multiverse Saga and return the MCU to one single universe. After years of alternate timelines and variants, he wants choices to carry weight in ",
      "text": "Kevin Feige says Avengers: Secret Wars will wrap up the Multiverse Saga and return the MCU to one single universe. After years of alternate timelines and variants, he wants choices to carry weight in one clear world again. The comment came during a December 2026 interview looking ahead past the Secret Wars release. Upcoming 2028 titles like X-Men, Ghost Rider, and Black Panther III are set to follow in that reset direction. Fans have debated for years whether endless multiverse rules raise or lower the stakes in big team-ups. Comic editors and franchise watchers often note that a single shared",
-     "image": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-6/939744671_1205833612196693_2724381089228117409_n.jpg?_nc_cat=1&ccb=1-7&_nc_sid=127cfc&_nc_ohc=G-PDWn6RbzIQ7kNvwHHaqtF&_nc_oc=Adpms9PW3CXmhdwdw0cvtS-4vjCe6aWhQKL-QqC26Z3PuzafsODAU_Tjko5_EwMw8vE&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&_nc_gid=SQWmgsTyQpCdXb2ut5UNuA&_nc_ss=70389&oh=00_AQUmFdwaBk9-iWq7EWXhOjSDTfW2xw9eaSj9Z0hkLUSwNg&oe=6B35F0CC",
+     "image": "https://scontent-phl2-1.xx.fbcdn.net/v/t39.30808-6/939744671_1205833612196693_2724381089228117409_n.jpg?_nc_cat=1&ccb=1-7&_nc_sid=127cfc&_nc_ohc=G-PDWn6RbzIQ7kNvwH5Ef0U&_nc_oc=AdrDmmlBM6Fbq4lq989XDDJZZoACUWez6ALWGIpALNwPhMoxUc-cvCq-o1S_L4kEiI8&_nc_zt=23&_nc_ht=scontent-phl2-1.xx&_nc_gid=u8v3-rzA041jMFcfLLBZQQ&_nc_ss=78389&oh=00_AQUNhaGZtiqV4CNADqA0fvny9toAzF2lnAGMdWVEzwX8RQ&oe=6B35F0CC",
      "top_comments": [
       "Until Disney buys Warner Bros and DC."
      ],
-     "reactions": 20652,
-     "comments": 1424,
-     "shares": 484,
-     "eng": 22560,
+     "reactions": 21162,
+     "comments": 1484,
+     "shares": 498,
+     "eng": 23144,
      "posted_at": "2026-12-25T23:35:02.000Z",
-     "age_h": 19.0,
-     "gain_4h": 4749,
-     "gain_1h": 706,
+     "age_h": 20.0,
+     "gain_4h": 4629,
+     "gain_1h": 572,
      "fast": true,
      "new_hit": false,
      "page_median": null,
      "vel_x": null,
-     "x_bar": 4.7
-    }
-   ]
-  },
-  {
-   "story": "I don’t know who you are dear stranger, but thank you and Merry Christmas!",
-   "sources": [
-    "reddit"
-   ],
-   "outlets": 1,
-   "x_bar": 4.5,
-   "posts": [
-    {
-     "source": "reddit",
-     "page": "r/Steam",
-     "id": "rd-1yu3he5",
-     "text_head": "I don’t know who you are dear stranger, but thank you and Merry Christmas!",
-     "url": "https://www.reddit.com/r/Steam/comments/1yu3he5/i_dont_know_who_you_are_dear_stranger_but_thank/",
-     "link": "",
-     "eng": 2029,
-     "comments": 237,
-     "age_h": 1.8,
-     "gain_4h": 4504,
-     "page_median": 5,
-     "vel_x": 900.8,
-     "x_bar": 4.5
-    }
-   ]
-  },
-  {
-   "story": "‘An insane gamble’: Insiders at Microsoft, Anthropic, and Google warn AI is on the verge of exceeding humanity’s ability to control it",
-   "sources": [
-    "reddit"
-   ],
-   "outlets": 1,
-   "x_bar": 4.3,
-   "posts": [
-    {
-     "source": "reddit",
-     "page": "r/technology",
-     "id": "rd-1yu1cjj",
-     "text_head": "‘An insane gamble’: Insiders at Microsoft, Anthropic, and Google warn AI is on the verge of exceeding humanity’s ability to control it",
-     "url": "https://www.reddit.com/r/technology/comments/1yu1cjj/an_insane_gamble_insiders_at_microsoft_anthropic/",
-     "link": "",
-     "eng": 3751,
-     "comments": 1120,
-     "age_h": 3.5,
-     "gain_4h": 4269,
-     "page_median": 331,
-     "vel_x": 12.9,
-     "x_bar": 4.3
-    }
-   ]
-  },
-  {
-   "story": "Behind every stray flamingo, radio advert and traffic jam in Leonida there is somebody who sweated over it. Here is a crowd from Rockstar North, the Edinburgh studio leading the series, gathered outsi",
-   "sources": [
-    "public"
-   ],
-   "outlets": 1,
-   "x_bar": 4.0,
-   "posts": [
-    {
-     "source": "public",
-     "page": "Gamology - The Best of Gaming",
-     "id": "fp-1749545399862270",
-     "url": "https://www.facebook.com/photo/?fbid=1749545399862270&set=a.294539482029543",
-     "text_head": "Behind every stray flamingo, radio advert and traffic jam in Leonida there is somebody who sweated over it. Here is a crowd from Rockstar North, the Edinburgh studio leading the series, gathered outsi",
-     "text": "Behind every stray flamingo, radio advert and traffic jam in Leonida there is somebody who sweated over it. Here is a crowd from Rockstar North, the Edinburgh studio leading the series, gathered outside their office under a giant wall of Jason and Lucia artwork. Judging by the raised arms and matching VI caps, the mood was exactly what you would expect after such a long road. It is only one slice of the whole effort. The studio employs around 900 people, and Rockstar has other teams around the world who helped build the game too. Plenty of players have spent weeks enjoying their work, so this ",
-     "image": "https://scontent-lga3-3.xx.fbcdn.net/v/t39.99422-6/981663456_1748119433687882_4417134917801079598_n.png?stp=dst-jpg_tt6&cstp=mx1080x1350&ctp=s1080x1350&_nc_cat=1&ccb=1-7&_nc_sid=127cfc&_nc_ohc=Cvy8IefajuwQ7kNvwHfnXVX&_nc_oc=Adpo_SMDfwzKyEZwl2tCn44ZNsTvMVN9eoWafs3miLhyS3AW8gd8RWy5p319DAE52yI&_nc_zt=14&_nc_ht=scontent-lga3-3.xx&_nc_gid=NL4Z_Dlrh10QJEqW91_J7Q&_nc_ss=78389&oh=00_AQU3Xi4X7Y1264jUWJIdsOJ6oehuCzQLFqvjx4VXfCgM5g&oe=6B35F018",
-     "top_comments": [],
-     "reactions": 20849,
-     "comments": 2657,
-     "shares": 351,
-     "eng": 23857,
-     "posted_at": "2026-12-25T19:00:00.000Z",
-     "age_h": 23.6,
-     "gain_4h": 4044,
-     "gain_1h": 1520,
-     "fast": true,
-     "new_hit": false,
-     "page_median": null,
-     "vel_x": null,
-     "x_bar": 4.0
-    }
-   ]
-  },
-  {
-   "story": "I feel like this is a great moment of how Game Devs make sure the player is against an antagonistic force.",
-   "sources": [
-    "reddit"
-   ],
-   "outlets": 1,
-   "x_bar": 3.6,
-   "posts": [
-    {
-     "source": "reddit",
-     "page": "r/gaming",
-     "id": "rd-1ytywvv",
-     "text_head": "I feel like this is a great moment of how Game Devs make sure the player is against an antagonistic force.",
-     "url": "https://www.reddit.com/r/gaming/comments/1ytywvv/i_feel_like_this_is_a_great_moment_of_how_game/",
-     "link": "",
-     "eng": 5216,
-     "comments": 252,
-     "age_h": 5.7,
-     "gain_4h": 3631,
-     "page_median": 5,
-     "vel_x": 726.2,
-     "x_bar": 3.6
+     "x_bar": 4.6
     }
    ]
   },
@@ -227,7 +80,7 @@
     "public"
    ],
    "outlets": 1,
-   "x_bar": 2.0,
+   "x_bar": 1.7,
    "posts": [
     {
      "source": "public",
@@ -236,73 +89,23 @@
      "url": "https://www.facebook.com/gamingmemes2020/posts/pfbid02Bm3evfbdMnJqcHk8KVem8qvuVUCbn5K9qT1fhgyvAaFCeqk7vXeAQNjDcQ6B6gTHl",
      "text_head": "The toughest decision a gamer could ever make. You can only choose ONE for the rest of your life. Which path are you taking? 🎮 #Gaming #GamingNostalgia #ConsoleWars",
      "text": "The toughest decision a gamer could ever make. You can only choose ONE for the rest of your life. Which path are you taking? 🎮 #Gaming #GamingNostalgia #ConsoleWars",
-     "image": "https://scontent-phl2-1.xx.fbcdn.net/v/t39.30808-6/984438567_1184059437322927_4948639029213188008_n.jpg?stp=dst-jpg_s1080x2048_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=rvOx2ZGjwHYQ7kNvwEpKbJb&_nc_oc=AdoFAMleu31XZUshi6Zw1BkagDHyon8n1QSK8tyRT4OA5KFx8c8TSK8axR0txOlM0EE&_nc_zt=23&_nc_ht=scontent-phl2-1.xx&_nc_gid=JCtFD4f0fzXKVl2ah5CVOQ&_nc_ss=70389&oh=00_AQWDnJqFRDO45V2BZK0zl6fQifhOa580FFDjYqAc1c9kkg&oe=6B35C8F6",
+     "image": "https://scontent-bos5-1.xx.fbcdn.net/v/t39.30808-6/984438567_1184059437322927_4948639029213188008_n.jpg?stp=dst-jpg_s1080x2048_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=rvOx2ZGjwHYQ7kNvwHe3CjU&_nc_oc=AdqY2i6otfiVfTS9fRfG2XiAM_YbjSt_EkOmzgffaDkptBvA8ztdfN7v5zyT5FeIbCs&_nc_zt=23&_nc_ht=scontent-bos5-1.xx&_nc_gid=YUa01A8Ht9kx2z9pqBBQag&_nc_ss=78389&oh=00_AQViOUV9T1bQkllI7c7i2dnaZ4D3tSDaZFxMDzdSSZK--g&oe=6B360136",
      "top_comments": [
       "Ps is for peasants. Xbox is royalty."
      ],
-     "reactions": 3059,
-     "comments": 241,
-     "shares": 22,
-     "eng": 3322,
+     "reactions": 3120,
+     "comments": 255,
+     "shares": 23,
+     "eng": 3398,
      "posted_at": "2026-12-26T11:49:13.000Z",
-     "age_h": 6.7,
-     "gain_4h": 1983,
+     "age_h": 7.8,
+     "gain_4h": 1743,
      "gain_1h": 74,
      "fast": false,
      "new_hit": false,
      "page_median": null,
      "vel_x": null,
-     "x_bar": 2.0
-    }
-   ]
-  },
-  {
-   "story": "Rockstar is punishing me with a tailored ending that corresponds with my playstyle 😡",
-   "sources": [
-    "reddit"
-   ],
-   "outlets": 1,
-   "x_bar": 1.8,
-   "posts": [
-    {
-     "source": "reddit",
-     "page": "r/GTA6",
-     "id": "rd-1yty3ff",
-     "text_head": "Rockstar is punishing me with a tailored ending that corresponds with my playstyle 😡",
-     "url": "https://www.reddit.com/r/GTA6/comments/1yty3ff/rockstar_is_punishing_me_with_a_tailored_ending/",
-     "link": "",
-     "eng": 2966,
-     "comments": 488,
-     "age_h": 6.6,
-     "gain_4h": 1785,
-     "page_median": 364,
-     "vel_x": 4.9,
-     "x_bar": 1.8
-    }
-   ]
-  },
-  {
-   "story": "‘‘Twas a mind blowing Christmas for my 2 boys!",
-   "sources": [
-    "reddit"
-   ],
-   "outlets": 1,
-   "x_bar": 1.5,
-   "posts": [
-    {
-     "source": "reddit",
-     "page": "r/pcmasterrace",
-     "id": "rd-1ytzfm8",
-     "text_head": "‘‘Twas a mind blowing Christmas for my 2 boys!",
-     "url": "https://www.reddit.com/r/pcmasterrace/comments/1ytzfm8/twas_a_mind_blowing_christmas_for_my_2_boys/",
-     "link": "",
-     "eng": 1960,
-     "comments": 321,
-     "age_h": 5.2,
-     "gain_4h": 1499,
-     "page_median": 159,
-     "vel_x": 9.4,
-     "x_bar": 1.5
+     "x_bar": 1.7
     }
    ]
   },
@@ -312,7 +115,7 @@
     "public"
    ],
    "outlets": 1,
-   "x_bar": 1.4,
+   "x_bar": 1.5,
    "posts": [
     {
      "source": "public",
@@ -321,48 +124,23 @@
      "url": "https://www.facebook.com/EpicWarzYT/posts/pfbid0ZxCS8XoYZDKhjFHjb1AkQDXxqPLfV1h3NiwHEi2TJxqXJweEUy3iduKnDH6nGfcBl",
      "text_head": "Ian McKellen is officially returning to play Gandalf in The Lord of the Rings: The Hunt for Gollum. The news follows earlier remarks in which he said he would take on the role again if he were still a",
      "text": "Ian McKellen is officially returning to play Gandalf in The Lord of the Rings: The Hunt for Gollum. The news follows earlier remarks in which he said he would take on the role again if he were still alive. With the first trailer out and production updates rolling in, fans are getting a fresh look at Middle-earth ahead of the December 2027 release. Andy Serkis directs the film and returns as Gollum alongside other familiar and new cast members. More than two decades after The Fellowship of the Ring first arrived, legacy actors stepping back into iconic roles always draws huge attention. Are you",
-     "image": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-6/980986760_1205833735530014_5915943224810474126_n.jpg?_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=7xXmV6HZqM8Q7kNvwEs5Dsw&_nc_oc=AdpJCbrY8otFYGzR3e6OXklGzxXjaGsnamuUd3cILGoCMQkhvIbSrVBSLjkDDOPGzBM&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&_nc_gid=SQWmgsTyQpCdXb2ut5UNuA&_nc_ss=70389&oh=00_AQXyaCppeukZLgadnhAW_zeeevuzZ3Ct9vLXqXtboXoQZA&oe=6B35D8F6",
+     "image": "https://scontent-phl2-1.xx.fbcdn.net/v/t39.30808-6/980986760_1205833735530014_5915943224810474126_n.jpg?_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=7xXmV6HZqM8Q7kNvwHxdw7M&_nc_oc=AdrsC2uKsRshSgNnSLdJtbvK2lbzpcfYN1fOMGtRBOdOlZKGtkryZy_MdFw0m9LQhGo&_nc_zt=23&_nc_ht=scontent-phl2-1.xx&_nc_gid=u8v3-rzA041jMFcfLLBZQQ&_nc_ss=78389&oh=00_AQUfBdKkXT_uE6mszS1FLmTQ9jJNQ8YfFQymS1xZecSjDw&oe=6B35D8F6",
      "top_comments": [
       "I was gonna make the joke that we'd have him until he's 90, because Deadpool joke, but seeing as he's 87, I'd love seeing how far beyond he can push it, it'll be sad once we see him go"
      ],
-     "reactions": 5021,
-     "comments": 93,
-     "shares": 93,
-     "eng": 5207,
+     "reactions": 5650,
+     "comments": 107,
+     "shares": 104,
+     "eng": 5861,
      "posted_at": "2026-12-26T03:56:03.000Z",
-     "age_h": 14.6,
-     "gain_4h": 1427,
-     "gain_1h": 744,
+     "age_h": 15.7,
+     "gain_4h": 1493,
+     "gain_1h": 641,
      "fast": true,
      "new_hit": false,
      "page_median": null,
      "vel_x": null,
-     "x_bar": 1.4
-    }
-   ]
-  },
-  {
-   "story": "I didn't know a golf ball could do this much damage",
-   "sources": [
-    "reddit"
-   ],
-   "outlets": 1,
-   "x_bar": 1.1,
-   "posts": [
-    {
-     "source": "reddit",
-     "page": "r/GTA6",
-     "id": "rd-1ytu8ot",
-     "text_head": "I didn't know a golf ball could do this much damage",
-     "url": "https://www.reddit.com/r/GTA6/comments/1ytu8ot/i_didnt_know_a_golf_ball_could_do_this_much_damage/",
-     "link": "",
-     "eng": 2989,
-     "comments": 45,
-     "age_h": 10.9,
-     "gain_4h": 1095,
-     "page_median": 364,
-     "vel_x": 3.0,
-     "x_bar": 1.1
+     "x_bar": 1.5
     }
    ]
   }
