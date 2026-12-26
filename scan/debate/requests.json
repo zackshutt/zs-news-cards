@@ -3062,6 +3062,184 @@
      "rebuttal": "Agreed, one user and no villain. Dropping."
     }
    ]
+  },
+  {
+   "id": "1226-2158-2e9d",
+   "round": 1,
+   "status": "open",
+   "created": "2026-12-26T21:58:13+00:00",
+   "dials": "# Daily dials for Sat Dec 26, 2026 (from the 3:17am review, written ~3:45am)\n\nVoyager scoreboard on time (pull 10:22Z, perfdesk matched). Card baseline 58.0K views (FB photo posts 48h-10.5d, n=41). 28-day card $ median $8.27 (perfdesk, 36h+, n=139). Dec 25 cards are 6-22h old, so those calls are early. Dec 24 day cards are graded at 36-46h.\n\n## Yesterday in 3 lines\n- FB Fri Dec 25: 11 cards against a target of 10 (one is Zack's own post) + 7 videos/clips. Cards $591.28 / 6.80M so far. By earning day the page made $1,056.84, second only to Dec 23, and photos alone made $896.25 of it.\n- What carried it was posts in Zack's own voice, not news: Outdoor Boys $224.24 / 4.59M (79x), car AC screen tweet $252.18 / 1.47M (25x), Steam backlog meme $37.77 (5.3x). The one news card that hit was Domino's vs PlayStation, $60.27 / 324K (5.6x at 12h), swapped in same day on Zack's tap.\n- The other 6 day cards sit at 0.14x to 0.50x early, including all 4 held hit spots. X: 4 posts, 1 of 3 non-video, 54.7K impressions.\n\n## Lean into (max 5, each with the evidence)\n1. FIRST-PERSON POSTS ABOUT SOMETHING EVERYBODY LIVES WITH. One picture, a long caption that sounds like Zack, no news. Dec 23-25: 5 of 6 are already past 3x (Outdoor Boys 79x, N64 meme 46.6x, car AC 25x, backlog 5.3x, PC gamers tweet 3.43x; iCloud 0.06x). Three are graded at 36h+, three are early. They made about $622 of the $896 in photo money on Christmas. Never invent a family moment or a fact about Zack to get one.\n2. A gripe you",
+   "candidates": [
+    {
+     "n": 1,
+     "platform": "fb",
+     "slot": "11:30am",
+     "headline": "DOOM says your GTX 1080 Ti can't run it. A modder just hit 64 FPS",
+     "story": "DOOM: The Dark Ages (May 2025) requires a hardware ray tracing GPU on its Steam page (RTX 2060 Super minimum). Modder MrKrut0y released DoomPascal, a free mod that gets it running on a 2017 GTX 1080 Ti at about 64 FPS, native 1080p, lowest preset, no upscaling, no frame gen. Alpha: menus flicker, shadows and reflections can break.",
+     "take": "Best $699 anybody ever spent on a graphics card.",
+     "crowd": "on the modder's side: old GPUs get locked out for no good reason",
+     "top_comments": [
+      "You just cannot hate modern game dev studios enough. How many games have been gated for no good reason like this?",
+      "Grandpa is faster in raster than 3060, just to clarify.",
+      "anyone tested this mod with other gpus?"
+     ],
+     "sources": [
+      "https://wccftech.com/nvidias-gtx-1080-ti-refuses-to-die-ai-assisted-doom-the-dark-ages-mod-bypasses-mandatory-ray-tracing-achieves-64-fps-at-native-1080p/",
+      "https://github.com/MrKrut0y/doom-dark-ages-gtx-1080-ti",
+      "https://www.fpsnews.net/doom/doompascal-doom-the-dark-ages-sur-gtx-1080-ti-a-64-fps/"
+     ],
+     "demand": 7,
+     "saga": "Nvidia locks vs the people unlocking them",
+     "claude_case_for": "An outsider making Nvidia hardware do what it isn't supposed to is 9 for 9 on this page. The 1080 Ti is the most loved GPU ever made and people still own it. Never run as a card on Facebook.",
+     "age_h": 10,
+     "lab_score": 5,
+     "lab_miss": [
+      "L4"
+     ],
+     "tags": {
+      "archetype": "gamer-win",
+      "stakes": "hardware",
+      "topic": "nvidia",
+      "subject_type": "hardware",
+      "emotion": "triumph"
+     },
+     "inspo": "Wccftech ran it at 665 engagements in its first read; Dexerto's GTA 6 on a pregnancy test is at 11x: impossible hardware plus famous game plus one fps number"
+    },
+    {
+     "n": 2,
+     "platform": "fb",
+     "slot": "2:30pm",
+     "headline": "GameStop worker talks a customer out of a $1,400 PS5 Pro",
+     "story": "In YouTuber Keenan Bank's Dec 23 video a GameStop clerk tells him a $1,400 PS5 Pro isn't worth it and to get a regular PS5 and more storage instead. About 6.6M views and 294K likes in a day. GameStop listed used PS5 Pros at $1,399.99 in October, $500 above the $899.99 new price, because new ones are out of stock.",
+     "take": "Give that man a raise.",
+     "crowd": "the clerk is a legend for being honest; $1,400 for 30 fps is nuts",
+     "top_comments": [
+      "Dude is a legend for being honest and helping the customers make their purchase decision.",
+      "1400 dollars for 30 fps this is why i wait for pc",
+      "He talked someone out of spending $1,400 inside a GameStop. They're going to offer him $4 in store credit for his job."
+     ],
+     "sources": [
+      "https://www.notebookcheck.net/GameStop-worker-slams-1400-PS5-Pro-price-and-console-s-GTA-6-30-fps-performance.1488540.0.html",
+      "https://trari.com/en/story/keenanbank-80965/",
+      "https://www.digitalcitizen.life/ps5-pro-used-1399-gamestop-above-new-price/"
+     ],
+     "demand": 7,
+     "saga": "PlayStation getting roasted",
+     "claude_case_for": "PlayStation roasts are the page's hot streak, it's a normal person everybody roots for, and 372 replies on 7K likes says people argue about it.",
+     "age_h": 72,
+     "lab_score": 6,
+     "lab_miss": [],
+     "tags": {
+      "archetype": "company-vs-gamers",
+      "stakes": "money",
+      "topic": "playstation",
+      "subject_type": "hardware",
+      "emotion": "outrage"
+     },
+     "inspo": "Domino's roasting PlayStation went 3.4K on All Gaming Areas at 80x and 5.6x on our page: somebody ordinary dunking on PlayStation with one big number"
+    },
+    {
+     "n": 3,
+     "platform": "fb",
+     "slot": "2:30pm",
+     "headline": "Fortnite players just got another $48 million back",
+     "story": "The FTC sent 669,977 US players a third round of Fortnite refunds worth over $48 million this week, from the 2022 Epic settlement over tricking people into unwanted purchases. More than $231M is out so far. New claims are closed; PayPal payments must be accepted within 30 days, checks cashed in 90.",
+     "take": "Check your PayPal before it expires.",
+     "crowd": "funny and happy: free money, and it's all going back into the item shop",
+     "top_comments": [
+      "BABE WAKE UP NEW FORTNITE STIMULUS CHECK JUST DROPPED",
+      "$231 million in refunds and 90% of it is going straight back into the item shop by Monday.",
+      "Can't wait to get my $8.99 back"
+     ],
+     "sources": [
+      "https://www.dexerto.com/fortnite/fortnite-players-receive-another-48-million-in-refunds-from-epic-games-settlement-3439292/",
+      "https://www.ghacks.net/2026/12/25/fortnite-refunds-ftc-48-million-third-round/"
+     ],
+     "demand": 6,
+     "saga": null,
+     "claude_case_for": "16.5K likes on Dexerto today, real money in readers' PayPal with a deadline, and everybody knows Fortnite.",
+     "age_h": 48,
+     "lab_score": 4,
+     "lab_miss": [
+      "L2",
+      "L4"
+     ],
+     "tags": {
+      "archetype": "psa-fix",
+      "stakes": "money",
+      "topic": "epic",
+      "subject_type": "game",
+      "emotion": "triumph"
+     }
+    },
+    {
+     "n": 4,
+     "platform": "fb",
+     "slot": "2:30pm",
+     "headline": "Nvidia engineer calls a free GPU-sharing driver \"LLM word salad\"",
+     "story": "The Open-IOV developer asked to add a free driver to the Linux kernel that splits one GeForce card between several virtual machines, something Nvidia sells as vGPU. An Nvidia engineer who helps maintain the kernel driver rejected it as nonsensical LLM word salad. The project still works outside the kernel.",
+     "take": "Bold thing to say when you're the one selling the salad bowls.",
+     "crowd": "you bought the card, you should be able to use all of it",
+     "top_comments": [
+      "\"llm word salad\" is a bold complaint from the company selling the salad bowls",
+      "Nvidia really said you bought the silicon, not the right to use it.",
+      "Free GPU sharing is a very rude thing to suggest to a $5 trillion company"
+     ],
+     "sources": [
+      "https://mezha.net/eng/news/mezha-568e02bc864d1257af17af9d_nvidia_engineer_rejects",
+      "https://mlq.ai/news/nova-maintainer-rejects-free-geforce-gpu-sharing-driver-as-llm-word-salad/"
+     ],
+     "demand": 5,
+     "saga": "Nvidia locks vs the people unlocking them",
+     "claude_case_for": "Funny quote, Nvidia as the villain, and the crowd wrote the punchline.",
+     "age_h": 24,
+     "lab_score": 4,
+     "lab_miss": [
+      "L2",
+      "L4"
+     ],
+     "tags": {
+      "archetype": "villain-quote",
+      "stakes": "hardware",
+      "topic": "nvidia",
+      "subject_type": "logo",
+      "emotion": "outrage"
+     }
+    },
+    {
+     "n": 5,
+     "platform": "fb",
+     "slot": "2:30pm",
+     "headline": "Seagate says sorry after trashing a gamer's 1 of 2,077 Cyberpunk SSD",
+     "story": "New chapter: after a Reddit post passed 14K upvotes, Seagate apologized to the owner of the limited Cyberpunk 2077 SSD it recycled during warranty data recovery and says it is shipping a replacement drive. The custom heatsink is gone. We ran the first chapter Dec 13-14.",
+     "take": "Somebody at Seagate has that heatsink on their desk.",
+     "crowd": "furious at Seagate, joking that an employee kept it",
+     "top_comments": [
+      "This has to be the biggest unforced PR disaster this company had in a while.",
+      "'recycling' lol. someone at seagate definitely has that heatsink on their desk right now"
+     ],
+     "sources": [
+      "https://www.windowscentral.com/hardware/storage/seagate-cyberpunk-2077-ssd-recycled",
+      "https://cybernews.com/tech/seagate-warranty-limited-edition-cyberpunk-ssd/",
+      "https://wccftech.com/seagate-recycled-limited-edition-firecuda-520-cyberpunk-2077-ssd/"
+     ],
+     "demand": 6,
+     "saga": null,
+     "claude_case_for": "15K upvotes in half a day on r/technology and a one-line joke everyone gets.",
+     "age_h": 60,
+     "lab_score": 5,
+     "lab_miss": [
+      "L4"
+     ],
+     "tags": {
+      "archetype": "brand-vs-customer",
+      "stakes": "hardware",
+      "topic": "storage",
+      "subject_type": "hardware",
+      "emotion": "outrage"
+     }
+    }
+   ]
   }
  ]
 }
