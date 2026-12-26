@@ -2897,5 +2897,185 @@
   "had_image": false,
   "judged": "2026-12-24",
   "ratio_at_judge": 54.87
+ },
+ "fb:656551117547269_122212957958913141": {
+  "subject": "face",
+  "face_person": "Jensen Huang",
+  "subject_fill": "50%",
+  "what_it_shows": "Jensen Huang's face on the right next to a quote card saying Nvidia is renting AI chips for about $5 an hour, with a Nvidia logo, a NEWS tag, and a large headline.",
+  "verdict": "miss",
+  "why": "It follows the face-at-half-frame pattern but scores only 0.34x the 14-day median engagement with 103 reactions, 39 comments, and 9 shares, below the miss threshold of 0.4x and far under the 1K reactions or 100 shares hit bar. The design is text-heavy and the face has a neutral expression that does not sell the renting take in one glance, while the story lacks the tribal gamers-versus-exec stakes and sharp insult receipt seen in the top bangers.",
+  "design_points": [
+   "Jensen is a known face filling about half the photo area, matching the winning face rule.",
+   "The quote receipt with highlighted renting the product and the $5 figure is readable and gives the card a concrete hook.",
+   "The headline uses high-contrast yellow highlights and a big NEWS label for scannability.",
+   "The bottom Zack Shutt comment receipt adds personality but the overall layout is crowded with text and the neutral face expression does not stop a scroll."
+  ],
+  "one_change": "Replace the neutral face with a tighter head-and-shoulders shot that reads a clear emotion, such as a smug half-smile, so the face sells the renting-chips take at a glance.",
+  "had_image": true,
+  "judged": "2026-12-25",
+  "ratio_at_judge": 0.34
+ },
+ "x:2136265687115124970": {
+  "subject": "scene",
+  "face_person": null,
+  "subject_fill": "unknown (no image available)",
+  "what_it_shows": "No image available; from the caption, a scroller would see a family, ages 8 and up, described as completely locked in watching something, posted on Christmas Eve.",
+  "verdict": "flat",
+  "why": "X cards are judged on likes, and this card got 2431 likes, exactly 1.0x the 7-day median card, which lands squarely in the flat band (0.7x to 1.3x). The relatable family caption and holiday timing likely drove the higher replies and bookmarks, but with no logged face, hardware, or receipt image to anchor a scroll-stop, it did not break out like the X bangers that pair one striking image with a number or receipt.",
+  "design_points": [
+   "Personal, relatable caption fits X's conversational tone and likely explains the 113 replies and 188 bookmarks.",
+   "Posted 2026-12-24, giving holiday timeliness but also a thinner, distracted audience.",
+   "No photo source or logged vars, so there is no known face, hardware hero, or receipt clip to compete with top X cards.",
+   "Bookmarks exceed likes relative to bangers, suggesting save-worthy rather than reaction-worthy content."
+  ],
+  "one_change": "Pair the caption with a single strong visual subject, such as a recognizable face, hardware shot, or recreated receipt with a number, matching the X banger formula instead of relying on text alone.",
+  "had_image": false,
+  "judged": "2026-12-25",
+  "ratio_at_judge": 1.0
+ },
+ "fb:656551117547269_122212744850913141": {
+  "subject": "face",
+  "face_person": "Cliff Bleszinski",
+  "subject_fill": "about 50%",
+  "what_it_shows": "Cliff Bleszinski's face fills the right half while a highlighted tweet quote sits on the left, with a Gears of War badge, a big all-caps headline, and a Zack Shutt comment receipt at the bottom",
+  "verdict": "hit",
+  "why": "It follows the banger pattern of a known face at roughly half the frame paired with a tribal insider-quote story, and the engagement of 2992 (6.76x the 14-day median) with 2257 reactions and 129 shares clears the hit threshold. The face reads instantly, the yellow-highlighted quote sells the take in one second, and the Zack Shutt receipt at the bottom drives the 606 comments.",
+  "design_points": [
+   "Face occupies about half the photo area on the right, matching the winning face layout",
+   "Yellow highlight on the quote makes the insider take readable at phone size",
+   "Gears of War badge establishes who he is without extra text",
+   "Zack Shutt comment receipt at the bottom gives people something to reply to"
+  ],
+  "one_change": null,
+  "had_image": true,
+  "judged": "2026-12-25",
+  "ratio_at_judge": 6.76
+ },
+ "fb:656551117547269_122212744862913141": {
+  "subject": "game-character",
+  "face_person": null,
+  "subject_fill": "55%",
+  "what_it_shows": "Resident Evil character face on the right with a crossed-out Denuvo stamp top-left and a dated receipt box on the left",
+  "verdict": "below",
+  "why": "Engagement is 241, which is 0.54x the 14-day FB median of 442.5, placing it in the below band. It relies on a game character rather than a known real face, missing the face-story pattern that drives the top company-vs-gamers bangers, and the long all-caps headline plus timeline receipt do not create strong tribal stakes or a single punchy receipt.",
+  "design_points": [
+   "The red crossed-out Denuvo stamp reads the take in one second",
+   "The dated Feb-Apr-Dec receipt box clearly tells the removal saga",
+   "The character face fills about half the frame but is not a recognizable person, so it does not get the known-face bump",
+   "The dense all-caps headline is heavy at phone size and competes with the receipt box"
+  ],
+  "one_change": "Replace the game-character art with a known face at about half the frame paired with one short insulting or admission-style receipt, matching the company-vs-gamers banger pattern",
+  "had_image": true,
+  "judged": "2026-12-25",
+  "ratio_at_judge": 0.54
+ },
+ "fb:656551117547269_122212744826913141": {
+  "subject": "face",
+  "face_person": "Elon Musk",
+  "subject_fill": "about 50%",
+  "what_it_shows": "Elon Musk black-and-white face with a shrug against an orange background, topped by his Oct 2025 xAI tweet and a red 7 DAYS LEFT badge, with a large headline promising an AI game by the end of 2026",
+  "verdict": "miss",
+  "why": "It uses the known-face-at-half-frame pattern that drives bangers, but the tweet header reads like stale business text and there is no strong receipt clip or tribal conflict to drive reactions, so it landed at 152 engagement versus the 442.5 FB median, a 0.34x miss.",
+  "design_points": [
+   "Elon's face fills roughly half the frame and is clean and readable at phone size, matching the face-story banger template",
+   "The tweet screenshot at the top burns prime real estate on dated business copy instead of a scroll-stopping visual",
+   "The red 7 DAYS LEFT badge adds urgency but the headline is a plain deadline recap, not a villain quote or gamers-versus-exec take",
+   "There is no receipt clip such as a game screenshot, admin alert, or UI moment to give scrollers something concrete to react to"
+  ],
+  "one_change": "Replace the tweet header with a tight villain-quote framing or a game/receipt visual and lead with a gamers-versus-exec conflict take instead of a deadline recap",
+  "had_image": true,
+  "judged": "2026-12-25",
+  "ratio_at_judge": 0.34
+ },
+ "fb:656551117547269_122212689512913141": {
+  "subject": "meme",
+  "face_person": null,
+  "subject_fill": "45%",
+  "what_it_shows": "A split meme with a muscular Shiba Inu holding an N64 Resident Evil 2 cartridge on the left labeled DEVS IN 1999, and a tiny puppy holding a Modern Warfare case on the right labeled DEVS IN 2026, with 64 MB versus 115 GB text.",
+  "verdict": "hit",
+  "why": "It scored 12,880 reactions and 1,104 shares, far above the FB hit threshold, because the doge-versus-puppy contrast and the 64 MB versus 115 GB receipt read instantly to gamers. The nostalgic N64 cartridge and Modern Warfare case give it concrete game artifacts that stop a scroll, matching the banger pattern of a strong visual plus a numeric receipt.",
+  "design_points": [
+   "The muscular doge fills nearly half the left frame and acts as a known internet face anchor.",
+   "The 1999 versus 2026 split creates an immediate before-and-after story in one second.",
+   "Big bold numbers 64 MB and 115 GB serve as receipts that drive reactions and shares.",
+   "Recognizable N64 RE2 cartridge and Modern Warfare case give gamers concrete artifacts to react to."
+  ],
+  "one_change": null,
+  "had_image": true,
+  "judged": "2026-12-25",
+  "ratio_at_judge": 32.55
+ },
+ "fb:656551117547269_122212678928913141": {
+  "subject": "scene",
+  "face_person": null,
+  "subject_fill": "100%",
+  "what_it_shows": "a small silhouette of a person in a field facing a distant house with an iCloud Storage Is Full alert at the bottom",
+  "verdict": "miss",
+  "why": "It scored 25 engagement, 0.06x the FB median, because the face is tiny and unreadable at phone size and there is no known face or tribal stake to stop a scroll. The iCloud alert is a receipt but it is small and generic, so it does not carry the take like the bangers' big receipts and half-frame famous faces.",
+  "design_points": [
+   "the person fills only about 6 percent of the frame so the emotion does not read in one glance",
+   "the iCloud receipt is present but small and sits at the bottom where it competes with the landscape",
+   "no famous face, brand mark, or bold number to anchor the story",
+   "the full-bleed field dilutes the tweet take instead of framing it"
+  ],
+  "one_change": "replace the landscape with a known face at about half the frame and make the iCloud Storage Is Full alert a large, readable receipt",
+  "had_image": true,
+  "judged": "2026-12-25",
+  "ratio_at_judge": 0.06
+ },
+ "fb:656551117547269_122212708454913141": {
+  "subject": "hardware",
+  "face_person": "Hiroki Totoki",
+  "subject_fill": "50%",
+  "what_it_shows": "A large PS5 console and DualSense controller on a dark background with a circled Sony CEO headshot, a quoted receipt reading \"We've sold 100 million PS5 units to date,\" and a bold \"PS6 CAN WAIT\" headline.",
+  "verdict": "hit",
+  "why": "It cleared the hit bar with 28,854 reactions and 493 shares, about 67.68x the 14-day median engagement, because it pairs a named exec with a concrete sales number and a tribal PlayStation take that invites reactions. Against the bangers, the face is only a small circle rather than half the frame and lacks an insulting quote, but the clean hardware hero plus highlighted receipt still drove strong scroll-stopping engagement.",
+  "design_points": [
+   "The PS5 console and controller fill the left and center as a clean, high-contrast hardware hero on black.",
+   "The CEO face is a small circled cutout at about 15% of the frame, below the banger pattern of a known face at roughly half the photo area.",
+   "Yellow highlighting on \"100 million\" and the yellow \"PS6 CAN WAIT\" line make the receipt and take readable at phone size.",
+   "The big white/yellow headline reads in one second and gives fans a clear stance to react to."
+  ],
+  "one_change": null,
+  "had_image": true,
+  "judged": "2026-12-25",
+  "ratio_at_judge": 67.68
+ },
+ "fb:656551117547269_122212683494913141": {
+  "subject": "face",
+  "face_person": "Kratos",
+  "subject_fill": "55%",
+  "what_it_shows": "Kratos on the left beside a Sony passkey email receipt and a SpawnPoiint tweet receipt about being hacked despite 2FA/passkey, with 13.9K likes circled.",
+  "verdict": "flat",
+  "why": "Engagement of 502 is 1.13x the 442.5 FB median, landing in the flat band (0.7 to 1.3x) and well short of hit (1K+ reactions or 100+ shares). It follows the banger design of a known face at about half the frame plus two readable receipts, but the story is a PSA/fix angle rather than tribal stakes or a saga chapter, so it scrolls past instead of provoking reactions or shares.",
+  "design_points": [
+   "Kratos fills roughly half the photo area on the left, matching the known-face-at-half-frame banger pattern.",
+   "Two receipts are visible: the Sony passkey email and the hacked-account tweet with the 13.9K like count circled in red.",
+   "High-contrast yellow and white headline reads \"STILL GOT HACKED,\" which gives the image a one-second hook.",
+   "No question in the caption and the take is informational rather than tribal or saga-driven, which the story-demand rules score low."
+  ],
+  "one_change": "Reframe as a direct-stakes outrage story (Sony's passkey failed) and swap Kratos for a real person's face at half the frame if available, since the story is about a real hacked account rather than a game character.",
+  "had_image": true,
+  "judged": "2026-12-25",
+  "ratio_at_judge": 1.13
+ },
+ "fb:656551117547269_122212670036913141": {
+  "subject": "key-art",
+  "face_person": null,
+  "subject_fill": "60%",
+  "what_it_shows": "four stacked GTA panels ranked by characters, story, open world and overall with big yellow and white text over game artwork",
+  "verdict": "below",
+  "why": "It earned 258 engagement, 0.58x the 14-day FB median of 442.5, placing it in the below band. The design splits focus across four nostalgic GTA panels with game key art instead of a known face at half the frame, and it carries no receipt or direct stakes, which the binding story rules penalize.",
+  "design_points": [
+   "Four stacked panels divide attention so no single image stops the scroll",
+   "High-contrast yellow and white text is readable at phone size",
+   "Uses game characters and key art rather than a recognizable real face",
+   "No receipt clip, no direct stakes, and a nostalgia ranking topic"
+  ],
+  "one_change": "Replace the four-panel old-game ranking with one known-face panel at about half the frame plus a single receipt and a direct-stakes hook, or lead with a GTA 6 scene and receipt instead of nostalgia.",
+  "had_image": true,
+  "judged": "2026-12-25",
+  "ratio_at_judge": 0.58
  }
 }
