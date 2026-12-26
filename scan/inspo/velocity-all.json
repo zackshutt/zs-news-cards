@@ -1,10 +1,84 @@
 {
- "at": "2026-12-25T23:34:47+00:00",
- "health": [
-  "velocity-latest.json: stale, 189 min old",
-  "social-velocity.json: stale, 112 min old"
- ],
+ "at": "2026-12-26T00:35:41+00:00",
+ "health": [],
  "stories": [
+  {
+   "story": "Beast Mode",
+   "sources": [
+    "reddit"
+   ],
+   "outlets": 1,
+   "x_bar": 11.1,
+   "posts": [
+    {
+     "source": "reddit",
+     "page": "r/pcmasterrace",
+     "id": "rd-1ytfqir",
+     "text_head": "Beast Mode",
+     "url": "https://www.reddit.com/r/pcmasterrace/comments/1ytfqir/beast_mode/",
+     "link": "",
+     "eng": 19052,
+     "comments": 457,
+     "age_h": 6.8,
+     "gain_4h": 11132,
+     "page_median": 473,
+     "vel_x": 23.5,
+     "x_bar": 11.1
+    }
+   ]
+  },
+  {
+   "story": "Merry Christmas! 🎄",
+   "sources": [
+    "x"
+   ],
+   "outlets": 1,
+   "x_bar": 10.1,
+   "posts": [
+    {
+     "source": "x",
+     "page": "@geoffkeighley",
+     "id": "x-2136552063064772797",
+     "text_head": "Merry Christmas! 🎄",
+     "url": "https://x.com/geoffkeighley/status/2136552063064772797",
+     "link": "",
+     "eng": 11632,
+     "comments": 203,
+     "age_h": 4.6,
+     "gain_4h": 10088,
+     "page_median": null,
+     "vel_x": null,
+     "followers": 4031873,
+     "x_bar": 10.1
+    }
+   ]
+  },
+  {
+   "story": "YouTuber Scott The Woz says he would “slash” all video game budgets, including GTA 6's, if he were president of video games\n\n“GTA 6, what, that was like nearly $2 billion? Give it a third of that; it ",
+   "sources": [
+    "x"
+   ],
+   "outlets": 1,
+   "x_bar": 6.3,
+   "posts": [
+    {
+     "source": "x",
+     "page": "@Dexerto",
+     "id": "x-2136537890779787419",
+     "text_head": "YouTuber Scott The Woz says he would “slash” all video game budgets, including GTA 6's, if he were president of video games\n\n“GTA 6, what, that was like nearly $2 billion? Give it a third of that; it ",
+     "url": "https://x.com/Dexerto/status/2136537890779787419",
+     "link": "",
+     "eng": 8703,
+     "comments": 186,
+     "age_h": 5.6,
+     "gain_4h": 6271,
+     "page_median": null,
+     "vel_x": null,
+     "followers": 1458558,
+     "x_bar": 6.3
+    }
+   ]
+  },
   {
    "story": "A live-action GTA 6 movie should feature the same actors who brought the game to life, according to fans 🎬 Having praised the chemistry between Manni L. Perez and Dylan Rourke, players believe the two",
    "sources": [
@@ -41,9 +115,373 @@
    ]
   },
   {
+   "story": "PSA For Kids/Parents having issues hooking up Christmas PCs!",
+   "sources": [
+    "reddit"
+   ],
+   "outlets": 1,
+   "x_bar": 5.7,
+   "posts": [
+    {
+     "source": "reddit",
+     "page": "r/pcmasterrace",
+     "id": "rd-1ytfrv9",
+     "text_head": "PSA For Kids/Parents having issues hooking up Christmas PCs!",
+     "url": "https://www.reddit.com/r/pcmasterrace/comments/1ytfrv9/psa_for_kidsparents_having_issues_hooking_up/",
+     "link": "",
+     "eng": 9668,
+     "comments": 200,
+     "age_h": 6.8,
+     "gain_4h": 5675,
+     "page_median": 473,
+     "vel_x": 12.0,
+     "x_bar": 5.7
+    }
+   ]
+  },
+  {
+   "story": "This mission is funny AF",
+   "sources": [
+    "reddit"
+   ],
+   "outlets": 1,
+   "x_bar": 5.7,
+   "posts": [
+    {
+     "source": "reddit",
+     "page": "r/GTA6",
+     "id": "rd-1ythhxl",
+     "text_head": "This mission is funny AF",
+     "url": "https://www.reddit.com/r/GTA6/comments/1ythhxl/this_mission_is_funny_af/",
+     "link": "",
+     "eng": 7681,
+     "comments": 392,
+     "age_h": 5.4,
+     "gain_4h": 5674,
+     "page_median": 548,
+     "vel_x": 10.4,
+     "x_bar": 5.7
+    }
+   ]
+  },
+  {
+   "story": "The Verge argues against ethically consuming HBO's Harry Potter series.",
+   "sources": [
+    "fb"
+   ],
+   "outlets": 1,
+   "x_bar": 4.3,
+   "posts": [
+    {
+     "source": "fb",
+     "page": "The Verge",
+     "url": "https://www.facebook.com/verge#img-976008560_1561233379199463_5120016794302",
+     "text_head": "In the coming years, HBO wants its new H",
+     "eng": 25812,
+     "prev_eng": 23672,
+     "new_since_last_read": false,
+     "gain": 2140,
+     "gain_4h": 2139,
+     "page_median": 13,
+     "vel_x": 164.5,
+     "hit": true,
+     "id": "dca8d7de32",
+     "image_local": "file:///desk/fbimg/dca8d7de32.jpg",
+     "qwen_card_worthy": false,
+     "qwen_reason": "TV show news, not PC hardware or gaming.",
+     "tags": [
+      "hbo",
+      "harry potter",
+      "streaming"
+     ],
+     "story": "The Verge argues against ethically consuming HBO's Harry Potter series.",
+     "sensitive": "none",
+     "x_bar": 4.3
+    }
+   ]
+  },
+  {
+   "story": "NASA is letting people adopt a tiny piece of space for free\n\nOver 1.6 million people have already claimed a pixel from its new telescope’s photo of the Carina Nebula https://t.co/r4UmzbPci2",
+   "sources": [
+    "x"
+   ],
+   "outlets": 1,
+   "x_bar": 3.6,
+   "posts": [
+    {
+     "source": "x",
+     "page": "@Dexerto",
+     "id": "x-2136552565999390773",
+     "text_head": "NASA is letting people adopt a tiny piece of space for free\n\nOver 1.6 million people have already claimed a pixel from its new telescope’s photo of the Carina Nebula https://t.co/r4UmzbPci2",
+     "url": "https://x.com/Dexerto/status/2136552565999390773",
+     "link": "",
+     "eng": 4109,
+     "comments": 64,
+     "age_h": 4.6,
+     "gain_4h": 3589,
+     "page_median": null,
+     "vel_x": null,
+     "followers": 1458558,
+     "x_bar": 3.6
+    }
+   ]
+  },
+  {
+   "story": "My parents got me parts to build a PC, is there anything missing and any tips? This is my first build as a 14 y/o",
+   "sources": [
+    "reddit"
+   ],
+   "outlets": 1,
+   "x_bar": 3.1,
+   "posts": [
+    {
+     "source": "reddit",
+     "page": "r/pcmasterrace",
+     "id": "rd-1ytab54",
+     "text_head": "My parents got me parts to build a PC, is there anything missing and any tips? This is my first build as a 14 y/o",
+     "url": "https://www.reddit.com/r/pcmasterrace/comments/1ytab54/my_parents_got_me_parts_to_build_a_pc_is_there/",
+     "link": "",
+     "eng": 8905,
+     "comments": 2043,
+     "age_h": 11.6,
+     "gain_4h": 3062,
+     "page_median": 473,
+     "vel_x": 6.5,
+     "x_bar": 3.1
+    }
+   ]
+  },
+  {
+   "story": "They may not make physical gift cards anymore so my daughter made one for me!",
+   "sources": [
+    "reddit"
+   ],
+   "outlets": 1,
+   "x_bar": 3.0,
+   "posts": [
+    {
+     "source": "reddit",
+     "page": "r/Steam",
+     "id": "rd-1ytgrtl",
+     "text_head": "They may not make physical gift cards anymore so my daughter made one for me!",
+     "url": "https://www.reddit.com/r/Steam/comments/1ytgrtl/they_may_not_make_physical_gift_cards_anymore_so/",
+     "link": "",
+     "eng": 4555,
+     "comments": 95,
+     "age_h": 6.0,
+     "gain_4h": 3032,
+     "page_median": 11,
+     "vel_x": 275.6,
+     "x_bar": 3.0
+    }
+   ]
+  },
+  {
+   "story": "Someone did not like their Christmas Present",
+   "sources": [
+    "reddit"
+   ],
+   "outlets": 1,
+   "x_bar": 3.0,
+   "posts": [
+    {
+     "source": "reddit",
+     "page": "r/pcmasterrace",
+     "id": "rd-1ytfy8l",
+     "text_head": "Someone did not like their Christmas Present",
+     "url": "https://www.reddit.com/r/pcmasterrace/comments/1ytfy8l/someone_did_not_like_their_christmas_present/",
+     "link": "",
+     "eng": 4927,
+     "comments": 116,
+     "age_h": 6.7,
+     "gain_4h": 2955,
+     "page_median": 473,
+     "vel_x": 6.2,
+     "x_bar": 3.0
+    }
+   ]
+  },
+  {
+   "story": "Npc eyes gradually swell shut, pretty neat detail",
+   "sources": [
+    "reddit"
+   ],
+   "outlets": 1,
+   "x_bar": 2.9,
+   "posts": [
+    {
+     "source": "reddit",
+     "page": "r/GTA6",
+     "id": "rd-1ytht3b",
+     "text_head": "Npc eyes gradually swell shut, pretty neat detail",
+     "url": "https://www.reddit.com/r/GTA6/comments/1ytht3b/npc_eyes_gradually_swell_shut_pretty_neat_detail/",
+     "link": "",
+     "eng": 3746,
+     "comments": 463,
+     "age_h": 5.2,
+     "gain_4h": 2901,
+     "page_median": 548,
+     "vel_x": 5.3,
+     "x_bar": 2.9
+    }
+   ]
+  },
+  {
+   "story": "A 12-year-old girl almost threw a 700,000-year-old mammoth tooth into the sea after finding it on a beach\n\nJess Davey originally thought it might be a brick, but now plans to keep it on her shelf http",
+   "sources": [
+    "x"
+   ],
+   "outlets": 1,
+   "x_bar": 2.8,
+   "posts": [
+    {
+     "source": "x",
+     "page": "@Dexerto",
+     "id": "x-2136568004049519103",
+     "text_head": "A 12-year-old girl almost threw a 700,000-year-old mammoth tooth into the sea after finding it on a beach\n\nJess Davey originally thought it might be a brick, but now plans to keep it on her shelf http",
+     "url": "https://x.com/Dexerto/status/2136568004049519103",
+     "link": "",
+     "eng": 2523,
+     "comments": 25,
+     "age_h": 3.6,
+     "gain_4h": 2838,
+     "page_median": null,
+     "vel_x": null,
+     "followers": 1458558,
+     "x_bar": 2.8
+    }
+   ]
+  },
+  {
+   "story": "I didn't know shotguns were THAT strong.",
+   "sources": [
+    "reddit"
+   ],
+   "outlets": 1,
+   "x_bar": 2.5,
+   "posts": [
+    {
+     "source": "reddit",
+     "page": "r/GTA6",
+     "id": "rd-1ytefvs",
+     "text_head": "I didn't know shotguns were THAT strong.",
+     "url": "https://www.reddit.com/r/GTA6/comments/1ytefvs/i_didnt_know_shotguns_were_that_strong/",
+     "link": "",
+     "eng": 5036,
+     "comments": 60,
+     "age_h": 7.9,
+     "gain_4h": 2550,
+     "page_median": 548,
+     "vel_x": 4.7,
+     "x_bar": 2.5
+    }
+   ]
+  },
+  {
+   "story": "\"I can't believe you let your daughter play GTA\"",
+   "sources": [
+    "reddit"
+   ],
+   "outlets": 1,
+   "x_bar": 2.5,
+   "posts": [
+    {
+     "source": "reddit",
+     "page": "r/GTA6",
+     "id": "rd-1ytilob",
+     "text_head": "\"I can't believe you let your daughter play GTA\"",
+     "url": "https://www.reddit.com/r/GTA6/comments/1ytilob/i_cant_believe_you_let_your_daughter_play_gta/",
+     "link": "",
+     "eng": 2830,
+     "comments": 197,
+     "age_h": 4.5,
+     "gain_4h": 2508,
+     "page_median": 548,
+     "vel_x": 4.6,
+     "x_bar": 2.5
+    }
+   ]
+  },
+  {
+   "story": "I got a switch 2 for Christmas 🙏",
+   "sources": [
+    "reddit"
+   ],
+   "outlets": 1,
+   "x_bar": 2.4,
+   "posts": [
+    {
+     "source": "reddit",
+     "page": "r/gaming",
+     "id": "rd-1ytmg47",
+     "text_head": "I got a switch 2 for Christmas 🙏",
+     "url": "https://www.reddit.com/r/gaming/comments/1ytmg47/i_got_a_switch_2_for_christmas/",
+     "link": "",
+     "eng": 695,
+     "comments": 79,
+     "age_h": 1.2,
+     "gain_4h": 2389,
+     "page_median": 55,
+     "vel_x": 43.4,
+     "x_bar": 2.4
+    }
+   ]
+  },
+  {
+   "story": "Australian government ruining steam",
+   "sources": [
+    "reddit"
+   ],
+   "outlets": 1,
+   "x_bar": 2.1,
+   "posts": [
+    {
+     "source": "reddit",
+     "page": "r/pcmasterrace",
+     "id": "rd-1ytlfqf",
+     "text_head": "Australian government ruining steam",
+     "url": "https://www.reddit.com/r/pcmasterrace/comments/1ytlfqf/australian_government_ruining_steam/",
+     "link": "",
+     "eng": 1068,
+     "comments": 429,
+     "age_h": 2.1,
+     "gain_4h": 2065,
+     "page_median": 473,
+     "vel_x": 4.4,
+     "x_bar": 2.1
+    }
+   ]
+  },
+  {
+   "story": "Fable will allow players to marry as many NPCs as they want, but divorce could cost them half their gold and other NPCs could blackmail them for cheating, according to Playground Games",
+   "sources": [
+    "reddit"
+   ],
+   "outlets": 1,
+   "x_bar": 1.7,
+   "posts": [
+    {
+     "source": "reddit",
+     "page": "r/PS5",
+     "id": "rd-1ytm8v2",
+     "text_head": "Fable will allow players to marry as many NPCs as they want, but divorce could cost them half their gold and other NPCs could blackmail them for cheating, according to Playground Games",
+     "url": "https://www.reddit.com/r/PS5/comments/1ytm8v2/fable_will_allow_players_to_marry_as_many_npcs_as/",
+     "link": "",
+     "eng": 584,
+     "comments": 68,
+     "age_h": 1.4,
+     "gain_4h": 1728,
+     "page_median": 107,
+     "vel_x": 16.1,
+     "x_bar": 1.7
+    }
+   ]
+  },
+  {
    "story": "New York is decked out for the holiday season in Marvel's Spider-Man: Miles Morales, so it's a great option to bring some spirit to your gaming sessions right now!",
    "sources": [
-    "public"
+    "public",
+    "x"
    ],
    "outlets": 1,
    "x_bar": 1.7,
@@ -70,6 +508,87 @@
      "page_median": null,
      "vel_x": null,
      "x_bar": 1.7
+    },
+    {
+     "source": "x",
+     "page": "@IGN",
+     "id": "x-2136552578640908474",
+     "text_head": "New York is decked out for the holiday season in Marvel's Spider-Man: Miles Morales, so it's a great option to bring some spirit to your gaming sessions right now! https://t.co/U4T3wWNIq1",
+     "url": "https://x.com/IGN/status/2136552578640908474",
+     "link": "",
+     "eng": 1442,
+     "comments": 15,
+     "age_h": 4.6,
+     "gain_4h": 1260,
+     "page_median": null,
+     "vel_x": null,
+     "followers": 10367734,
+     "x_bar": 1.3
+    }
+   ]
+  },
+  {
+   "story": "Study reveals over 60% of Steam reviews for generative AI games are negative.",
+   "sources": [
+    "feed"
+   ],
+   "outlets": 1,
+   "x_bar": 1.5,
+   "posts": [
+    {
+     "source": "feed",
+     "page": "JhonMhak",
+     "url": "https://www.facebook.com/photo/?fbid=1163322063241201&set=a.576206981952715",
+     "text_head": "A new academic study has revealed that m",
+     "eng": 7737,
+     "prev_eng": null,
+     "new_since_last_read": false,
+     "gain": 7737,
+     "gain_4h": 1537,
+     "page_median": null,
+     "vel_x": null,
+     "age_h": 20.14,
+     "author_url": "https://www.facebook.com/jhonmhak.clo",
+     "in_lane": true,
+     "id": "feed-95228cddd9",
+     "hit": true,
+     "image_local": "file:///desk/fbimg/feed-95228cddd9.jpg",
+     "qwen_card_worthy": true,
+     "qwen_reason": "Steam AI backlash is a major PC gaming controversy.",
+     "tags": [
+      "Steam",
+      "Generative AI",
+      "Gaming News"
+     ],
+     "story": "Study reveals over 60% of Steam reviews for generative AI games are negative.",
+     "sensitive": "none",
+     "x_bar": 1.5
+    }
+   ]
+  },
+  {
+   "story": "What was your 2026 game of the year? https://t.co/1y1NtjjnW8",
+   "sources": [
+    "x"
+   ],
+   "outlets": 1,
+   "x_bar": 1.4,
+   "posts": [
+    {
+     "source": "x",
+     "page": "@Dexerto",
+     "id": "x-2136523452701937843",
+     "text_head": "What was your 2026 game of the year? https://t.co/1y1NtjjnW8",
+     "url": "https://x.com/Dexerto/status/2136523452701937843",
+     "link": "",
+     "eng": 2307,
+     "comments": 343,
+     "age_h": 6.5,
+     "gain_4h": 1418,
+     "page_median": null,
+     "vel_x": null,
+     "followers": 1458558,
+     "x_bar": 1.4
     }
    ]
   },
@@ -107,6 +626,77 @@
    ]
   },
   {
+   "story": "Review of Mark Zuckerberg's controversial 6,500-word manifesto on AI and the future.",
+   "sources": [
+    "fb"
+   ],
+   "outlets": 1,
+   "x_bar": 1.2,
+   "posts": [
+    {
+     "source": "fb",
+     "page": "The Verge",
+     "url": "https://www.facebook.com/verge#img-976860346_1561301419192659_2473269092005",
+     "text_head": "Earlier this year, Mark Zuckerberg poste",
+     "eng": 7465,
+     "prev_eng": 6846,
+     "new_since_last_read": false,
+     "gain": 619,
+     "gain_4h": 619,
+     "page_median": 13,
+     "vel_x": 47.6,
+     "hit": true,
+     "id": "fd2980669e",
+     "image_local": "file:///desk/fbimg/fd2980669e.jpg",
+     "qwen_card_worthy": true,
+     "qwen_reason": "Zuckerberg's AI manifesto sparks debate on tech leadership.",
+     "tags": [
+      "Meta",
+      "AI",
+      "Big Tech"
+     ],
+     "story": "Review of Mark Zuckerberg's controversial 6,500-word manifesto on AI and the future.",
+     "sensitive": "politics",
+     "x_bar": 1.2
+    }
+   ]
+  },
+  {
+   "story": "Polish court orders 161-year-old man to prove he is alive.",
+   "sources": [
+    "fb"
+   ],
+   "outlets": 1,
+   "x_bar": 1.2,
+   "posts": [
+    {
+     "source": "fb",
+     "page": "Dexerto",
+     "url": "https://www.facebook.com/Dexerto#img-981415316_1531644138892242_2201015637841",
+     "text_head": "A court in Poland has given a 161-year-o",
+     "eng": 1668,
+     "prev_eng": 1058,
+     "new_since_last_read": false,
+     "gain": 610,
+     "gain_4h": 610,
+     "page_median": 200,
+     "vel_x": 3.0,
+     "hit": true,
+     "id": "3c882d27ea",
+     "image_local": "file:///desk/fbimg/3c882d27ea.jpg",
+     "qwen_card_worthy": false,
+     "qwen_reason": "Not in lane. General news, not PC hardware or gaming.",
+     "tags": [
+      "poland",
+      "news"
+     ],
+     "story": "Polish court orders 161-year-old man to prove he is alive.",
+     "sensitive": "politics",
+     "x_bar": 1.2
+    }
+   ]
+  },
+  {
    "story": "With Windows 11's increasingly bloated interface remaining a point of contention among PC enthusiasts, an independent developer has taken matters into their own hands with WinRust, an open-source proj",
    "sources": [
     "public"
@@ -138,6 +728,71 @@
      "page_median": null,
      "vel_x": null,
      "x_bar": 1.2
+    }
+   ]
+  },
+  {
+   "story": "The gaming industry is heading into 2027 with thousands of jobs lost and hundreds of studios shut down. According to the latest ASGC tracker update from December 24:\n\n- 798 layoff events since 2022.\n-",
+   "sources": [
+    "x"
+   ],
+   "outlets": 1,
+   "x_bar": 1.1,
+   "posts": [
+    {
+     "source": "x",
+     "page": "@Pirat_Nation",
+     "id": "x-2136537964390072427",
+     "text_head": "The gaming industry is heading into 2027 with thousands of jobs lost and hundreds of studios shut down. According to the latest ASGC tracker update from December 24:\n\n- 798 layoff events since 2022.\n-",
+     "url": "https://x.com/Pirat_Nation/status/2136537964390072427",
+     "link": "",
+     "eng": 1508,
+     "comments": 159,
+     "age_h": 5.5,
+     "gain_4h": 1088,
+     "page_median": null,
+     "vel_x": null,
+     "followers": 385211,
+     "x_bar": 1.1
+    }
+   ]
+  },
+  {
+   "story": "Fan poll comparing N64 classics GoldenEye 007 and Perfect Dark.",
+   "sources": [
+    "feed"
+   ],
+   "outlets": 1,
+   "x_bar": 1.0,
+   "posts": [
+    {
+     "source": "feed",
+     "page": "Gaming memes",
+     "url": "https://www.facebook.com/photo/?fbid=1183003527428518&set=a.216770407385173",
+     "text_head": "Two legendary FPS games that defined the",
+     "eng": 2692,
+     "prev_eng": null,
+     "new_since_last_read": false,
+     "gain": 2692,
+     "gain_4h": 1012,
+     "page_median": null,
+     "vel_x": null,
+     "age_h": 10.64,
+     "author_url": "https://www.facebook.com/gamingmemes2020",
+     "in_lane": true,
+     "id": "feed-528f02c207",
+     "hit": true,
+     "image_local": "file:///desk/fbimg/feed-528f02c207.jpg",
+     "qwen_card_worthy": false,
+     "qwen_reason": "Engagement bait meme, not real news or industry event.",
+     "tags": [
+      "Nintendo 64",
+      "GoldenEye",
+      "Perfect Dark"
+     ],
+     "story": "Fan poll comparing N64 classics GoldenEye 007 and Perfect Dark.",
+     "sensitive": "none",
+     "x_bar": 1.0
     }
    ]
   }
