@@ -1,0 +1,110 @@
+{
+ "id": "1226-2158-2e9d",
+ "rounds": {
+  "1": {
+   "1": {
+    "brain": {
+     "against": "The card hinges on a single WCCFTech claim that DOOM: The Dark Ages mandates hardware ray tracing / an RTX 2060 Super minimum—an unverified, easily debunked premise about a 2017 card and one game, and it burns an 11:30am morning slot that the niche cap (old hardware + one game) is supposed to forbid.",
+     "other_risks": [
+      "The \"Best $699 anybody ever spent\" take misprices a 2017 card nobody buys at that price and misaligns with the crowd's \"old GPUs locked out\" gripe.",
+      "WCCFTech single-source / possible stale recirc; if the Steam minimum isn't truly mandatory RTX, Zack looks embarrassingly wrong."
+     ],
+     "kill": 4,
+     "better_angle": "Lead with the modder and the GitHub receipt clip: \"GTX 1080 Ti runs DOOM: The Dark Ages at 64 FPS despite the RTX-only requirement,\" headline starting with the hardware, crowd on the modder's side, drop the $699 take."
+    },
+    "qwen": {
+     "against": "The GTX 1080 Ti is a legacy hardware story that violates the 'Niche Cap' rule (Dec 6 review) because it targets a shrinking, aging demographic rather than the mass-market gamers driving today's engagement, making it a low-yield slot despite the high demand score.",
+     "other_risks": [
+      "The 'take' is factually weak: claiming 64 FPS on lowest preset with broken shadows is not a 'win' for the average user, risking credibility if the audience tests it.",
+      "The story has been recirculated heavily in the last 72 hours across multiple tech outlets, leading to audience fatigue and diminishing returns on the 'Nvidia vs People' saga."
+     ],
+     "kill": 7,
+     "better_angle": ""
+    }
+   },
+   "2": {
+    "brain": {
+     "against": "The load-bearing pricing is an October used-listing recirc tied to a Dec 23 YouTube video that already went viral, so a Saturday 2:30pm Facebook card is stale third-party news without a Zack-voice receipt clip or a name/quote headline, likely to scroll past as old news.",
+     "other_risks": [
+      "Praising an unnamed GameStop clerk risks doxxing/harassment of a private worker if identified.",
+      "GameStop used pricing is store-specific and may have changed since October, so the card could be outdated or wrong."
+     ],
+     "kill": 3,
+     "better_angle": "Zack-first-person PSA with a current GameStop used PS5 Pro listing screenshot: headline starts with \"GameStop,\" take \"don’t pay $1,400 used—buy a regular PS5 and storage instead.\""
+    },
+    "qwen": {
+     "against": "The core narrative is factually inverted: the clerk advised against the $1,400 *used* price tag (which was a listing error or extreme markup), not the $900 *new* MSRP, making the 'hero' act a correction of a scam rather than a stand against corporate greed, which kills the tribal 'us vs them' angle.",
+     "other_risks": [
+      "The story is 3 days old (Dec 23) with 6.6M views; it is stale recirculation that will perform as a 'seen this everywhere' flop rather than breaking news.",
+      "The 'used PS5 Pro at $1,400' is an outlier anomaly (likely a scalper or error), not a systemic industry practice, so it lacks the 'direct stakes' of a widespread pricing scandal."
+     ],
+     "kill": 8,
+     "better_angle": ""
+    }
+   },
+   "3": {
+    "brain": {
+     "against": "It is the third round of a 2022 Epic/FTC settlement—stale, already-covered business news with no villain, limited to about 670K already-qualified US players, so most scrollers cannot act and those who could already claimed, leaving a weak 'check your PayPal' PSA in an afternoon slot.",
+     "other_risks": [
+      "The 'new this week' load-bearing fact rests on a single Christmas-day trade-press recirc (ghacks/Dexerto) with no primary FTC receipt or readable screenshot clip",
+      "Industry/business refund story with no villain quote and no new chapter, so it scores poorly on demand and fits the pattern of yesterday's non-personal news cards that sat at 0.14x-0.50x"
+     ],
+     "kill": 5,
+     "better_angle": "Drop it; if run, lead with the item-shop meme ('Fortnite stimulus') and a screenshot of the actual FTC/PayPal refund notice, framed as free money going straight back into skins with a hard deadline—otherwise it is a recirc dud."
+    },
+    "qwen": {
+     "against": "The story is stale business news with zero tribal villainy, failing the 'niche audience' cap because it targets only Fortnite players (a subset of the general gamer base) and lacks a direct, immediate threat to the viewer's PC or data.",
+     "other_risks": [
+      "The 'free money' angle is weak because the claim window is closed and the money is likely already spent or unclaimed, making it a low-engagement 'did you know' rather than a 'check your bank' urgency.",
+      "It competes poorly with the high-performing 'Zack voice' posts (like the Outdoor Boys or Steam backlog memes) that drive 3x-79x engagement, whereas this news card is likely to sit at 0.14x-0.50x."
+     ],
+     "kill": 7,
+     "better_angle": ""
+    }
+   },
+   "4": {
+    "brain": {
+     "against": "It is niche Linux-kernel/vGPU enterprise news, not a mass gamer stakes story; under the niche cap it scores at most 4 and cannot fill the 2:30pm afternoon slot, so it will likely scroll past Zack’s PC-builder crowd despite the funny Nvidia quote.",
+     "other_risks": [
+      "Sources are niche tech recircs with no mainstream receipt/screenshot for FB.",
+      "The Nvidia engineer isn't a known face to most gamers, and the kernel-patch angle is inside-baseball rather than direct PC-owner stakes."
+     ],
+     "kill": 7,
+     "better_angle": "Lead with consumer ownership: Nvidia sells vGPU while stopping GeForce owners from sharing one card across VMs, using a screenshot of the license/vGPU pricing as the receipt and a no-question headline starting with Nvidia."
+    },
+    "qwen": {
+     "against": "The story is pure industry/backend news with zero direct impact on the viewer's PC or wallet, making it a 'niche' story that the Dec 6 review explicitly caps at a demand score of 4, guaranteeing it will underperform against mass-audience grievances.",
+     "other_risks": [
+      "The 'LLM word salad' quote is a buzzword that may confuse or bore the core demographic who just want to know if their GPU works, rather than engaging with the technical dispute.",
+      "The story lacks a 'winning kind' element (no fix, no leak, no gamer victory) and relies on a corporate vs. dev dynamic that feels distant to the average gamer."
+     ],
+     "kill": 8,
+     "better_angle": ""
+    }
+   },
+   "5": {
+    "brain": {
+     "against": "It’s a stale second chapter about a 1-of-2,077 limited-edition drive—ultra-niche hardware with no direct stakes for most scrollers, and under the niche cap it can’t fill a 2:30pm afternoon slot.",
+     "other_risks": [
+      "First chapter already ran Dec 13-14, so recirc fatigue/apology may be old by posting time.",
+      "Sources are press rehashes of the same Reddit post; no independent receipt or readable clip visible in the card pack."
+     ],
+     "kill": 6,
+     "better_angle": "Lead with the missing custom heatsink/\"someone at Seagate has it\" joke plus a screenshot of Seagate’s statement as company-vs-gamers, or skip it for a first-person PC gamer gripe."
+    },
+    "qwen": {
+     "against": "The story is stale (original incident was Dec 13-14, now Dec 26) and lacks the 'new chapter' urgency required for a paid slot, as the resolution (apology/replacement) is a minor administrative fix rather than a viral win or villain takedown.",
+     "other_risks": [
+      "The 'heatsink on desk' joke is already exhausted in the top comments, making the take redundant and low-effort.",
+      "Seagate is a peripheral hardware brand with low tribal engagement compared to GPU/CPU giants, risking a 'business news' flop score."
+     ],
+     "kill": 7,
+     "better_angle": ""
+    }
+   }
+  }
+ },
+ "round": 1,
+ "at": "2026-12-26T22:05:51+00:00",
+ "secs": 409.5
+}
