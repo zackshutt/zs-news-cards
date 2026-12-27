@@ -1,91 +1,17 @@
 {
- "at": "2026-12-27T14:34:53+00:00",
+ "at": "2026-12-27T15:35:00+00:00",
  "health": [
-  "velocity-latest.json: stale, 129 min old"
+  "velocity-latest.json: stale, 189 min old",
+  "social-velocity.json: stale, 112 min old"
  ],
  "stories": [
-  {
-   "story": "Ah shit, here we go again...",
-   "sources": [
-    "reddit"
-   ],
-   "outlets": 1,
-   "x_bar": 7.0,
-   "posts": [
-    {
-     "source": "reddit",
-     "page": "r/GTA6",
-     "id": "rd-1yuol11",
-     "text_head": "Ah shit, here we go again...",
-     "url": "https://www.reddit.com/r/GTA6/comments/1yuol11/ah_shit_here_we_go_again/",
-     "link": "",
-     "eng": 7113,
-     "comments": 51,
-     "age_h": 4.1,
-     "gain_4h": 7022,
-     "page_median": 261,
-     "vel_x": 26.9,
-     "x_bar": 7.0
-    }
-   ]
-  },
-  {
-   "story": "Japan’s word of the year is ‘gyurareru’, a term for losing your job to AI",
-   "sources": [
-    "reddit"
-   ],
-   "outlets": 1,
-   "x_bar": 3.4,
-   "posts": [
-    {
-     "source": "reddit",
-     "page": "r/technology",
-     "id": "rd-1yue0te",
-     "text_head": "Japan’s word of the year is ‘gyurareru’, a term for losing your job to AI",
-     "url": "https://www.reddit.com/r/technology/comments/1yue0te/japans_word_of_the_year_is_gyurareru_a_term_for/",
-     "link": "",
-     "eng": 11826,
-     "comments": 247,
-     "age_h": 13.8,
-     "gain_4h": 3418,
-     "page_median": 181,
-     "vel_x": 18.9,
-     "x_bar": 3.4
-    }
-   ]
-  },
-  {
-   "story": "Claude Opus 5.6 takes rule-following too far and silently deletes research data",
-   "sources": [
-    "reddit"
-   ],
-   "outlets": 1,
-   "x_bar": 1.2,
-   "posts": [
-    {
-     "source": "reddit",
-     "page": "r/technology",
-     "id": "rd-1yuij91",
-     "text_head": "Claude Opus 5.6 takes rule-following too far and silently deletes research data",
-     "url": "https://www.reddit.com/r/technology/comments/1yuij91/claude_opus_56_takes_rulefollowing_too_far_and/",
-     "link": "",
-     "eng": 3043,
-     "comments": 175,
-     "age_h": 10.0,
-     "gain_4h": 1217,
-     "page_median": 181,
-     "vel_x": 6.7,
-     "x_bar": 1.2
-    }
-   ]
-  },
   {
    "story": "PlayStation's German account deleted a nostalgic Christmas post after fans pushed back over Sony's plans to stop making physical discs for new games in 2028. The post had asked players what game they ",
    "sources": [
     "public"
    ],
    "outlets": 1,
-   "x_bar": 1.1,
+   "x_bar": 1.3,
    "posts": [
     {
      "source": "public",
@@ -94,56 +20,23 @@
      "url": "https://www.facebook.com/EpicWarzYT/posts/pfbid023FdoR1hrzA2u2hxoUuVsSFRQMzDMQvexeFEmoDbiBvDQdYD6KB6J2HF9CZKwUNCUl",
      "text_head": "PlayStation's German account deleted a nostalgic Christmas post after fans pushed back over Sony's plans to stop making physical discs for new games in 2028. The post had asked players what game they ",
      "text": "PlayStation's German account deleted a nostalgic Christmas post after fans pushed back over Sony's plans to stop making physical discs for new games in 2028. The post had asked players what game they remembered finding under the tree as kids. Replies quickly turned the holiday question into a debate about physical media. Players pointed out that unwrapping a game box is tied to the exact tradition the post brought up. Sony has set a late 2027 disc-order deadline ahead of ending physical disc production for new games in January 2028. Industry watchers note that moving toward digital-only releas",
-     "image": "https://scontent-lga3-2.xx.fbcdn.net/v/t39.30808-6/939744277_1205845438862177_5041775688788367240_n.jpg?_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=0k9zhbBeS-gQ7kNvwExOFM1&_nc_oc=AdrPEOi-1hBB5co5O9c8zd_--7hSDqR6foQ0NxEk8XgVBu7-dbHIHPba1zaCqezMm8U&_nc_zt=23&_nc_ht=scontent-lga3-2.xx&_nc_gid=b_DNOydUBZSv9nw2Un3Auw&_nc_ss=78389&oh=00_AQZUwmau38wnP0K-vW3VD7mlH04sBvKmPw4FSvBgCKNo9Q&oe=6B36E933",
+     "image": "https://scontent-phl2-1.xx.fbcdn.net/v/t39.30808-6/939744277_1205845438862177_5041775688788367240_n.jpg?_nc_cat=1&ccb=1-7&_nc_sid=127cfc&_nc_ohc=0k9zhbBeS-gQ7kNvwFNZLGn&_nc_oc=AdogXWKLQw3bD2YrvqIEthVPaz-5ibOcUP_9emPQkEyofw6y6nF_2NtL3SBeb9tEeDo&_nc_zt=23&_nc_ht=scontent-phl2-1.xx&_nc_gid=3p9HQcT3uCEUNNKjPd3Jmg&_nc_ss=78389&oh=00_AQZcyt00r1fRnffuQfSuMvm2s_6VyKXRuEuLpRiZXRCZOg&oe=6B36E933",
      "top_comments": [
       "How long till parents start just going back to the consoles they grew up on with the games. They grew up on with their kids, teaching them all the hacks and secrets to the older games from the parents childhood."
      ],
-     "reactions": 3436,
-     "comments": 235,
-     "shares": 273,
-     "eng": 3944,
+     "reactions": 4512,
+     "comments": 305,
+     "shares": 350,
+     "eng": 5167,
      "posted_at": "2026-12-26T23:35:03.000Z",
-     "age_h": 15.0,
-     "gain_4h": 1052,
-     "gain_1h": 1003,
+     "age_h": 16.0,
+     "gain_4h": 1292,
+     "gain_1h": 1219,
      "fast": true,
      "new_hit": false,
      "page_median": null,
      "vel_x": null,
-     "x_bar": 1.1
-    }
-   ]
-  },
-  {
-   "story": "Every game has its own monetization strategy. Some developers charge for access to their worlds. Dota 2 simply accepts payments in emotional damage. Every lost ranked match is another successful trans",
-   "sources": [
-    "public"
-   ],
-   "outlets": 1,
-   "x_bar": 1.0,
-   "posts": [
-    {
-     "source": "public",
-     "page": "Dota 2 Community",
-     "id": "fp-122205310142068743",
-     "url": "https://www.facebook.com/photo/?fbid=122205310142068743&set=a.122096249792068743",
-     "text_head": "Every game has its own monetization strategy. Some developers charge for access to their worlds. Dota 2 simply accepts payments in emotional damage. Every lost ranked match is another successful trans",
-     "text": "Every game has its own monetization strategy. Some developers charge for access to their worlds. Dota 2 simply accepts payments in emotional damage. Every lost ranked match is another successful transaction. Unfortunately, we are all loyal customers. 💳 #Dota2 #Dota2Community #DotaEconomics #SanityTax #MatchmakingLife",
-     "image": "https://scontent-phl2-1.xx.fbcdn.net/v/t51.71878-15/958297073_1227887616346611_7471555573911440596_n.png?stp=dst-jpg_tt6&cstp=mx1350x1688&ctp=s1350x1688&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=xxxAOX-KXvsQ7kNvwEA6biv&_nc_oc=Adqa_6vfhmLn-3fr8RsSpJxd035BmDSvvkGiMmVzK0t_NNhXR9DkxfEWZBfTocVas3I&_nc_zt=23&_nc_ht=scontent-phl2-1.xx&_nc_gid=IJPENsXu_FqHpWXn9VwOyQ&_nc_ss=78389&oh=00_AQaM1YvoGNXyoSkhuTv8qet-d0mDEC2udzZhWN4JN02Wow&oe=6B36D9F6",
-     "top_comments": [],
-     "reactions": 1671,
-     "comments": 69,
-     "shares": 275,
-     "eng": 2015,
-     "posted_at": "2026-12-27T06:34:41.000Z",
-     "age_h": 8.0,
-     "gain_4h": 1008,
-     "gain_1h": 161,
-     "fast": false,
-     "new_hit": false,
-     "page_median": null,
-     "vel_x": null,
-     "x_bar": 1.0
+     "x_bar": 1.3
     }
    ]
   }
