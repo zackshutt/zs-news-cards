@@ -1,19 +1,67 @@
 {
-  "updated": "2026-12-20",
-  "note": "Reference set for the banger QC check, refreshed by the Sunday 3:17am daily review (Voyager perf, 35-day pull). fb = top 6 FB image cards by reactions+comments+shares, trailing 30 days, 48h+ old. x = top 5 X image posts by likes, trailing 30 days. Multiples are views vs the page's FB card median (85K, Dec 20).",
+  "updated": "2026-12-27",
+  "note": "Reference set for the banger QC check, refreshed by the Sunday 3:17am daily review (Voyager perf, 35-day pull). fb = top 6 FB news cards by reactions+comments+shares, trailing 30 days, 48h+ old. Memes, tweet posts and Zack's own photos are left out because news cards aren't built that way. x = top 5 X image posts by likes, trailing 30 days, that have an image in this repo. Multiples are views vs the page's FB card median (59.7K, Dec 27).",
   "fb": [
-    {"file": "2026-11-27-gta6-pc-multiplayer-fb.png", "metric": "4.15M views (48.8x), 24.6K reactions, 1.1K shares", "why": "real split-screen scene full-bleed, game UI and FPS counter drawn on, modders-beat-Rockstar take"},
-    {"file": "2026-11-24-discord-auto-clips-fb.png", "metric": "3.15M views (37.1x), 19.5K reactions, 1.2K shares", "why": "giant Discord mark on blurple, one recreated post receipt, it listens to you hook"},
-    {"file": "2026-12-15-epic-ai-gta6-fb.png", "metric": "632K views (7.4x), 6.3K reactions, 804 comments", "why": "known exec face at half the frame, insulting AI quote as receipt, gamers vs exec"},
-    {"file": "2026-11-26-nvidia-621-black-screens-fb.png", "metric": "2.90M views (34.2x), 6.4K reactions", "why": "Jensen face plus the dead laptop screen, driver number as receipt, fix-that-broke-it take"},
-    {"file": "2026-12-16-lab-classic-outlook-2035-fb.png", "metric": "1.38M views (16.2x), 6.0K reactions, 968 comments", "why": "labeled Nadella face, recreated admin alert and toggle as UI receipt, company backs down"},
-    {"file": "2026-12-03-nova-lake-52-core-v2-fb.png", "metric": "1.75M views (20.6x), 5.9K reactions", "why": "real Intel chip full-bleed on brand blue, one spec receipt strip, new-socket-again jab"}
+    {
+      "file": "2026-12-24-ps6-can-wait-B3-fb.png",
+      "metric": "2.46M views (41.3x), 42.4K reactions, 744 comments",
+      "why": "giant PS5 on blue, small labeled CEO photo, one 100 million quote, headline says PS6 can wait"
+    },
+    {
+      "file": "2026-11-27-gta6-pc-multiplayer-fb.png",
+      "metric": "4.15M views (69.6x), 24.6K reactions, 1.1K shares",
+      "why": "real split-screen scene full-bleed, game UI and FPS counter drawn on, modders-beat-Rockstar take"
+    },
+    {
+      "file": "2026-12-23-playstation-santa-snake-fb.png",
+      "metric": "1.97M views (33.0x), 24.7K reactions, 1.4K shares",
+      "why": "glaring Snake in a Santa hat, PlayStation's own post as receipt with the like counts circled"
+    },
+    {
+      "file": "2026-12-22-zelda-beats-gta6-v2-fb.png",
+      "metric": "1.30M views (21.7x), 21.5K reactions, 1.9K comments",
+      "why": "Link close-up, two small poll receipts, two fandoms on opposite sides, one-line take"
+    },
+    {
+      "file": "2026-12-23-steamos-nvidia-4060-v2-fb.png",
+      "metric": "2.88M views (48.2x), 9.7K reactions",
+      "why": "Gabe at half the frame, real FPS receipt plus the reader's own GPU, Windows-is-cooked take"
+    },
+    {
+      "file": "2026-12-22-meta-pirated-books-v2-fb.png",
+      "metric": "903K views (15.1x), 5.8K reactions, 1.4K shares",
+      "why": "company caught doing what it would sue you for, clear villain, one receipt"
+    }
   ],
   "x": [
-    {"file": "2026-12-05-5090-hogwarts-x-reddit.jpg", "metric": "2,258 likes, 505K impressions", "why": "tall Reddit-reacts layout, giveaway winner story text under one striking image, what-would-you-do ending"},
-    {"file": "2026-12-05-rtx-int8-dlss-x2.png", "image1": "2026-12-05-rtx-int8-dlss-x1.jpg", "metric": "1,196 likes, 84K impressions", "why": "free FPS for old RTX cards, the reader's own GPU as hero, number receipt"},
-    {"file": "2026-12-04-nvidia-621-47-x2.png", "image1": "2026-12-04-nvidia-621-47-xr.jpg", "metric": "401 likes, 27K impressions", "why": "driver breaks PCs again, forum receipt highlighted, check-your-PC PSA"},
-    {"file": "2026-12-02-fortnite-linux-x2.png", "image1": "2026-12-02-fortnite-linux-xr.png", "metric": "344 likes, 41K impressions", "why": "Epic villain move vs Steam Deck owners, brand logos, one-line catch"},
-    {"file": "2026-11-30-nvidia-gsync-tweaks-v2-x2.png", "image1": "2026-11-30-nvidia-gsync-tweaks-x1.png", "metric": "197 likes, 14K impressions", "why": "Nvidia driver bug on your OLED, settings receipt, do-this-now fix"}
+    {
+      "file": "2026-12-05-5090-hogwarts-x-reddit.jpg",
+      "metric": "2,258 likes, 505K impressions",
+      "why": "tall Reddit-reacts layout, giveaway winner story text under one striking image, what-would-you-do ending"
+    },
+    {
+      "file": "2026-12-05-rtx-int8-dlss-x2.png",
+      "image1": "2026-12-05-rtx-int8-dlss-x1.jpg",
+      "metric": "1,196 likes, 84K impressions",
+      "why": "free FPS for old RTX cards, the reader's own GPU as hero, number receipt"
+    },
+    {
+      "file": "2026-12-04-nvidia-621-47-x2.png",
+      "image1": "2026-12-04-nvidia-621-47-xr.jpg",
+      "metric": "401 likes, 27K impressions",
+      "why": "driver breaks PCs again, forum receipt highlighted, check-your-PC PSA"
+    },
+    {
+      "file": "2026-12-02-fortnite-linux-x2.png",
+      "image1": "2026-12-02-fortnite-linux-xr.png",
+      "metric": "344 likes, 41K impressions",
+      "why": "Epic villain move vs Steam Deck owners, brand logos, one-line catch"
+    },
+    {
+      "file": "2026-11-30-nvidia-gsync-tweaks-v2-x2.png",
+      "image1": "2026-11-30-nvidia-gsync-tweaks-x1.png",
+      "metric": "197 likes, 14K impressions",
+      "why": "Nvidia driver bug on your OLED, settings receipt, do-this-now fix"
+    }
   ]
 }
