@@ -1,0 +1,170 @@
+{
+ "id": "1227-2157-3493",
+ "rounds": {
+  "1": {
+   "1": {
+    "brain": {
+     "against": "It is a discontinued/old-CPU hardware-mod story placed in an 11:30am morning slot, which the niche cap bars from morning/afternoon and caps at demand 4, so it will likely underperform the 59.7K baseline and waste paid reach.",
+     "other_risks": [
+      "The take promises help for a 2017 PC but the receipt is a 2003 chip, weakening direct stakes; the update-can-break-boot caveat invites skepticism and lowers shares.",
+      "Single-source/GitHub announcement after Bob Pony previously said the check could not be bypassed creates overclaim/embarrassment risk if the patch is unstable or limited."
+     ],
+     "kill": 7,
+     "better_angle": "Drop the 2003-chip lede; lead with Microsoft's Windows 11 \"this PC can't run\" lockout affecting viewers' actual PCs, show the unsupported-hardware receipt/screenshot, and frame WinPOPBit as the workaround with the boot caveat in the caption."
+    },
+    "qwen": {
+     "against": "The story is a 'niche audience' trap: it targets legacy hardware owners (Core 2 Duo/Athlon 64) who are a tiny, non-paying fraction of the current PC building audience, violating the Dec 7 rule that niche-audience stories cap at a demand score of 4 regardless of other strengths.",
+     "other_risks": [
+      "The 'villain' is abstract (Microsoft's CPU requirement) rather than a specific quote or action, failing the 'winning kind' requirement for a strong tribal hook compared to Sony/PS5 examples.",
+      "The patch is unstable (updates break it), making the 'gamer win' feel temporary and potentially frustrating rather than empowering, which lowers engagement quality."
+     ],
+     "kill": 7,
+     "better_angle": ""
+    }
+   },
+   "2": {
+    "brain": {
+     "against": "It’s a days-old, single-device mod story with unreleased code and conflated claims (root on 8.0.0 vs Steam Link/Moonlight/Chrome vs a separate older-firmware jailbreak), so it risks failing the niche cap/afternoon-slot rule and overstating what Portal owners can actually use.",
+     "other_risks": [
+      "No readable receipt clip/screenshot is specified in the pitch, and top-comment upvotes are unknown so the crowd size is unverified.",
+      "Mixing scanf’s unshared root/Steam demo with qLiteOut’s older-firmware jailbreak could mislead readers and invite comment corrections."
+     ],
+     "kill": 4,
+     "better_angle": "If run, frame it as Sony vs its own players using the modder’s photo/video as the receipt: “PlayStation locked the Portal to PS5—here’s what a modder just put on it,” no question, aimed at PS5/Portal owners; otherwise hold it for a hardware-mod lab test rather than a 2:30pm card."
+    },
+    "qwen": {
+     "against": "The story is already stale news (Dec 23/24) and the 'jailbreak' is a developer proof-of-concept with no usable code for the public, making it a niche tech rumor rather than a tribal win for the mass audience.",
+     "other_risks": [
+      "High niche risk: Only relevant to Portal owners and modders, not the general gamer base, likely capping demand at 4.",
+      "Low immediate stake: No fix or product is available, so it fails the 'direct stakes' check for viewers who don't own the device."
+     ],
+     "kill": 7,
+     "better_angle": ""
+    }
+   },
+   "3": {
+    "brain": {
+     "against": "It’s a niche Linux kernel/vGPU driver rejection with no direct stakes for a scrolling gamer, already recirculated by Phoronix and Tom’s Hardware, and niche-audience cards are capped at 4 and barred from afternoon slots—so a 2:30pm FB card is almost certain to underperform.",
+     "other_risks": [
+      "X/Reddit likes are tech-community recirc, not proof of Facebook buying engagement; the “LLM word salad” irony may not land without the mailing-list receipt visible.",
+      "Most viewers won’t know Alexandre Courbot or care about mediated vGPU, so the known-face/hardware-hero criteria are weak."
+     ],
+     "kill": 7,
+     "better_angle": ""
+    },
+    "qwen": {
+     "against": "The story is a niche Linux virtualization dispute that fails the 'Direct Stakes' rule because average PC gamers do not run multi-VM setups on GeForce cards, making it read like dry industry news rather than a tribal win.",
+     "other_risks": [
+      "The 'LLM word salad' quote is a weak villain moment compared to the required 'Sony caught by public words' standard, lacking the visceral satisfaction of a company admitting fault.",
+      "The source material (Phoronix/Tom's Hardware) targets sysadmins and enthusiasts, not the mass audience, risking a low engagement rate that wastes a paid slot."
+     ],
+     "kill": 7,
+     "better_angle": ""
+    }
+   },
+   "4": {
+    "brain": {
+     "against": "It's a single-source, already-old (Dec 26) rural Vermont shelf photo framed as \"Walmart wants $970\" when it's likely one store or scalper shelf tag, paired with a speculative \"renting\" take that doesn't match the crowd's actual price outrage — stale one-off business news, not a provable company-vs-gamers story.",
+     "other_risks": [
+      "Take is off-crowd: top comments are just \"$970 for a 5070\" outrage, not rental speculation, so the caption reads like an editor's hot take.",
+      "Framing Walmart as the villain risks embarrassment if the $970 is a third-party seller or shelf-tag error rather than corporate policy."
+     ],
+     "kill": 5,
+     "better_angle": "Headline with the price and Nvidia as the villain: \"RTX 5070 already hitting $970 on shelves despite $549 MSRP\" — take aimed at Nvidia/scalpers, not Walmart, with the shelf photo as the receipt."
+    },
+    "qwen": {
+     "against": "The story relies on a single, unverified rural shelf photo that lacks a verifiable receipt or official Walmart confirmation, making it a low-trust rumor that fails the 'readable receipt' and 'known face/hardware' binding rules while triggering the 'industry/business' penalty.",
+     "other_risks": [
+      "The 'renting' take is speculative fiction that contradicts the crowd's desire for concrete villainy (greedy retailer) rather than abstract future doom.",
+      "The slot (2:30pm) is weak for a single-source rumor that hasn't been picked up by major tech press, risking low engagement velocity."
+     ],
+     "kill": 7,
+     "better_angle": "Drop the 'renting' take; if running, pivot to 'Walmart vs Nvidia' as a direct price gouging accusation, but only if a second source (e.g., another store or official statement) can be found to validate the $970 tag."
+    }
+   },
+   "5": {
+    "brain": {
+     "against": "It's a three-day-old, single-model (Gigabyte MO27Q28G) monitor firmware mod—niche, not mass hardware—so the NICHE CAP caps it at 4 and it cannot fill the 2:30pm afternoon slot, making it a near-certain sub-baseline flop.",
+     "other_risks": [
+      "Stale recirc: first reported Dec 24 and already covered by Wccftech/Tom's Hardware, so the engaged audience has seen it.",
+      "Encouraging unofficial firmware on an expensive OLED that can be bricked risks blowback if a reader follows it and kills their panel."
+     ],
+     "kill": 7,
+     "better_angle": "Drop the specific monitor; reframe as a company-vs-gamers PSA about OLED anti-dimming/burn-in locks across brands with a readable receipt, or skip for a mass-hardware story."
+    },
+    "qwen": {
+     "against": "The story is already stale (reported Dec 24) and targets a specific monitor model rather than a mass-market hardware category, violating the niche-audience cap and failing the 'everyday stakes' test for the general PC builder audience.",
+     "other_risks": [
+      "Legal risk: Promoting firmware modification that 'can brick the monitor' contradicts the page's safety-first stance and invites liability if a user follows the tutorial.",
+      "Engagement decay: The 'outsider beats company' angle peaked in early December; without a new development or quote, it reads as a rehash of old news."
+     ],
+     "kill": 8,
+     "better_angle": ""
+    }
+   },
+   "6": {
+    "brain": {
+     "against": "The headline's 125-vs-69 FPS claim is an apples-to-oranges comparison (DLSS enabled on only one side, on an RTX 5090), so the load-bearing fact is shaky and the audience is enthusiast-niche, not mass—exactly the kind of card that gets fact-checked in comments and dies in a 2:30pm afternoon slot.",
+     "other_risks": [
+      "Single-source Wccftech/GitHub story from today with no independent verification, so it could be stale recirc or unverified.",
+      "The 'Bethesda will resell it' take is speculative industry framing, not clearly on the crowd's side, and Fallout 4 RT-modding is a niche audience capped at demand 4 for an afternoon slot."
+     ],
+     "kill": 7,
+     "better_angle": "Lead with the mod screenshot and a 'Bethesda abandoned Fallout 4, one modder ray-traced it' modder-vs-studio tribal angle using the real GitHub/Wccftech image as the receipt, and drop the cherry-picked FPS claim."
+    },
+    "qwen": {
+     "against": "The story is a niche technical deep-dive (decompiled code, DX12 implementation) that violates the 'Niche Audience' cap by targeting only hardcore modders and RTX 5090 owners, lacking the broad tribal villainy or immediate financial stakes required for mass engagement.",
+     "other_risks": [
+      "The 'Bethesda will sell you the same game again' take is weak because the primary audience (modders) already knows Bethesda isn't updating Fallout 4; it feels like a complaint about a solved problem rather than a new revelation.",
+      "The hardware requirement (RTX 5090) alienates the vast majority of the page's audience who cannot replicate the result, turning the post into a 'look at this' flex rather than a 'do this' PSA."
+     ],
+     "kill": 7,
+     "better_angle": ""
+    }
+   },
+   "7": {
+    "brain": {
+     "against": "It's a low-stakes corporate design/PR story about a wallpaper with no direct hit to the viewer's PC, games, data, or money, no readable receipt clip (just competing quotes), and soft nostalgia/business vibes that won't make Zack's gaming/PC-builder scrollers stop—especially weak in an afternoon slot.",
+     "other_risks": [
+      "Single-source-heavy (Windows Latest primary, Neowin echo) AI-denial he-said/she-said that could age badly if Microsoft later backtracks.",
+      "Bliss nostalgia skews general Windows/older users rather than Zack's gamer and PC-builder crowd, risking a niche-audience cap violation for the 2:30pm slot."
+     ],
+     "kill": 6,
+     "better_angle": "Lead with a side-by-side screenshot of the original Bliss vs. the remix as the receipt, framed as 'gamers spotted the AI slop Microsoft won't admit,' or drop for a hands-on PC hardware/mod story."
+    },
+    "qwen": {
+     "against": "The 'Bliss' wallpaper is a nostalgic relic with zero direct stakes for modern PC builders or gamers, making it a 'niche audience' story that violates the Dec 7 review cap (max score 4) and will likely underperform the page median.",
+     "other_risks": [
+      "The 'AI slop' narrative is stale; gamers are fatigued by corporate denials and will view this as low-effort clickbait rather than a genuine scandal.",
+      "The headline relies on a negative quote ('swears no AI') which is weaker than the positive tribal hook of 'Microsoft admits to human touch' or a direct comparison image."
+     ],
+     "kill": 7,
+     "better_angle": "Headline: 'Microsoft Admits New Windows 11 Bliss Wallpaper Was Made By Humans, Not AI' - Take: 'Finally, a corporate apology that doesn't sound like a lie.' Focus on the relief of human creativity rather than the accusation."
+    }
+   },
+   "8": {
+    "brain": {
+     "against": "It rests on a single X post with no independent receipt or corroboration, targets a niche torrent/piracy audience capped at demand 4 and barred from an afternoon slot, and risks publishing an unverified security alarm that could embarrass Zack if it is stale or wrong.",
+     "other_risks": [
+      "No readable screenshot/clip or known face to anchor the card; top comment is just a statement, not engagement proof.",
+      "Windows malware is a broad scare but the vector is EZTV TV torrents, so most PC-builder/gamer scrollers will not feel direct stakes."
+     ],
+     "kill": 7,
+     "better_angle": "Drop unless TorrentFreak or a second source confirms; if verified, reframe as a screenshot-based PSA: “If your TV episode downloads as a ZIP, delete it—don’t open it,” with the ZIP vs video-file receipt as the hero."
+    },
+    "qwen": {
+     "against": "EZTV is a piracy site with zero tribal loyalty among the core gamer/PC builder demographic, meaning the 'scared' crowd is actually 'indifferent' because they don't use the platform, resulting in a niche-audience flop.",
+     "other_risks": [
+      "The 'PSA' angle is weak because the audience already knows torrent risks; it lacks the 'villain quote' or 'company vs gamer' dynamic required for high engagement.",
+      "The source is a single X post from Pirat_Nation, which lacks the 'readable receipt clip' or official corporate statement needed to trigger the 'caught by words' viral mechanic."
+     ],
+     "kill": 8,
+     "better_angle": ""
+    }
+   }
+  }
+ },
+ "round": 1,
+ "at": "2026-12-27T22:03:51+00:00",
+ "secs": 310.1
+}
