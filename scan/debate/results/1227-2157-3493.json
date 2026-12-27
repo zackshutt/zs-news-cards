@@ -162,9 +162,59 @@
      "better_angle": ""
     }
    }
+  },
+  "2": {
+   "1": {
+    "brain": {
+     "verdict": "kill",
+     "survive": 3,
+     "why": "Claude defended sourcing and reframed relevance, but did not answer the core objection that an 11:30am legacy-hardware mod story is niche-capped at demand 4 for morning slots.",
+     "case_against_one_line": "11:30am niche legacy-hardware story still capped at demand 4."
+    },
+    "qwen": {
+     "verdict": "keep",
+     "survive": 9,
+     "why": "Claude successfully reframes the niche hardware as a universal stake (2017 PCs) and provides robust engagement metrics to override the demand cap.",
+     "case_against_one_line": "Morning slot cap remains a hard constraint regardless of audience breadth."
+    },
+    "survive_avg": 6.0,
+    "kills": 1
+   },
+   "2": {
+    "brain": {
+     "verdict": "kill",
+     "survive": 3,
+     "why": "Claude cleaned up the headline conflation but did not answer the core objection: an unreleased, days-old single-device proof-of-concept is still stale niche tech most Portal owners cannot actually use.",
+     "case_against_one_line": "Unreleased single-device mod is stale niche tech, not a mass-audience win."
+    },
+    "qwen": {
+     "verdict": "kill",
+     "survive": 3,
+     "why": "The rebuttal only fixes minor factual inaccuracies but completely fails to address the core objection that the story is stale, niche, and lacks public utility.",
+     "case_against_one_line": "Stale, niche mod with no public code remains a weak afternoon pick."
+    },
+    "survive_avg": 3.0,
+    "kills": 2
+   },
+   "3": {
+    "brain": {
+     "verdict": "kill",
+     "survive": 2,
+     "why": "Claude conceded the story is niche on Facebook and cited engagement from X/Reddit instead of answering the direct-stakes, afternoon-slot bar, and recirculation objections.",
+     "case_against_one_line": "Niche Linux driver dispute with no stakes for afternoon Facebook gamers."
+    },
+    "qwen": {
+     "verdict": "kill",
+     "survive": 3,
+     "why": "Claude admits the niche status and only suggests a 'reserve' status, failing to overcome the platform/audience mismatch objection.",
+     "case_against_one_line": "Niche Linux dispute lacks direct stakes for broad Facebook audience."
+    },
+    "survive_avg": 2.5,
+    "kills": 2
+   }
   }
  },
- "round": 1,
- "at": "2026-12-27T22:03:51+00:00",
- "secs": 310.1
+ "round": 2,
+ "at": "2026-12-27T22:06:14+00:00",
+ "secs": 73.2
 }
