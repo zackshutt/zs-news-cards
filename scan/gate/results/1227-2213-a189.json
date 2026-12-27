@@ -1,0 +1,39 @@
+{
+ "id": "1227-2213-a189",
+ "card": "2026-12-28-nvidia-word-salad-v2-fb.png",
+ "round": 1,
+ "mode": "enforce",
+ "at": "2026-12-27T22:16:07+00:00",
+ "checks": {
+  "story": [
+   4,
+   "Tribal (PC gamers/builders vs Nvidia), direct stakes (GeForce/VM use on their own hardware), winning kind (company vs gamers + villain quote), and not a loser category."
+  ],
+  "subject": [
+   2,
+   "Jensen Huang face fills the frame and is instantly recognizable, with the Nvidia logo present and room left for the quote receipt."
+  ],
+  "receipt": [
+   1,
+   "Only one readable receipt clip exists (the highlighted mailing-list quote); the driver/mailing-list proof itself isn't shown as a second clip."
+  ],
+  "headline": [
+   2,
+   "NVIDIA leads with the villain/company name and the quoted 'NONSENSICAL AI WORD SALAD' highlighted in yellow, readable at phone size."
+  ],
+  "punch": [
+   2,
+   "High-contrast dark field, saturated face, yellow highlight, and bold type match the banger reference style; not quieter or busier."
+  ]
+ },
+ "score": 9.1,
+ "verdict": "banger",
+ "one_line": "The Jensen face plus highlighted 'word salad' quote stops the scroll, but a single receipt clip leaves the driver claim under-proven.",
+ "fixes": [
+  "add a second readable receipt clip showing the Linux mailing-list post/date or driver changelog line",
+  "consider putting 'Jensen Huang' or 'Nvidia' even earlier in the headline",
+  "keep the face + yellow-highlight quote layout; it already matches banger punch"
+ ],
+ "refs": 7,
+ "secs": 265.8
+}
