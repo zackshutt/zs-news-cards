@@ -1,0 +1,40 @@
+{
+ "id": "1227-2211-97e5",
+ "card": "2026-12-28-nvidia-word-salad-fb.png",
+ "round": 1,
+ "mode": "enforce",
+ "at": "2026-12-27T22:12:56+00:00",
+ "checks": {
+  "story": [
+   3,
+   "Nvidia as villain and a quote-driven company-vs-gamers angle score tribal and winning-kind, but a Linux kernel mailing-list driver rejection has weak direct stakes for a scrolling PC gamer"
+  ],
+  "subject": [
+   2,
+   "Jensen Huang's face fills the frame and is instantly recognizable, leaving the quote bubble as the receipt area"
+  ],
+  "receipt": [
+   1,
+   "One readable quote clip proves the claim; there is no second readable receipt clip (mailing-list post/patch) to back it up"
+  ],
+  "headline": [
+   2,
+   "Leads with the famous name Nvidia and the villain quote/word-salad stakes in big readable type"
+  ],
+  "punch": [
+   2,
+   "High-contrast dark field, saturated yellow highlights, big face and NEWS tag match the reference scroll-stop energy"
+  ]
+ },
+ "score": 8.3,
+ "verdict": "maybe",
+ "one_line": "The Huang face and highlighted \"word salad\" quote stop the scroll, but the Linux-kernel driver story is inside-baseball with weak direct stakes for PC gamers.",
+ "fixes": [
+  "Add a second readable receipt clip showing the actual mailing-list post or driver patch so the claim is provable at a glance",
+  "Tighten the quote bubble so it does not cover the face; keep the face dominant and the receipt legible",
+  "Reframe the headline/take to tie Nvidia's AI pitch to GeForce drivers and PC gamers to raise direct stakes"
+ ],
+ "closest_reference": "Most like our PS5 CEO banger (image 2): big labeled exec face plus a quote box, but weaker because the story is a niche driver rejection rather than a clear sales milestone with direct stakes.",
+ "refs": 7,
+ "secs": 180.9
+}
