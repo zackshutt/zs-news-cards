@@ -3077,5 +3077,202 @@
   "had_image": true,
   "judged": "2026-12-25",
   "ratio_at_judge": 0.58
+ },
+ "fb:656551117547269_122213146874913141": {
+  "subject": "face",
+  "face_person": "Satya Nadella",
+  "subject_fill": "45%",
+  "what_it_shows": "Satya Nadella's face on the right next to a white card showing +34% random SSD reads and a red REPORTEDLY BLOCKED button, with a bold headline about Microsoft blocking a Windows 11 SSD boost.",
+  "verdict": "below",
+  "why": "The card follows the banger formula with a known face at about half the frame and a receipt clip, but the story is a mild business/driver update rather than tribal gamer stakes, so it landed at 190 engagement, 0.44x the 14-day median of 430, which is in the below band (0.4 to 0.7x). The face and red blocked button kept it from being a miss, but the weak take and soft Zack quote did not drive reactions or shares.",
+  "design_points": [
+   "Nadella's face fills roughly half the photo area and is labeled, matching the face-at-half-frame banger pattern.",
+   "The +34% receipt and red REPORTEDLY BLOCKED button create high contrast and a scannable hook at phone size.",
+   "The story is framed as a Windows Server driver test and business plan, not a gamer-vs-company conflict, so it lacks tribal stakes.",
+   "The closing quote is observational rather than angry, giving readers little reason to react or share."
+  ],
+  "one_change": "Reframe the card as Microsoft blocking a free PC gaming boost and hurting players, with a stronger villain take and a more charged quote, while keeping the Nadella face and blocked receipt.",
+  "had_image": true,
+  "judged": "2026-12-26",
+  "ratio_at_judge": 0.44
+ },
+ "fb:656551117547269_122213078012913141": {
+  "subject": "face",
+  "face_person": null,
+  "subject_fill": "50%",
+  "what_it_shows": "Domino's UK tweet roasting PlayStation over disc death next to an angry Kratos face, with a PlayStation blog receipt about ending physical discs",
+  "verdict": "hit",
+  "why": "It hit because it pairs a real, circled receipt (Domino's 89K-like tweet) with a known game face filling about half the frame and a second PlayStation receipt about killing discs, giving tribal gamer stakes and a Christmas roast hook. The 7739 reactions and 445 shares clear the hit bar, and the face-plus-receipt layout matches the banger pattern even though the face is a fictional character rather than a real executive.",
+  "design_points": [
+   "Kratos face takes up roughly the right half of the photo area and reads at phone size",
+   "Two receipts are shown: the Domino's tweet with 89K circled and the PlayStation disc-ending blog notice",
+   "Yellow and white headline on dark background gives high contrast and scroll-stopping punch",
+   "Caption avoids a question, following the binding FB rule"
+  ],
+  "one_change": null,
+  "had_image": true,
+  "judged": "2026-12-26",
+  "ratio_at_judge": 19.6
+ },
+ "fb:656551117547269_122212915808913141": {
+  "subject": "hardware",
+  "face_person": null,
+  "subject_fill": "80%",
+  "what_it_shows": "A hand holds a white modded Xbox Series S handheld with its AMOLED screen on, above three green stat receipts and a Zack Shutt quote bubble.",
+  "verdict": "miss",
+  "why": "Engagement is 60 versus a 430 median, or 0.14x, which is below the 0.4x miss threshold despite 13,214 views. The hardware-only hero lacks the famous-face-at-half-frame and strong insulting receipt combo that the bangers use, so it scrolled past without tribal stakes.",
+  "design_points": [
+   "The handheld fills most of the photo area and reads instantly as a modded Xbox.",
+   "Three green receipt boxes give concrete specs: 7 months to build, 7 inches, ~1 hour of GTA 6 per charge.",
+   "Zack's face is only a small bottom avatar, not a half-frame known face like the bangers.",
+   "No insulting executive or gamer-vs-company receipt to drive comments and shares."
+  ],
+  "one_change": "Replace the hardware-only hero with the modder's recognizable face at about half the photo area, paired with a punchier quote receipt, to match the face-plus-receipt banger pattern.",
+  "had_image": true,
+  "judged": "2026-12-26",
+  "ratio_at_judge": 0.14
+ },
+ "fb:656551117547269_122212906466913141": {
+  "subject": "key-art",
+  "face_person": null,
+  "subject_fill": "45%",
+  "what_it_shows": "PlayStation mascot in a Santa hat beside a highlighted PlayStation email privacy policy receipt about using personal data to train AI, with Zack Shutt's avatar and quote at the bottom",
+  "verdict": "flat",
+  "why": "The card landed at 320 engagement (222 reactions, 49 comments, 49 shares), 0.74x the 14-day FB median of 430, which is flat. It has a strong tribal headline and a highlighted receipt, but the cute robot mascot softens the outrage and there is no known executive face filling half the frame like the top bangers use.",
+  "design_points": [
+   "Highlighted email receipt gives the story a concrete anchor",
+   "Santa-hat mascot reads as holiday fluff rather than villain outrage",
+   "Zack avatar is tiny and not a main subject, so it does not carry the face rule",
+   "Dark blue background lowers contrast against the white receipt card"
+  ],
+  "one_change": "Swap the mascot for a recognizable Sony executive face at about half the photo area paired with a damning quote receipt, matching the epic AI GTA6 banger pattern",
+  "had_image": true,
+  "judged": "2026-12-26",
+  "ratio_at_judge": 0.74
+ },
+ "fb:656551117547269_122212915832913141": {
+  "subject": "face",
+  "face_person": "Satya Nadella",
+  "subject_fill": "about 55%",
+  "what_it_shows": "Satya Nadella's face on the right half with the Windows logo top-left, two receipt boxes (VibePhotos Utilities.cpp filename and a Microsoft blog bug quote), and a long all-caps headline about AI rebuilding the Windows Photos app.",
+  "verdict": "miss",
+  "why": "It earned 99 engagement, just 0.23x the 14-day median of 430, with only 83 reactions and 3 shares, well below the hit threshold of 1K reactions or 100 shares. The design copies banger elements (known face at half the frame, readable receipts) but the story is an internal Microsoft app rebrand with weak tribal stakes and a cut-off caption, so it fails the story-demand checklist that drives cards like the Epic AI GTA6 banger.",
+  "design_points": [
+   "Nadella's face fills roughly half the photo area, matching the known-face pattern of top FB cards",
+   "Two receipts are present and readable (code filename and dated blog quote), which the rules favor over none",
+   "The headline is long, all-caps, and wordy, reducing one-glance scroll-stopping power",
+   "The caption starts mid-sentence and the story lacks direct gamer stakes or a villain-versus-fans hook"
+  ],
+  "one_change": "Reframe the take into a clearer gamers-versus-Microsoft anger hook with a shorter punchier headline and a more visceral receipt, rather than an internal app-rebuild story.",
+  "had_image": true,
+  "judged": "2026-12-26",
+  "ratio_at_judge": 0.23
+ },
+ "fb:656551117547269_122212692920913141": {
+  "subject": "meme",
+  "face_person": null,
+  "subject_fill": "65%",
+  "what_it_shows": "Steam library grid with a dark modal overlay reading \"You still haven't opened the last 38 games you bought on sale\" and two green buttons: \"Yes\" and \"Yes, but feel bad\"",
+  "verdict": "hit",
+  "why": "It is a relatable gamer meme about Steam sale backlogs that earned 3989 reactions and 428 shares, well above the 1K-reaction hit threshold, driven by tribal recognition rather than a famous face or hardware receipt. The caption avoids a question and the modal acts like a readable receipt, matching the banger pattern of one clear take in a single glance.",
+  "design_points": [
+   "The modal fills most of the frame so the joke reads in one second at phone size",
+   "White high-contrast text on the dark overlay keeps the punchline legible against the busy library background",
+   "The two green buttons deliver the gag and invite reactions and shares",
+   "Background game tiles give gamer context without distracting from the main message"
+  ],
+  "one_change": null,
+  "had_image": true,
+  "judged": "2026-12-26",
+  "ratio_at_judge": 10.58
+ },
+ "fb:656551117547269_122213041610913141": {
+  "subject": "scene",
+  "face_person": null,
+  "subject_fill": "unknown (no image available)",
+  "what_it_shows": "a family of ages 8 and up gathered and locked in watching something together, per the caption",
+  "verdict": "hit",
+  "why": "It posted 39,986 engagement versus a 430 median (92.99x) with 7.47M views, 37,002 reactions, 1,402 comments and 1,582 shares, clearing the hit bar on reactions and shares. The Christmas Day timing and whole-family caption created tribal, shared stakes that drove reactions and shares even though nostalgia/family content is normally deprioritized in the story-demand checklist.",
+  "design_points": [
+   "Posted 2026-12-25, a holiday when family audiences are online and receptive to togetherness content",
+   "Caption frames a shared family moment rather than business, price data, or pure nostalgia",
+   "Reactions dominate engagement (37,002 of 39,986), indicating a scroll-stopping relatable hook",
+   "No image available to verify subject fill, face size, receipt clip, or contrast against the bangers"
+  ],
+  "one_change": null,
+  "had_image": false,
+  "judged": "2026-12-26",
+  "ratio_at_judge": 92.99
+ },
+ "fb:656551117547269_122212679006913141": {
+  "subject": "scene",
+  "face_person": null,
+  "subject_fill": "45%",
+  "what_it_shows": "night driving view dominated by a giant dashboard touchscreen with a driver's hand on the wheel and the road ahead",
+  "verdict": "hit",
+  "why": "It landed a universal gripe about car touchscreens replacing knobs while warning drivers not to look at screens, and the image makes that irony literal with a screen that fills the lower frame. That visual plus the relatable complaint drove 33,728 reactions and 6,503 shares, about 97x the 430-reaction FB median.",
+  "design_points": [
+   "The oversized dashboard screen occupies the bottom half and reads in one glance, making the subject instant",
+   "Dark night setting with the glowing screen creates strong contrast that stops a scroll",
+   "The tweet caption sets up the contradiction before the image, so the photo delivers the punchline",
+   "The driver's hand on the wheel adds human scale and the while-driving stakes"
+  ],
+  "one_change": null,
+  "had_image": true,
+  "judged": "2026-12-26",
+  "ratio_at_judge": 96.82
+ },
+ "fb:656551117547269_122212846928913141": {
+  "subject": "key-art",
+  "face_person": null,
+  "subject_fill": "35%",
+  "what_it_shows": "an Epic Games Store refund tweet receipt beside a Palworld creature wearing a Santa hat, under a bold all-caps refund headline",
+  "verdict": "miss",
+  "why": "Engagement is 108, which is 0.25x the 14-day median of 430 and below the miss threshold of 0.4x, with only 92 reactions and 3 shares. It relies on a game creature instead of a known face at about half the frame and the refund receipt is small, so it lacks the tribal exec-versus-gamers stakes seen in the bangers.",
+  "design_points": [
+   "The highlighted refund sentence inside the tweet card is readable and supports the take.",
+   "The large all-caps headline with yellow emphasis gives strong scroll-stopping contrast.",
+   "The Pal creature fills only about a third of the photo area and the Santa hat reads as seasonal rather than urgent news.",
+   "Zack Shutt appears as a small bottom-circle face, not the main subject, so the card misses the known-face pattern."
+  ],
+  "one_change": "Replace the Pal key-art with a recognizable Epic face at about half the photo area and blow up the refund quote as the main receipt.",
+  "had_image": true,
+  "judged": "2026-12-26",
+  "ratio_at_judge": 0.25
+ },
+ "fb:656551117547269_122212839764913141": {
+  "subject": "scene",
+  "face_person": null,
+  "subject_fill": "unknown (no image available; logged as steam-screenshot, presumably full-frame)",
+  "what_it_shows": "A PC game screenshot on a reader-vote listicle about the worst graphics effect, with no face or receipt indicated in the logs",
+  "verdict": "flat",
+  "why": "It earned 376 engagement, 0.87x the 14-day FB median of 430, and 50,877 views at 0.82x median views, so it is flat rather than a hit. The design has no famous face, no highlighted receipt, and a reader-vote caption with weak story demand, unlike the bangers that pair a half-frame face with a strong take and a receipt.",
+  "design_points": [
+   "No recognizable face, while 4 of the 6 FB bangers are a famous face filling much of the frame",
+   "Steam screenshot as the subject with no number or receipt strip to anchor the take",
+   "Caption is a reader-vote listicle, which fails the story-demand checklist for tribal stakes or a saga chapter",
+   "Complies with the no-question caption rule but still lacks a scroll-stopping hook"
+  ],
+  "had_image": false,
+  "judged": "2026-12-26",
+  "ratio_at_judge": 0.87
+ },
+ "fb:656551117547269_122212794806913141": {
+  "subject": "scene",
+  "face_person": null,
+  "subject_fill": "60%",
+  "what_it_shows": "A Halo Scarab walker stomping through a GTA 6 city with a small Reddit receipt showing 7.2K upvotes and a big yellow headline that the laser works.",
+  "verdict": "miss",
+  "why": "It earned 51 engagement versus a 430 FB median, or 0.12x, which is a miss. The card relies on a game-clip vehicle scene and a fan-mod-not-out-yet take with no known face, no tribal stakes, and only a small receipt, so it lacks the face-plus-conflict formula that drives the bangers.",
+  "design_points": [
+   "The Scarab is large and visually readable, filling most of the frame.",
+   "The Reddit 7.2K receipt is present but small and competes with the headline rather than selling the story.",
+   "There is no recognizable face, which the bangers show performs better at about half the photo area.",
+   "The caption and footer note the mod is not out yet, removing urgency and direct stakes."
+  ],
+  "one_change": "Swap the game-clip-only subject for a known face or modder-versus-Rockstar tribal framing with a larger, higher receipt and an out-now or playable hook.",
+  "had_image": true,
+  "judged": "2026-12-26",
+  "ratio_at_judge": 0.12
  }
 }
