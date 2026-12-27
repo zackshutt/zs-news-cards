@@ -3248,7 +3248,7 @@
   },
   {
    "id": "1227-2157-3493",
-   "round": 1,
+   "round": 2,
    "status": "open",
    "created": "2026-12-27T21:57:53+00:00",
    "dials": "# Daily dials for Sun Dec 27, 2026 (from the 3:17am review, written ~3:55am)\n\nVoyager scoreboard on time (pull 10:22Z, perfdesk matched). Card baseline 59.7K views (FB photo posts 48h-10.5d, n=45). 28-day card $ median $7.68 (perfdesk, 36h+, n=146). Dec 26 cards are 6-22h old, so those calls are early. Dec 25 day cards are graded at 36-46h.\n\n## Yesterday in 3 lines\n- FB Sat Dec 26: 10 cards against a target of 10 (+4 videos, 3 of them clips). Cards $757.42 / 7.25M so far, the best card day we've had at this age (Dec 23 was $612). By earning day the page made $1,242.67, the best day since at least Sep 25, and photos alone made $1,039.55. That is the first day photos passed the $1,000 goal.\n- Five of the ten passed 15x: Nintendo's gift photos $204.78, PS5 box PSA $163.09, AI star tweet $134.02, 2023 vs 2026 budget meme $133.49, GTA 6 on a pregnancy test $85.69.\n- The two slate cards were 0.58x and 0.71x early, the lab 0.64x at 6h. X: 2 posts (1 image, 1 video), 5.4K impressions.\n\n## Lean into (max 5, each with the evidence)\n1. SONY CAUGHT BY PUBLIC WORDS. One brand post or quote as the receipt, one huge character or the console. Graded: PS6 can wait 41.3x / $203.27, Santa Snake 33.0x / $242.72, Domino's 7.4x / $79.20. Early: Nintendo 18.9x, PS5 box 16.7x. Added to fb-rules today. Look for the next company that does it to itself.\n2. EVERYDAY POSTS in Zack's voice: 5 of 6 graded past 3x (Outdoor Boys 128x, N64 meme 50x, car AC 29x, backlog 7.9x, PC gamers 3.8x, iCloud 0.06x), and",
@@ -3284,7 +3284,8 @@
       "subject_type": "hardware",
       "emotion": "triumph"
      },
-     "inspo": "Wccftech ran it at 4.1x with the old AMD chip as the hero"
+     "inspo": "Wccftech ran it at 4.1x with the old AMD chip as the hero",
+     "rebuttal": "The niche cap is for stories only owners of rare hardware care about. The stake here is the viewer's own PC: Microsoft's supported list starts at Intel 8th gen and AMD Ryzen 2000, so most PCs from 2017 and earlier are refused. The 2004 chip is the punchline, not the audience. It is not single source: Tom's Hardware (Dec 27), Wccftech (Dec 25), TechSpot and PCWorld covered the tool, and the code is public on GitHub. Bob Pony is the one who said in Feb 2024 the check could not be bypassed, and he is now the one demoing it, which is confirmation, not a contradiction. Crowd is measured: Wccftech's Facebook post is 4,478 engagements, 4.1x that page's median, 495 comments. I took your angle: headline now opens with Microsoft refusing 2017 PCs, the receipts are the real 'This PC can't run Windows 11' screen and the real CPU-Z screenshot, and the update-can-break-boot caveat goes in the first comment."
     },
     {
      "n": 2,
@@ -3317,7 +3318,8 @@
       "subject_type": "hardware",
       "emotion": "triumph"
      },
-     "inspo": "VideoCardz 5.39x: the device with the wrong software on its screen"
+     "inspo": "VideoCardz 5.39x: the device with the wrong software on its screen",
+     "rebuttal": "Conceded: the Portal costs $250 now, not $200, and it also cloud streams, so the headline is changed to 'only streams PlayStation games' and 'got it streaming Steam'. It no longer mixes in the older-firmware jailbreak. The receipt is the modder's own photo of a PlayStation Portal showing the Steam Winter Sale, which is readable at a glance with no text. PlayStation versus its own players is our strongest lane, and nothing is claimed as released. The caption says the hack isn't public."
     },
     {
      "n": 3,
@@ -3349,168 +3351,8 @@
       "subject_type": "logo",
       "emotion": "funny"
      },
-     "inspo": "no Facebook winner yet, 7.4K likes on X"
-    },
-    {
-     "n": 4,
-     "platform": "fb",
-     "slot": "2:30pm",
-     "headline": "Walmart wants $970 for an RTX 5070. Nvidia said $549",
-     "story": "A shopper photographed RTX 5070 cards on the shelf at a rural Vermont Walmart at $970 (r/pcmasterrace, 2,642 upvotes, Dec 26, 2026). Launch price was $549.",
-     "take": "In 2027 you'll be renting them.",
-     "crowd": "angry at paying nearly double",
-     "top_comments": [
-      "$970 for a 5070",
-      "In 2027 youll be renting them $100 a month"
-     ],
-     "sources": [
-      "https://www.reddit.com/r/pcmasterrace/comments/1yu4y4e/gpus_in_walmart_rural_vt/"
-     ],
-     "demand": 5,
-     "saga": "GPU prices",
-     "claude_case_for": "Real shelf photo, a store everybody knows and a number anybody can be mad at.",
-     "age_h": 22,
-     "lab_score": 4,
-     "lab_miss": [
-      "L4",
-      "L1"
-     ],
-     "tags": {
-      "archetype": "price-data",
-      "stakes": "money",
-      "topic": "nvidia",
-      "subject_type": "hardware",
-      "emotion": "outrage"
-     },
-     "inspo": "none"
-    },
-    {
-     "n": 5,
-     "platform": "fb",
-     "slot": "2:30pm",
-     "headline": "Gigabyte locked a setting on its own OLED. A gamer unlocked it by changing one byte",
-     "story": "A gamer changed one byte in the firmware of a Gigabyte MO27Q28G OLED monitor so he could turn off the dimming that kicks in during dark games. He used an AI model to find it. The dimming protects against burn-in and unofficial firmware can brick the monitor. First reported Dec 24, 2026.",
-     "take": "One byte. That's all it was.",
-     "crowd": "dimming on OLEDs is annoying, let owners turn it off",
-     "top_comments": [
-      "A gamer used AI to hack their Gigabyte OLED monitor so it stops dimming in dark games, by changing a single byte."
-     ],
-     "sources": [
-      "https://wccftech.com/gamer-uses-ai-to-develop-custom-firmware-for-gigabyte-oled-that-let-him-disable-static-control-dimming/",
-      "https://www.tomshw.it/hardware/gigabyte-mo27q28g-un-firmware-mod-disattiva-lattenuazione-automatica"
-     ],
-     "demand": 6,
-     "saga": "Outsiders beating a company's lock on your own hardware",
-     "claude_case_for": "Wccftech's post is at 13,139 engagements against a page median of 861 and still climbing. One byte is a perfect number.",
-     "age_h": 84,
-     "lab_score": 5,
-     "lab_miss": [
-      "L4"
-     ],
-     "tags": {
-      "archetype": "gamer-win",
-      "stakes": "hardware",
-      "topic": "pc-hardware",
-      "subject_type": "hardware",
-      "emotion": "triumph"
-     },
-     "inspo": "Wccftech 15x its median"
-    },
-    {
-     "n": 6,
-     "platform": "fb",
-     "slot": "2:30pm",
-     "headline": "Bethesda never did it. One modder rebuilt Fallout 4's graphics with ray tracing",
-     "story": "theSchizz92's early Fallout 4 RT project adds DX12, ray traced lighting, DLSS and HDR to Fallout 4 using the freshly decompiled game code (Wccftech, Dec 27, 2026). Shown at 125 FPS vs 69, but on an RTX 5090 and with DLSS on for one side only.",
-     "take": "Bethesda will sell you the same game again first.",
-     "crowd": "modders do Bethesda's job",
-     "top_comments": [],
-     "sources": [
-      "https://wccftech.com/fallout-4-decompiled-dx12-dlss-ray-tracing-hdr10/",
-      "https://github.com/theSchizz92/Fallout4-RT"
-     ],
-     "demand": 5,
-     "saga": "",
-     "claude_case_for": "Huge game, broke today, modder does what the studio didn't.",
-     "age_h": 9,
-     "lab_score": 4,
-     "lab_miss": [
-      "L4",
-      "L3"
-     ],
-     "tags": {
-      "archetype": "gamer-win",
-      "stakes": "games",
-      "topic": "bethesda",
-      "subject_type": "game-art",
-      "emotion": "triumph"
-     },
-     "inspo": "FF7 Rebirth path tracing mod ran 12.7x on Kotaku"
-    },
-    {
-     "n": 7,
-     "platform": "fb",
-     "slot": "2:30pm",
-     "headline": "Microsoft swears no AI made its new Bliss wallpaper",
-     "story": "Microsoft remixed the Windows XP Bliss wallpaper for Windows 11. Fans called it AI slop, and Windows design VP Diego Baca answered that it was 'just a few people who genuinely care about Windows' (Windows Latest, Dec 26, 2026).",
-     "take": "When you put AI in Notepad, nobody believes you.",
-     "crowd": "nobody believes Microsoft about AI anymore",
-     "top_comments": [
-      "probably AI slop"
-     ],
-     "sources": [
-      "https://www.windowslatest.com/2026/12/27/microsoft-defends-its-windows-xp-bliss-remix-saying-it-wasnt-made-with-ai-but-by-a-few-people-who-genuinely-care-about-windows/",
-      "https://www.neowin.net/news/microsoft-denies-making-new-windows-xp-bliss-wallpapers-with-ai/"
-     ],
-     "demand": 5,
-     "saga": "Windows and AI",
-     "claude_case_for": "The most recognizable picture in computing, and a company that has lied down with AI so long it has to deny it. Crowd line writes itself.",
-     "age_h": 36,
-     "lab_score": 5,
-     "lab_miss": [
-      "L4"
-     ],
-     "tags": {
-      "archetype": "company-vs-gamers",
-      "stakes": "trust",
-      "topic": "windows",
-      "subject_type": "screenshot",
-      "emotion": "funny"
-     },
-     "inspo": "5,734 likes on the new wallpaper post on X"
-    },
-    {
-     "n": 8,
-     "platform": "fb",
-     "slot": "2:30pm",
-     "headline": "498 of 500 downloads on EZTV were Windows malware",
-     "story": "Torrent site EZTV was hacked and its TV downloads replaced with ZIP files carrying Windows malware. TorrentFreak checked 500 and 498 were bad (reported Dec 26, 2026).",
-     "take": "If the episode is a ZIP file, close the tab.",
-     "crowd": "scared and warning each other",
-     "top_comments": [
-      "EZTV, a popular torrent site for TV shows, has been hacked."
-     ],
-     "sources": [
-      "https://x.com/Pirat_Nation/status/2136987672191152535"
-     ],
-     "demand": 4,
-     "saga": "",
-     "claude_case_for": "Wild number and a PSA.",
-     "age_h": 40,
-     "lab_score": 3,
-     "lab_miss": [
-      "L1",
-      "L2",
-      "L4"
-     ],
-     "tags": {
-      "archetype": "psa-fix",
-      "stakes": "security",
-      "topic": "security",
-      "subject_type": "logo",
-      "emotion": "fear"
-     },
-     "inspo": "none"
+     "inspo": "no Facebook winner yet, 7.4K likes on X",
+     "rebuttal": "Conceded as niche on Facebook, although the Nvidia engineer's quote has 7,401 likes on X and 1,575 on r/pcmasterrace. Reserve only."
     }
    ]
   }
