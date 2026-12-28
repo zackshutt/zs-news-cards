@@ -3358,7 +3358,7 @@
   },
   {
    "id": "1228-2200-d767",
-   "round": 1,
+   "round": 2,
    "status": "open",
    "created": "2026-12-28T22:00:08+00:00",
    "dials": "# Daily dials for Mon Dec 28, 2026 (from the 3:17am review, written ~3:50am)\n\nVoyager scoreboard on time (pull 10:22Z, perfdesk matched). Card baseline 58.4K views (FB photo posts 48h-10.5d, n=55). 28-day card $ median $8.27 (perfdesk, 36h+, n=155). Dec 27 cards are 5-22h old, so those calls are early. Dec 26 day cards are graded at 36-46h.\n\n## Yesterday in 3 lines\n- FB Sun Dec 27: 9 cards against a target of 10 (+7 videos, 3 of them clips). Cards $769.07 / 7.22M so far. By earning day the page made $1,355.88, the best day since at least Sep 25 for the second day running, photos $1,178.10.\n- One card did it: WinRust, the free Windows taskbar and File Explorer replacement, $718.36 / 6.76M at 21h (116x, 26K reactions, 1,993 shares). It is already our best-earning card in the history we keep (since Oct 14). The other eight made $50.71 together.\n- Dec 26 grew from $757.42 to $1,081.94, the best card day by post date. X: 5 posts (3 videos, 2 images), 15.7K impressions.\n\n## Lean into (max 5, each with the evidence)\n1. SOMEBODY OUTSIDE THE COMPANY BUILT THE BETTER VERSION, FREE, ON A PC YOU OWN. WinRust 116x early. Same shape as the Nvidia unlocks (9 for 9 graded; DOOM on a 1080 Ti 2.2x at 16h). The card gave one number anybody gets (87% less RAM) next to Nadella's face. Its top comment (1,006 likes) asks for a Windows without the RAM hogging and tracking. n=1 for Windows, so look for the next one: a lighter, free or open replacement for something Microsoft, Adobe or Google ships. S",
@@ -3393,7 +3393,8 @@
       "topic": "Adobe",
       "subject_type": "screenshot",
       "emotion": "schadenfreude"
-     }
+     },
+     "rebuttal": "The original release date is Sept 30 2026 and the card never says it's new. The hook is a person with a grudge, which doesn't expire, and XDA ran it again on Dec 26 2026. Checked live today: PhotoCraft has 86,523 GitHub stars and pushed code today, so it's not a dead project. The quote is his own, on Reddit, reported by PetaPixel: 'They charged me the cancellation fee on multiple occasions and I've hated them ever since.' It's a receipt on the card. The caption says it was built with AI and is an early version, so nobody is misled. WinRust, our last free replacement for a big company's software, had no known face either and is our best card in that lane. Everyone with a PC knows Photoshop and its fee."
     },
     {
      "n": 2,
@@ -3424,97 +3425,8 @@
       "topic": "Nvidia",
       "subject_type": "hardware",
       "emotion": "schadenfreude"
-     }
-    },
-    {
-     "n": 3,
-     "platform": "fb",
-     "slot": "2:30pm",
-     "headline": "Switch 2 publisher says it talked its partners out of Game-Key Cards",
-     "story": "PM Studios CEO Michael Yum told Nintendo Everything the company never considered Game-Key Cards because nobody liked them, and that he convinced a lot of partners who wanted them to ship the full game on the cartridge.",
-     "take": "Put the game on the cartridge. That's the whole idea.",
-     "crowd": "The game should be on the card you paid for",
-     "top_comments": [],
-     "sources": [
-      "https://nintendolife.com/news/2026/12/switch-2-game-publisher-pm-studios-says-its-convinced-a-lot-of-its-partners-to-avoid-game-key-cards"
-     ],
-     "demand": 5,
-     "saga": "you don't own your games",
-     "claude_case_for": "A publisher siding with buyers on the ownership fight, our strongest saga.",
-     "age_h": 18,
-     "lab_score": 4,
-     "lab_miss": [
-      "L1",
-      "L2"
-     ],
-     "inspo": "",
-     "tags": {
-      "archetype": "gamer-win",
-      "stakes": "direct",
-      "topic": "Nintendo Switch 2",
-      "subject_type": "hardware",
-      "emotion": "joy"
-     }
-    },
-    {
-     "n": 4,
-     "platform": "fb",
-     "slot": "11:30am",
-     "headline": "Gmail stops pulling in your other email accounts in January",
-     "story": "Google's support page (updated Dec 16 2026) says in January 2027 Gmail on the web ends Gmailify and POP fetching from third-party accounts. Send-as stays after customer feedback.",
-     "take": "Check yours before January.",
-     "crowd": "Google kills another feature people used for years",
-     "top_comments": [],
-     "sources": [
-      "https://support.google.com/mail/answer/17101213"
-     ],
-     "demand": 5,
-     "saga": "Google kills things",
-     "claude_case_for": "Household name taking a feature away days from now.",
-     "age_h": 70,
-     "lab_score": 4,
-     "lab_miss": [
-      "L2",
-      "L3"
-     ],
-     "inspo": "",
-     "tags": {
-      "archetype": "psa-fix",
-      "stakes": "direct",
-      "topic": "Google",
-      "subject_type": "screenshot",
-      "emotion": "anger"
-     }
-    },
-    {
-     "n": 5,
-     "platform": "fb",
-     "slot": "2:30pm",
-     "headline": "Hacked Switch 2 now downloads and runs your Steam games",
-     "story": "Steamgrator by developer Marcus Andre puts a Steam client on modded Switch 2 consoles using a ported Wine. Games run on the console itself, not streamed. Needs a jailbroken console.",
-     "take": "Nintendo's lawyers just sat up in bed.",
-     "crowd": "Steam runs on everything now",
-     "top_comments": [],
-     "sources": [
-      "https://www.techspot.com/news/115126-steamgrator-jailbroken-switch-2-play-windows-games-without.html"
-     ],
-     "demand": 6,
-     "saga": "Steam on everything",
-     "claude_case_for": "Famous console doing the wrong thing, visual in one second. The weakness is most readers can't use it, and we ran Steam on a Portal yesterday.",
-     "age_h": 50,
-     "lab_score": 4,
-     "lab_miss": [
-      "L4",
-      "L6"
-     ],
-     "inspo": "",
-     "tags": {
-      "archetype": "gamer-win",
-      "stakes": "indirect",
-      "topic": "Steam",
-      "subject_type": "hardware",
-      "emotion": "awe"
-     }
+     },
+     "rebuttal": "You're right that a wording change doesn't prove a cancellation, so the card doesn't claim one. It says ASUS announced next-generation graphics cards for January and then erased the words, which is exactly what happened: the Dec 14 text is quoted by VideoCardz that day, and the press release on ASUS's own site today says 'innovative graphics card' under the same Dec 14 date. VideoCardz, Tom's Hardware, TechSpot, HotHardware and TechPowerUp all confirmed the edit Dec 27-28 2026. The before and after is the receipt. GPU buyers waiting on the next generation are the core of this page, and VideoCardz's post ran 6x its median with 60 comments on 169 reactions, so people are arguing about it."
     }
    ]
   }
