@@ -1,0 +1,40 @@
+{
+ "id": "1228-2206-7f75",
+ "card": "2026-12-29-photocraft-adobe-fb.png",
+ "round": 1,
+ "mode": "enforce",
+ "at": "2026-12-28T22:07:30+00:00",
+ "checks": {
+  "story": [
+   4,
+   "Gamers vs Adobe (a hated company), direct money stakes (cancellation fees/subscription), a gamer-win/fix story, and none of the loser categories."
+  ],
+  "subject": [
+   1,
+   "It shows a Photoshop UI editing the Girl with a Pearl Earring, not the real PhotoCraft app as claimed, and the app UI is cluttered rather than a clean readable screenshot filling about half the frame."
+  ],
+  "receipt": [
+   2,
+   "Two readable receipt clips: the Reddit cancellation-fee quote and the Photoshop $22.99/mo vs PhotoCraft FREE price comparison."
+  ],
+  "headline": [
+   1,
+   "Starts with \"He hated\" instead of a famous name or quote; Adobe appears later, so the villain isn't in the first words."
+  ],
+  "punch": [
+   1,
+   "Busy, cluttered, and homemade next to the clean high-contrast bangers; quieter and less scroll-stopping at phone size."
+  ]
+ },
+ "score": 7.0,
+ "verdict": "maybe",
+ "one_line": "Strong tribal/money story but undermined by the wrong screenshot, weak headline opening, and cluttered design.",
+ "fixes": [
+  "swap the Photoshop/Pearl Earring image for a real PhotoCraft screenshot or a clear Adobe-vs-free-app visual",
+  "lead the headline with Adobe or the fee, e.g. \"Adobe's cancellation fee backfired: he built a free Photoshop clone\"",
+  "trim the bottom Zack quote and News badge so the receipt clips and headline have room to breathe at phone size"
+ ],
+ "closest_reference": "most like the PS5/PS6 CEO banger (company-vs-gamers villain with a priced receipt), but weaker because the subject is the wrong app and the headline buries the villain.",
+ "refs": 7,
+ "secs": 165.6
+}
