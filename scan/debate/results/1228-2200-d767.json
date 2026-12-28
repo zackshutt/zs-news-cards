@@ -1,0 +1,110 @@
+{
+ "id": "1228-2200-d767",
+ "rounds": {
+  "1": {
+   "1": {
+    "brain": {
+     "against": "It’s a stale Oct/Dec recirc about Adobe cancellation fees aimed at creative subscribers, not gamers/PC builders, with no gamer stake, readable receipt, known face, or tribal company-vs-gamers hook, so it risks a niche-cap flop in a morning slot.",
+     "other_risks": [
+      "Promoting an early-alpha, AI-coded Adobe clone invites copyright/piracy/plagiarism blowback and overstates \"use tonight\" readiness.",
+      "Key claims rely on recent single-outlet recirc and unverified GitHub-star claims; older coverage makes it feel recirculated rather than new."
+     ],
+     "kill": 6,
+     "better_angle": "If run, lead with Brandon Thomas or a direct quote and show a cancellation-fee receipt screenshot, framed as a free PC/creator tool—not Adobe business news—or replace it with an unreported gamer/PC-builder free replacement in the WinRust/Nvidia-unlock lane."
+    },
+    "qwen": {
+     "against": "The story is stale (original launch Sept 30, XDA mention Dec 26) and the 'villain' is a faceless corporation rather than a specific person, failing the 'known face' requirement that drove the WinRust hit.",
+     "other_risks": [
+      "The 'AI coding tools' angle invites immediate skepticism and 'it's just a wrapper' comments from the PC building crowd, diluting the tribal win.",
+      "PhotoCraft is labeled 'early alpha,' meaning the 'free replacement' claim is technically unproven for daily use, risking credibility if users try it and fail."
+     ],
+     "kill": 7,
+     "better_angle": ""
+    }
+   },
+   "2": {
+    "brain": {
+     "against": "The story rests on a single marketing-word swap that sources only confirm happened, while the crowd take that “next-gen isn’t coming at CES” is unsupported and likely to mislead gamers into treating a press-release edit as a canceled RTX 60/ASUS launch.",
+     "other_risks": [
+      "Low direct stakes for scrolling PC builders; press-release semantics rarely drive reactions/shares vs WinRust-style free replacements.",
+      "Niche ASUS/CES/RTX-60 rumor audience is capped at demand 4 and cannot take a morning/af slot even if demand scores 6."
+     ],
+     "kill": 5,
+     "better_angle": "Headline: “ASUS quietly deletes “next-generation” from its CES graphics wording”; take: a wording change isn’t proof of cancellation—show the before/after receipt and tell builders to wait for CES instead of declaring RTX 60 dead."
+    },
+    "qwen": {
+     "against": "The story is a corporate press-release audit with zero direct impact on the viewer's PC or wallet, making it a 'business/industry' flop that triggers the -1 penalty and likely caps demand at 4 due to low tribal stakes.",
+     "other_risks": [
+      "The 'villain' is faceless corporate comms, not a person or brand gamers actively hate, reducing the 'tribal' score.",
+      "The edit likely reflects standard PR caution rather than a scandal, so the 'winning kind' (villain quote/leak) is weak."
+     ],
+     "kill": 7,
+     "better_angle": ""
+    }
+   },
+   "3": {
+    "brain": {
+     "against": "It rests on a single CEO interview with no document, screenshot, or independent confirmation, and Game-Key Cards are a Switch 2/niche-industry business story capped at demand 4, so it is unlikely to stop scroll or earn on Facebook.",
+     "other_risks": [
+      "The claim could be PR spin or already recirculated, leaving Zack exposed if Nintendo or partners contradict it.",
+      "Headline leads with the publisher rather than a named person or quote, weakening the required opening and making it feel like industry news rather than a gamer win."
+     ],
+     "kill": 6,
+     "better_angle": "Lead with Michael Yum and a readable receipt: “Michael Yum: PM Studios is putting the full game on the cartridge, not a Game-Key Card,” paired with a cartridge photo and a consumer PSA to check the box before buying Switch 2 games."
+    },
+    "qwen": {
+     "against": "The story is a single-source PR statement from a third-party publisher (PM Studios) rather than a direct Nintendo policy change, making it feel like corporate gossip that lacks the binding 'receipt' or immediate hardware impact required to stop the scroll.",
+     "other_risks": [
+      "It is a niche audience story (Switch 2 owners only), which caps the demand score at 4 regardless of other strengths, making it financially unviable for a paid slot.",
+      "The 'villain' is abstract (Game-Key Cards) and the 'hero' is a minor executive, failing the 'known face' or 'direct stake' criteria for a general PC/gamer audience."
+     ],
+     "kill": 8,
+     "better_angle": ""
+    }
+   },
+   "4": {
+    "brain": {
+     "against": "It’s a single-source, future-dated Google support change with no gamer/PC-builder stake, and the headline overstates it by implying all third-party email fetching ends when send-as stays, so it will scroll past as off-brand help-desk news and risks a correction.",
+     "other_risks": [
+      "Only one source (Google support page), no independent confirmation or readable screenshot receipt",
+      "Low tribal/direct-stakes demand for a PC/gaming page; “check yours before January” is vague and not shareable"
+     ],
+     "kill": 6,
+     "better_angle": ""
+    },
+    "qwen": {
+     "against": "The story targets a generic utility feature (POP3/Gmailify) with no specific hardware, game, or financial stake for the gamer audience, making it a low-urgency 'business' update that fails the 'direct stakes' and 'tribal' demand criteria.",
+     "other_risks": [
+      "The 'crowd' reaction is likely apathy rather than anger, as POP3 is a legacy protocol used by a shrinking minority of power users, not the mass audience.",
+      "The headline lacks a villain quote or specific leak, relying on a support page update which is easily dismissed as 'just another Google change' without immediate consequence."
+     ],
+     "kill": 8,
+     "better_angle": ""
+    }
+   },
+   "5": {
+    "brain": {
+     "against": "It’s a single-source, jailbreak-only Switch 2 story most PC/gamer readers can’t actually use, and it rehashes yesterday’s Steam-on-Portal angle, so it will scroll-past rather than earn reactions or shares.",
+     "other_risks": [
+      "Promoting modded consoles/piracy-adjacent Nintendo IP invites legal and platform backlash",
+      "TechSpot-only sourcing with no independent receipt or demo clip makes it easy to debunk or treat as stale recirculation"
+     ],
+     "kill": 6,
+     "better_angle": "Lead with the console-war/handheld stakes: Switch 2 mods now run Steam games natively, positioning it against Steam Deck/PC handhelds, with a side-by-side receipt clip instead of a jailbreak how-to."
+    },
+    "qwen": {
+     "against": "The story is factually impossible because the Nintendo Switch 2 has not been released or jailbroken as of December 2026, making the premise a hallucination that will destroy the page's credibility.",
+     "other_risks": [
+      "Legal risk: Publishing false claims about a specific company's hardware security could invite defamation or cease-and-desist actions.",
+      "Audience trust: Gamers will immediately recognize the console name as fake, leading to ridicule in the comments rather than engagement."
+     ],
+     "kill": 10,
+     "better_angle": ""
+    }
+   }
+  }
+ },
+ "round": 1,
+ "at": "2026-12-28T22:04:18+00:00",
+ "secs": 221.6
+}
