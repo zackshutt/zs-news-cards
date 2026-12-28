@@ -102,9 +102,43 @@
      "better_angle": ""
     }
    }
+  },
+  "2": {
+   "1": {
+    "brain": {
+     "verdict": "kill",
+     "survive": 3,
+     "why": "Claude dodged the core staleness/recirc objection by saying the card won't claim it's new and citing GitHub activity, which doesn't make an Oct/Dec Adobe-fee story fresh for a morning PC/gaming slot.",
+     "case_against_one_line": "It's old Adobe-fee news recirculated for the wrong morning audience."
+    },
+    "qwen": {
+     "verdict": "kill",
+     "survive": 4,
+     "why": "Claude proves the project is active but fails to address the core objection that the story is stale and lacks a timely hook for a morning slot.",
+     "case_against_one_line": "Stale news cycle lacks timely hook for morning slot."
+    },
+    "survive_avg": 3.5,
+    "kills": 2
+   },
+   "2": {
+    "brain": {
+     "verdict": "kill",
+     "survive": 3,
+     "why": "Claude confirms the word swap happened but never answers the core objection: a single marketing edit is thin evidence, and framing it as a canceled RTX 60/next-gen CES launch risks misleading readers without ASUS confirmation.",
+     "case_against_one_line": "A press-release word swap doesn't prove a canceled launch and risks misleading GPU buyers."
+    },
+    "qwen": {
+     "verdict": "kill",
+     "survive": 4,
+     "why": "Claude confirms the objection by admitting the edit doesn't prove cancellation, leaving the story as low-impact corporate trivia.",
+     "case_against_one_line": "Zero direct viewer impact, low tribal stakes, speculative crowd take."
+    },
+    "survive_avg": 3.5,
+    "kills": 2
+   }
   }
  },
- "round": 1,
- "at": "2026-12-28T22:04:18+00:00",
- "secs": 221.6
+ "round": 2,
+ "at": "2026-12-28T22:06:19+00:00",
+ "secs": 49.9
 }
