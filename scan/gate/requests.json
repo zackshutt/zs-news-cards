@@ -5729,6 +5729,21 @@
    "status": "open",
    "mode": "enforce",
    "created": "2026-12-28T04:43:03+00:00"
+  },
+  {
+   "id": "1228-1240-d989",
+   "platform": "fb",
+   "card": "2026-12-28-claude-pc-check-a-fb.png",
+   "slug": "claude-pc-check-a",
+   "headline": "Claude's app secretly checked some users' PCs. The answer: \"This was a test\"",
+   "take": "Funny how the test ended right after somebody found it.",
+   "story": "Developers took Claude Desktop apart and found a hidden encrypted check that could read a PC's unique ID, antivirus status, user names and open ports, with no off switch. An Anthropic employee confirmed it Dec 27 (3M+ views): 'This was a test', now off. Broke in the last 24h, moving on r/technology and r/Anthropic; crowd is angry at the company. Hero is the real Claude app window.",
+   "bg_source": "",
+   "lane": "ai-company-pc",
+   "round": 1,
+   "status": "open",
+   "mode": "enforce",
+   "created": "2026-12-28T12:40:27+00:00"
   }
  ]
 }
