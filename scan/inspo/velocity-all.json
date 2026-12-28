@@ -1,218 +1,17 @@
 {
- "at": "2026-12-28T17:35:09+00:00",
- "health": [],
+ "at": "2026-12-28T18:35:34+00:00",
+ "health": [
+  "velocity-latest.json: stale, 129 min old",
+  "social-velocity.json: stale, 121 min old"
+ ],
  "stories": [
-  {
-   "story": "Modders have successfully unlocked disabled CUDA cores on NVIDIA RTX 40 GPUs.\n\nAn ASUS RTX 4080 was successfully modified, increasing its CUDA cores from 9,728 to 9,984. That’s 256 additional cores an",
-   "sources": [
-    "reddit",
-    "x"
-   ],
-   "outlets": 3,
-   "x_bar": 2.5,
-   "posts": [
-    {
-     "source": "x",
-     "page": "@Pirat_Nation",
-     "id": "x-2137563012965748749",
-     "text_head": "Modders have successfully unlocked disabled CUDA cores on NVIDIA RTX 40 GPUs.\n\nAn ASUS RTX 4080 was successfully modified, increasing its CUDA cores from 9,728 to 9,984. That’s 256 additional cores an",
-     "url": "https://x.com/Pirat_Nation/status/2137563012965748749",
-     "link": "",
-     "eng": 1023,
-     "comments": 49,
-     "age_h": 1.7,
-     "gain_4h": 2463,
-     "page_median": null,
-     "vel_x": null,
-     "followers": 385838,
-     "x_bar": 2.5
-    },
-    {
-     "source": "reddit",
-     "page": "r/pcmasterrace",
-     "id": "rd-1yvnkwu",
-     "text_head": "Modders successfully unlock disabled CUDA cores on NVIDIA GeForce RTX 40 GPUs",
-     "url": "https://www.reddit.com/r/pcmasterrace/comments/1yvnkwu/modders_successfully_unlock_disabled_cuda_cores/",
-     "link": "",
-     "eng": 840,
-     "comments": 56,
-     "age_h": 1.7,
-     "gain_4h": 2017,
-     "page_median": 472,
-     "vel_x": 4.3,
-     "x_bar": 2.0
-    },
-    {
-     "source": "x",
-     "page": "@VideoCardz",
-     "id": "x-2137561552521748583",
-     "text_head": "Modders successfully unlock disabled CUDA cores on NVIDIA GeForce RTX 40 GPUs \n\n🔗https://t.co/zPSnEaxPjr https://t.co/gNBqxub33k",
-     "url": "https://x.com/VideoCardz/status/2137561552521748583",
-     "link": "",
-     "eng": 529,
-     "comments": 8,
-     "age_h": 1.8,
-     "gain_4h": 1203,
-     "page_median": null,
-     "vel_x": null,
-     "followers": 84511,
-     "x_bar": 1.2
-    }
-   ]
-  },
-  {
-   "story": "Text cut off mid-sentence.",
-   "sources": [
-    "fb"
-   ],
-   "outlets": 1,
-   "x_bar": 5.5,
-   "posts": [
-    {
-     "source": "fb",
-     "page": "Wccftech",
-     "url": "https://www.facebook.com/wccftech#img-981359947_1193940653102794_4375706887229",
-     "text_head": "Fallout 4's recent decompilation has alr",
-     "eng": 6345,
-     "prev_eng": 3579,
-     "new_since_last_read": false,
-     "gain": 2766,
-     "gain_4h": 2761,
-     "page_median": 885,
-     "vel_x": 3.1,
-     "hit": true,
-     "id": "9959d5dc37",
-     "image_local": null,
-     "qwen_card_worthy": false,
-     "qwen_reason": "Incomplete text; cannot verify story or context.",
-     "tags": [
-      "pending"
-     ],
-     "story": "Text cut off mid-sentence.",
-     "sensitive": "none",
-     "x_bar": 5.5
-    }
-   ]
-  },
-  {
-   "story": "Medical group demands Rockstar remove violent healthcare missions from GTA 6.",
-   "sources": [
-    "fb"
-   ],
-   "outlets": 1,
-   "x_bar": 4.7,
-   "posts": [
-    {
-     "source": "fb",
-     "page": "IGN",
-     "url": "https://www.facebook.com/ign#img-981984419_1069952842790618_5656421529607",
-     "text_head": "The American College of Emergency Physic",
-     "eng": 2662,
-     "prev_eng": 316,
-     "new_since_last_read": false,
-     "gain": 2346,
-     "gain_4h": 2341,
-     "page_median": 447,
-     "vel_x": 5.2,
-     "hit": true,
-     "id": "1f2b1ff1b6",
-     "image_local": "file:///desk/fbimg/1f2b1ff1b6.jpg",
-     "qwen_card_worthy": true,
-     "qwen_reason": "GTA 6 controversy sparks debate on game content.",
-     "tags": [
-      "GTA 6",
-      "Rockstar Games",
-      "Controversy"
-     ],
-     "story": "Medical group demands Rockstar remove violent healthcare missions from GTA 6.",
-     "sensitive": "politics",
-     "x_bar": 4.7
-    }
-   ]
-  },
-  {
-   "story": "Claude Desktop quietly ran hidden system checks on users' PCs",
-   "sources": [
-    "reddit"
-   ],
-   "outlets": 1,
-   "x_bar": 4.1,
-   "posts": [
-    {
-     "source": "reddit",
-     "page": "r/technology",
-     "id": "rd-1yvhj2a",
-     "text_head": "Claude Desktop quietly ran hidden system checks on users' PCs",
-     "url": "https://www.reddit.com/r/technology/comments/1yvhj2a/claude_desktop_quietly_ran_hidden_system_checks/",
-     "link": "",
-     "eng": 7114,
-     "comments": 303,
-     "age_h": 7.0,
-     "gain_4h": 4059,
-     "page_median": 314,
-     "vel_x": 12.9,
-     "x_bar": 4.1
-    }
-   ]
-  },
-  {
-   "story": "Did anyone else have a similar progression?",
-   "sources": [
-    "reddit"
-   ],
-   "outlets": 1,
-   "x_bar": 3.1,
-   "posts": [
-    {
-     "source": "reddit",
-     "page": "r/pcmasterrace",
-     "id": "rd-1yvofxb",
-     "text_head": "Did anyone else have a similar progression?",
-     "url": "https://www.reddit.com/r/pcmasterrace/comments/1yvofxb/did_anyone_else_have_a_similar_progression/",
-     "link": "",
-     "eng": 853,
-     "comments": 415,
-     "age_h": 1.1,
-     "gain_4h": 3148,
-     "page_median": 472,
-     "vel_x": 6.7,
-     "x_bar": 3.1
-    }
-   ]
-  },
-  {
-   "story": "Alien Isolation is free on Epic Games Store for the next 24 hours. Another mystery title tomorrow https://t.co/DYD3jjNGTS \n\n(Steam) also $10.40 on Gamebillet https://t.co/qcPxQLQ8bH #ad https://t.co/h",
-   "sources": [
-    "x"
-   ],
-   "outlets": 1,
-   "x_bar": 2.6,
-   "posts": [
-    {
-     "source": "x",
-     "page": "@Wario64",
-     "id": "x-2137579338300375072",
-     "text_head": "Alien Isolation is free on Epic Games Store for the next 24 hours. Another mystery title tomorrow https://t.co/DYD3jjNGTS \n\n(Steam) also $10.40 on Gamebillet https://t.co/qcPxQLQ8bH #ad https://t.co/h",
-     "url": "https://x.com/Wario64/status/2137579338300375072",
-     "link": "",
-     "eng": 648,
-     "comments": 17,
-     "age_h": 1,
-     "gain_4h": 2592,
-     "page_median": null,
-     "vel_x": null,
-     "followers": 1687569,
-     "x_bar": 2.6
-    }
-   ]
-  },
   {
    "story": "The iPhone 20 Pro and iPhone 20 Pro Max will reportedly be slightly wider and feature larger batteries 🔋 Apple is also rumored to be testing larger 6.4-inch and 7-inch displays for the upcoming models",
    "sources": [
     "public"
    ],
    "outlets": 1,
-   "x_bar": 2.3,
+   "x_bar": 2.2,
    "posts": [
     {
      "source": "public",
@@ -221,71 +20,21 @@
      "url": "https://www.facebook.com/photo/?fbid=1748126160307310&set=a.771820467937889",
      "text_head": "The iPhone 20 Pro and iPhone 20 Pro Max will reportedly be slightly wider and feature larger batteries 🔋 Apple is also rumored to be testing larger 6.4-inch and 7-inch displays for the upcoming models",
      "text": "The iPhone 20 Pro and iPhone 20 Pro Max will reportedly be slightly wider and feature larger batteries 🔋 Apple is also rumored to be testing larger 6.4-inch and 7-inch displays for the upcoming models, expected to launch in September 2027 Source: Fixed Focus Digital",
-     "image": "https://scontent-lga3-2.xx.fbcdn.net/v/t39.99422-6/938611326_1167045816122927_498486781961437358_n.png?stp=dst-jpg_tt6&cstp=mx1638x2048&ctp=s1638x2048&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=8Ydr-2c2sHwQ7kNvwEVkzZW&_nc_oc=Adq_M6K3ukgACi59DCzt6EVjrNlrv3zHqy1PbTJGkWjtXEmzp1i_fZB7DYqKpTPTH5o&_nc_zt=14&_nc_ht=scontent-lga3-2.xx&_nc_gid=0x8Ne0rssJjqws0Keq9yJA&_nc_ss=78389&oh=00_AQZFYIVOjRm7E7txCgDBMZt4WOY-6ol0hFJV9z8VPWCVNg&oe=6B386D4F",
+     "image": "https://scontent-lga3-2.xx.fbcdn.net/v/t39.99422-6/938611326_1167045816122927_498486781961437358_n.png?stp=dst-jpg_tt6&cstp=mx1638x2048&ctp=s1638x2048&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=8Ydr-2c2sHwQ7kNvwEs1fz-&_nc_oc=AdpE8_Pt2-6zQOwYtDNeAgcXBKO_iHT5nAnr2gJEfGw_a942H-h-ucAI6hrskXA1WvY&_nc_zt=14&_nc_ht=scontent-lga3-2.xx&_nc_gid=l0uguYC5oI_ii41ApV5hWQ&_nc_ss=78389&oh=00_AQZd4eRGBeGcxYsiPmZBa6MLaW81S6SEPMWu_Iql_iI7sg&oe=6B386D4F",
      "top_comments": [],
-     "reactions": 6789,
-     "comments": 313,
-     "shares": 263,
-     "eng": 7365,
+     "reactions": 6844,
+     "comments": 315,
+     "shares": 266,
+     "eng": 7425,
      "posted_at": "2026-12-28T04:54:54.000Z",
-     "age_h": 12.7,
-     "gain_4h": 2320,
-     "gain_1h": 73,
+     "age_h": 13.7,
+     "gain_4h": 2168,
+     "gain_1h": 60,
      "fast": false,
      "new_hit": false,
      "page_median": null,
      "vel_x": null,
-     "x_bar": 2.3
-    }
-   ]
-  },
-  {
-   "story": "Don't Forget to bring Lucia with you when you're out hunting you can halve the trips back to the car and maintain your relationship.",
-   "sources": [
-    "reddit"
-   ],
-   "outlets": 1,
-   "x_bar": 2.1,
-   "posts": [
-    {
-     "source": "reddit",
-     "page": "r/GTA6",
-     "id": "rd-1yvnevh",
-     "text_head": "Don't Forget to bring Lucia with you when you're out hunting you can halve the trips back to the car and maintain your relationship.",
-     "url": "https://www.reddit.com/r/GTA6/comments/1yvnevh/dont_forget_to_bring_lucia_with_you_when_youre/",
-     "link": "",
-     "eng": 922,
-     "comments": 89,
-     "age_h": 1.8,
-     "gain_4h": 2061,
-     "page_median": 271,
-     "vel_x": 7.6,
-     "x_bar": 2.1
-    }
-   ]
-  },
-  {
-   "story": "I found an old friend on steam I hadn’t spoken to in a long time and they gifted me this",
-   "sources": [
-    "reddit"
-   ],
-   "outlets": 1,
-   "x_bar": 1.9,
-   "posts": [
-    {
-     "source": "reddit",
-     "page": "r/Steam",
-     "id": "rd-1yvjslo",
-     "text_head": "I found an old friend on steam I hadn’t spoken to in a long time and they gifted me this",
-     "url": "https://www.reddit.com/r/Steam/comments/1yvjslo/i_found_an_old_friend_on_steam_i_hadnt_spoken_to/",
-     "link": "",
-     "eng": 2202,
-     "comments": 59,
-     "age_h": 4.7,
-     "gain_4h": 1864,
-     "page_median": 1,
-     "vel_x": 1864.0,
-     "x_bar": 1.9
+     "x_bar": 2.2
     }
    ]
   },
@@ -295,7 +44,7 @@
     "public"
    ],
    "outlets": 1,
-   "x_bar": 1.9,
+   "x_bar": 1.8,
    "posts": [
     {
      "source": "public",
@@ -304,250 +53,124 @@
      "url": "https://www.facebook.com/itsfoss/posts/pfbid05ySqLo7fRz2QDxoFx8mcHGyufRxQWz3FhgkvrqPp8nMjQMea586VhrHGF7XjpuB3l",
      "text_head": "Happy 57th birthday to Linus Torvalds, the legend who gave us Linux and Git! 🐧🎉 Wishing you a long, healthy, and happy life. Thank you for everything! 💚",
      "text": "Happy 57th birthday to Linus Torvalds, the legend who gave us Linux and Git! 🐧🎉 Wishing you a long, healthy, and happy life. Thank you for everything! 💚",
-     "image": "https://scontent-hou1-1.xx.fbcdn.net/v/t51.82787-15/982581978_18505270024110468_2838473896788562759_n.jpg?stp=dst-jpg_s1080x2048_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=ZhJvJHIDrMQQ7kNvwHxj-T8&_nc_oc=AdrLSBJTONaF8v0DrZFnNM3BpCoBZVI83pO5y8MM3XgCrrwQqlj2FoWJJV0bg1h43n8&_nc_zt=23&_nc_ht=scontent-hou1-1.xx&_nc_gid=rK1AOvAsUO-G3N3SCYrLgA&_nc_ss=70389&oh=00_AQbZDUzJovctNXF7u8g2ySNlRdqCpD0du4lQQNUzQ3toWA&oe=6B3862AA",
+     "image": "https://scontent-lga3-3.xx.fbcdn.net/v/t51.82787-15/982581978_18505270024110468_2838473896788562759_n.jpg?stp=dst-jpg_s1080x2048_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=ZhJvJHIDrMQQ7kNvwGcsVjL&_nc_oc=AdqSpM7pFVXJY8QvyWhZ6hTB6mJ-RK9IY741n3szUYPqYMWVN1xJqdMMalhsKJzSCTU&_nc_zt=23&_nc_ht=scontent-lga3-3.xx&_nc_gid=foStgGE95LVcRj6GlsBsQg&_nc_ss=70389&oh=00_AQa7k3hWxxE3nFAv3JdEbnWZ42ZmFaCLGzszhQujNevgQA&oe=6B3862AA",
      "top_comments": [
       "What started as a fun experiment has become THE definitive kernel above ALL others.\nWhat a feather to have in one's cap...\nI take my hat off to you sir...\nHappy Birthday!"
      ],
-     "reactions": 3779,
-     "comments": 165,
-     "shares": 503,
-     "eng": 4447,
+     "reactions": 3998,
+     "comments": 168,
+     "shares": 530,
+     "eng": 4696,
      "posted_at": "2026-12-28T08:18:10.000Z",
-     "age_h": 9.3,
-     "gain_4h": 1913,
-     "gain_1h": 288,
+     "age_h": 10.3,
+     "gain_4h": 1824,
+     "gain_1h": 249,
      "fast": false,
      "new_hit": false,
      "page_median": null,
      "vel_x": null,
-     "x_bar": 1.9
-    }
-   ]
-  },
-  {
-   "story": "Luxury yachts face a surge in cyber attacks, including hacked CCTV used for blackmail — navigation and onboard system hacks can prove dangerous",
-   "sources": [
-    "reddit"
-   ],
-   "outlets": 1,
-   "x_bar": 1.8,
-   "posts": [
-    {
-     "source": "reddit",
-     "page": "r/technology",
-     "id": "rd-1yvjphk",
-     "text_head": "Luxury yachts face a surge in cyber attacks, including hacked CCTV used for blackmail — navigation and onboard system hacks can prove dangerous",
-     "url": "https://www.reddit.com/r/technology/comments/1yvjphk/luxury_yachts_face_a_surge_in_cyber_attacks/",
-     "link": "",
-     "eng": 2164,
-     "comments": 138,
-     "age_h": 4.8,
-     "gain_4h": 1800,
-     "page_median": 314,
-     "vel_x": 5.7,
      "x_bar": 1.8
     }
    ]
   },
   {
-   "story": "Bro just let me play",
+   "story": "Fallout 4's recent decompilation has already spawned an RT project that adds native DX12 draw calls, ray tracing, DLSS, HDR10, and more, improving both performance and visuals.",
    "sources": [
-    "reddit"
-   ],
-   "outlets": 1,
-   "x_bar": 1.7,
-   "posts": [
-    {
-     "source": "reddit",
-     "page": "r/pcmasterrace",
-     "id": "rd-1yvlbik",
-     "text_head": "Bro just let me play",
-     "url": "https://www.reddit.com/r/pcmasterrace/comments/1yvlbik/bro_just_let_me_play/",
-     "link": "",
-     "eng": 1471,
-     "comments": 32,
-     "age_h": 3.4,
-     "gain_4h": 1738,
-     "page_median": 472,
-     "vel_x": 3.7,
-     "x_bar": 1.7
-    }
-   ]
-  },
-  {
-   "story": "Huge progress on the Goku mod for GTA 6",
-   "sources": [
-    "reddit"
-   ],
-   "outlets": 1,
-   "x_bar": 1.7,
-   "posts": [
-    {
-     "source": "reddit",
-     "page": "r/pcmasterrace",
-     "id": "rd-1yvcgjl",
-     "text_head": "Huge progress on the Goku mod for GTA 6",
-     "url": "https://www.reddit.com/r/pcmasterrace/comments/1yvcgjl/huge_progress_on_the_goku_mod_for_gta_6/",
-     "link": "",
-     "eng": 4943,
-     "comments": 447,
-     "age_h": 11.9,
-     "gain_4h": 1658,
-     "page_median": 472,
-     "vel_x": 3.5,
-     "x_bar": 1.7
-    }
-   ]
-  },
-  {
-   "story": "My Coworker giftet me for birthday a Buckme cardholder for my creditcard :)",
-   "sources": [
-    "reddit"
+    "public"
    ],
    "outlets": 1,
    "x_bar": 1.5,
    "posts": [
     {
-     "source": "reddit",
-     "page": "r/gaming",
-     "id": "rd-1yvm7ib",
-     "text_head": "My Coworker giftet me for birthday a Buckme cardholder for my creditcard :)",
-     "url": "https://www.reddit.com/r/gaming/comments/1yvm7ib/my_coworker_giftet_me_for_birthday_a_buckme/",
-     "link": "",
-     "eng": 999,
-     "comments": 199,
-     "age_h": 2.7,
-     "gain_4h": 1496,
-     "page_median": 80,
-     "vel_x": 18.7,
-     "x_bar": 1.5
-    }
-   ]
-  },
-  {
-   "story": "Capcom used 160 hours of motion capture footage to ensure Onimusha: Way of the Sword's combat really felt like \"having swords clash.\" https://t.co/hbQ38qtBMw https://t.co/02JE3eHytu",
-   "sources": [
-    "x"
-   ],
-   "outlets": 1,
-   "x_bar": 1.5,
-   "posts": [
-    {
-     "source": "x",
-     "page": "@IGN",
-     "id": "x-2137572039766548508",
-     "text_head": "Capcom used 160 hours of motion capture footage to ensure Onimusha: Way of the Sword's combat really felt like \"having swords clash.\" https://t.co/hbQ38qtBMw https://t.co/02JE3eHytu",
-     "url": "https://x.com/IGN/status/2137572039766548508",
-     "link": "",
-     "eng": 402,
-     "comments": 15,
-     "age_h": 1.1,
-     "gain_4h": 1512,
+     "source": "public",
+     "page": "Wccftech",
+     "id": "fp-1776154744511443",
+     "url": "https://www.facebook.com/wccftech/posts/pfbid02yNfPfzyGdZnpvK1S6tbVJnUdb9WHaRYTiwruu1tnBpXHw2JdzZrqx4mrm3kM9Rhhl",
+     "text_head": "Fallout 4's recent decompilation has already spawned an RT project that adds native DX12 draw calls, ray tracing, DLSS, HDR10, and more, improving both performance and visuals.",
+     "text": "Fallout 4's recent decompilation has already spawned an RT project that adds native DX12 draw calls, ray tracing, DLSS, HDR10, and more, improving both performance and visuals.",
+     "image": "https://scontent-mia5-1.xx.fbcdn.net/v/t39.30808-6/981657733_1776154087844842_8032039585667270949_n.jpg?_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=zkBVAQXkaIAQ7kNvwHDb3VX&_nc_oc=AdoeAfEyDqjkdXdiGqo88iKjKlvzI4sqTNzvDT1D3xngJgNAGkoBhojsLT8QmjoYTaY&_nc_zt=23&_nc_ht=scontent-mia5-1.xx&_nc_gid=1Oz0BNJUqP807TG1H-RBpg&_nc_ss=70389&oh=00_AQYwh5r_Z9NNdA33jiSkFeP2b-dFdpm6hpIF3_pIl92NTA&oe=6B386530",
+     "top_comments": [],
+     "reactions": 6071,
+     "comments": 924,
+     "shares": 255,
+     "eng": 7250,
+     "posted_at": "2026-12-27T22:59:55.000Z",
+     "age_h": 19.6,
+     "gain_4h": 1480,
+     "gain_1h": 336,
+     "fast": false,
+     "new_hit": false,
      "page_median": null,
      "vel_x": null,
-     "followers": 10366424,
      "x_bar": 1.5
     }
    ]
   },
   {
-   "story": "StableRonaldo is spending the final 72 hours of 2026 isolated in an all-white room with zero human interaction\n\nHe’ll have no phone, no entertainment and no way of knowing how much time has passed htt",
+   "story": "TimTheTatman has admitted that streamers have played a part in ruining gaming by constantly complaining about the games they play, including himself 😳 During a recent Fortnite stream with NICKMERCS an",
    "sources": [
-    "x"
-   ],
-   "outlets": 1,
-   "x_bar": 1.5,
-   "posts": [
-    {
-     "source": "x",
-     "page": "@Dexerto",
-     "id": "x-2137579349033299984",
-     "text_head": "StableRonaldo is spending the final 72 hours of 2026 isolated in an all-white room with zero human interaction\n\nHe’ll have no phone, no entertainment and no way of knowing how much time has passed htt",
-     "url": "https://x.com/Dexerto/status/2137579349033299984",
-     "link": "",
-     "eng": 366,
-     "comments": 46,
-     "age_h": 1,
-     "gain_4h": 1464,
-     "page_median": null,
-     "vel_x": null,
-     "followers": 1458373,
-     "x_bar": 1.5
-    }
-   ]
-  },
-  {
-   "story": "Devil May Cry 3 came out in 2005, and its Cutscene Direction remains some of the Absolute Best in video game history, if not the very best.",
-   "sources": [
-    "reddit"
+    "public"
    ],
    "outlets": 1,
    "x_bar": 1.4,
    "posts": [
     {
-     "source": "reddit",
-     "page": "r/gaming",
-     "id": "rd-1yvizv2",
-     "text_head": "Devil May Cry 3 came out in 2005, and its Cutscene Direction remains some of the Absolute Best in video game history, if not the very best.",
-     "url": "https://www.reddit.com/r/gaming/comments/1yvizv2/devil_may_cry_3_came_out_in_2005_and_its_cutscene/",
-     "link": "",
-     "eng": 1905,
-     "comments": 161,
-     "age_h": 5.5,
-     "gain_4h": 1382,
-     "page_median": 80,
-     "vel_x": 17.3,
+     "source": "public",
+     "page": "GameHero",
+     "id": "fp-1884127536614271",
+     "url": "https://www.facebook.com/TopWarzoneMoments/posts/pfbid036HuAfNE9cy1cUfEkLKYidcsj2B4FSitEUm75CD3G9fCtG1aCViK8Uzf9S6VUx295l",
+     "text_head": "TimTheTatman has admitted that streamers have played a part in ruining gaming by constantly complaining about the games they play, including himself 😳 During a recent Fortnite stream with NICKMERCS an",
+     "text": "TimTheTatman has admitted that streamers have played a part in ruining gaming by constantly complaining about the games they play, including himself 😳 During a recent Fortnite stream with NICKMERCS and Cloakzy, the conversation turned to whether developers were better off before they started listening to feedback from players and content creators. When Cloakzy suggested that streamers had killed gaming, Tim surprisingly agreed there was some truth to it. “There's some truth to that as a streamer myself, to be honest,” he said. Tim explained that everyone complains about video games, but the di",
+     "image": "https://scontent.fsac1-2.fna.fbcdn.net/v/t39.30808-6/990410817_1884012659959092_7575166453809350917_n.jpg?stp=dst-jpg_s1080x2048_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=4pX-Q4w8z8UQ7kNvwGEZo8X&_nc_oc=Adq6xjOHLtXFUyUBO93Gg-yl0SgTlSOIU5h7SR_n7siP04XzT6EKl_slNgMUJzRc9sQ&_nc_zt=23&_nc_ht=scontent.fsac1-2.fna&_nc_gid=zzahHe1gj3VO43kpDP_GdA&_nc_ss=78389&oh=00_AQZQcXnq6exRhaVMBPe1EIbxY4m5XepFxdBx68kP6Mzc8Q&oe=6B388287",
+     "top_comments": [
+      "I mean all he does is complain and get carried. Seems pretty counter intuitive"
+     ],
+     "reactions": 434,
+     "comments": 125,
+     "shares": 19,
+     "eng": 578,
+     "posted_at": "2026-12-28T17:00:10.000Z",
+     "age_h": 1.6,
+     "gain_4h": 1445,
+     "gain_1h": 405,
+     "fast": true,
+     "new_hit": true,
+     "page_median": null,
+     "vel_x": null,
      "x_bar": 1.4
     }
    ]
   },
   {
-   "story": "Cal Hampton Actor Bobby Moynihan Was Told To Delete Mocap Selfie By Rockstar: ‘I Took One Picture, One Time’",
+   "story": "Seagate has apologized to a customer after destroying his rare Cyberpunk 2077 limited-edition FireCuda 520 SSD. The company initially failed to offer a replacement, but after the customer's complaint ",
    "sources": [
-    "reddit"
+    "public"
    ],
    "outlets": 1,
-   "x_bar": 1.2,
+   "x_bar": 0.6,
    "posts": [
     {
-     "source": "reddit",
-     "page": "r/Games",
-     "id": "rd-1yvmusd",
-     "text_head": "Cal Hampton Actor Bobby Moynihan Was Told To Delete Mocap Selfie By Rockstar: ‘I Took One Picture, One Time’",
-     "url": "https://www.reddit.com/r/Games/comments/1yvmusd/cal_hampton_actor_bobby_moynihan_was_told_to/",
-     "link": "",
-     "eng": 648,
-     "comments": 113,
-     "age_h": 2.2,
-     "gain_4h": 1179,
-     "page_median": 8,
-     "vel_x": 147.4,
-     "x_bar": 1.2
-    }
-   ]
-  },
-  {
-   "story": "“We prefer to keep ownership over it”: Divinity, 007 First Light, and Control devs on the power of custom game engines",
-   "sources": [
-    "reddit"
-   ],
-   "outlets": 1,
-   "x_bar": 1.1,
-   "posts": [
-    {
-     "source": "reddit",
-     "page": "r/gaming",
-     "id": "rd-1yvp3k0",
-     "text_head": "“We prefer to keep ownership over it”: Divinity, 007 First Light, and Control devs on the power of custom game engines",
-     "url": "https://www.reddit.com/r/gaming/comments/1yvp3k0/we_prefer_to_keep_ownership_over_it_divinity_007/",
-     "link": "",
-     "eng": 278,
-     "comments": 20,
-     "age_h": 1,
-     "gain_4h": 1112,
-     "page_median": 80,
-     "vel_x": 13.9,
-     "x_bar": 1.1
+     "source": "public",
+     "page": "Wccftech",
+     "id": "fp-1776728707787380",
+     "url": "https://www.facebook.com/wccftech/posts/pfbid02js5c3rkKaZyUkiaQrEctbi3XyLcVD7WCeyanaphu2oFVmom9NcukpHXdjTx1K1qol",
+     "text_head": "Seagate has apologized to a customer after destroying his rare Cyberpunk 2077 limited-edition FireCuda 520 SSD. The company initially failed to offer a replacement, but after the customer's complaint ",
+     "text": "Seagate has apologized to a customer after destroying his rare Cyberpunk 2077 limited-edition FireCuda 520 SSD. The company initially failed to offer a replacement, but after the customer's complaint went viral, Seagate confirmed that it is arranging to ship a replacement drive.",
+     "image": "https://scontent-phl2-1.xx.fbcdn.net/v/t39.30808-6/981384446_1776728577787393_7106895197928831649_n.jpg?_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=4WDC_ggRk9QQ7kNvwHd8Y2r&_nc_oc=AdrZDmgtviMzrNTDp00hu36sD2uHJapt4SQW3XLcWKRsggF0DKUBZFuetMKtCzezJ5g&_nc_zt=23&_nc_ht=scontent-phl2-1.xx&_nc_gid=eqfOxTfHZUOKX4ULZwlxfA&_nc_ss=78389&oh=00_AQbU3xQLtBgZEbwIhng5trau8uRpEYwUuFNlFooFYMqzIg&oe=6B3891B2",
+     "top_comments": [],
+     "reactions": 768,
+     "comments": 193,
+     "shares": 30,
+     "eng": 991,
+     "posted_at": "2026-12-28T11:37:11.000Z",
+     "age_h": 6.9,
+     "gain_4h": 574,
+     "gain_1h": 508,
+     "fast": true,
+     "new_hit": true,
+     "page_median": null,
+     "vel_x": null,
+     "x_bar": 0.6
     }
    ]
   }
