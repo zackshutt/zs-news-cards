@@ -8,6 +8,7 @@
 import datetime, json, os, statistics, sys
 sys.path.insert(0, '/desk')
 import deskworker as d
+d.REPO = '/desk/repo-velocity'
 
 feed = json.load(open('/desk/fbfeed.json'))
 for p in feed['posts']:

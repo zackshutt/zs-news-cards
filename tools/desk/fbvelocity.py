@@ -254,6 +254,7 @@ def test(prev_file, cur_file, feed_file=None, tags_file=None):
 def main():
     sys.path.insert(0, '/desk')
     import deskworker as d
+    d.REPO = '/desk/repo-velocity'
     run = json.load(open('/desk/fbpages.json'))
     d.sync_repo()
     latest = json.load(open(os.path.join(d.REPO, 'scan/inspo/pages-latest.json')))

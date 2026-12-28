@@ -9,6 +9,7 @@ import base64, datetime, json, os, re, sys, urllib.request
 from concurrent.futures import ThreadPoolExecutor
 sys.path.insert(0, '/desk')
 import deskworker as d
+d.REPO = '/desk/repo-velocity'
 
 QWEN = os.environ.get('QWEN_URL', 'http://10.0.10.186:8001/v1/chat/completions')
 PAR = 16
