@@ -1,5 +1,7 @@
 # Facebook card rules (Dec 4, 2026)
 
+**Watermark (Zack, Dec 27, 2026):** his photo or signature always carries the full name "Zack Shutt", never just "Zack". newscard.py and qcard.py specs: always set "script_name": "Zack Shutt" (in newscard.py also change the script span font-size from 62px to 50px, in qcard.py from 64px to 50px portrait / 44px square, if the copy you extracted still has the old sizes). Hand-built cards: write the full name too, 50px script under a 148px photo, 36px under a 104px photo. Check at full size that it is not cut off and does not cover the bubble text.
+
 **Read first (Dec 6, 2026):** zackshutt/voyager `library/INPUTS.md` section 3 (cards): the writing pack, the crowd side and lines on Zack's own recent posts (`library/comments/latest.md`), and `python3 library/search.py <topic> --comments` before writing a take or caption. The Sparks mine these every 2 hours.
 
 From a study of every Zack Shutt FB post since Oct 14, 2026 (Voyager tagged each image and story; tags compared with real results). BINDING for the scan, the card prep and the 9pm lab. Where an older doc disagrees (including the Dec 1 recalibration on receipts and subject size), this wins. Re-check monthly.

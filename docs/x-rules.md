@@ -1,5 +1,7 @@
 # How we post on X (playbook, Dec 3, 2026)
 
+**Watermark (Zack, Dec 27, 2026):** his photo or signature always carries the full name "Zack Shutt", never just "Zack". newscard.py and qcard.py specs: always set "script_name": "Zack Shutt" (in newscard.py also change the script span font-size from 62px to 50px, in qcard.py from 64px to 50px portrait / 44px square, if the copy you extracted still has the old sizes). Hand-built cards: write the full name too, 50px script under a 148px photo, 36px under a 104px photo. Check at full size that it is not cut off and does not cover the bubble text.
+
 > **X RULES v2 (Dec 26 2026) comes first and wins over everything below it.** Zack asked for a "full recalibration of our Twitter strategy based on what's worked in last 60 days". The Dec 15 "text takes are the default, no image posts" rule is retired.
 
 ## X RULES v2 (Dec 26 2026, from all 340 posts Oct 27 to Dec 25)
