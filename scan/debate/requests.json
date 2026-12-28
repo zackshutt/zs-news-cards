@@ -3355,6 +3355,168 @@
      "rebuttal": "Conceded as niche on Facebook, although the Nvidia engineer's quote has 7,401 likes on X and 1,575 on r/pcmasterrace. Reserve only."
     }
    ]
+  },
+  {
+   "id": "1228-2200-d767",
+   "round": 1,
+   "status": "open",
+   "created": "2026-12-28T22:00:08+00:00",
+   "dials": "# Daily dials for Mon Dec 28, 2026 (from the 3:17am review, written ~3:50am)\n\nVoyager scoreboard on time (pull 10:22Z, perfdesk matched). Card baseline 58.4K views (FB photo posts 48h-10.5d, n=55). 28-day card $ median $8.27 (perfdesk, 36h+, n=155). Dec 27 cards are 5-22h old, so those calls are early. Dec 26 day cards are graded at 36-46h.\n\n## Yesterday in 3 lines\n- FB Sun Dec 27: 9 cards against a target of 10 (+7 videos, 3 of them clips). Cards $769.07 / 7.22M so far. By earning day the page made $1,355.88, the best day since at least Sep 25 for the second day running, photos $1,178.10.\n- One card did it: WinRust, the free Windows taskbar and File Explorer replacement, $718.36 / 6.76M at 21h (116x, 26K reactions, 1,993 shares). It is already our best-earning card in the history we keep (since Oct 14). The other eight made $50.71 together.\n- Dec 26 grew from $757.42 to $1,081.94, the best card day by post date. X: 5 posts (3 videos, 2 images), 15.7K impressions.\n\n## Lean into (max 5, each with the evidence)\n1. SOMEBODY OUTSIDE THE COMPANY BUILT THE BETTER VERSION, FREE, ON A PC YOU OWN. WinRust 116x early. Same shape as the Nvidia unlocks (9 for 9 graded; DOOM on a 1080 Ti 2.2x at 16h). The card gave one number anybody gets (87% less RAM) next to Nadella's face. Its top comment (1,006 likes) asks for a Windows without the RAM hogging and tracking. n=1 for Windows, so look for the next one: a lighter, free or open replacement for something Microsoft, Adobe or Google ships. S",
+   "candidates": [
+    {
+     "n": 1,
+     "platform": "fb",
+     "slot": "11:30am",
+     "headline": "Adobe charged him a cancellation fee. So he rebuilt Photoshop and gave it away for free",
+     "story": "Developer Brandon Thomas says Adobe hit him with its cancellation fee multiple times. His ArtCraft team used AI coding tools to build free open source stand-ins for Photoshop, Premiere, Lightroom, Illustrator, After Effects, InDesign and Acrobat. PhotoCraft (the Photoshop one) runs on Windows, Mac and Linux and has tens of thousands of GitHub stars. First released Sept 30 2026; XDA wrote on Dec 26 2026 about replacing Adobe and Microsoft 365 with the apps. PhotoCraft is still labeled early alpha.",
+     "take": "Best use of a cancellation fee I've ever seen.",
+     "crowd": "Everybody hates Adobe's cancellation fee and is cheering for the guy who got even",
+     "top_comments": [],
+     "sources": [
+      "https://xda-developers.com/replaced-microsoft-365-and-adobe-with-vibe-coded-apps",
+      "https://petapixel.com/2026/10/07/someone-rebuilt-free-open-source-versions-of-photoshop-premiere-and-lightroom-using-ai",
+      "https://www.pcmag.com/news/ai-built-a-photoshop-clone-in-24-hours-is-this-piracy-plagiarism-or-progress",
+      "https://www.zdnet.com/tech/free-photoshop-clone-alternative-linux-photocraft"
+     ],
+     "demand": 7,
+     "saga": "free replacements for paid software",
+     "claude_case_for": "Same shape as our WinRust hit, our biggest post in this lane. A named villain everyone has paid, a person with a grudge, and a free thing the reader can use tonight. Age is the risk, so we never say it launched this week.",
+     "age_h": 56,
+     "lab_score": 5,
+     "lab_miss": [
+      "L4"
+     ],
+     "inspo": "79a5f7e7f7",
+     "tags": {
+      "archetype": "gamer-win",
+      "stakes": "direct",
+      "topic": "Adobe",
+      "subject_type": "screenshot",
+      "emotion": "schadenfreude"
+     }
+    },
+    {
+     "n": 2,
+     "platform": "fb",
+     "slot": "2:30pm",
+     "headline": "ASUS promised next-generation graphics cards for January, then deleted the words",
+     "story": "ASUS's Dec 14 press release for its Jan 5 2027 CES event said the lineup would feature 'next-generation graphics cards and power solutions'. As of Dec 27 the same release, same date, says 'innovative graphics card and power solutions'. UNIKO's Hardware spotted the edit; VideoCardz, Tom's Hardware, TechSpot and HotHardware confirmed it. ASUS has not explained the change.",
+     "take": "Next-gen just got downgraded to innovative.",
+     "crowd": "Next-gen cards are not coming at CES, and 'innovative' means the same card with a new cooler",
+     "top_comments": [],
+     "sources": [
+      "https://videocardz.com/newz/asus-drops-next-generation-graphics-cards-from-ces-2027-announcement",
+      "https://tech.yahoo.com/computing/articles/asus-quietly-scrubs-next-generation-113000067.html",
+      "https://www.techspot.com/news/115132-asus-quietly-removes-next-generation-graphics-cards-ces.html"
+     ],
+     "demand": 6,
+     "saga": "waiting for RTX 60",
+     "claude_case_for": "A company caught by its own public words, with a before and after receipt anyone reads in a second. Fresh today, on four outlets, and VideoCardz's own post ran 6x its page median.",
+     "age_h": 26,
+     "lab_score": 5,
+     "lab_miss": [
+      "L1"
+     ],
+     "inspo": "a10d11e8cf",
+     "tags": {
+      "archetype": "company-vs-gamers",
+      "stakes": "indirect",
+      "topic": "Nvidia",
+      "subject_type": "hardware",
+      "emotion": "schadenfreude"
+     }
+    },
+    {
+     "n": 3,
+     "platform": "fb",
+     "slot": "2:30pm",
+     "headline": "Switch 2 publisher says it talked its partners out of Game-Key Cards",
+     "story": "PM Studios CEO Michael Yum told Nintendo Everything the company never considered Game-Key Cards because nobody liked them, and that he convinced a lot of partners who wanted them to ship the full game on the cartridge.",
+     "take": "Put the game on the cartridge. That's the whole idea.",
+     "crowd": "The game should be on the card you paid for",
+     "top_comments": [],
+     "sources": [
+      "https://nintendolife.com/news/2026/12/switch-2-game-publisher-pm-studios-says-its-convinced-a-lot-of-its-partners-to-avoid-game-key-cards"
+     ],
+     "demand": 5,
+     "saga": "you don't own your games",
+     "claude_case_for": "A publisher siding with buyers on the ownership fight, our strongest saga.",
+     "age_h": 18,
+     "lab_score": 4,
+     "lab_miss": [
+      "L1",
+      "L2"
+     ],
+     "inspo": "",
+     "tags": {
+      "archetype": "gamer-win",
+      "stakes": "direct",
+      "topic": "Nintendo Switch 2",
+      "subject_type": "hardware",
+      "emotion": "joy"
+     }
+    },
+    {
+     "n": 4,
+     "platform": "fb",
+     "slot": "11:30am",
+     "headline": "Gmail stops pulling in your other email accounts in January",
+     "story": "Google's support page (updated Dec 16 2026) says in January 2027 Gmail on the web ends Gmailify and POP fetching from third-party accounts. Send-as stays after customer feedback.",
+     "take": "Check yours before January.",
+     "crowd": "Google kills another feature people used for years",
+     "top_comments": [],
+     "sources": [
+      "https://support.google.com/mail/answer/17101213"
+     ],
+     "demand": 5,
+     "saga": "Google kills things",
+     "claude_case_for": "Household name taking a feature away days from now.",
+     "age_h": 70,
+     "lab_score": 4,
+     "lab_miss": [
+      "L2",
+      "L3"
+     ],
+     "inspo": "",
+     "tags": {
+      "archetype": "psa-fix",
+      "stakes": "direct",
+      "topic": "Google",
+      "subject_type": "screenshot",
+      "emotion": "anger"
+     }
+    },
+    {
+     "n": 5,
+     "platform": "fb",
+     "slot": "2:30pm",
+     "headline": "Hacked Switch 2 now downloads and runs your Steam games",
+     "story": "Steamgrator by developer Marcus Andre puts a Steam client on modded Switch 2 consoles using a ported Wine. Games run on the console itself, not streamed. Needs a jailbroken console.",
+     "take": "Nintendo's lawyers just sat up in bed.",
+     "crowd": "Steam runs on everything now",
+     "top_comments": [],
+     "sources": [
+      "https://www.techspot.com/news/115126-steamgrator-jailbroken-switch-2-play-windows-games-without.html"
+     ],
+     "demand": 6,
+     "saga": "Steam on everything",
+     "claude_case_for": "Famous console doing the wrong thing, visual in one second. The weakness is most readers can't use it, and we ran Steam on a Portal yesterday.",
+     "age_h": 50,
+     "lab_score": 4,
+     "lab_miss": [
+      "L4",
+      "L6"
+     ],
+     "inspo": "",
+     "tags": {
+      "archetype": "gamer-win",
+      "stakes": "indirect",
+      "topic": "Steam",
+      "subject_type": "hardware",
+      "emotion": "awe"
+     }
+    }
+   ]
   }
  ]
 }
