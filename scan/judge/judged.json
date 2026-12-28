@@ -3274,5 +3274,205 @@
   "had_image": true,
   "judged": "2026-12-26",
   "ratio_at_judge": 0.12
+ },
+ "fb:656551117547269_122213339942913141": {
+  "subject": "hardware",
+  "face_person": null,
+  "subject_fill": "45%",
+  "what_it_shows": "a yellow Cyberpunk 2077 Seagate SSD dominates the top half, with two quoted email replies below and a Zack Shutt face bubble at bottom left",
+  "verdict": "miss",
+  "why": "Engagement is 240 versus the 393 median, which is 0.61x and below the miss threshold of 0.4x only narrowly, but the story is strong while the execution underdelivers. The hardware subject fills less than half the frame and there is no readable receipt clip or villain face to match the banger pattern of company-caught-doing-wrong cards.",
+  "design_points": [
+   "The yellow SSD is eye-catching but sits in the upper portion and leaves the lower half text-heavy.",
+   "Two quote blocks compete for attention instead of one highlighted receipt.",
+   "The Zack Shutt bubble is small and uses only \"Zack\" script, violating the full-name watermark rule.",
+   "No famous face or clear villain subject anchors the brand-versus-customer take."
+  ],
+  "one_change": "Replace the dual quotes with one large receipt showing Seagate's refusal and put a recognizable villain or customer face at about half the photo area.",
+  "had_image": true,
+  "judged": "2026-12-27",
+  "ratio_at_judge": 0.61
+ },
+ "fb:656551117547269_122213262110913141": {
+  "subject": "hardware",
+  "face_person": null,
+  "subject_fill": "75%",
+  "what_it_shows": "hands holding a Steam Deck with a +44% and $789 price graphic on screen, plus a big headline that sales are down an estimated 76%",
+  "verdict": "above",
+  "why": "Engagement of 674 is 1.72x the 14-day FB median of 393, so it clears the above threshold but misses hit (needs 1K+ reactions or 100+ shares; it has 528 reactions and 25 shares). The price-villain take and clear stakes match the story-demand checklist, but the card relies on hardware rather than a known face at half the frame and lacks a circled receipt, which is why it stays solid instead of banger-level.",
+  "design_points": [
+   "The Steam Deck fills most of the frame and reads instantly as the subject.",
+   "The crossed-out $549 to $789 with +44% is a strong on-image number receipt.",
+   "Zack Shutt appears only as a small bottom circle with a quote, too small to carry the face rule.",
+   "The top data banner is text-heavy and competes with the device for attention."
+  ],
+  "one_change": "Make Zack Shutt's face about half the photo area instead of a small circle, since a known face at roughly half frame is what the binding rules and bangers show drives hit-level engagement.",
+  "had_image": true,
+  "judged": "2026-12-27",
+  "ratio_at_judge": 1.72
+ },
+ "fb:656551117547269_122213093024913141": {
+  "subject": "key-art",
+  "face_person": null,
+  "subject_fill": "65%",
+  "what_it_shows": "A close-up of Overwatch's D.Va filling the right side, with two overlaid quote boxes (the voice actor's \"train AIs\" line and Blizzard's April denial) and a bold AI-contract headline below.",
+  "verdict": "flat",
+  "why": "Engagement of 350 is 0.89x the 14-day median of 393, squarely in the flat band. The AI-vs-actors story has tribal stakes and includes receipts, but the visual is game key art rather than a real human face at half the frame, and the caption starts mid-word, so it underperformed the face-driven bangers.",
+  "design_points": [
+   "D.Va's face dominates the photo area, matching the bangers' big-subject pattern, but it is a fictional character not a recognizable famous face.",
+   "Two quoted receipts are present and readable, which the rules say beat none.",
+   "The caption opens truncated at \"paus,\" weakening the scroll-stop hook.",
+   "The Zack Shutt script credit sits at the bottom without covering the bubble text, per spec."
+  ],
+  "one_change": "Replace the D.Va key art with a photo of Geneviève Doang at about half the frame so a real face sells the actor-versus-AI take.",
+  "had_image": true,
+  "judged": "2026-12-27",
+  "ratio_at_judge": 0.89
+ },
+ "fb:656551117547269_122213245742913141": {
+  "subject": "face",
+  "face_person": null,
+  "subject_fill": "45%",
+  "what_it_shows": "Kratos close-up on the left with a PS5 box on the right, overlaid with two PlayStation UK receipts whose key lines are highlighted in yellow.",
+  "verdict": "hit",
+  "why": "It pairs a big instantly readable game face with a clear contradiction—PlayStation UK says toss the box but its returns page demands original packaging—so the story demands a reaction. The two highlighted receipts and bold yellow/white headline make the take scannable, matching the banger pattern of readable receipts plus a known face at about half the frame.",
+  "design_points": [
+   "Kratos' face takes up roughly the left half and reads in one glance, anchoring the card like the top bangers' known-face subjects.",
+   "Two PlayStation UK receipts are shown with the conflicting lines highlighted yellow, making the hypocrisy obvious without reading fine print.",
+   "The bottom banner uses high-contrast yellow and white all-caps text on black for scroll-stopping legibility.",
+   "A small circular Zack watermark sits in the top corner without covering the bubble text."
+  ],
+  "one_change": null,
+  "had_image": true,
+  "judged": "2026-12-27",
+  "ratio_at_judge": 27.13
+ },
+ "fb:656551117547269_122213093036913141": {
+  "subject": "face",
+  "face_person": "Link",
+  "subject_fill": "55%",
+  "what_it_shows": "A large close-up of Link next to a 2012 AMD FX chip with an FPS receipt box and a headline about the Zelda remake running on old hardware.",
+  "verdict": "below",
+  "why": "It got 238 engagement, 0.61x the 14-day FB median of 393, putting it in the below band. The big Link face and FPS receipt echo banger traits, but the nostalgia-heavy take lacks direct stakes or tribal conflict and the chip competes with the face for the frame, so it underperformed the top cards.",
+  "design_points": [
+   "Link's face is large and reads in one glance, matching the known-face pattern of the bangers.",
+   "The AMD FX chip and 2012 badge split the photo area and dilute the subject.",
+   "The 57-61 FPS receipt gives concrete proof, which the rules reward.",
+   "The Zack Shutt quote bubble uses the full name and signature per the watermark spec."
+  ],
+  "one_change": "Make Link's face fill most of the photo area and remove the competing AMD chip so the subject and take hit instantly.",
+  "had_image": true,
+  "judged": "2026-12-27",
+  "ratio_at_judge": 0.61
+ },
+ "fb:656551117547269_122212732826913141": {
+  "subject": "hardware",
+  "face_person": null,
+  "subject_fill": "65%",
+  "what_it_shows": "A split $1,000 PC build: 2023 gets CPU, GPU, motherboard, RAM, SSD, cooler, case and PSU, while 2026 gets only two sticks of 64GB Corsair DDR5-6000 with the caption that's it. that's the PC.",
+  "verdict": "hit",
+  "why": "It scored 9261 reactions and 1291 shares, 27.83x the 14-day median engagement, so it clears the hit bar on reactions and shares alone. The one-second visual contrast between a full 2023 build and RAM-only 2026 creates instant price outrage that drives reactions and shares, even though it uses price data and no face, which the FB rules flag as weaker elements.",
+  "design_points": [
+   "Big bold 2023 vs 2026 headers at the top let a scroller grasp the comparison in one second.",
+   "The left panel is crowded with eight labeled parts while the right shows only two RAM sticks, making the value collapse visually obvious.",
+   "The that's it. that's the PC. punchline gives the card a clear take and ending instead of just listing parts.",
+   "Pure hardware with no face or receipt goes against the banger pattern, but the stark meme contrast carried it anyway."
+  ],
+  "one_change": null,
+  "had_image": true,
+  "judged": "2026-12-27",
+  "ratio_at_judge": 27.83
+ },
+ "x:2136858629902909447": {
+  "subject": "hardware",
+  "face_person": null,
+  "subject_fill": "20%",
+  "what_it_shows": "DOOM: The Dark Ages first-person gameplay with a large yellow 64 FPS GeForce GTX 1080 Ti performance banner overlaid on a dark scene.",
+  "verdict": "miss",
+  "why": "It is an X card judged on likes, and 103 likes is 0.08x the 7-day median of 1354, well below the 0.4x miss threshold. The design is a dry hardware readout with no face, no receipt clip, no villain or personal stake, and the caption is cut off mid-sentence, so nothing stops the scroll or gives scrollers a quick payoff like the bangers do.",
+  "design_points": [
+   "The yellow 64 FPS GTX 1080 Ti box is readable but only fills about a fifth of the frame and sits in the corner.",
+   "There is no face, no highlighted receipt, and no circled metric to create an instant hook.",
+   "The dark busy DOOM background competes with the overlay instead of framing the hardware number.",
+   "The caption truncates mid-sentence, so the story and take never land for a scroller."
+  ],
+  "one_change": "Add a clear stake or receipt such as a circled FPS number with a one-line take like old hardware still wins, and finish the caption so the point is obvious in one second.",
+  "had_image": true,
+  "judged": "2026-12-27",
+  "ratio_at_judge": 0.08
+ },
+ "fb:656551117547269_122212679096913141": {
+  "subject": "logo",
+  "face_person": null,
+  "subject_fill": "65%",
+  "what_it_shows": "A tweet asking why every AI app uses the four-pointed star icon, backed by a 12-app icon grid all using that same star.",
+  "verdict": "hit",
+  "why": "It scored 3182 engagement (8.1x median) because the relatable cliché take plus the instant visual proof grid drove 2578 reactions and 436 comments. Against the bangers it has no famous face or single hero receipt, but the high-contrast icon grid stops a scroll and the question baits comments.",
+  "design_points": [
+   "12-icon grid proves the pattern in one glance",
+   "black background makes white star icons pop at phone size",
+   "tweet text poses a question that drives replies",
+   "high contrast and readable without zooming"
+  ],
+  "one_change": null,
+  "had_image": true,
+  "judged": "2026-12-27",
+  "ratio_at_judge": 8.1
+ },
+ "fb:656551117547269_122213210414913141": {
+  "subject": "face",
+  "face_person": null,
+  "subject_fill": "35%",
+  "what_it_shows": "Mario in a Santa hat centered between a 1998 N64 Zelda gift and a 2026 Switch Zelda gift under Christmas trees, with a tweet receipt overlay and a big yellow-and-white headline below",
+  "verdict": "hit",
+  "why": "It got 17,962 reactions, 1,170 shares and 1.27M views because the holiday split-screen gives instant Nintendo tribal nostalgia and the tweet receipt sets up Sony as the villain in one line. Mario reads in a glance and the headline is huge, matching the banger pattern of a known face plus clear stakes and a receipt.",
+  "design_points": [
+   "Mario in the Santa hat sits center and draws the eye immediately",
+   "The 1998 vs 2026 split creates an instant nostalgia contrast without text",
+   "Yellow year chips and the highlighted tweet text are high-contrast and readable at phone size",
+   "The bottom headline in yellow and white carries the take even if the scroller never reads the caption"
+  ],
+  "one_change": null,
+  "had_image": true,
+  "judged": "2026-12-27",
+  "ratio_at_judge": 49.76
+ },
+ "fb:656551117547269_122213014640913141": {
+  "subject": "scene",
+  "face_person": null,
+  "subject_fill": "unknown (no image available)",
+  "what_it_shows": "No image was available; from the caption and vars it shows a game-screenshot/clip background of a Clearblue pregnancy test screen running GTA 6, with the caption cut off mid-sentence.",
+  "verdict": "hit",
+  "why": "It scored 28,595 reactions and 879 shares, far above the FB median engagement of 393, meeting the hit bar of 1K+ reactions or 100+ shares. The ironic take that a pregnancy test got GTA 6 before PC did gives tribal stakes and a readable receipt-like clip, driving scroll-stopping reactions similar to the bangers' receipt-plus-strong-take pattern.",
+  "design_points": [
+   "The take is absurd and tribal (PC vs console), which fits the FB story-demand checklist.",
+   "The caption is truncated mid-sentence, likely hurting clarity for late scrollers.",
+   "Game-screenshot-plus-clip background keeps the subject readable at phone size.",
+   "No famous face is used, so it relies entirely on the joke and receipt rather than a known-face subject.",
+   "High reaction count with relatively few comments suggests a one-glance laugh rather than debate bait."
+  ],
+  "one_change": null,
+  "had_image": false,
+  "judged": "2026-12-27",
+  "ratio_at_judge": 75.69
+ },
+ "fb:656551117547269_122212934330913141": {
+  "subject": "face",
+  "face_person": "Gabe Newell",
+  "subject_fill": "45%",
+  "what_it_shows": "Gabe Newell on the right next to a white stat card reading 63.7% negative for Steam reviews mentioning generative AI, with the words rushed, lazy, soulless highlighted",
+  "verdict": "above",
+  "why": "It earned 985 engagement, 2.51x the 14-day median of 393, because it uses a known face at about half the frame and an AI-backlash take with clear tribal stakes. It did not reach hit status because reactions are 855 (under 1K) and shares are 43 (under 100), with a text-heavy stat panel that reads more like an infographic than a scroll-stopping receipt.",
+  "design_points": [
+   "Gabe Newell is a recognizable face filling roughly half the photo area, matching the banger pattern",
+   "The large red 63.7% figure and highlighted words communicate the take in one second",
+   "The Zack Shutt watermark and script are present at the bottom per spec",
+   "The left stat card is dense with text and competes with the face for attention",
+   "There is no circled receipt, poll, or direct-stakes quote to push comments or shares higher"
+  ],
+  "one_change": "Make Gabe's face larger and more dominant in the frame and add a circled receipt or one-line direct-stakes take to drive reactions past 1K",
+  "had_image": true,
+  "judged": "2026-12-27",
+  "ratio_at_judge": 2.51
  }
 }
