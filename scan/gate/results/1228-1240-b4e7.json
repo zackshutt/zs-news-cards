@@ -1,0 +1,40 @@
+{
+ "id": "1228-1240-b4e7",
+ "card": "2026-12-28-claude-pc-check-b-fb.png",
+ "round": 1,
+ "mode": "enforce",
+ "at": "2026-12-28T12:41:19+00:00",
+ "checks": {
+  "story": [
+   4,
+   "Tribal (gamers vs AI company), direct stakes (viewer's own PC/data), winning villain-quote/company-vs-users angle, and none of the loser categories."
+  ],
+  "subject": [
+   0,
+   "It uses the Claude app icon/logo rather than a known face, real app screenshot, or hardware filling the frame; at phone size it reads as a brand mark, not scroll-stopping subject matter."
+  ],
+  "receipt": [
+   1,
+   "The white callout listing what the check could read is one readable proof clip, but there's no second readable receipt and the employee quote isn't visually circled/highlighted as proof."
+  ],
+  "headline": [
+   2,
+   "Leads with the known name Claude and includes the villain quote \"THIS WAS A TEST\" with clear stakes; big and readable at phone size."
+  ],
+  "punch": [
+   2,
+   "High-contrast yellow/white on dark with bold type; matches the reference energy and is not quieter or homemade."
+  ]
+ },
+ "score": 7.5,
+ "verdict": "maybe",
+ "one_line": "Strong story and headline, but the app-icon subject lacks a face or real hardware to stop the scroll like the bangers.",
+ "fixes": [
+  "Swap the Claude icon for a real Claude Desktop window screenshot or an angry-user/Anthropic face filling the frame",
+  "Add a second readable receipt clip, e.g. circle the employee's \"This was a test\" quote or the r/technology thread",
+  "Lead the headline with the villain name/quote, e.g. \"Anthropic: 'This was a test'\""
+ ],
+ "closest_reference": "Most like the PS5 CEO banger (image 2) in product-plus-quote-box layout, but weaker because it substitutes an app icon for a giant hardware shot and a known face.",
+ "refs": 7,
+ "secs": 112.1
+}
