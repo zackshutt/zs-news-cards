@@ -1,0 +1,38 @@
+{
+ "id": "1228-1240-d989",
+ "card": "2026-12-28-claude-pc-check-a-fb.png",
+ "round": 1,
+ "mode": "enforce",
+ "at": "2026-12-28T12:41:19+00:00",
+ "checks": {
+  "story": [
+   4,
+   "Tribal (PC gamers/builders vs Anthropic), direct stakes (their own PC/data/privacy), winning kind (villain quote, company vs users), not a loser business card"
+  ],
+  "subject": [
+   1,
+   "Real Claude Desktop screenshot/tweet, but text-dense and small; at phone size it reads as a UI capture, not a face or hardware filling the frame"
+  ],
+  "receipt": [
+   1,
+   "The highlighted 'This was a test' tweet is the proof, but it's a single small text clip; no second readable receipt showing the hidden check or angry thread"
+  ],
+  "headline": [
+   2,
+   "Starts with CLAUDE, names the villain/stakes (secretly checked PCs), includes the quote, big and readable"
+  ],
+  "punch": [
+   2,
+   "High-contrast yellow/white on dark, scroll-stopping, comparable saturation to the bangers"
+  ]
+ },
+ "score": 8.3,
+ "verdict": "maybe",
+ "one_line": "Strong villain story and headline, but the small app-screenshot subject and single text receipt won't stop a scroll like the face-heavy bangers.",
+ "fixes": [
+  "Blow up the Claude window/tweet so the subject fills the frame, or source a face (Anthropic rep/Addy Osmani) per the face-first sourcing order"
+ ],
+ "closest_reference": "Most like the PlayStation ratioed-tweet banger (image 4) — company villain plus a real post as receipt — but weaker, trading a giant glaring face for a small UI screenshot.",
+ "refs": 7,
+ "secs": 102.5
+}
