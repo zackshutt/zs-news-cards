@@ -1,0 +1,40 @@
+{
+ "id": "1229-1242-d70a",
+ "card": "2026-12-29-android-24h-wait-b-fb.png",
+ "round": 1,
+ "mode": "enforce",
+ "at": "2026-12-29T12:43:51+00:00",
+ "checks": {
+  "story": [
+   4,
+   "tribal Android-vs-Google, direct stakes on the viewer's own phone/apps/data, company-vs-gamers PSA, and none of the loser categories"
+  ],
+  "subject": [
+   1,
+   "it is the real Android warning screenshot, but the giant red 23:59:59 timer covers the actual warning text so it will not read in a half-second scroll"
+  ],
+  "receipt": [
+   1,
+   "one readable receipt clip (the quoted 24-hour delay line); no second proof clip and the Zack box is a take, not a receipt"
+  ],
+  "headline": [
+   2,
+   "leads with Google and the 24-hour/unverified-app stakes, large and readable at phone size"
+  ],
+  "punch": [
+   1,
+   "high contrast but busier and more homemade than the clean references; the countdown overlay competes with the warning instead of framing it"
+  ]
+ },
+ "score": 7.0,
+ "verdict": "maybe",
+ "one_line": "The story is a strong tribal Android-vs-Google PSA, but the big countdown timer hides the real warning screen and makes the card busier than the clean reference bangers.",
+ "fixes": [
+  "shrink or remove the countdown timer so the real Android warning text is readable at phone size",
+  "add a second readable receipt clip showing the January 2027 rollout or the unverified-app setting",
+  "tighten contrast/saturation to match the clean PS5 banger and keep the Google-first headline with Zack's take"
+ ],
+ "closest_reference": "the PS5 CEO banger (image 2) — same company-vs-gamers lane, but weaker because the warning-screen subject is obscured by the timer overlay",
+ "refs": 7,
+ "secs": 137.3
+}
