@@ -3474,5 +3474,204 @@
   "had_image": true,
   "judged": "2026-12-27",
   "ratio_at_judge": 2.51
+ },
+ "fb:656551117547269_122213568416913141": {
+  "subject": "face",
+  "face_person": "Gabe Newell",
+  "subject_fill": "45%",
+  "what_it_shows": "Gabe Newell smiling large on the left, a code snippet highlighted with \"as sneaky as gaben,\" a Windows 3.1 box, and a smaller black-and-white photo of a younger Gabe",
+  "verdict": "hit",
+  "why": "It follows the binding FB rules: a known face at about half the photo area, a tribal Gabe/Valve story with direct stakes, and a readable code receipt that sells the roast take. The numbers confirm it: 6,383 reactions, 469 shares, 1,804,426 views, and 16.43x the median engagement, well above the hit threshold of 1K+ reactions.",
+  "design_points": [
+   "Gabe's face is big and clean, readable at phone size and fills nearly half the frame",
+   "The highlighted code receipt gives the claim visual proof in one second",
+   "The Zack Shutt script signature uses the full name and does not cover the bubble text",
+   "The yellow LEAK badge and high-contrast yellow/white headline pop against the dark background"
+  ],
+  "one_change": null,
+  "had_image": true,
+  "judged": "2026-12-28",
+  "ratio_at_judge": 16.43
+ },
+ "fb:656551117547269_122213562506913141": {
+  "subject": "face",
+  "face_person": "Gabe Newell",
+  "subject_fill": "55%",
+  "what_it_shows": "Gabe Newell in profile speaking into a mic with hand raised, Steam logo top-left, two receipt boxes ($6,917 won plus $175K legal fees; Valve filing citing Microsoft), big headline that Steam lost to two gamers over prices and the arbitrator had Microsoft ties, and a Zack Shutt quote bubble at the bottom.",
+  "verdict": "above",
+  "why": "Engagement is 564 (465 reactions, 72 comments, 27 shares), 1.32x the 14-day FB median of 428, so it clears the above threshold but is far from a banger. The Gabe face at about half the frame and the Microsoft villain receipts follow the banger pattern, yet the legal-arbitration story is lower tribal stakes and reactions dominate with few comments or shares, so it informed scrollers without igniting them.",
+  "design_points": [
+   "Gabe fills roughly half the photo area in profile with a mic and raised hand, matching the known-face-at-half-frame banger trait.",
+   "Two readable receipt boxes (dollar award and the Microsoft filing quote) give the take concrete proof instead of just an opinion.",
+   "The Steam logo in the corner and the Zack Shutt signature bubble with full name brand the card without covering the headline text.",
+   "The profile face reads less emotion in one glance than a frontal expression, and the arbitration framing is less direct-stakes than the top bangers.",
+   "High contrast white boxes and yellow-highlighted MICROSOFT TIES make the villain clear at phone size."
+  ],
+  "one_change": "Swap the profile Gabe shot for a larger frontal face looking toward the camera to strengthen the one-glance emotional read and push more comments and shares.",
+  "had_image": true,
+  "judged": "2026-12-28",
+  "ratio_at_judge": 1.32
+ },
+ "fb:656551117547269_122213291426913141": {
+  "subject": "hardware",
+  "face_person": null,
+  "subject_fill": "25%",
+  "what_it_shows": "A GameStop sign above a quote bubble about a $1,400 PS5 Pro price and a PS5 Slim suggestion, with a PS5 Pro console on the right and a Zack Shutt comment bubble at the bottom.",
+  "verdict": "below",
+  "why": "Engagement of 198 is 0.46x the 14-day FB median of 428, putting it in the below band. It leans on a hardware shot and a worker anecdote instead of a known face at about half the frame, a readable receipt, or a clear villain/saga frame like the bangers, so it did not stop the scroll.",
+  "design_points": [
+   "The PS5 Pro console is only about a quarter of the photo area and sits off to the side, weaker than the half-frame known faces in the bangers.",
+   "There is no highlighted receipt; the two yellow highlights inside a quote bubble are not enough evidence to drive reactions.",
+   "The Zack Shutt bubble uses the full name and is compliant, but his small circle face does not carry the card.",
+   "The GameStop sign is branding at the top, not a story subject, and the text-heavy headline competes with the photo."
+  ],
+  "one_change": "Replace the side console with a recognizable face at about half the frame and add one clear highlighted receipt, framed as a villain or saga story per the FB rules.",
+  "had_image": true,
+  "judged": "2026-12-28",
+  "ratio_at_judge": 0.46
+ },
+ "fb:656551117547269_122213291384913141": {
+  "subject": "hardware",
+  "face_person": null,
+  "subject_fill": "55%",
+  "what_it_shows": "an angled GTX 1080 Ti graphics card dominates the frame with a big yellow 64 FPS callout, a Steam ray-tracing-required spec box in the corner, and a Doom helmet in the background",
+  "verdict": "above",
+  "why": "It beat the 14-day median on views (2.85x) and engagement (1.96x) because the hardware-plus-FPS hook is scannable and the spec box acts like a small receipt, but it did not become a hit because the main subject is a card rather than a face, there is no clear villain or tribal story, and the small Zack circle does not carry the frame, so reactions (758) and shares (31) stayed below the 1K reactions / 100 shares thresholds.",
+  "design_points": [
+   "The GTX 1080 Ti fills most of the photo area and reads instantly as hardware",
+   "The big yellow 64 FPS number gives a concrete payoff in one glance",
+   "The Steam minimum specs box works as a receipt but is small and easy to miss",
+   "No famous face at about half the frame and no circled receipt or tribal angle to push comments and shares higher"
+  ],
+  "one_change": "Replace the hardware-only lead with a known face at about half the photo area, using the GPU as supporting evidence, to match the face-first banger pattern",
+  "had_image": true,
+  "judged": "2026-12-28",
+  "ratio_at_judge": 1.96
+ },
+ "fb:656551117547269_122212732844913141": {
+  "subject": "hardware",
+  "face_person": null,
+  "subject_fill": "35%",
+  "what_it_shows": "A two-panel then/now meme: a black HAF-style PC case with red LEDs above, an empty clear acrylic case below, with bold black text on white and a small Zack Shutt watermark at the bottom.",
+  "verdict": "above",
+  "why": "It earned 1182 engagement, 2.76x the FB median of 428, so it clears the above threshold, but it is not a hit because reactions are 950 (under 1K) and shares are 89 (under 100). The clean high-contrast meme format is readable at phone size, but it lacks banger elements like a famous face filling half the frame, a receipt clip, or direct tribal stakes, and nostalgia is deprioritized by the story demand checklist.",
+  "design_points": [
+   "The then/now two-panel layout with big black text on white is instantly scannable in one second.",
+   "Each PC case fills only about a third of its panel on the right side, leaving large empty white space that weakens scroll-stopping power.",
+   "There is no receipt, villain, or high-stakes take, just a low-stakes nostalgia joke about fish tanks.",
+   "The Zack Shutt credit is small at the bottom and does not cover any bubble text."
+  ],
+  "one_change": "Add a receipt or price comparison and reframe the punchline as a direct builder-versus-modern-case take to push reactions past 1K and shares past 100.",
+  "had_image": true,
+  "judged": "2026-12-28",
+  "ratio_at_judge": 2.76
+ },
+ "x:2137225440091672806": {
+  "subject": "text",
+  "face_person": null,
+  "subject_fill": "unknown",
+  "what_it_shows": "a text-only hiring/classified caption with no image subject",
+  "verdict": "flat",
+  "why": "The card earned 101 likes versus a 102.0 X median, a 0.99x ratio that sits squarely in the flat band. With no face, hardware, scene, or receipt and just a freelance-editor ask, it lacks the stopping visual and strong take that drive the bangers.",
+  "design_points": [
+   "No logged photo or visual subject, so there is nothing to fill the frame or create contrast.",
+   "The caption is a classified-style hiring line rather than a news take with stakes or a receipt.",
+   "Replies and bookmarks are low relative to 6663 impressions, showing scrolled-past behavior rather than engagement."
+  ],
+  "one_change": "Replace the text-only classified with a visual news card built around a known face at about half the frame plus one readable receipt and a clear take.",
+  "had_image": false,
+  "judged": "2026-12-28",
+  "ratio_at_judge": 0.99
+ },
+ "x:2137220676188610768": {
+  "subject": "infographic",
+  "face_person": null,
+  "subject_fill": "60%",
+  "what_it_shows": "A WinRust benchmark banner comparing shell memory 366 MB (Windows) vs 46 MB (WinRust, yellow box) above a File Explorer/WinRustDemo screenshot.",
+  "verdict": "miss",
+  "why": "It earned 40 likes, 0.39x the X 7-day median of 102, just under the miss threshold, because it is an abstract memory benchmark with no face, villain, or personal stake for a scroller. The banger X cards pair a striking image with a reader-relevant hook (giveaway winner, your own GPU, driver PSA), while this card's caption trails off and the numbers alone do not create urgency.",
+  "design_points": [
+   "The yellow 46 MB highlight creates contrast and draws the eye to the saving.",
+   "The two-panel layout is busy at phone size and the benchmark text is small.",
+   "No recognizable face or brand villain appears, so there is nothing to react to emotionally.",
+   "The caption is truncated and lacks a clear take or question to drive replies."
+  ],
+  "one_change": "Reframe the lead as a Windows-is-cooked villain take with a known face or the reader's own PC as the hero, rather than an abstract benchmark number.",
+  "had_image": true,
+  "judged": "2026-12-28",
+  "ratio_at_judge": 0.39
+ },
+ "fb:656551117547269_122212679168913141": {
+  "subject": "text",
+  "face_person": null,
+  "subject_fill": "70%",
+  "what_it_shows": "Two tweets on a black background: a top post saying whoever invented subscriptions is going to mega hell, plus a reply agreeing, with small avatars and white text.",
+  "verdict": "hit",
+  "why": "It scored 1399 reactions and 133 shares, clearing the hit bar of 1K reactions or 100 shares, and hit 3.7x the median engagement. The relatable anti-subscription complaint travels as pure text, and the reply-chain layout makes the take feel like a shared grievance rather than a reported story.",
+  "design_points": [
+   "High-contrast white text on black reads instantly at phone size.",
+   "The tweet/reply format gives the opinion social proof and a conversational feel.",
+   "No face, receipt, or hardware is needed because the copy itself is the story.",
+   "The short, angry phrasing is easy to agree with and share."
+  ],
+  "one_change": null,
+  "had_image": true,
+  "judged": "2026-12-28",
+  "ratio_at_judge": 3.7
+ },
+ "fb:656551117547269_122212962422913141": {
+  "subject": "hardware",
+  "face_person": null,
+  "subject_fill": "60%",
+  "what_it_shows": "A PS5 DualSense controller on blue with an FCC filing callout in the top left, a red circle around the left analog stick, and a small Zack Shutt quote bar at the bottom.",
+  "verdict": "miss",
+  "why": "It scored 51 engagement versus a 428 FB median (0.12x), a clear miss, because it leads with dry FCC paperwork and hardware instead of a known face, tribal stakes, or a strong receipt clip. The Zack quote is shrunk to a small bottom circle and the controller alone does not sell an emotion, so it failed the story demand checklist that the bangers all pass.",
+  "design_points": [
+   "The controller is large and clean but is hardware-only, which the bangers show loses to famous faces at half the frame.",
+   "The FCC filing box is text-heavy and reads like a document rather than a scroll-stopping image.",
+   "The red stick circle supports the drift take but the headline is generic and lacks a villain or clear fandom conflict.",
+   "Zack Shutt appears only as a tiny bottom-circle watermark, underusing the known-face signal.",
+   "No readable receipt clip beyond the filing text, and no question in the caption (which follows the rule but also adds no hook)."
+  ],
+  "one_change": "Replace the hardware lead with a recognizable gamer or executive face filling about half the photo area reacting to stick drift, and make the Zack quote larger and more central.",
+  "had_image": true,
+  "judged": "2026-12-28",
+  "ratio_at_judge": 0.12
+ },
+ "fb:656551117547269_122213007254913141": {
+  "subject": "face",
+  "face_person": null,
+  "subject_fill": null,
+  "what_it_shows": "No image available; logged as a face-library background with the take \"So it was possible the whole time.\"",
+  "verdict": "hit",
+  "why": "It scored 27,728 reactions, 960 comments, and 2,121 shares, far above the FB 1K reaction hit threshold, and 7.1M views at 101x median views. The story lands a direct stake—Windows 11 can be replaced by a free open-source tool—with a frustrated, vindicated take that fits the banger pattern of a known villain and a reader-relevant fix.",
+  "design_points": [
+   "Logged as face-lib, matching the banger pattern of a recognizable face filling about half the frame rather than key art or a logo.",
+   "Caption leads with a concrete free tool and a clear reader payoff instead of a question, following the no-question FB rule.",
+   "Take frames Microsoft as having withheld something possible, giving the card a villain and direct stakes.",
+   "No receipt is mentioned in the logged vars, unlike top bangers that pair a face with one or two readable receipts."
+  ],
+  "one_change": "Add a highlighted receipt showing WinRust replacing the taskbar, since bangers consistently pair a strong face with one or two readable receipts.",
+  "had_image": false,
+  "judged": "2026-12-28",
+  "ratio_at_judge": 71.98
+ },
+ "fb:656551117547269_122213288780913141": {
+  "subject": "face",
+  "face_person": null,
+  "subject_fill": "about 65%",
+  "what_it_shows": "A close-up of the GTA 6 female protagonist's face on the left, with a 'REPLAY TASK? YES NO' poll box and a small Rockstar quote receipt on the right, plus a bold yellow/white headline below.",
+  "verdict": "miss",
+  "why": "It earned only 31 engagement versus a 428 FB median, or 0.07x, which is below the 0.4x miss threshold. The design uses a large face but it is a fictional game character rather than the known real face that powers the bangers, the story is a niche feature gripe with no tribal stakes or villain, and the yes/no poll plus tiny uncircled receipt violate the FB rules that drive reactions and shares.",
+  "design_points": [
+   "The face fills roughly two-thirds of the photo area, matching the banger layout pattern, but it is a game character not a recognizable person.",
+   "The 'REPLAY TASK? YES NO' box reads like a question, which the FB rules say to avoid in captions and cards.",
+   "The Rockstar quote receipt is small and not circled or emphasized like the high-performing receipt cards.",
+   "The yellow and white headline is high contrast and readable, but the take lacks direct stakes or a clear us-versus-them angle."
+  ],
+  "one_change": "Swap the fictional character close-up for a known real face at about half the frame, add one circled readable receipt, and remove the yes/no poll question to reframe the take around a clear villain or stake.",
+  "had_image": true,
+  "judged": "2026-12-28",
+  "ratio_at_judge": 0.07
  }
 }
