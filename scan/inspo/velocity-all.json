@@ -1,187 +1,40 @@
 {
- "at": "2026-12-29T21:35:02+00:00",
+ "at": "2026-12-29T22:35:32+00:00",
  "health": [
-  "social-velocity.json: stale, 231 min old"
+  "velocity-latest.json: stale, 129 min old",
+  "social-velocity.json: stale, 291 min old"
  ],
  "stories": [
   {
-   "story": "Actor George Anthony Richardson sues Rockstar over likeness use in GTA 6.",
+   "story": "In 2006, Yahoo offered $1 billion to buy Facebook. Mark Zuckerberg was 22. He turned it down. Just two years earlier, he’d launched TheFacebook from his Harvard dorm room. Within four days, more than ",
    "sources": [
-    "fb"
+    "public"
    ],
    "outlets": 1,
-   "x_bar": 7.1,
+   "x_bar": 2.1,
    "posts": [
     {
-     "source": "fb",
-     "page": "IGN",
-     "url": "https://www.facebook.com/ign#img-984178053_1056052444220007_6335402534641",
-     "text_head": "George Anthony Richardson's lawsuit alle",
-     "eng": 3565,
-     "prev_eng": null,
-     "new_since_last_read": true,
-     "gain": 3565,
-     "gain_4h": 3563,
-     "page_median": 300,
-     "vel_x": 11.9,
-     "hit": true,
-     "id": "391e186238",
-     "image_local": "file:///desk/fbimg/391e186238.jpg",
-     "qwen_card_worthy": true,
-     "qwen_reason": "Rockstar lawsuit over GTA 6 likeness sparks debate.",
-     "tags": [
-      "GTA 6",
-      "Rockstar",
-      "Lawsuit"
-     ],
-     "story": "Actor George Anthony Richardson sues Rockstar over likeness use in GTA 6.",
-     "sensitive": "none",
-     "x_bar": 7.1
-    }
-   ]
-  },
-  {
-   "story": "Flossie, the world's oldest living cat, turns 31 today.",
-   "sources": [
-    "fb"
-   ],
-   "outlets": 1,
-   "x_bar": 6.7,
-   "posts": [
-    {
-     "source": "fb",
-     "page": "Dexerto",
-     "url": "https://www.facebook.com/Dexerto#img-990384939_1210726011514802_4713474974559",
-     "text_head": "Flossie, the world's oldest living cat,",
-     "eng": 4452,
-     "prev_eng": 1083,
-     "new_since_last_read": false,
-     "gain": 3369,
-     "gain_4h": 3367,
-     "page_median": 487,
-     "vel_x": 6.9,
-     "hit": true,
-     "id": "995d550071",
-     "image_local": "file:///desk/fbimg/995d550071.jpg",
-     "qwen_card_worthy": false,
-     "qwen_reason": "Not in lane. Pet news does not fit PC hardware or gaming.",
-     "tags": [
-      "pet",
-      "cat"
-     ],
-     "story": "Flossie, the world's oldest living cat, turns 31 today.",
-     "sensitive": "none",
-     "x_bar": 6.7
-    }
-   ]
-  },
-  {
-   "story": "Final Fantasy Tactics: Ivalice Chronicles receives new content in 2027, excluding PC.",
-   "sources": [
-    "fb"
-   ],
-   "outlets": 1,
-   "x_bar": 3.6,
-   "posts": [
-    {
-     "source": "fb",
-     "page": "Kotaku",
-     "url": "https://www.facebook.com/kotaku#img-985780234_1529472739054332_2909062663166",
-     "text_head": "Hold Onto Your Buttpants, Final Fantasy",
-     "eng": 1843,
-     "prev_eng": 50,
-     "new_since_last_read": false,
-     "gain": 1793,
-     "gain_4h": 1792,
-     "page_median": 8,
-     "vel_x": 224.0,
-     "hit": true,
-     "id": "fb313bab6d",
-     "image_local": "file:///desk/fbimg/fb313bab6d.jpg",
-     "qwen_card_worthy": true,
-     "qwen_reason": "PC gamers will argue about the lack of a PC port.",
-     "tags": [
-      "Final Fantasy Tactics",
-      "PC Gaming",
-      "Square Enix"
-     ],
-     "story": "Final Fantasy Tactics: Ivalice Chronicles receives new content in 2027, excluding PC.",
-     "sensitive": "none",
-     "x_bar": 3.6
-    }
-   ]
-  },
-  {
-   "story": "GTA 6 actress Manni L. Perez reveals she drives a used car and isn't a millionaire.",
-   "sources": [
-    "fb"
-   ],
-   "outlets": 1,
-   "x_bar": 3.4,
-   "posts": [
-    {
-     "source": "fb",
-     "page": "Meme Extreme",
-     "url": "https://www.facebook.com/memeextremeofficial/posts/pfbid02XwnELCv2qh24qyxwFvP8SnaUWRdLunkk6AGmpmkyXEn8xQHmE2aDDnpfsGTpJ6dwl",
-     "text_head": "Driving a second-hand car and not being",
-     "eng": 1998,
-     "prev_eng": 314,
-     "new_since_last_read": false,
-     "gain": 1684,
-     "gain_4h": 1683,
-     "page_median": 168,
-     "vel_x": 10.0,
-     "hit": true,
-     "id": "10dc73018c",
-     "image_local": "file:///desk/fbimg/10dc73018c.jpg",
-     "qwen_card_worthy": false,
-     "qwen_reason": "Celebrity lifestyle news, not PC hardware or gaming industry news.",
-     "tags": [
-      "GTA 6",
-      "Celebrity",
-      "Lifestyle"
-     ],
-     "story": "GTA 6 actress Manni L. Perez reveals she drives a used car and isn't a millionaire.",
-     "sensitive": "gossip",
-     "x_bar": 3.4
-    }
-   ]
-  },
-  {
-   "story": "Zuckerberg's early career milestones.",
-   "sources": [
-    "feed"
-   ],
-   "outlets": 1,
-   "x_bar": 2.3,
-   "posts": [
-    {
-     "source": "feed",
+     "source": "public",
      "page": "Sunday Roast",
+     "id": "fp-1879378987526908",
      "url": "https://www.facebook.com/photo/?fbid=1879378987526908&set=a.1194186666046147",
-     "text_head": "In 2006, Yahoo offered $1 billion to buy",
-     "eng": 12098,
-     "prev_eng": null,
-     "new_since_last_read": false,
-     "gain": 12098,
-     "gain_4h": 2291,
+     "text_head": "In 2006, Yahoo offered $1 billion to buy Facebook. Mark Zuckerberg was 22. He turned it down. Just two years earlier, he’d launched TheFacebook from his Harvard dorm room. Within four days, more than ",
+     "text": "In 2006, Yahoo offered $1 billion to buy Facebook. Mark Zuckerberg was 22. He turned it down. Just two years earlier, he’d launched TheFacebook from his Harvard dorm room. Within four days, more than 650 students had signed up. In March 2008, Forbes estimated that Zuckerberg’s 30% stake alone was worth $1.5 billion. He was 23.",
+     "image": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.30808-6/984567155_1879378990860241_6324533920165697340_n.jpg?stp=dst-jpg_tt6&cstp=mx1080x1350&ctp=s1080x1350&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=eUUxyS_LbTQQ7kNvwGxYcc4&_nc_oc=Adr-lPHuqHhtEWa8zLSdH6oXuGTfcxYCZd8eovxxC0CSf-GxgsILHGTaVutgJA2VoN4&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&_nc_gid=P9mqvPnvBEh47vlkGhjt_g&_nc_ss=78389&oh=00_AQb-fgzTQb9yRwFqqDj7y2fa2GYowNRvOLdZw67aSt9xmg&oe=6B3A0697",
+     "top_comments": [],
+     "reactions": 10000,
+     "comments": 1691,
+     "shares": 606,
+     "eng": 12297,
+     "posted_at": "2026-12-28T23:01:01.000Z",
+     "age_h": 23.6,
+     "gain_4h": 2084,
+     "gain_1h": -694,
+     "fast": false,
+     "new_hit": false,
      "page_median": null,
      "vel_x": null,
-     "age_h": 21.12,
-     "author_url": "https://www.facebook.com/sunday.roast.media",
-     "in_lane": true,
-     "id": "feed-4e0924a511",
-     "hit": true,
-     "image_local": "file:///desk/fbimg/feed-4e0924a511.jpg",
-     "qwen_card_worthy": false,
-     "qwen_reason": "Nostalgia meme, not current news or a debate.",
-     "tags": [
-      "history",
-      "facebook"
-     ],
-     "story": "Zuckerberg's early career milestones.",
-     "sensitive": "none",
-     "x_bar": 2.3
+     "x_bar": 2.1
     }
    ]
   },
@@ -200,126 +53,21 @@
      "url": "https://www.facebook.com/photo/?fbid=122142386127248875&set=a.122106953841248875",
      "text_head": "Gyms, gangs, girlfriends, casinos, jetpacks, burglaries and flying school. On one disc.",
      "text": "Gyms, gangs, girlfriends, casinos, jetpacks, burglaries and flying school. On one disc.",
-     "image": "https://scontent-lga3-3.xx.fbcdn.net/v/t39.30808-6/981860891_122142360225248875_3739951988798571588_n.jpg?stp=dst-jpg_tt6&cstp=mx1080x1350&ctp=s1080x1350&_nc_cat=1&ccb=1-7&_nc_sid=127cfc&_nc_ohc=zH062LUqc44Q7kNvwFMxaUt&_nc_oc=Adpdv1E0DsUfoNnMtQJbIGhS5FtSH6zGLWV0KdFK0dXp3_bxu5qutvwIKT845C_8AOs&_nc_zt=23&_nc_ht=scontent-lga3-3.xx&_nc_gid=2WbJ7PnqwYHz8Md0Lt0eZA&_nc_ss=78389&oh=00_AQYh-rePZqC_Ag52UGQ1w02hpv8qVAEnzQzoR6GdEBjAyQ&oe=6B39DEC3",
+     "image": "https://scontent-phl2-1.xx.fbcdn.net/v/t39.30808-6/981860891_122142360225248875_3739951988798571588_n.jpg?stp=dst-jpg_tt6&cstp=mx1080x1350&ctp=s1080x1350&_nc_cat=1&ccb=1-7&_nc_sid=127cfc&_nc_ohc=zH062LUqc44Q7kNvwHtzBJ-&_nc_oc=AdoNGf1CCFYvg2tOcDo88UXVEyNwgaxX_wBHxi3jM9NcAgpn54Bs7BX0jZV1fVxtcsI&_nc_zt=23&_nc_ht=scontent-phl2-1.xx&_nc_gid=jsTHpBHk1PJCulNjBFrf1w&_nc_ss=78389&oh=00_AQbXG0VIWQRpfCMehC7G4qx2RNn1WvUj_JmrZaVA1kZMKQ&oe=6B3A1703",
      "top_comments": [],
-     "reactions": 5263,
-     "comments": 1929,
-     "shares": 140,
-     "eng": 7332,
+     "reactions": 5529,
+     "comments": 1987,
+     "shares": 153,
+     "eng": 7669,
      "posted_at": "2026-12-29T06:20:02.000Z",
-     "age_h": 15.2,
-     "gain_4h": 1929,
-     "gain_1h": 465,
-     "fast": true,
+     "age_h": 16.2,
+     "gain_4h": 1894,
+     "gain_1h": 334,
+     "fast": false,
      "new_hit": false,
      "page_median": null,
      "vel_x": null,
      "x_bar": 1.9
-    }
-   ]
-  },
-  {
-   "story": "The funny thing about Steam is that a lot of gamers actually hated it when it launched back in 2003... Steam started as a way for Valve to push updates for games like Counter-Strike, and folks started",
-   "sources": [
-    "public"
-   ],
-   "outlets": 1,
-   "x_bar": 1.3,
-   "posts": [
-    {
-     "source": "public",
-     "page": "Hell Hub",
-     "id": "fp-122209060742873215",
-     "url": "https://www.facebook.com/hellhubofficial/posts/pfbid02CdwV43s1LYDPPvE6Wvqkqvjjka7ZkuePeTeyBdmA5kvcAWhAgHBQ7zbGEQpairyZl",
-     "text_head": "The funny thing about Steam is that a lot of gamers actually hated it when it launched back in 2003... Steam started as a way for Valve to push updates for games like Counter-Strike, and folks started",
-     "text": "The funny thing about Steam is that a lot of gamers actually hated it when it launched back in 2003... Steam started as a way for Valve to push updates for games like Counter-Strike, and folks started to become furious when games like Half-Life 2 required them to install it… Gabe Newell and his team still doubled-down and stuck with it, opened the platform to other developers, and gradually introduced things like seasonal sales, cloud saves, community features, and mod support. Over time, Steam became so convenient that PC gamers almost felt like they had no other choice than to utilize it. Fa",
-     "image": "https://scontent-lga3-2.xx.fbcdn.net/v/t39.30808-6/925636995_122209060460873215_1819889969489918237_n.jpg?stp=dst-jpg_s1080x2048_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=D_miOkK4jp0Q7kNvwFj7maH&_nc_oc=AdqOIuDe9-EQigWMxbOG0K2LRhfRmTLIcvlBNG385dCY52sXGi9zaEO_X-NyMT0RBQ4&_nc_zt=23&_nc_ht=scontent-lga3-2.xx&_nc_gid=3teYaBjmNOFc9haOy87ddg&_nc_ss=78389&oh=00_AQY7YLAwwW7BNRfKRM9g7VO4fmMP4CIh-Ke_Ac2JB7lJbA&oe=6B39F6CE",
-     "top_comments": [
-      "Imagine such a novel idea as making a platform that does everything it needs to do, and it also gives you a free hat."
-     ],
-     "reactions": 6724,
-     "comments": 354,
-     "shares": 322,
-     "eng": 7400,
-     "posted_at": "2026-12-28T22:17:22.000Z",
-     "age_h": 23.3,
-     "gain_4h": 1270,
-     "gain_1h": 89,
-     "fast": false,
-     "new_hit": false,
-     "page_median": null,
-     "vel_x": null,
-     "x_bar": 1.3
-    }
-   ]
-  },
-  {
-   "story": "Tumblr users trending grilled cheese instead of Harry Potter HBO show.",
-   "sources": [
-    "fb"
-   ],
-   "outlets": 1,
-   "x_bar": 1.2,
-   "posts": [
-    {
-     "source": "fb",
-     "page": "Kotaku",
-     "url": "https://www.facebook.com/kotaku/posts/pfbid09fcCTTnooZV5pru8G87Xp8jNT6oscFEKRD7SsEVYja7fpwTjC9adcokm7DfFnGzxl",
-     "text_head": "Tumblr Revolts Against Harry Potter HBO",
-     "eng": 1703,
-     "prev_eng": 1116,
-     "new_since_last_read": false,
-     "gain": 587,
-     "gain_4h": 587,
-     "page_median": 8,
-     "vel_x": 73.3,
-     "hit": true,
-     "id": "f48b10bbfd",
-     "image_local": "file:///desk/fbimg/f48b10bbfd.jpg",
-     "qwen_card_worthy": false,
-     "qwen_reason": "TV news, not PC hardware or gaming.",
-     "tags": [
-      "hbo",
-      "harry potter"
-     ],
-     "story": "Tumblr users trending grilled cheese instead of Harry Potter HBO show.",
-     "sensitive": "none",
-     "x_bar": 1.2
-    }
-   ]
-  },
-  {
-   "story": "Our next James Bond is a big Final Fantasy 7 fan! #repost #robertpattinson #finalfantasy #jamesbond #ign",
-   "sources": [
-    "public"
-   ],
-   "outlets": 1,
-   "x_bar": 1.0,
-   "posts": [
-    {
-     "source": "public",
-     "page": "IGN",
-     "id": "fp-1770548831393581",
-     "url": "https://www.facebook.com/reel/2283855719145929/",
-     "text_head": "Our next James Bond is a big Final Fantasy 7 fan! #repost #robertpattinson #finalfantasy #jamesbond #ign",
-     "text": "Our next James Bond is a big Final Fantasy 7 fan! #repost #robertpattinson #finalfantasy #jamesbond #ign",
-     "image": "https://scontent-dfw5-2.xx.fbcdn.net/v/t15.5256-10/981177372_3305240486533748_4988539589908629331_n.jpg?stp=dst-jpg_p565x565_tt6&_nc_cat=1&ccb=1-7&_nc_sid=d2b52d&_nc_ohc=Hf1c7GaKDBoQ7kNvwHW-jBp&_nc_oc=AdpK-XufHhtqEIbHqz3KHFLEV4TGjWBVBeExyTtxvLsm3Zxvy6KzYksD8YYiv9-yPx4&_nc_zt=23&_nc_ht=scontent-dfw5-2.xx&_nc_gid=as7hxOkrDjAy2x1qYteqmg&_nc_ss=70389&oh=00_AQYVMUudkTEmTJ5JwDDdGLVrnHsHJZu1JnMtli9m9XtVEA&oe=6B3A0632",
-     "top_comments": [
-      "A Bond who loves Final Fantasy 7 automatically gets my vote. Settle this: Cloud or Sephiroth energy for the next 007?"
-     ],
-     "reactions": 786,
-     "comments": 48,
-     "shares": 47,
-     "eng": 881,
-     "posted_at": "2026-12-29T18:02:14.000Z",
-     "age_h": 3.5,
-     "gain_4h": 1007,
-     "gain_1h": 246,
-     "fast": false,
-     "new_hit": true,
-     "page_median": null,
-     "vel_x": null,
-     "x_bar": 1.0
     }
    ]
   },
@@ -329,7 +77,7 @@
     "public"
    ],
    "outlets": 1,
-   "x_bar": 0.5,
+   "x_bar": 0.7,
    "posts": [
     {
      "source": "public",
@@ -338,23 +86,23 @@
      "url": "https://www.facebook.com/EpicWarzYT/posts/pfbid023mLpiKC4hfuUmdD4jBpg1dwHtEtdyspH2g3kQvAB7po5XzpgkMo21VUiwRewT4vpl",
      "text_head": "A study from Northeastern University looked at more than 508,000 English-language Steam reviews to see how players react to games with generative AI. Games disclosing generative AI had a 68.4% recomme",
      "text": "A study from Northeastern University looked at more than 508,000 English-language Steam reviews to see how players react to games with generative AI. Games disclosing generative AI had a 68.4% recommendation rate, compared with 86.3% for games using procedural generation. Among reviews that explicitly discussed generative AI, 63.7% were negative. In a closer look at 600 reviews, players often used words like \"rushed,\" \"lazy,\" and \"soulless\" when calling out rough art, stiff voice lines, or ethical concerns about replacing human creators. At the same time, some reviewers were more open to AI wh",
-     "image": "https://scontent-phl2-1.xx.fbcdn.net/v/t39.30808-6/982384777_1211531471626907_3239627815400130284_n.jpg?_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=p3XoGxIRlesQ7kNvwGoXVfk&_nc_oc=AdoPdZsofnSUgLsH-PdbfOg-YJaZkud_l7acvLIq-hvdbAE2Razt5WnlvgQ83uArx3k&_nc_zt=23&_nc_ht=scontent-phl2-1.xx&_nc_gid=bF-VP-lm4If8SjLmu-n6LA&_nc_ss=78389&oh=00_AQbtxFSfmixIBxUjmsrydB3ukug2ef-gNmIZhx1iq8ftiw&oe=6B3A03BF",
+     "image": "https://scontent-lga3-1.xx.fbcdn.net/v/t39.30808-6/982384777_1211531471626907_3239627815400130284_n.jpg?_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=p3XoGxIRlesQ7kNvwEzHxGU&_nc_oc=AdrDfs1eRaRRZ5EsPwkBXJx8QaG91vQ6ieGpSZLJ3SCfoXe54eumLqYg4IecEagP4lc&_nc_zt=23&_nc_ht=scontent-lga3-1.xx&_nc_gid=N5qhG4H3sHuWJOtXra6pNw&_nc_ss=70389&oh=00_AQZ5zClogZ2yuijqctHQXgPXPCYQtyLLiQmTthrPWbdHjg&oe=6B3A03BF",
      "top_comments": [
       "Lol, almost 100% of games used ai in development and you couldn't tell the difference between the two."
      ],
-     "reactions": 1425,
-     "comments": 335,
-     "shares": 26,
-     "eng": 1786,
+     "reactions": 2250,
+     "comments": 468,
+     "shares": 52,
+     "eng": 2770,
      "posted_at": "2026-12-29T06:07:03.000Z",
-     "age_h": 15.4,
-     "gain_4h": 464,
-     "gain_1h": 710,
+     "age_h": 16.5,
+     "gain_4h": 672,
+     "gain_1h": 977,
      "fast": true,
-     "new_hit": true,
+     "new_hit": false,
      "page_median": null,
      "vel_x": null,
-     "x_bar": 0.5
+     "x_bar": 0.7
     }
    ]
   }
