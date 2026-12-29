@@ -1,0 +1,130 @@
+{
+ "id": "1229-2158-0ed3",
+ "rounds": {
+  "1": {
+   "1": {
+    "brain": {
+     "against": "The headline promises a general RTX 20 speed boost, but the source only shows +17% in Dead Space as a best case with little or nothing in other games, so Zack would be overstating a narrow, reversible USB tweak for old/discontinued hardware that the niche rule caps at demand 4 and that scrolling gamers are unlikely to react to.",
+     "other_risks": [
+      "Single-game \"best case\" (Dead Space 86→101 FPS) gets presented as a series-wide upgrade, inviting commenter fact-checks that undercut Zack's credibility.",
+      "RTX 20/GTX 16 is old/discontinued hardware—a niche audience capped at demand 4, so it cannot take the 11:30am morning slot regardless of the 10-for-10 unlock saga."
+     ],
+     "kill": 5,
+     "better_angle": "Lead with the reversible, no-BIOS-flash USB stick and the actual Dead Space receipt (86→101 FPS) as a narrow free fix for RTX 20 owners, not a blanket RTX 20 speed boost; or skip unless a broader multi-game receipt appears."
+    },
+    "qwen": {
+     "against": "The story is a stale recirculation of a tool that has been widely covered and debunked as a negligible or non-existent performance gain for years, making it a 'dud card' that wastes a high-value morning slot on a feature Nvidia already officially supports via driver updates, not a USB stick hack.",
+     "other_risks": [
+      "Misleading technical premise: Resizable BAR is enabled via standard driver settings or BIOS for supported hardware; the 'USB stick' method is likely a misinterpretation of a bootable utility that simply toggles an existing BIOS/UEFI setting, not a bypass of hardware limitations.",
+      "Low engagement potential: The 'free frames' angle is weak because the performance gains (17% in one game) are inconsistent and often negligible in modern titles, failing to trigger the 'tribal' or 'winning kind' triggers required for high earnings."
+     ],
+     "kill": 8,
+     "better_angle": ""
+    }
+   },
+   "2": {
+    "brain": {
+     "against": "It is an obscure single-game, Xbox-only optimization story with no named villain, no readable receipt/screenshot, and a headline that doesn't start with a name or quote, so scroll-stopping engagement will be weak and the paid FB slot is likely wasted.",
+     "other_risks": [
+      "Niche-audience cap applies: one game/one region/platform means demand cannot exceed 4 and it should not take a prime or afternoon-fill slot.",
+      "Crowd comments are generic about optimization, not evidence anyone cares about Warhounds specifically, so the r/gaming upvotes do not transfer to Zack's FB/X audience."
+     ],
+     "kill": 7,
+     "better_angle": "Reframe around the reader's full drive/storage cost with a drive-full screenshot and a direct take like \"Devs only shrink games when they're forced to—your SSD is paying for their laziness.\""
+    },
+    "qwen": {
+     "against": "The story is a one-off technical fix for a niche title (Warhounds) that fails the 'tribal' test because it lacks a villain or a direct financial stake for the average viewer, making it a low-impact industry update rather than a viral gamer win.",
+     "other_risks": [
+      "The 'storage prices' saga tag is weak here because the fix is a single build setting, not a market shift or hardware price drop, so it doesn't trigger the 'winning kind' of systemic change.",
+      "The headline 'A studio cut its Xbox game...' is passive and lacks a known face or quote, violating the rule that headlines must start with a name or quote to grab attention."
+     ],
+     "kill": 7,
+     "better_angle": ""
+    }
+   },
+   "3": {
+    "brain": {
+     "against": "It's a China-only, unreleased, unpriced Moore Threads card with no gaming FPS and conflicting memory specs (96GB vs 64GB), so it's niche business news with no direct stakes for Zack's PC builders and a demand cap of 4 — a near-certain dud.",
+     "other_risks": [
+      "Spec conflict between sources (Tom's 96GB vs TechPowerUp 64GB) makes the load-bearing fact shaky",
+      "No villain, no receipt clip of real gameplay, and the crowd is already mocking the 15x/50x multipliers as meaningless"
+     ],
+     "kill": 6,
+     "better_angle": "If run, lead with the skepticism as a consumer PSA: '96GB on paper, zero game FPS shown — treat it as a paper launch,' but it still hits the niche cap and should not take a morning slot."
+    },
+    "qwen": {
+     "against": "The story is fundamentally a 'business/industry' piece with no direct stake to the viewer's PC or wallet, and the lack of gaming FPS data makes it impossible to frame as a 'gamer win' or 'villain' narrative, triggering the -1 industry penalty and capping demand at 4.",
+     "other_risks": [
+      "The '50x ray tracing' claim is a marketing buzzword without a baseline, likely to be dismissed as clickbait by the core audience rather than sparking engagement.",
+      "Moore Threads is not a recognized villain or hero in the Western PC building community, making it a 'niche audience' story that fails the tribal test."
+     ],
+     "kill": 7,
+     "better_angle": ""
+    }
+   },
+   "4": {
+    "brain": {
+     "against": "It’s a generic YouTube privacy PSA with no gamer/PC hook, no known face or hardware, no readable receipt clip, and a headline that doesn’t start with a name or quote, so it will likely scroll past as already-covered tech news and waste a paid FB slot.",
+     "other_risks": [
+      "The default-on claim may be stale or account/app-dependent based on Google support and secondary sources, risking a misleading card.",
+      "Audience is broad YouTube users, not Zack’s gamer/PC-builder crowd, so direct stakes are weak for this desk."
+     ],
+     "kill": 6,
+     "better_angle": "Frame it for gamers sharing clips: “YouTube shows your channel name to anyone you send a link to—turn it off” with a screenshot receipt of the Channel visibility toggle and an imperative take."
+    },
+    "qwen": {
+     "against": "The story is a generic privacy PSA with no tribal villain or hardware stake, failing the 'niche audience' cap by targeting general YouTube users rather than the gamer/PC builder core, making it a low-engagement dud that wastes a paid slot.",
+     "other_risks": [
+      "The 'nobody asked for this' take is weak because default privacy settings are a constant, expected norm of platform design, not a surprising betrayal.",
+      "The engagement metric (27.5K likes on X) is from a third-party aggregator post, not organic community reaction, indicating low genuine interest from the target demographic."
+     ],
+     "kill": 8,
+     "better_angle": ""
+    }
+   },
+   "5": {
+    "brain": {
+     "against": "It is a single-platform (Switch 2) niche story capped at demand 4, built on one CEO's unverified \"nobody liked\" claim to one outlet presented as fact, so it will underperform the 96.2K card baseline and risks embarrassment if the claim is contradicted.",
+     "other_risks": [
+      "Headline editorializes \"Nobody liked\" as fact when it is just Michael Yum's opinion to Nintendo Everything",
+      "Switch 2 / one publisher is a niche audience, so it cannot take a morning slot or fill an ad slot under the niche cap"
+     ],
+     "kill": 6,
+     "better_angle": "Name the specific game getting a full cartridge and frame it as \"Company says no, ships the real game anyway\" with a readable receipt photo of the cartridge, not a CEO quote."
+    },
+    "qwen": {
+     "against": "The story is a niche business anecdote about a third-party publisher's internal strategy rather than a consumer-facing win, failing the 'direct stakes' and 'villain' requirements while targeting a specific console ecosystem that is currently underperforming on the page.",
+     "other_risks": [
+      "The source material is a recirculated interview quote with no new leak, screenshot, or hardware proof, making it low-engagement 'industry' news.",
+      "The 'company vs ownership' saga is stale; gamers are already accustomed to digital keys, and this does not change the user experience for the majority of Switch 2 owners."
+     ],
+     "kill": 7,
+     "better_angle": ""
+    }
+   },
+   "6": {
+    "brain": {
+     "against": "It is a same-day, single-source Windows Latest \"Microsoft is working on it\" item with no readable receipt or screenshot, no known villain or actionable fix, and an anecdotal 8-minute File Explorer search that reads like a soft Microsoft PR non-story gamers have heard before, so it is unlikely to stop scrolls or earn reactions and could embarrass Zack as recirculated filler.",
+     "other_risks": [
+      "Headline does not start with a name or quote and the take is a weak joke, missing demand-checklist points; Microsoft’s design lead is not a known face to gamers.",
+      "Framed as industry acknowledgment rather than a gamer win, PSA/fix, or villain conflict, so it leans low-stakes and business-y for a PC-gaming audience."
+     ],
+     "kill": 6,
+     "better_angle": "Use a verified side-by-side receipt (taskbar instant vs File Explorer still searching) and an actionable indexing fix/PSA: \"Microsoft: search indexer is a big area of focus—here’s the Windows 11 setting that actually speeds up File Explorer.\""
+    },
+    "qwen": {
+     "against": "The story is a stale, single-source recirculation of a known Windows 11 flaw that has been covered repeatedly, offering zero tribal anger or direct financial stakes to justify the ad spend.",
+     "other_risks": [
+      "The 'take' ('I could've driven to Best Buy') is a weak, non-actionable complaint that fails the 'winning kind' rule (no villain quote, fix, or gamer win).",
+      "Windows 11 performance gripes are high-volume but low-engagement; without a specific hardware trigger or a 'hack' to fix it, it reads like generic tech support, not community news."
+     ],
+     "kill": 8,
+     "better_angle": ""
+    }
+   }
+  }
+ },
+ "round": 1,
+ "at": "2026-12-29T22:02:37+00:00",
+ "secs": 233.0
+}
