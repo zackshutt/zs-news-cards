@@ -1,64 +1,16 @@
 {
- "at": "2026-12-29T17:35:24+00:00",
- "health": [],
+ "at": "2026-12-29T18:35:14+00:00",
+ "health": [
+  "velocity-latest.json: stale, 129 min old"
+ ],
  "stories": [
-  {
-   "story": "PlayStation has changed its privacy policy to allow Sony to use players’ personal information to train AI models\n\nThere is currently no dedicated option to opt out of AI training https://t.co/aTBGElDa",
-   "sources": [
-    "public",
-    "x"
-   ],
-   "outlets": 1,
-   "x_bar": 30.6,
-   "posts": [
-    {
-     "source": "x",
-     "page": "@Dexerto",
-     "id": "x-2137926709152203221",
-     "text_head": "PlayStation has changed its privacy policy to allow Sony to use players’ personal information to train AI models\n\nThere is currently no dedicated option to opt out of AI training https://t.co/aTBGElDa",
-     "url": "https://x.com/Dexerto/status/2137926709152203221",
-     "link": "",
-     "eng": 12232,
-     "comments": 317,
-     "age_h": 1.6,
-     "gain_4h": 30645,
-     "page_median": null,
-     "vel_x": null,
-     "followers": 1458337,
-     "x_bar": 30.6
-    },
-    {
-     "source": "public",
-     "page": "Dexerto",
-     "id": "fp-1809705894488382",
-     "url": "https://www.facebook.com/Dexerto/posts/pfbid02WbavortJHZuiQU5x6SPR4rhkzxcDUJBQm8qSHMDRhC8xDA9JXGRRjWU8mDLMiTnZl",
-     "text_head": "PlayStation has changed its privacy policy to allow Sony to use players’ personal information to train AI models There is currently no dedicated option to opt out of AI training",
-     "text": "PlayStation has changed its privacy policy to allow Sony to use players’ personal information to train AI models There is currently no dedicated option to opt out of AI training",
-     "image": "https://scontent-phl2-1.xx.fbcdn.net/v/t39.30808-6/981973778_1809705727821732_1634038786207897531_n.jpg?_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=4YsHuuUuGu4Q7kNvwFHDlWW&_nc_oc=AdocyEyztx7Wta8awiK9pDAE6G6p7dhseT6R03x1IBrJ94Er38QGkE6X_e8TJBNDsjo&_nc_zt=23&_nc_ht=scontent-phl2-1.xx&_nc_gid=B9OQDVjj0_lFE82gzQsznQ&_nc_ss=78389&oh=00_AQal_zoL8PmizchxjQprBAuH3pIU6xdytH35KkHsnfCbKQ&oe=6B39AAB8",
-     "top_comments": [],
-     "reactions": 607,
-     "comments": 175,
-     "shares": 190,
-     "eng": 972,
-     "posted_at": "2026-12-29T15:00:38.000Z",
-     "age_h": 2.6,
-     "gain_4h": 1495,
-     "gain_1h": 460,
-     "fast": true,
-     "new_hit": true,
-     "page_median": null,
-     "vel_x": null,
-     "x_bar": 1.5
-    }
-   ]
-  },
   {
    "story": "Firefox, the little browser that could, now drives an $800 million business: ‘When you are given the option to remove the Big Tech monopoly, suddenly things shift’",
    "sources": [
     "reddit"
    ],
    "outlets": 1,
-   "x_bar": 8.5,
+   "x_bar": 8.4,
    "posts": [
     {
      "source": "reddit",
@@ -67,13 +19,13 @@
      "text_head": "Firefox, the little browser that could, now drives an $800 million business: ‘When you are given the option to remove the Big Tech monopoly, suddenly things shift’",
      "url": "https://www.reddit.com/r/technology/comments/1ywgdox/firefox_the_little_browser_that_could_now_drives/",
      "link": "",
-     "eng": 6070,
-     "comments": 307,
-     "age_h": 2.9,
-     "gain_4h": 8515,
-     "page_median": 525,
-     "vel_x": 16.2,
-     "x_bar": 8.5
+     "eng": 8381,
+     "comments": 467,
+     "age_h": 4.0,
+     "gain_4h": 8415,
+     "page_median": 615,
+     "vel_x": 13.7,
+     "x_bar": 8.4
     }
    ]
   },
@@ -83,7 +35,7 @@
     "reddit"
    ],
    "outlets": 1,
-   "x_bar": 7.4,
+   "x_bar": 7.1,
    "posts": [
     {
      "source": "reddit",
@@ -92,109 +44,53 @@
      "text_head": "Every BuckMe Ad in GTAVI is Unhinged",
      "url": "https://www.reddit.com/r/GTA6/comments/1ywfu5l/every_buckme_ad_in_gtavi_is_unhinged/",
      "link": "",
-     "eng": 6061,
-     "comments": 104,
-     "age_h": 3.3,
-     "gain_4h": 7362,
-     "page_median": 494,
-     "vel_x": 14.9,
-     "x_bar": 7.4
+     "eng": 7858,
+     "comments": 137,
+     "age_h": 4.4,
+     "gain_4h": 7102,
+     "page_median": 535,
+     "vel_x": 13.3,
+     "x_bar": 7.1
     }
    ]
   },
   {
-   "story": "HBO's Harry Potter series premiere hits 46.8 million viewers.",
-   "sources": [
-    "fb"
-   ],
-   "outlets": 1,
-   "x_bar": 3.8,
-   "posts": [
-    {
-     "source": "fb",
-     "page": "IGN",
-     "url": "https://www.facebook.com/ign#img-984566741_1230510069298991_8559175554100",
-     "text_head": "HBO's Harry Potter series premiere conju",
-     "eng": 10993,
-     "prev_eng": 9085,
-     "new_since_last_read": false,
-     "gain": 1908,
-     "gain_4h": 1908,
-     "page_median": 372,
-     "vel_x": 5.1,
-     "hit": true,
-     "id": "7d1230ca56",
-     "image_local": "file:///desk/fbimg/7d1230ca56.jpg",
-     "qwen_card_worthy": false,
-     "qwen_reason": "TV show news, not PC hardware or gaming.",
-     "tags": [
-      "hbo",
-      "harry potter",
-      "streaming"
-     ],
-     "story": "HBO's Harry Potter series premiere hits 46.8 million viewers.",
-     "sensitive": "none",
-     "x_bar": 3.8
-    }
-   ]
-  },
-  {
-   "story": "Netherlands bans the sale of Meta glasses",
+   "story": "Anthropic Shuts Down Claude Tracking Tool After Users Cancel Subscriptions",
    "sources": [
     "reddit"
    ],
    "outlets": 1,
-   "x_bar": 3.5,
+   "x_bar": 5.1,
    "posts": [
     {
      "source": "reddit",
      "page": "r/technology",
-     "id": "rd-1ywbmz1",
-     "text_head": "Netherlands bans the sale of Meta glasses",
-     "url": "https://www.reddit.com/r/technology/comments/1ywbmz1/netherlands_bans_the_sale_of_meta_glasses/",
+     "id": "rd-1ywkgvl",
+     "text_head": "Anthropic Shuts Down Claude Tracking Tool After Users Cancel Subscriptions",
+     "url": "https://www.reddit.com/r/technology/comments/1ywkgvl/anthropic_shuts_down_claude_tracking_tool_after/",
      "link": "",
-     "eng": 6382,
-     "comments": 221,
-     "age_h": 7.3,
-     "gain_4h": 3491,
-     "page_median": 525,
-     "vel_x": 6.6,
-     "x_bar": 3.5
-    }
-   ]
-  },
-  {
-   "story": "Michael C. Hall comments on Dexter.",
-   "sources": [
-    "fb"
-   ],
-   "outlets": 1,
-   "x_bar": 2.7,
-   "posts": [
+     "eng": 1448,
+     "comments": 78,
+     "age_h": 1.1,
+     "gain_4h": 5104,
+     "page_median": 615,
+     "vel_x": 8.3,
+     "x_bar": 5.1
+    },
     {
-     "source": "fb",
-     "page": "IGN",
-     "url": "https://www.facebook.com/ign#img-982485137_1785962169809091_7260288644076",
-     "text_head": "Dexter actor Michael C. Hall believes th",
-     "eng": 2655,
-     "prev_eng": 1294,
-     "new_since_last_read": false,
-     "gain": 1361,
-     "gain_4h": 1361,
-     "page_median": 372,
-     "vel_x": 3.7,
-     "hit": true,
-     "id": "9ae60d0bfe",
-     "image_local": null,
-     "qwen_card_worthy": false,
-     "qwen_reason": "Celebrity news, not PC hardware or gaming industry.",
-     "tags": [
-      "celebrity",
-      "entertainment"
-     ],
-     "story": "Michael C. Hall comments on Dexter.",
-     "sensitive": "none",
-     "x_bar": 2.7
+     "source": "reddit",
+     "page": "r/technology",
+     "id": "rd-1ywjifk",
+     "text_head": "Claude users erupt over secret Anthropic tracking tool",
+     "url": "https://www.reddit.com/r/technology/comments/1ywjifk/claude_users_erupt_over_secret_anthropic_tracking/",
+     "link": "",
+     "eng": 1033,
+     "comments": 120,
+     "age_h": 1.8,
+     "gain_4h": 2332,
+     "page_median": 615,
+     "vel_x": 3.8,
+     "x_bar": 2.3
     }
    ]
   },
@@ -204,7 +100,7 @@
     "reddit"
    ],
    "outlets": 1,
-   "x_bar": 2.7,
+   "x_bar": 4.2,
    "posts": [
     {
      "source": "reddit",
@@ -213,13 +109,38 @@
      "text_head": "Where's the girls?",
      "url": "https://www.reddit.com/r/GTA6/comments/1ywip3a/wheres_the_girls/",
      "link": "",
-     "eng": 810,
-     "comments": 51,
-     "age_h": 1.2,
-     "gain_4h": 2708,
-     "page_median": 494,
-     "vel_x": 5.5,
-     "x_bar": 2.7
+     "eng": 2471,
+     "comments": 100,
+     "age_h": 2.3,
+     "gain_4h": 4244,
+     "page_median": 535,
+     "vel_x": 7.9,
+     "x_bar": 4.2
+    }
+   ]
+  },
+  {
+   "story": "Netherlands bans the sale of Meta glasses",
+   "sources": [
+    "reddit"
+   ],
+   "outlets": 1,
+   "x_bar": 3.4,
+   "posts": [
+    {
+     "source": "reddit",
+     "page": "r/technology",
+     "id": "rd-1ywbmz1",
+     "text_head": "Netherlands bans the sale of Meta glasses",
+     "url": "https://www.reddit.com/r/technology/comments/1ywbmz1/netherlands_bans_the_sale_of_meta_glasses/",
+     "link": "",
+     "eng": 7249,
+     "comments": 252,
+     "age_h": 8.4,
+     "gain_4h": 3434,
+     "page_median": 615,
+     "vel_x": 5.6,
+     "x_bar": 3.4
     }
    ]
   },
@@ -238,12 +159,12 @@
      "text_head": "US dramatically expands Tesla door handle investigation to include all 5 models",
      "url": "https://www.reddit.com/r/technology/comments/1ywicd8/us_dramatically_expands_tesla_door_handle/",
      "link": "",
-     "eng": 901,
-     "comments": 63,
-     "age_h": 1.4,
-     "gain_4h": 2509,
-     "page_median": 525,
-     "vel_x": 4.8,
+     "eng": 1621,
+     "comments": 126,
+     "age_h": 2.6,
+     "gain_4h": 2524,
+     "page_median": 615,
+     "vel_x": 4.1,
      "x_bar": 2.5
     }
    ]
@@ -254,7 +175,7 @@
     "reddit"
    ],
    "outlets": 1,
-   "x_bar": 2.2,
+   "x_bar": 2.5,
    "posts": [
     {
      "source": "reddit",
@@ -263,71 +184,13 @@
      "text_head": "gta 6 mod Returning to earth from space station",
      "url": "https://www.reddit.com/r/pcmasterrace/comments/1ywci1r/gta_6_mod_returning_to_earth_from_space_station/",
      "link": "",
-     "eng": 3525,
-     "comments": 272,
-     "age_h": 6.4,
-     "gain_4h": 2202,
-     "page_median": 133,
-     "vel_x": 16.6,
-     "x_bar": 2.2
-    }
-   ]
-  },
-  {
-   "story": "Gyms, gangs, girlfriends, casinos, jetpacks, burglaries and flying school. On one disc.",
-   "sources": [
-    "public"
-   ],
-   "outlets": 1,
-   "x_bar": 1.8,
-   "posts": [
-    {
-     "source": "public",
-     "page": "ELMDPlay",
-     "id": "fp-122142386127248875",
-     "url": "https://www.facebook.com/photo/?fbid=122142386127248875&set=a.122106953841248875",
-     "text_head": "Gyms, gangs, girlfriends, casinos, jetpacks, burglaries and flying school. On one disc.",
-     "text": "Gyms, gangs, girlfriends, casinos, jetpacks, burglaries and flying school. On one disc.",
-     "image": "https://scontent-phl2-1.xx.fbcdn.net/v/t39.30808-6/981860891_122142360225248875_3739951988798571588_n.jpg?stp=dst-jpg_tt6&cstp=mx1080x1350&ctp=s1080x1350&_nc_cat=1&ccb=1-7&_nc_sid=127cfc&_nc_ohc=zH062LUqc44Q7kNvwEoYZm5&_nc_oc=AdrjjdFXHzq_yu6Avj4UUbHdROwnbdmkz4YqnarGjKGxhEmpwQ27pjHo_zYhsuFeJjc&_nc_zt=23&_nc_ht=scontent-phl2-1.xx&_nc_gid=Gk4h4SystD-AMiSqklXVxg&_nc_ss=78389&oh=00_AQbfQZi6v9yR1rn4BDjk5WCLYhnF2YkEKqi91slmEu4lpQ&oe=6B39A683",
-     "top_comments": [],
-     "reactions": 3553,
-     "comments": 1394,
-     "shares": 106,
-     "eng": 5053,
-     "posted_at": "2026-12-29T06:20:02.000Z",
-     "age_h": 11.2,
-     "gain_4h": 1805,
-     "gain_1h": null,
-     "fast": false,
-     "new_hit": true,
-     "page_median": null,
-     "vel_x": null,
-     "x_bar": 1.8
-    }
-   ]
-  },
-  {
-   "story": "Absolute Cinema",
-   "sources": [
-    "reddit"
-   ],
-   "outlets": 1,
-   "x_bar": 1.6,
-   "posts": [
-    {
-     "source": "reddit",
-     "page": "r/GTA6",
-     "id": "rd-1ywdkn5",
-     "text_head": "Absolute Cinema",
-     "url": "https://www.reddit.com/r/GTA6/comments/1ywdkn5/absolute_cinema/",
-     "link": "",
-     "eng": 2088,
-     "comments": 39,
-     "age_h": 5.3,
-     "gain_4h": 1564,
-     "page_median": 494,
-     "vel_x": 3.2,
-     "x_bar": 1.6
+     "eng": 4660,
+     "comments": 343,
+     "age_h": 7.5,
+     "gain_4h": 2473,
+     "page_median": 127,
+     "vel_x": 19.5,
+     "x_bar": 2.5
     }
    ]
   },
@@ -337,7 +200,7 @@
     "public"
    ],
    "outlets": 1,
-   "x_bar": 1.5,
+   "x_bar": 2.0,
    "posts": [
     {
      "source": "public",
@@ -346,21 +209,87 @@
      "url": "https://www.facebook.com/Dexerto/posts/pfbid02Bs48ikfdnDLEqCNP9xEJWaKzc8FN8TLgwjq3VymTLTbNJpo5RbTd3BenvaKAUeuCl",
      "text_head": "Flossie, the world's oldest living cat, turns 31 today Her owner says she wakes up early for breakfast and spends her day napping and playing",
      "text": "Flossie, the world's oldest living cat, turns 31 today Her owner says she wakes up early for breakfast and spends her day napping and playing",
-     "image": "https://scontent-iad3-2.xx.fbcdn.net/v/t39.30808-6/981435895_1809532381172400_3129832096278394239_n.jpg?_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=MCpHGGf7ppgQ7kNvwFGmLB3&_nc_oc=AdqKiL-X8-OLtvN6s4TtClchuqVdbp2i_1I3nhzkoMlQrFgYNwKL6x3gKwRkkMOP1XI&_nc_zt=23&_nc_ht=scontent-iad3-2.xx&_nc_gid=8uOWKNU1_AuTj1NoKL9_lw&_nc_ss=78389&oh=00_AQbPbjvu3lhkxbiulCowriQVPussHfI1ufnQbL6XwaNzng&oe=6B39B161",
+     "image": "https://scontent-iad3-2.xx.fbcdn.net/v/t39.30808-6/981435895_1809532381172400_3129832096278394239_n.jpg?_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=MCpHGGf7ppgQ7kNvwHOUFi5&_nc_oc=AdpeXuriaM-xIE2kaHoaAyWneYjGDYBivdy9Xown72b6UZzsr04AxTkMUCHx_8YDiuY&_nc_zt=23&_nc_ht=scontent-iad3-2.xx&_nc_gid=zNN6f9gQaFMB1PxfQ6OneQ&_nc_ss=70389&oh=00_AQa-b9rhYw8OrjlLG4Sn1dIYuJD65tEcs3KEMgD8tbRIng&oe=6B39E9A1",
      "top_comments": [],
-     "reactions": 1815,
-     "comments": 43,
-     "shares": 240,
-     "eng": 2098,
+     "reactions": 2833,
+     "comments": 75,
+     "shares": 382,
+     "eng": 3290,
      "posted_at": "2026-12-29T12:00:34.000Z",
-     "age_h": 5.6,
-     "gain_4h": 1499,
-     "gain_1h": 719,
+     "age_h": 6.6,
+     "gain_4h": 1994,
+     "gain_1h": 1175,
      "fast": true,
-     "new_hit": true,
+     "new_hit": false,
      "page_median": null,
      "vel_x": null,
-     "x_bar": 1.5
+     "x_bar": 2.0
+    }
+   ]
+  },
+  {
+   "story": "Gyms, gangs, girlfriends, casinos, jetpacks, burglaries and flying school. On one disc.",
+   "sources": [
+    "public"
+   ],
+   "outlets": 1,
+   "x_bar": 1.9,
+   "posts": [
+    {
+     "source": "public",
+     "page": "ELMDPlay",
+     "id": "fp-122142386127248875",
+     "url": "https://www.facebook.com/photo/?fbid=122142386127248875&set=a.122106953841248875",
+     "text_head": "Gyms, gangs, girlfriends, casinos, jetpacks, burglaries and flying school. On one disc.",
+     "text": "Gyms, gangs, girlfriends, casinos, jetpacks, burglaries and flying school. On one disc.",
+     "image": "https://scontent-lga3-1.xx.fbcdn.net/v/t39.30808-6/981860891_122142360225248875_3739951988798571588_n.jpg?stp=dst-jpg_tt6&cstp=mx1080x1350&ctp=s1080x1350&_nc_cat=1&ccb=1-7&_nc_sid=127cfc&_nc_ohc=zH062LUqc44Q7kNvwEnzYPF&_nc_oc=AdqCN7F6GiZ_e-Wlo5dxBbkBn_1u7LmxbOgMozxZID5UMook_ZJ4DDVHb01S1MSntko&_nc_zt=23&_nc_ht=scontent-lga3-1.xx&_nc_gid=KgXMO8Wgoj3iRv0QdpsPIA&_nc_ss=78389&oh=00_AQY9vMB-yf4Acn-xcuJG65KAkaWFtA3y6eolyvfNh9YiLw&oe=6B39DEC3",
+     "top_comments": [],
+     "reactions": 4098,
+     "comments": 1647,
+     "shares": 116,
+     "eng": 5861,
+     "posted_at": "2026-12-29T06:20:02.000Z",
+     "age_h": 12.2,
+     "gain_4h": 1922,
+     "gain_1h": 796,
+     "fast": true,
+     "new_hit": false,
+     "page_median": null,
+     "vel_x": null,
+     "x_bar": 1.9
+    }
+   ]
+  },
+  {
+   "story": "PlayStation has changed its privacy policy to allow Sony to use players’ personal information to train AI models There is currently no dedicated option to opt out of AI training",
+   "sources": [
+    "public"
+   ],
+   "outlets": 1,
+   "x_bar": 1.6,
+   "posts": [
+    {
+     "source": "public",
+     "page": "Dexerto",
+     "id": "fp-1809705894488382",
+     "url": "https://www.facebook.com/Dexerto/posts/pfbid02WbavortJHZuiQU5x6SPR4rhkzxcDUJBQm8qSHMDRhC8xDA9JXGRRjWU8mDLMiTnZl",
+     "text_head": "PlayStation has changed its privacy policy to allow Sony to use players’ personal information to train AI models There is currently no dedicated option to opt out of AI training",
+     "text": "PlayStation has changed its privacy policy to allow Sony to use players’ personal information to train AI models There is currently no dedicated option to opt out of AI training",
+     "image": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.30808-6/981973778_1809705727821732_1634038786207897531_n.jpg?_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=4YsHuuUuGu4Q7kNvwG4Acvh&_nc_oc=AdrF83OQYYAnnCNvvpdvqKFeX1Y_K_zw0blzSx6ILrGUieHKTCYMn41Gb0raGdsNKao&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&_nc_gid=lfrbop9nB5AjsSiHzGG2fg&_nc_ss=70389&oh=00_AQbq1dN9rkR921MwBK6vuLUWyLKPeP1sJipe0NhTXlQ0yA&oe=6B39E2F8",
+     "top_comments": [],
+     "reactions": 907,
+     "comments": 244,
+     "shares": 272,
+     "eng": 1423,
+     "posted_at": "2026-12-29T15:00:38.000Z",
+     "age_h": 3.6,
+     "gain_4h": 1581,
+     "gain_1h": 444,
+     "fast": true,
+     "new_hit": false,
+     "page_median": null,
+     "vel_x": null,
+     "x_bar": 1.6
     }
    ]
   },
@@ -370,7 +299,7 @@
     "public"
    ],
    "outlets": 1,
-   "x_bar": 1.5,
+   "x_bar": 1.4,
    "posts": [
     {
      "source": "public",
@@ -379,110 +308,23 @@
      "url": "https://www.facebook.com/hellhubofficial/posts/pfbid02CdwV43s1LYDPPvE6Wvqkqvjjka7ZkuePeTeyBdmA5kvcAWhAgHBQ7zbGEQpairyZl",
      "text_head": "The funny thing about Steam is that a lot of gamers actually hated it when it launched back in 2003... Steam started as a way for Valve to push updates for games like Counter-Strike, and folks started",
      "text": "The funny thing about Steam is that a lot of gamers actually hated it when it launched back in 2003... Steam started as a way for Valve to push updates for games like Counter-Strike, and folks started to become furious when games like Half-Life 2 required them to install it… Gabe Newell and his team still doubled-down and stuck with it, opened the platform to other developers, and gradually introduced things like seasonal sales, cloud saves, community features, and mod support. Over time, Steam became so convenient that PC gamers almost felt like they had no other choice than to utilize it. Fa",
-     "image": "https://scontent-bos5-1.xx.fbcdn.net/v/t39.30808-6/925636995_122209060460873215_1819889969489918237_n.jpg?stp=dst-jpg_s1080x2048_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=D_miOkK4jp0Q7kNvwGneuPB&_nc_oc=AdrVYjEUfi5HRZd2v7gOkiTxiQS8lKNbLlLgWVgq4qheXYsvCbpFtk9V9jOigBbpeCA&_nc_zt=23&_nc_ht=scontent-bos5-1.xx&_nc_gid=lJLM8RxsB71dWRzkGOBz6Q&_nc_ss=78389&oh=00_AQYQsQHwqhjZxxNGMbIuVvo0uCTOCb-89XRXtmPn08sUtA&oe=6B39BE8E",
+     "image": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.30808-6/925636995_122209060460873215_1819889969489918237_n.jpg?stp=dst-jpg_s1080x2048_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=D_miOkK4jp0Q7kNvwEAu15f&_nc_oc=AdrNTCTveOHNio_uajETm6AyMdGJOWN8qYh6euMr6pyLd_CWIo6-BNLxGK77p7_X_Z0&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&_nc_gid=JVPw0TN1tZH3yrNhQ4tSaQ&_nc_ss=78389&oh=00_AQYA40uQwpnisiBKqHGTCLZ4x6lgrQ_QUR47Bngjs7S6kQ&oe=6B39BE8E",
      "top_comments": [
       "Imagine such a novel idea as making a platform that does everything it needs to do, and it also gives you a free hat."
      ],
-     "reactions": 6432,
-     "comments": 342,
-     "shares": 310,
-     "eng": 7084,
+     "reactions": 6497,
+     "comments": 345,
+     "shares": 312,
+     "eng": 7154,
      "posted_at": "2026-12-28T22:17:22.000Z",
-     "age_h": 19.3,
-     "gain_4h": 1468,
-     "gain_1h": 76,
+     "age_h": 20.3,
+     "gain_4h": 1410,
+     "gain_1h": 69,
      "fast": false,
      "new_hit": false,
      "page_median": null,
      "vel_x": null,
-     "x_bar": 1.5
-    }
-   ]
-  },
-  {
-   "story": "Intel’s optional telemetry software is reportedly writing 11.5 GB of data to SSDs every day.\n\nAn investigation found that Intel’s CIP which collects system usage data, generated 11.5 GB of background ",
-   "sources": [
-    "x"
-   ],
-   "outlets": 1,
-   "x_bar": 1.3,
-   "posts": [
-    {
-     "source": "x",
-     "page": "@Pirat_Nation",
-     "id": "x-2137912522271539229",
-     "text_head": "Intel’s optional telemetry software is reportedly writing 11.5 GB of data to SSDs every day.\n\nAn investigation found that Intel’s CIP which collects system usage data, generated 11.5 GB of background ",
-     "url": "https://x.com/Pirat_Nation/status/2137912522271539229",
-     "link": "",
-     "eng": 810,
-     "comments": 32,
-     "age_h": 2.5,
-     "gain_4h": 1278,
-     "page_median": null,
-     "vel_x": null,
-     "followers": 386264,
-     "x_bar": 1.3
-    }
-   ]
-  },
-  {
-   "story": "Tumblr users trend grilled cheese to protest the HBO Harry Potter show.",
-   "sources": [
-    "fb"
-   ],
-   "outlets": 1,
-   "x_bar": 1.1,
-   "posts": [
-    {
-     "source": "fb",
-     "page": "Kotaku",
-     "url": "https://www.facebook.com/kotaku/posts/pfbid02DDFPNdRAegM3dnvAyxP954Quso5ditCnsfAmmpPz4EuGUZnSWnqT5oNQPC1XprYGl",
-     "text_head": "Tumblr Revolts Against Harry Potter HBO",
-     "eng": 1116,
-     "prev_eng": 570,
-     "new_since_last_read": false,
-     "gain": 546,
-     "gain_4h": 546,
-     "page_median": 8,
-     "vel_x": 68.3,
-     "hit": true,
-     "id": "708c319162",
-     "image_local": "file:///desk/fbimg/708c319162.jpg",
-     "qwen_card_worthy": false,
-     "qwen_reason": "TV news, not PC hardware or gaming news.",
-     "tags": [
-      "hbo",
-      "harry potter"
-     ],
-     "story": "Tumblr users trend grilled cheese to protest the HBO Harry Potter show.",
-     "sensitive": "none",
-     "x_bar": 1.1
-    }
-   ]
-  },
-  {
-   "story": "ASUS is warning users not to use 239 older laptop models because of a security flaw in their touchpad drivers.\n\nThe vulnerability allow hackers with access to a limited user account to run malicious p",
-   "sources": [
-    "x"
-   ],
-   "outlets": 1,
-   "x_bar": 1.0,
-   "posts": [
-    {
-     "source": "x",
-     "page": "@Pirat_Nation",
-     "id": "x-2137941723833901199",
-     "text_head": "ASUS is warning users not to use 239 older laptop models because of a security flaw in their touchpad drivers.\n\nThe vulnerability allow hackers with access to a limited user account to run malicious p",
-     "url": "https://x.com/Pirat_Nation/status/2137941723833901199",
-     "link": "",
-     "eng": 254,
-     "comments": 14,
-     "age_h": 1,
-     "gain_4h": 1016,
-     "page_median": null,
-     "vel_x": null,
-     "followers": 386264,
-     "x_bar": 1.0
+     "x_bar": 1.4
     }
    ]
   },
@@ -492,7 +334,7 @@
     "public"
    ],
    "outlets": 1,
-   "x_bar": 0.7,
+   "x_bar": 0.8,
    "posts": [
     {
      "source": "public",
@@ -501,23 +343,23 @@
      "url": "https://www.facebook.com/EpicWarzYT/posts/pfbid02poKXpHYig8aqAvPMyke4BdStzsbnn1xaGzS72xuA2Lwyzc982uq3VjzSiCwDESXml",
      "text_head": "PlayStation Germany deleted a nostalgic Christmas post after players pushed back over Sony's plan to stop making physical discs for new games in January 2028. The post had asked fans what game they re",
      "text": "PlayStation Germany deleted a nostalgic Christmas post after players pushed back over Sony's plan to stop making physical discs for new games in January 2028. The post had asked fans what game they remembered finding under the Christmas tree as kids. A critical reply quickly took off, drawing over 6.3 million views and 200,000 likes as players pointed to the irony of holiday gift memories. Fans raised concerns about losing physical boxes, lending games, and reselling new releases later on. Sony announced the January 2028 shift in July 2026 as more players moved toward digital downloads. Indust",
-     "image": "https://scontent-phl2-1.xx.fbcdn.net/v/t39.30808-6/981825093_1211531404960247_7445743218935515496_n.jpg?_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=MtrLj6HMjBoQ7kNvwEUrtY9&_nc_oc=Adp43jvtDjayJ3aWs9CDOPg0eE-2YIho0q6y7ym8An7P1jo9PbpHWMq11I6XgkbBzq8&_nc_zt=23&_nc_ht=scontent-phl2-1.xx&_nc_gid=nKknwF5alrc4v5U8HWM1ug&_nc_ss=78389&oh=00_AQYHKcaAS-0j4k4jZaYSimjP3BOdpIlit0YCZxCw2YTb2A&oe=6B39DB4D",
+     "image": "https://scontent-atl3-2.xx.fbcdn.net/v/t39.30808-6/981825093_1211531404960247_7445743218935515496_n.jpg?_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=MtrLj6HMjBoQ7kNvwFX5TgS&_nc_oc=AdpJy50pMREZGdjbiEAQhdEoSSPJMO7OjguUqr082RX89rMmbv3di42beFRCzs32VAI&_nc_zt=23&_nc_ht=scontent-atl3-2.xx&_nc_gid=GofYM1-vLOcG3qdBttOs9w&_nc_ss=70389&oh=00_AQYRlKRZLNdFDgpQoAJeS_duel-FWNBTsupLS8s0-lPldA&oe=6B39DB4D",
      "top_comments": [
       "I would be fine with all digital if there were laws in place that after you buy a game they can’t under any circumstances take away your access to those games."
      ],
-     "reactions": 1118,
-     "comments": 1028,
-     "shares": 117,
-     "eng": 2263,
+     "reactions": 1404,
+     "comments": 1204,
+     "shares": 145,
+     "eng": 2753,
      "posted_at": "2026-12-29T03:56:03.000Z",
-     "age_h": 13.6,
-     "gain_4h": 666,
-     "gain_1h": 509,
+     "age_h": 14.6,
+     "gain_4h": 754,
+     "gain_1h": 483,
      "fast": true,
      "new_hit": false,
      "page_median": null,
      "vel_x": null,
-     "x_bar": 0.7
+     "x_bar": 0.8
     }
    ]
   }
