@@ -1,0 +1,37 @@
+{
+ "id": "1229-1238-4141",
+ "subject": "Android advanced flow 24 hour wait install unverified apps",
+ "rounds": [
+  {
+   "round": 1,
+   "searched": 1,
+   "sources": {
+    "browser": 1,
+    "brave_down": "402 CREDIT_EXHAUSTED"
+   },
+   "passed_gate": 1,
+   "scored": 1,
+   "best_score": 8.1,
+   "secs": 20.0,
+   "direction": "real phone screen showing Android's advanced flow or unverified app warning with the wait",
+   "candidates": [
+    {
+     "file": "assets/req/1229-1238-4141/r1a.jpg",
+     "score": 8.1,
+     "match": 9,
+     "scroll_stop": 8,
+     "clean": 6,
+     "has_people": true,
+     "note": "Shows a real Android install dialog for APKPure, but the Android Authority watermark and background UI text reduce its suitability as a clean background.",
+     "source": "https://www.androidauthority.com/android-developer-verification-rollout-sideloading-flow-3653395",
+     "url": "file:///desk/assetgrab/out/ar-e19b4767d789.jpg",
+     "via": "browser",
+     "size": "2560x1440"
+    }
+   ]
+  }
+ ],
+ "round": 1,
+ "status": "answered",
+ "at": "2026-12-29T12:41:11+00:00"
+}
