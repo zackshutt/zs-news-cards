@@ -1,40 +1,352 @@
 {
- "at": "2026-12-29T19:35:16+00:00",
+ "at": "2026-12-29T20:35:48+00:00",
  "health": [
-  "velocity-latest.json: stale, 189 min old",
-  "social-velocity.json: stale, 111 min old"
+  "social-velocity.json: r/xbox: {'message': 'Managed app rate limit reached for toolkit \"REDDIT\": 1 request per ",
+  "social-velocity.json: r/gaming: {'message': 'Managed app rate limit reached for toolkit \"REDDIT\": 1 request per ",
+  "social-velocity.json: r/pcmasterrace: {'message': 'Managed app rate limit reached for toolkit \"REDDIT\": 1 request per ",
+  "social-velocity.json: r/Games: {'message': 'Managed app rate limit reached for toolkit \"REDDIT\": 1 request per ",
+  "social-velocity.json: r/hardware: {'message': 'Managed app rate limit reached for toolkit \"REDDIT\": 1 request per ",
+  "social-velocity.json: r/buildapc: {'message': 'Managed app rate limit reached for toolkit \"REDDIT\": 1 request per ",
+  "social-velocity.json: r/Steam: {'message': 'Managed app rate limit reached for toolkit \"REDDIT\": 1 request per ",
+  "social-velocity.json: r/nvidia: {'message': 'Managed app rate limit reached for toolkit \"REDDIT\": 1 request per ",
+  "social-velocity.json: r/PS5: {'message': 'Managed app rate limit reached for toolkit \"REDDIT\": 1 request per ",
+  "social-velocity.json: r/NintendoSwitch: {'message': 'Managed app rate limit reached for toolkit \"REDDIT\": 1 request per "
  ],
  "stories": [
   {
-   "story": "Flossie, the world's oldest living cat, turns 31 today Her owner says she wakes up early for breakfast and spends her day napping and playing",
+   "story": "Actor George Anthony Richardson sues Rockstar over likeness use in GTA 6.",
    "sources": [
-    "public"
+    "fb"
+   ],
+   "outlets": 1,
+   "x_bar": 7.1,
+   "posts": [
+    {
+     "source": "fb",
+     "page": "IGN",
+     "url": "https://www.facebook.com/ign#img-984178053_1056052444220007_6335402534641",
+     "text_head": "George Anthony Richardson's lawsuit alle",
+     "eng": 3565,
+     "prev_eng": null,
+     "new_since_last_read": true,
+     "gain": 3565,
+     "gain_4h": 3563,
+     "page_median": 300,
+     "vel_x": 11.9,
+     "hit": true,
+     "id": "391e186238",
+     "image_local": "file:///desk/fbimg/391e186238.jpg",
+     "qwen_card_worthy": true,
+     "qwen_reason": "Rockstar lawsuit over GTA 6 likeness sparks debate.",
+     "tags": [
+      "GTA 6",
+      "Rockstar",
+      "Lawsuit"
+     ],
+     "story": "Actor George Anthony Richardson sues Rockstar over likeness use in GTA 6.",
+     "sensitive": "none",
+     "x_bar": 7.1
+    }
+   ]
+  },
+  {
+   "story": "Flossie, the world's oldest living cat, turns 31 today.",
+   "sources": [
+    "fb"
+   ],
+   "outlets": 1,
+   "x_bar": 6.7,
+   "posts": [
+    {
+     "source": "fb",
+     "page": "Dexerto",
+     "url": "https://www.facebook.com/Dexerto#img-990384939_1210726011514802_4713474974559",
+     "text_head": "Flossie, the world's oldest living cat,",
+     "eng": 4452,
+     "prev_eng": 1083,
+     "new_since_last_read": false,
+     "gain": 3369,
+     "gain_4h": 3367,
+     "page_median": 487,
+     "vel_x": 6.9,
+     "hit": true,
+     "id": "995d550071",
+     "image_local": "file:///desk/fbimg/995d550071.jpg",
+     "qwen_card_worthy": false,
+     "qwen_reason": "Not in lane. Pet news does not fit PC hardware or gaming.",
+     "tags": [
+      "pet",
+      "cat"
+     ],
+     "story": "Flossie, the world's oldest living cat, turns 31 today.",
+     "sensitive": "none",
+     "x_bar": 6.7
+    }
+   ]
+  },
+  {
+   "story": "Wendy’s is selling bacon cheeseburgers for just 1 cent on December 30 to celebrate National Bacon Day\n\nCustomers can get the deal through the Wendy’s app when they buy another menu item https://t.co/a",
+   "sources": [
+    "x"
+   ],
+   "outlets": 1,
+   "x_bar": 5.6,
+   "posts": [
+    {
+     "source": "x",
+     "page": "@Dexerto",
+     "id": "x-2137994625172340916",
+     "text_head": "Wendy’s is selling bacon cheeseburgers for just 1 cent on December 30 to celebrate National Bacon Day\n\nCustomers can get the deal through the Wendy’s app when they buy another menu item https://t.co/a",
+     "url": "https://x.com/Dexerto/status/2137994625172340916",
+     "link": "",
+     "eng": 1516,
+     "comments": 38,
+     "age_h": 1.1,
+     "gain_4h": 5578,
+     "page_median": null,
+     "vel_x": null,
+     "followers": 1458371,
+     "x_bar": 5.6
+    }
+   ]
+  },
+  {
+   "story": "A VTuber was swatted on Christmas Day while giving money to smaller streamers, days after being harassed over claims his new avatar looked like AI\n\n“I don’t know if it’s like carolers or something,” S",
+   "sources": [
+    "x"
+   ],
+   "outlets": 1,
+   "x_bar": 4.4,
+   "posts": [
+    {
+     "source": "x",
+     "page": "@Dexerto",
+     "id": "x-2137987033960210487",
+     "text_head": "A VTuber was swatted on Christmas Day while giving money to smaller streamers, days after being harassed over claims his new avatar looked like AI\n\n“I don’t know if it’s like carolers or something,” S",
+     "url": "https://x.com/Dexerto/status/2137987033960210487",
+     "link": "",
+     "eng": 1765,
+     "comments": 65,
+     "age_h": 1.6,
+     "gain_4h": 4441,
+     "page_median": null,
+     "vel_x": null,
+     "followers": 1458371,
+     "x_bar": 4.4
+    }
+   ]
+  },
+  {
+   "story": "Daniel Vávra, director of Kingdom Come: Deliverance 2, is using AI to build his own open-world RPG.\n\n“It took me around three weeks to get there. Alone.”\n\nWorking with Claude AI and Unreal Engine, he ",
+   "sources": [
+    "x"
+   ],
+   "outlets": 1,
+   "x_bar": 3.8,
+   "posts": [
+    {
+     "source": "x",
+     "page": "@Pirat_Nation",
+     "id": "x-2137973171475148873",
+     "text_head": "Daniel Vávra, director of Kingdom Come: Deliverance 2, is using AI to build his own open-world RPG.\n\n“It took me around three weeks to get there. Alone.”\n\nWorking with Claude AI and Unreal Engine, he ",
+     "url": "https://x.com/Pirat_Nation/status/2137973171475148873",
+     "link": "",
+     "eng": 2407,
+     "comments": 151,
+     "age_h": 2.5,
+     "gain_4h": 3839,
+     "page_median": null,
+     "vel_x": null,
+     "followers": 386424,
+     "x_bar": 3.8
+    }
+   ]
+  },
+  {
+   "story": "Final Fantasy Tactics: Ivalice Chronicles receives new content in 2027, excluding PC.",
+   "sources": [
+    "fb"
+   ],
+   "outlets": 1,
+   "x_bar": 3.6,
+   "posts": [
+    {
+     "source": "fb",
+     "page": "Kotaku",
+     "url": "https://www.facebook.com/kotaku#img-985780234_1529472739054332_2909062663166",
+     "text_head": "Hold Onto Your Buttpants, Final Fantasy",
+     "eng": 1843,
+     "prev_eng": 50,
+     "new_since_last_read": false,
+     "gain": 1793,
+     "gain_4h": 1792,
+     "page_median": 8,
+     "vel_x": 224.0,
+     "hit": true,
+     "id": "fb313bab6d",
+     "image_local": "file:///desk/fbimg/fb313bab6d.jpg",
+     "qwen_card_worthy": true,
+     "qwen_reason": "PC gamers will argue about the lack of a PC port.",
+     "tags": [
+      "Final Fantasy Tactics",
+      "PC Gaming",
+      "Square Enix"
+     ],
+     "story": "Final Fantasy Tactics: Ivalice Chronicles receives new content in 2027, excluding PC.",
+     "sensitive": "none",
+     "x_bar": 3.6
+    }
+   ]
+  },
+  {
+   "story": "A cat who saved a four-year-old boy from a vicious dog attack in 2014 has died at the age of 18\n\nJeremy called Tara his “hero” and the two remained best friends for years after she rescued him https:/",
+   "sources": [
+    "x"
+   ],
+   "outlets": 1,
+   "x_bar": 3.5,
+   "posts": [
+    {
+     "source": "x",
+     "page": "@Dexerto",
+     "id": "x-2138002135052591435",
+     "text_head": "A cat who saved a four-year-old boy from a vicious dog attack in 2014 has died at the age of 18\n\nJeremy called Tara his “hero” and the two remained best friends for years after she rescued him https:/",
+     "url": "https://x.com/Dexerto/status/2138002135052591435",
+     "link": "",
+     "eng": 870,
+     "comments": 17,
+     "age_h": 1,
+     "gain_4h": 3480,
+     "page_median": null,
+     "vel_x": null,
+     "followers": 1458371,
+     "x_bar": 3.5
+    }
+   ]
+  },
+  {
+   "story": "GTA 6 actress Manni L. Perez reveals she drives a used car and isn't a millionaire.",
+   "sources": [
+    "fb"
+   ],
+   "outlets": 1,
+   "x_bar": 3.4,
+   "posts": [
+    {
+     "source": "fb",
+     "page": "Meme Extreme",
+     "url": "https://www.facebook.com/memeextremeofficial/posts/pfbid02XwnELCv2qh24qyxwFvP8SnaUWRdLunkk6AGmpmkyXEn8xQHmE2aDDnpfsGTpJ6dwl",
+     "text_head": "Driving a second-hand car and not being",
+     "eng": 1998,
+     "prev_eng": 314,
+     "new_since_last_read": false,
+     "gain": 1684,
+     "gain_4h": 1683,
+     "page_median": 168,
+     "vel_x": 10.0,
+     "hit": true,
+     "id": "10dc73018c",
+     "image_local": "file:///desk/fbimg/10dc73018c.jpg",
+     "qwen_card_worthy": false,
+     "qwen_reason": "Celebrity lifestyle news, not PC hardware or gaming industry news.",
+     "tags": [
+      "GTA 6",
+      "Celebrity",
+      "Lifestyle"
+     ],
+     "story": "GTA 6 actress Manni L. Perez reveals she drives a used car and isn't a millionaire.",
+     "sensitive": "gossip",
+     "x_bar": 3.4
+    }
+   ]
+  },
+  {
+   "story": "Steam: Best of 2026 https://t.co/iW9bzCZkKR\n\nTop 100 products released in 2026, by revenue\n* List generated Dec 15th. Will update with final data on Jan 15th, 2027 https://t.co/pvfcwoNW6Q",
+   "sources": [
+    "x"
+   ],
+   "outlets": 1,
+   "x_bar": 2.7,
+   "posts": [
+    {
+     "source": "x",
+     "page": "@Wario64",
+     "id": "x-2137993616157286467",
+     "text_head": "Steam: Best of 2026 https://t.co/iW9bzCZkKR\n\nTop 100 products released in 2026, by revenue\n* List generated Dec 15th. Will update with final data on Jan 15th, 2027 https://t.co/pvfcwoNW6Q",
+     "url": "https://x.com/Wario64/status/2137993616157286467",
+     "link": "",
+     "eng": 789,
+     "comments": 14,
+     "age_h": 1.2,
+     "gain_4h": 2735,
+     "page_median": null,
+     "vel_x": null,
+     "followers": 1687405,
+     "x_bar": 2.7
+    }
+   ]
+  },
+  {
+   "story": "Zuckerberg's early career milestones.",
+   "sources": [
+    "feed"
    ],
    "outlets": 1,
    "x_bar": 2.3,
    "posts": [
     {
-     "source": "public",
-     "page": "Dexerto",
-     "id": "fp-1809532434505728",
-     "url": "https://www.facebook.com/Dexerto/posts/pfbid02Bs48ikfdnDLEqCNP9xEJWaKzc8FN8TLgwjq3VymTLTbNJpo5RbTd3BenvaKAUeuCl",
-     "text_head": "Flossie, the world's oldest living cat, turns 31 today Her owner says she wakes up early for breakfast and spends her day napping and playing",
-     "text": "Flossie, the world's oldest living cat, turns 31 today Her owner says she wakes up early for breakfast and spends her day napping and playing",
-     "image": "https://scontent-lga3-1.xx.fbcdn.net/v/t39.30808-6/981435895_1809532381172400_3129832096278394239_n.jpg?_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=MCpHGGf7ppgQ7kNvwEtaVwZ&_nc_oc=AdpjQU9aZ1QqpvnZ6pGM6TD7xCT6L9K2ALQ8jlqwzrzSyW828m4G7bfiYpjnPDPZZFY&_nc_zt=23&_nc_ht=scontent-lga3-1.xx&_nc_gid=denaRbcMqgtJiys7hK9hpA&_nc_ss=78389&oh=00_AQbKnG5iMjTBDtUN10UdJ798douAWpL0u9wABc4XiU34NA&oe=6B39E9A1",
-     "top_comments": [],
-     "reactions": 3677,
-     "comments": 113,
-     "shares": 505,
-     "eng": 4295,
-     "posted_at": "2026-12-29T12:00:34.000Z",
-     "age_h": 7.6,
-     "gain_4h": 2261,
-     "gain_1h": 1005,
-     "fast": true,
-     "new_hit": false,
+     "source": "feed",
+     "page": "Sunday Roast",
+     "url": "https://www.facebook.com/photo/?fbid=1879378987526908&set=a.1194186666046147",
+     "text_head": "In 2006, Yahoo offered $1 billion to buy",
+     "eng": 12098,
+     "prev_eng": null,
+     "new_since_last_read": false,
+     "gain": 12098,
+     "gain_4h": 2291,
      "page_median": null,
      "vel_x": null,
+     "age_h": 21.12,
+     "author_url": "https://www.facebook.com/sunday.roast.media",
+     "in_lane": true,
+     "id": "feed-4e0924a511",
+     "hit": true,
+     "image_local": "file:///desk/fbimg/feed-4e0924a511.jpg",
+     "qwen_card_worthy": false,
+     "qwen_reason": "Nostalgia meme, not current news or a debate.",
+     "tags": [
+      "history",
+      "facebook"
+     ],
+     "story": "Zuckerberg's early career milestones.",
+     "sensitive": "none",
      "x_bar": 2.3
+    }
+   ]
+  },
+  {
+   "story": "Our next James Bond is a big Final Fantasy 7 fan! https://t.co/48dNAJXHSq",
+   "sources": [
+    "x"
+   ],
+   "outlets": 1,
+   "x_bar": 2.0,
+   "posts": [
+    {
+     "source": "x",
+     "page": "@IGN",
+     "id": "x-2137972261755781237",
+     "text_head": "Our next James Bond is a big Final Fantasy 7 fan! https://t.co/48dNAJXHSq",
+     "url": "https://x.com/IGN/status/2137972261755781237",
+     "link": "",
+     "eng": 1257,
+     "comments": 20,
+     "age_h": 2.6,
+     "gain_4h": 1958,
+     "page_median": null,
+     "vel_x": null,
+     "followers": 10365774,
+     "x_bar": 2.0
     }
    ]
   },
@@ -107,6 +419,32 @@
    ]
   },
   {
+   "story": "Gaming industry layoffs could reach 20,000 in 2027, according to industry analyst Amir Satvat.\n\nThe gaming industry lost 13,924 jobs in 2026, across 232 layoff events, including 67 studio closures.\n\nS",
+   "sources": [
+    "x"
+   ],
+   "outlets": 1,
+   "x_bar": 1.3,
+   "posts": [
+    {
+     "source": "x",
+     "page": "@Pirat_Nation",
+     "id": "x-2138002120448061625",
+     "text_head": "Gaming industry layoffs could reach 20,000 in 2027, according to industry analyst Amir Satvat.\n\nThe gaming industry lost 13,924 jobs in 2026, across 232 layoff events, including 67 studio closures.\n\nS",
+     "url": "https://x.com/Pirat_Nation/status/2138002120448061625",
+     "link": "",
+     "eng": 335,
+     "comments": 61,
+     "age_h": 1,
+     "gain_4h": 1340,
+     "page_median": null,
+     "vel_x": null,
+     "followers": 386424,
+     "x_bar": 1.3
+    }
+   ]
+  },
+  {
    "story": "PlayStation has changed its privacy policy to allow Sony to use players’ personal information to train AI models There is currently no dedicated option to opt out of AI training",
    "sources": [
     "public"
@@ -140,37 +478,63 @@
    ]
   },
   {
-   "story": "Driving a second-hand car and not being a millionaire are two things Manni L. Perez revealed about herself just weeks before GTA 6 launched 🚗 She also spoke about living in a small studio apartment wi",
+   "story": "Tumblr users trending grilled cheese instead of Harry Potter HBO show.",
    "sources": [
-    "public"
+    "fb"
    ],
    "outlets": 1,
-   "x_bar": 0.3,
+   "x_bar": 1.2,
    "posts": [
     {
-     "source": "public",
-     "page": "Meme Extreme",
-     "id": "fp-1757223059104483",
-     "url": "https://www.facebook.com/memeextremeofficial/posts/pfbid02XwnELCv2qh24qyxwFvP8SnaUWRdLunkk6AGmpmkyXEn8xQHmE2aDDnpfsGTpJ6dwl",
-     "text_head": "Driving a second-hand car and not being a millionaire are two things Manni L. Perez revealed about herself just weeks before GTA 6 launched 🚗 She also spoke about living in a small studio apartment wi",
-     "text": "Driving a second-hand car and not being a millionaire are two things Manni L. Perez revealed about herself just weeks before GTA 6 launched 🚗 She also spoke about living in a small studio apartment with her dog and doing all her own household chores and shopping. The actress invested almost ten years into her role as Lucia, with GTA 6 making $3.79 billion in sales on release day.",
-     "image": "https://scontent-dfw5-1.xx.fbcdn.net/v/t39.30808-6/981575733_1757039925789463_8930721625916725423_n.jpg?stp=dst-jpg_s1080x2048_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=St5Vc8SvOuoQ7kNvwFthf6x&_nc_oc=AdqyepdF5_gj4qXy3Gl5fT_uOjrC04fnFAN0amZWmCftWfyRDAMHUz1wtv0X8o79CuA&_nc_zt=23&_nc_ht=scontent-dfw5-1.xx&_nc_gid=eHn0fKdIc_M5uEzXHfk1SQ&_nc_ss=70389&oh=00_AQa3pAQNPhJiUJMUZ4wSM0b1ufOEOgi_5wYGOzfbpfhh9Q&oe=6B39CAF3",
-     "top_comments": [
-      "I think she’ll be a millionaire before 2027 is over!"
+     "source": "fb",
+     "page": "Kotaku",
+     "url": "https://www.facebook.com/kotaku/posts/pfbid09fcCTTnooZV5pru8G87Xp8jNT6oscFEKRD7SsEVYja7fpwTjC9adcokm7DfFnGzxl",
+     "text_head": "Tumblr Revolts Against Harry Potter HBO",
+     "eng": 1703,
+     "prev_eng": 1116,
+     "new_since_last_read": false,
+     "gain": 587,
+     "gain_4h": 587,
+     "page_median": 8,
+     "vel_x": 73.3,
+     "hit": true,
+     "id": "f48b10bbfd",
+     "image_local": "file:///desk/fbimg/f48b10bbfd.jpg",
+     "qwen_card_worthy": false,
+     "qwen_reason": "TV news, not PC hardware or gaming.",
+     "tags": [
+      "hbo",
+      "harry potter"
      ],
-     "reactions": 1367,
-     "comments": 125,
-     "shares": 35,
-     "eng": 1527,
-     "posted_at": "2026-12-29T02:00:06.000Z",
-     "age_h": 17.6,
-     "gain_4h": 347,
-     "gain_1h": 615,
-     "fast": true,
-     "new_hit": true,
+     "story": "Tumblr users trending grilled cheese instead of Harry Potter HBO show.",
+     "sensitive": "none",
+     "x_bar": 1.2
+    }
+   ]
+  },
+  {
+   "story": "Anthropic has apologized for secretly collecting device data from Claude users through a hidden feature called “Umber Finch”.\n\nThe “spyware” collected hardware details, device identifiers, operating s",
+   "sources": [
+    "x"
+   ],
+   "outlets": 1,
+   "x_bar": 1.1,
+   "posts": [
+    {
+     "source": "x",
+     "page": "@Pirat_Nation",
+     "id": "x-2137987018059874708",
+     "text_head": "Anthropic has apologized for secretly collecting device data from Claude users through a hidden feature called “Umber Finch”.\n\nThe “spyware” collected hardware details, device identifiers, operating s",
+     "url": "https://x.com/Pirat_Nation/status/2137987018059874708",
+     "link": "",
+     "eng": 434,
+     "comments": 33,
+     "age_h": 1.6,
+     "gain_4h": 1091,
      "page_median": null,
      "vel_x": null,
-     "x_bar": 0.3
+     "followers": 386424,
+     "x_bar": 1.1
     }
    ]
   }
