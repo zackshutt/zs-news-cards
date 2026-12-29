@@ -1,192 +1,17 @@
 {
- "at": "2026-12-29T01:35:19+00:00",
- "health": [],
+ "at": "2026-12-29T02:35:30+00:00",
+ "health": [
+  "velocity-latest.json: stale, 129 min old",
+  "social-velocity.json: stale, 121 min old"
+ ],
  "stories": [
-  {
-   "story": "YouTube’s default settings can expose your real name to complete strangers just for sharing a video link\n\nEven posting a link from an anonymous Reddit account could mean accidentally doxxing yourself ",
-   "sources": [
-    "x"
-   ],
-   "outlets": 1,
-   "x_bar": 17.0,
-   "posts": [
-    {
-     "source": "x",
-     "page": "@Dexerto",
-     "id": "x-2137639827256332382",
-     "text_head": "YouTube’s default settings can expose your real name to complete strangers just for sharing a video link\n\nEven posting a link from an anonymous Reddit account could mean accidentally doxxing yourself ",
-     "url": "https://x.com/Dexerto/status/2137639827256332382",
-     "link": "",
-     "eng": 19381,
-     "comments": 179,
-     "age_h": 4.6,
-     "gain_4h": 16953,
-     "page_median": null,
-     "vel_x": null,
-     "followers": 1458395,
-     "x_bar": 17.0
-    }
-   ]
-  },
-  {
-   "story": "Suspicious bets on Cuba strike flagged on Polymarket",
-   "sources": [
-    "reddit"
-   ],
-   "outlets": 1,
-   "x_bar": 13.1,
-   "posts": [
-    {
-     "source": "reddit",
-     "page": "r/technology",
-     "id": "rd-1yvsfom",
-     "text_head": "Suspicious bets on Cuba strike flagged on Polymarket",
-     "url": "https://www.reddit.com/r/technology/comments/1yvsfom/suspicious_bets_on_cuba_strike_flagged_on/",
-     "link": "",
-     "eng": 21088,
-     "comments": 574,
-     "age_h": 6.5,
-     "gain_4h": 13059,
-     "page_median": 353,
-     "vel_x": 37.0,
-     "x_bar": 13.1
-    }
-   ]
-  },
-  {
-   "story": "Samsung Heavy Industries developing floating data centers using seawater cooling.",
-   "sources": [
-    "feed"
-   ],
-   "outlets": 1,
-   "x_bar": 10.7,
-   "posts": [
-    {
-     "source": "feed",
-     "page": "Rare News",
-     "url": "https://www.facebook.com/photo/?fbid=1517547520566893&set=a.565291829125805",
-     "text_head": "Floating data center development… See m",
-     "eng": 61058,
-     "prev_eng": null,
-     "new_since_last_read": false,
-     "gain": 61058,
-     "gain_4h": 10740,
-     "page_median": null,
-     "vel_x": null,
-     "age_h": 22.74,
-     "author_url": "https://www.facebook.com/RareNewsPage",
-     "in_lane": true,
-     "id": "feed-4ad91c9785",
-     "hit": true,
-     "image_local": "file:///desk/fbimg/feed-4ad91c9785.jpg",
-     "qwen_card_worthy": true,
-     "qwen_reason": "Samsung AI data center news sparks debate on offshore computing.",
-     "tags": [
-      "Samsung",
-      "AI",
-      "Data Centers",
-      "Hardware"
-     ],
-     "story": "Samsung Heavy Industries developing floating data centers using seawater cooling.",
-     "sensitive": "none",
-     "x_bar": 10.7
-    }
-   ]
-  },
-  {
-   "story": "Fable's divorce mechanics impose severe financial penalties, creating a risk for marrying multiple NPCs.",
-   "sources": [
-    "fb"
-   ],
-   "outlets": 1,
-   "x_bar": 8.2,
-   "posts": [
-    {
-     "source": "fb",
-     "page": "IGN",
-     "url": "https://www.facebook.com/ign#img-987145730_1512672251017833_7546216281042",
-     "text_head": "You can still marry whoever you want in",
-     "eng": 4386,
-     "prev_eng": 287,
-     "new_since_last_read": false,
-     "gain": 4099,
-     "gain_4h": 4103,
-     "page_median": 390,
-     "vel_x": 10.5,
-     "hit": true,
-     "id": "b295f9ec60",
-     "image_local": "file:///desk/fbimg/b295f9ec60.jpg",
-     "qwen_card_worthy": true,
-     "qwen_reason": "GTA 6 release context makes Fable's marriage mechanics relevant.",
-     "tags": [
-      "Fable",
-      "Gaming News",
-      "Gameplay Mechanics"
-     ],
-     "story": "Fable's divorce mechanics impose severe financial penalties, creating a risk for marrying multiple NPCs.",
-     "sensitive": "none",
-     "x_bar": 8.2
-    }
-   ]
-  },
-  {
-   "story": "Seagate apologizes for destroying YouTuber’s $1,000 Cyberpunk SSD but he’s still calling them out",
-   "sources": [
-    "reddit"
-   ],
-   "outlets": 1,
-   "x_bar": 6.7,
-   "posts": [
-    {
-     "source": "reddit",
-     "page": "r/technology",
-     "id": "rd-1yvpb9c",
-     "text_head": "Seagate apologizes for destroying YouTuber’s $1,000 Cyberpunk SSD but he’s still calling them out",
-     "url": "https://www.reddit.com/r/technology/comments/1yvpb9c/seagate_apologizes_for_destroying_youtubers_1000/",
-     "link": "",
-     "eng": 14200,
-     "comments": 317,
-     "age_h": 8.5,
-     "gain_4h": 6680,
-     "page_median": 353,
-     "vel_x": 18.9,
-     "x_bar": 6.7
-    }
-   ]
-  },
-  {
-   "story": "Indie devs released an official Roblox version of their game early to get ahead of AI clones\n\nDraw a Lie releases on Steam on January 14, but you can play it on Roblox now https://t.co/ia05oKpWnM",
-   "sources": [
-    "x"
-   ],
-   "outlets": 1,
-   "x_bar": 6.0,
-   "posts": [
-    {
-     "source": "x",
-     "page": "@Dexerto",
-     "id": "x-2137685182404505764",
-     "text_head": "Indie devs released an official Roblox version of their game early to get ahead of AI clones\n\nDraw a Lie releases on Steam on January 14, but you can play it on Roblox now https://t.co/ia05oKpWnM",
-     "url": "https://x.com/Dexerto/status/2137685182404505764",
-     "link": "",
-     "eng": 2366,
-     "comments": 46,
-     "age_h": 1.6,
-     "gain_4h": 6031,
-     "page_median": null,
-     "vel_x": null,
-     "followers": 1458395,
-     "x_bar": 6.0
-    }
-   ]
-  },
   {
    "story": "The funny thing about Steam is that a lot of gamers actually hated it when it launched back in 2003... Steam started as a way for Valve to push updates for games like Counter-Strike, and folks started",
    "sources": [
     "public"
    ],
    "outlets": 1,
-   "x_bar": 5.2,
+   "x_bar": 4.4,
    "posts": [
     {
      "source": "public",
@@ -195,114 +20,23 @@
      "url": "https://www.facebook.com/hellhubofficial/posts/pfbid08nVmsNwBV96TF59ozXPc7YAT96d9rgcRHfku5N4haY7y4miLjRYRJ8uJtfKkPdVzl",
      "text_head": "The funny thing about Steam is that a lot of gamers actually hated it when it launched back in 2003... Steam started as a way for Valve to push updates for games like Counter-Strike, and folks started",
      "text": "The funny thing about Steam is that a lot of gamers actually hated it when it launched back in 2003... Steam started as a way for Valve to push updates for games like Counter-Strike, and folks started to become furious when games like Half-Life 2 required them to install it… Gabe Newell and his team still doubled-down and stuck with it, opened the platform to other developers, and gradually introduced things like seasonal sales, cloud saves, community features, and mod support. Over time, Steam became so convenient that PC gamers almost felt like they had no other choice than to utilize it. Fa",
-     "image": "https://scontent-phl2-1.xx.fbcdn.net/v/t39.30808-6/925636995_122209060460873215_1819889969489918237_n.jpg?stp=dst-jpg_s1080x2048_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=D_miOkK4jp0Q7kNvwE_bJNk&_nc_oc=AdrHE0xPvSaNRrZGDqcisDz-Zux27qWPChaNtDCHdo05QhHSVO4dJp8tHEArh8-qOmY&_nc_zt=23&_nc_ht=scontent-phl2-1.xx&_nc_gid=ciSajP3WdroCkPe5z1Db9Q&_nc_ss=78389&oh=00_AQargutK7GXrJbtOWgxXOxF0b101t1AHTz_hKSAhiuzd6A&oe=6B38DD8E",
+     "image": "https://scontent-lga3-2.xx.fbcdn.net/v/t39.30808-6/925636995_122209060460873215_1819889969489918237_n.jpg?stp=dst-jpg_s1080x2048_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=D_miOkK4jp0Q7kNvwHBRYqv&_nc_oc=AdqEC6z39UwSszlzjNe6S-s0tcp1ZoNmnTKS_R4u9asWX-yZcfV3n3qCOS-xdSIjTqM&_nc_zt=23&_nc_ht=scontent-lga3-2.xx&_nc_gid=dXNXKx8jcEshXCZ7Jbllvg&_nc_ss=78389&oh=00_AQZCpQRaMtlSs_eixF-SblY8tpwxtaotFR7et2NY7tG1UA&oe=6B38DD8E",
      "top_comments": [
       "Imagine such a novel idea as making a platform that does everything it needs to do, and it also gives you a free hat."
      ],
-     "reactions": 3843,
-     "comments": 229,
-     "shares": 189,
-     "eng": 4261,
+     "reactions": 4276,
+     "comments": 250,
+     "shares": 209,
+     "eng": 4735,
      "posted_at": "2026-12-28T22:17:22.000Z",
-     "age_h": 3.3,
-     "gain_4h": 5165,
-     "gain_1h": 1666,
+     "age_h": 4.3,
+     "gain_4h": 4405,
+     "gain_1h": 474,
      "fast": true,
      "new_hit": false,
      "page_median": null,
      "vel_x": null,
-     "x_bar": 5.2
-    }
-   ]
-  },
-  {
-   "story": "Elon Musk claims Tesla's Optimus robot will handle dishes in 12-18 months.",
-   "sources": [
-    "feed"
-   ],
-   "outlets": 1,
-   "x_bar": 4.3,
-   "posts": [
-    {
-     "source": "feed",
-     "page": "50 Nerds of Grey",
-     "url": "https://www.facebook.com/photo/?fbid=1719687222863660&set=a.761755095323549",
-     "text_head": "Elon Musk says Tesla's Optimus robot cou",
-     "eng": 17366,
-     "prev_eng": null,
-     "new_since_last_read": false,
-     "gain": 17366,
-     "gain_4h": 4317,
-     "page_median": null,
-     "vel_x": null,
-     "age_h": 16.09,
-     "author_url": "https://www.facebook.com/50nerdsofgrey",
-     "in_lane": true,
-     "id": "feed-d1ecc1f97a",
-     "hit": true,
-     "image_local": "file:///desk/fbimg/feed-d1ecc1f97a.jpg",
-     "qwen_card_worthy": false,
-     "qwen_reason": "Consumer robotics is outside the PC hardware and gaming lane.",
-     "tags": [
-      "Tesla",
-      "Optimus",
-      "Robotics"
-     ],
-     "story": "Elon Musk claims Tesla's Optimus robot will handle dishes in 12-18 months.",
-     "sensitive": "none",
-     "x_bar": 4.3
-    }
-   ]
-  },
-  {
-   "story": "A California priest is under fire for turning into a Sith Lord during Christmas Eve Mass\n\nChurchgoers left after he used ‘GodGPT’ to make “the greatest Christmas video ever” https://t.co/3WDSEv08ht",
-   "sources": [
-    "x"
-   ],
-   "outlets": 1,
-   "x_bar": 4.2,
-   "posts": [
-    {
-     "source": "x",
-     "page": "@Dexerto",
-     "id": "x-2137624692101890162",
-     "text_head": "A California priest is under fire for turning into a Sith Lord during Christmas Eve Mass\n\nChurchgoers left after he used ‘GodGPT’ to make “the greatest Christmas video ever” https://t.co/3WDSEv08ht",
-     "url": "https://x.com/Dexerto/status/2137624692101890162",
-     "link": "",
-     "eng": 5878,
-     "comments": 57,
-     "age_h": 5.6,
-     "gain_4h": 4217,
-     "page_median": null,
-     "vel_x": null,
-     "followers": 1458395,
-     "x_bar": 4.2
-    }
-   ]
-  },
-  {
-   "story": "During a Kick livestream Asmongold said he wants to see devs “suffer,” fail, and “watch it publicly.” \n\nHe explained that he supports AI replacing developers he blames for making changes to games that",
-   "sources": [
-    "x"
-   ],
-   "outlets": 1,
-   "x_bar": 4.2,
-   "posts": [
-    {
-     "source": "x",
-     "page": "@Pirat_Nation",
-     "id": "x-2137637710613434851",
-     "text_head": "During a Kick livestream Asmongold said he wants to see devs “suffer,” fail, and “watch it publicly.” \n\nHe explained that he supports AI replacing developers he blames for making changes to games that",
-     "url": "https://x.com/Pirat_Nation/status/2137637710613434851",
-     "link": "",
-     "eng": 4902,
-     "comments": 559,
-     "age_h": 4.7,
-     "gain_4h": 4160,
-     "page_median": null,
-     "vel_x": null,
-     "followers": 385947,
-     "x_bar": 4.2
+     "x_bar": 4.4
     }
    ]
   },
@@ -312,7 +46,7 @@
     "public"
    ],
    "outlets": 1,
-   "x_bar": 4.1,
+   "x_bar": 4.3,
    "posts": [
     {
      "source": "public",
@@ -321,126 +55,56 @@
      "url": "https://www.facebook.com/TopWarzoneMoments/posts/pfbid022kFykCbnmisKQw1aXksiV1t5KCVjuLGJsAgftSSQbVu325GsT5QyYx9zzF5rjbjLl",
      "text_head": "TimTheTatman has admitted that streamers have played a part in ruining gaming by constantly complaining about the games they play, including himself 😳 During a recent Fortnite stream with NICKMERCS an",
      "text": "TimTheTatman has admitted that streamers have played a part in ruining gaming by constantly complaining about the games they play, including himself 😳 During a recent Fortnite stream with NICKMERCS and Cloakzy, the conversation turned to whether developers were better off before they started listening to feedback from players and content creators. When Cloakzy suggested that streamers had killed gaming, Tim surprisingly agreed there was some truth to it. “There's some truth to that as a streamer myself, to be honest,” he said. Tim explained that everyone complains about video games, but the di",
-     "image": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.30808-6/990410817_1884012659959092_7575166453809350917_n.jpg?stp=dst-jpg_s1080x2048_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=4pX-Q4w8z8UQ7kNvwG5JiqY&_nc_oc=AdoK3aCXO0W4as15fRP_U_9wK948iQdPKwwNNrQXVa5LfyZG_d5vwVNIpk88c35qGf0&_nc_zt=23&_nc_ht=scontent-sea5-1.xx&_nc_gid=fJFj5xh8lijshwSdWBbCAA&_nc_ss=78389&oh=00_AQZyNYBOEu64g7jyay6hbXkLXknYm47pd9zDwJY88jmBsA&oe=6B38F307",
+     "image": "https://scontent-lga3-1.xx.fbcdn.net/v/t39.30808-6/990410817_1884012659959092_7575166453809350917_n.jpg?stp=dst-jpg_s1080x2048_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=4pX-Q4w8z8UQ7kNvwFtOqA9&_nc_oc=AdqLMEP1ahGmO1twi_BMt1QwfyF1K0Oy34CMRiI2JiJd6Nh-9xYk04gX_BucWITKFmw&_nc_zt=23&_nc_ht=scontent-lga3-1.xx&_nc_gid=OgWDsqorJU8jGoUT5J0nvA&_nc_ss=78389&oh=00_AQYxvu2_vq6wbmwapWDi77vS9McllYZNkLU_263r4ONGPg&oe=6B38F307",
      "top_comments": [
       "That’s the pot calling the kettle black"
      ],
-     "reactions": 7126,
-     "comments": 1332,
-     "shares": 264,
-     "eng": 8722,
+     "reactions": 8494,
+     "comments": 1520,
+     "shares": 318,
+     "eng": 10332,
      "posted_at": "2026-12-28T17:00:10.000Z",
-     "age_h": 8.6,
-     "gain_4h": 4057,
-     "gain_1h": 2374,
+     "age_h": 9.6,
+     "gain_4h": 4305,
+     "gain_1h": 1610,
      "fast": true,
      "new_hit": false,
      "page_median": null,
      "vel_x": null,
-     "x_bar": 4.1
+     "x_bar": 4.3
     }
    ]
   },
   {
-   "story": "YouTube’s new messaging feature could expose your identity without you realising it.\n\nWhen you share a video using the YouTube mobile app, recipients can now see your YouTube channel name and send you",
+   "story": "Elon Musk says Tesla's Optimus robot could be tackling dirty dishes within 12–18 months, if that prediction actually lands. Imagine a robot that could not only pick up a dirty plate but also remove le",
    "sources": [
-    "x"
-   ],
-   "outlets": 1,
-   "x_bar": 3.9,
-   "posts": [
-    {
-     "source": "x",
-     "page": "@Pirat_Nation",
-     "id": "x-2137624070585827501",
-     "text_head": "YouTube’s new messaging feature could expose your identity without you realising it.\n\nWhen you share a video using the YouTube mobile app, recipients can now see your YouTube channel name and send you",
-     "url": "https://x.com/Pirat_Nation/status/2137624070585827501",
-     "link": "",
-     "eng": 5527,
-     "comments": 74,
-     "age_h": 5.6,
-     "gain_4h": 3936,
-     "page_median": null,
-     "vel_x": null,
-     "followers": 385947,
-     "x_bar": 3.9
-    }
-   ]
-  },
-  {
-   "story": "My girlfriend painted me the Valve guy for Christmas",
-   "sources": [
-    "reddit"
+    "public"
    ],
    "outlets": 1,
    "x_bar": 3.8,
    "posts": [
     {
-     "source": "reddit",
-     "page": "r/pcmasterrace",
-     "id": "rd-1yvq51d",
-     "text_head": "My girlfriend painted me the Valve guy for Christmas",
-     "url": "https://www.reddit.com/r/pcmasterrace/comments/1yvq51d/my_girlfriend_painted_me_the_valve_guy_for/",
-     "link": "",
-     "eng": 7593,
-     "comments": 98,
-     "age_h": 8.0,
-     "gain_4h": 3817,
-     "page_median": 294,
-     "vel_x": 13.0,
-     "x_bar": 3.8
-    }
-   ]
-  },
-  {
-   "story": "HBO's Harry Potter series premiere.",
-   "sources": [
-    "fb",
-    "x"
-   ],
-   "outlets": 1,
-   "x_bar": 3.7,
-   "posts": [
-    {
-     "source": "fb",
-     "page": "IGN",
-     "url": "https://www.facebook.com/ign#img-984566741_1230510069298991_8559175554100",
-     "text_head": "HBO's Harry Potter series premiere conju",
-     "eng": 1871,
-     "prev_eng": null,
-     "new_since_last_read": true,
-     "gain": 1871,
-     "gain_4h": 1873,
-     "page_median": 390,
-     "vel_x": 4.8,
-     "hit": true,
-     "id": "7d1230ca56",
-     "image_local": null,
-     "qwen_card_worthy": false,
-     "qwen_reason": "TV series news, not PC hardware or gaming industry.",
-     "tags": [
-      "hbo",
-      "entertainment"
-     ],
-     "story": "HBO's Harry Potter series premiere.",
-     "sensitive": "none",
-     "x_bar": 3.7
-    },
-    {
-     "source": "x",
-     "page": "@IGN",
-     "id": "x-2137677735476539566",
-     "text_head": "HBO's Harry Potter series premiere conjured an unbelievable 46.8 million viewers in its first three days, obliterating the network's previous records in the process. https://t.co/micOgm9kMv https://t.",
-     "url": "https://x.com/IGN/status/2137677735476539566",
-     "link": "",
-     "eng": 1254,
-     "comments": 44,
-     "age_h": 2.1,
-     "gain_4h": 2432,
+     "source": "public",
+     "page": "50 Nerds of Grey",
+     "id": "fp-1719687222863660",
+     "url": "https://www.facebook.com/photo/?fbid=1719687222863660&set=a.761755095323549",
+     "text_head": "Elon Musk says Tesla's Optimus robot could be tackling dirty dishes within 12–18 months, if that prediction actually lands. Imagine a robot that could not only pick up a dirty plate but also remove le",
+     "text": "Elon Musk says Tesla's Optimus robot could be tackling dirty dishes within 12–18 months, if that prediction actually lands. Imagine a robot that could not only pick up a dirty plate but also remove leftover food, wash it, dry it, and put it safely back in the cupboard. If Tesla gets there, it would be a big step toward making household robots practical. But Musk acknowledged the challenge—he said no humanoid robot could then complete this entire dishwashing process, and fine motor control in the hands and forearms is a major hurdle. He also said Optimus could handle tasks like taking out the t",
+     "image": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.99422-6/982384860_2052793602069669_1357621376381975324_n.png?stp=dst-jpg_tt6&cstp=mx1080x1350&ctp=s1080x1350&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=RaXlUpea_LIQ7kNvwFRkSLP&_nc_oc=Adp9f04cazkswZ_bgm8AtBqHPXwD4L1U3VKWz2d2SapbV1qFASEV6SAFBJoiB_P7G7g&_nc_zt=14&_nc_ht=scontent-sea5-1.xx&_nc_gid=iLSPiwkRGbsu940lGKj3mA&_nc_ss=78389&oh=00_AQbhVeuwn4iJYRoQR7RNJPK3qYRUynIPWqzjtTIP1N2LnA&oe=6B38E469",
+     "top_comments": [],
+     "reactions": 13312,
+     "comments": 3457,
+     "shares": 768,
+     "eng": 17537,
+     "posted_at": "2026-12-28T08:03:05.000Z",
+     "age_h": 18.5,
+     "gain_4h": 3792,
+     "gain_1h": 63,
+     "fast": false,
+     "new_hit": false,
      "page_median": null,
      "vel_x": null,
-     "followers": 10366302,
-     "x_bar": 2.4
+     "x_bar": 3.8
     }
    ]
   },
@@ -450,7 +114,7 @@
     "public"
    ],
    "outlets": 1,
-   "x_bar": 3.1,
+   "x_bar": 3.0,
    "posts": [
     {
      "source": "public",
@@ -459,134 +123,54 @@
      "url": "https://www.facebook.com/photo/?fbid=122293452944252314&set=a.122279511806252314",
      "text_head": "Linus Torvalds v57.0 released today. 🐧 The man who gave us Linux, Git, and a fear of submitting bad pull requests. Happy birthday, Linus!",
      "text": "Linus Torvalds v57.0 released today. 🐧 The man who gave us Linux, Git, and a fear of submitting bad pull requests. Happy birthday, Linus!",
-     "image": "https://scontent-lga3-3.xx.fbcdn.net/v/t39.30808-6/982031137_122293452950252314_6181364486877251539_n.jpg?stp=dst-jpg_tt6&cstp=mx1254x1254&ctp=s1254x1254&_nc_cat=1&ccb=1-7&_nc_sid=833d8c&_nc_ohc=NRIwzl4Bk7UQ7kNvwE_OEl2&_nc_oc=AdoCYoa2F5j-wgj2YLzB5mtjKsrz2XQpcHVkxhoWouw6kxQ85ERUSHYufhyFJsp41G4&_nc_zt=23&_nc_ht=scontent-lga3-3.xx&_nc_gid=UhgfpKihE85b9Dzuz_hrlg&_nc_ss=78389&oh=00_AQZMz-QauDcFG-Dp_R0Z0qbt3kqbSNuZxuIbeq7WzzkD5g&oe=6B38E7F2",
+     "image": "https://scontent-phl2-1.xx.fbcdn.net/v/t39.30808-6/982031137_122293452950252314_6181364486877251539_n.jpg?stp=dst-jpg_tt6&cstp=mx1254x1254&ctp=s1254x1254&_nc_cat=1&ccb=1-7&_nc_sid=833d8c&_nc_ohc=NRIwzl4Bk7UQ7kNvwERhzSo&_nc_oc=Adq5VAGHnVVRC_EzMcF4FYJHEzNoN8UU7tRS_ESuvprsavLCEd2Y4Rfcd_hyd9hPhAo&_nc_zt=23&_nc_ht=scontent-phl2-1.xx&_nc_gid=ylK_UMQfh6yBXeB_TNhIMw&_nc_ss=78389&oh=00_AQYSv2d0RWFX4x9jiw-QCupvSR7wb2zvsXKqKIbNsl-yAg&oe=6B38E7F2",
      "top_comments": [],
-     "reactions": 8402,
-     "comments": 135,
-     "shares": 560,
-     "eng": 9097,
+     "reactions": 8962,
+     "comments": 140,
+     "shares": 603,
+     "eng": 9705,
      "posted_at": "2026-12-28T13:46:14.000Z",
-     "age_h": 11.8,
-     "gain_4h": 3084,
-     "gain_1h": 742,
+     "age_h": 12.8,
+     "gain_4h": 3033,
+     "gain_1h": 608,
      "fast": true,
      "new_hit": false,
      "page_median": null,
      "vel_x": null,
-     "x_bar": 3.1
+     "x_bar": 3.0
     }
    ]
   },
   {
-   "story": "Did anyone else have a similar progression?",
+   "story": "The creator of a popular AI Demon Slayer movie has spoken out after Sony Pictures stepped in to have the full 103-minute video taken down. Link in the comments for more info.",
    "sources": [
-    "reddit"
+    "public"
    ],
    "outlets": 1,
-   "x_bar": 2.9,
+   "x_bar": 2.0,
    "posts": [
     {
-     "source": "reddit",
-     "page": "r/pcmasterrace",
-     "id": "rd-1yvofxb",
-     "text_head": "Did anyone else have a similar progression?",
-     "url": "https://www.reddit.com/r/pcmasterrace/comments/1yvofxb/did_anyone_else_have_a_similar_progression/",
-     "link": "",
-     "eng": 6569,
-     "comments": 1667,
-     "age_h": 9.1,
-     "gain_4h": 2893,
-     "page_median": 294,
-     "vel_x": 9.8,
-     "x_bar": 2.9
-    }
-   ]
-  },
-  {
-   "story": "GTA 6 actor Michael Jai White makes headlines.",
-   "sources": [
-    "fb"
-   ],
-   "outlets": 1,
-   "x_bar": 2.8,
-   "posts": [
-    {
-     "source": "fb",
+     "source": "public",
      "page": "IGN",
-     "url": "https://www.facebook.com/ign#img-984460823_1815277522897670_2069311758629",
-     "text_head": "GTA 6 actor Michael Jai White has ruffle",
-     "eng": 1415,
-     "prev_eng": null,
-     "new_since_last_read": true,
-     "gain": 1415,
-     "gain_4h": 1416,
-     "page_median": 390,
-     "vel_x": 3.6,
-     "hit": true,
-     "id": "bda9f940ac",
-     "image_local": null,
-     "qwen_card_worthy": false,
-     "qwen_reason": "Celebrity news, not hardware, pricing, or tech industry conflict.",
-     "tags": [
-      "gta6",
-      "celebrity",
-      "rockstar"
-     ],
-     "story": "GTA 6 actor Michael Jai White makes headlines.",
-     "sensitive": "none",
-     "x_bar": 2.8
-    }
-   ]
-  },
-  {
-   "story": "Egypt has arrested and deported an Italian YouTuber for illegally climbing to the top of the Great Pyramid of Giza\n\nDedelate defended the stunt because he was “quiet” and didn’t “damage or ruin anythi",
-   "sources": [
-    "x"
-   ],
-   "outlets": 1,
-   "x_bar": 2.3,
-   "posts": [
-    {
-     "source": "x",
-     "page": "@Dexerto",
-     "id": "x-2137654940545822932",
-     "text_head": "Egypt has arrested and deported an Italian YouTuber for illegally climbing to the top of the Great Pyramid of Giza\n\nDedelate defended the stunt because he was “quiet” and didn’t “damage or ruin anythi",
-     "url": "https://x.com/Dexerto/status/2137654940545822932",
-     "link": "",
-     "eng": 2068,
-     "comments": 55,
-     "age_h": 3.6,
-     "gain_4h": 2316,
+     "id": "fp-1769750341473430",
+     "url": "https://www.facebook.com/ign/posts/pfbid035Kf5xEBKMPbgF9ZYmz4nrbZBNoUShxAxmjfMqUqB7wAk4aAifHUSBmjanpH8CZmEl",
+     "text_head": "The creator of a popular AI Demon Slayer movie has spoken out after Sony Pictures stepped in to have the full 103-minute video taken down. Link in the comments for more info.",
+     "text": "The creator of a popular AI Demon Slayer movie has spoken out after Sony Pictures stepped in to have the full 103-minute video taken down. Link in the comments for more info.",
+     "image": "https://scontent-iad3-2.xx.fbcdn.net/v/t39.30808-6/989038921_1769750311473433_6912083828188502902_n.jpg?_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=6CCMJPqPr8IQ7kNvwEhmGAE&_nc_oc=Adrwi-tqNRiXRZtCtS1qom-VuAEPv4F1F_9m7E0qK1vF7Zhiwp7ZayvXPCrDG4fxZ-o&_nc_zt=23&_nc_ht=scontent-iad3-2.xx&_nc_gid=MUEXhhdNhhjYvREl9WCXgg&_nc_ss=70389&oh=00_AQaJaz9BIdF7KBhUo2hECEJUUL-BZb9CX-oSS8GPgBSSwA&oe=6B38E29C",
+     "top_comments": [],
+     "reactions": 335,
+     "comments": 196,
+     "shares": 24,
+     "eng": 555,
+     "posted_at": "2026-12-29T01:30:25.000Z",
+     "age_h": 1.1,
+     "gain_4h": 2018,
+     "gain_1h": 531,
+     "fast": true,
+     "new_hit": true,
      "page_median": null,
      "vel_x": null,
-     "followers": 1458395,
-     "x_bar": 2.3
-    }
-   ]
-  },
-  {
-   "story": "EZTV’s malware problem has spread to The Pirate Bay, with at least 98 malicious torrents appearing on the platform.\n\nAccording to TorrentFreak, the torrents were uploaded by a VIP account called “jaja",
-   "sources": [
-    "x"
-   ],
-   "outlets": 1,
-   "x_bar": 2.1,
-   "posts": [
-    {
-     "source": "x",
-     "page": "@Pirat_Nation",
-     "id": "x-2137653591804608800",
-     "text_head": "EZTV’s malware problem has spread to The Pirate Bay, with at least 98 malicious torrents appearing on the platform.\n\nAccording to TorrentFreak, the torrents were uploaded by a VIP account called “jaja",
-     "url": "https://x.com/Pirat_Nation/status/2137653591804608800",
-     "link": "",
-     "eng": 1920,
-     "comments": 62,
-     "age_h": 3.7,
-     "gain_4h": 2098,
-     "page_median": null,
-     "vel_x": null,
-     "followers": 385947,
-     "x_bar": 2.1
+     "x_bar": 2.0
     }
    ]
   },
@@ -596,7 +180,7 @@
     "public"
    ],
    "outlets": 1,
-   "x_bar": 2.1,
+   "x_bar": 2.0,
    "posts": [
     {
      "source": "public",
@@ -605,146 +189,21 @@
      "url": "https://www.facebook.com/photo/?fbid=1884012926625732&set=a.343766800650360",
      "text_head": "NICKMERCS says he only enjoyed GTA 6 for around three days and had more fun playing The Legend of Zelda: Ocarina of Time 😳 The streamer admitted that despite initially enjoying Rockstar's latest relea",
      "text": "NICKMERCS says he only enjoyed GTA 6 for around three days and had more fun playing The Legend of Zelda: Ocarina of Time 😳 The streamer admitted that despite initially enjoying Rockstar's latest release, he eventually lost interest and never went back to finish the main story. “I thought it was fun, you know. I had a good time till about day three,” he said. His initial reaction to GTA 6 was considerably more positive, with one of his first livestreams even titled “MY FIRST GTA EVER... AND I'M ALREADY HOOKED!” After his comments started gaining attention online, NICKMERCS responded to fans on ",
-     "image": "https://scontent-phl2-1.xx.fbcdn.net/v/t39.99422-6/982427903_2642049292902040_4482946664302314920_n.png?stp=dst-jpg_tt6&cstp=mx1346x1684&ctp=s1346x1684&_nc_cat=1&ccb=1-7&_nc_sid=127cfc&_nc_ohc=hxuvlOowI28Q7kNvwFBWQu0&_nc_oc=Ado7hlmsDdzfVS-SqSmnQVgX70ovePlhFoo6NdoTJSuZl1gZ3tvm1EeJTzaCAfT0xtk&_nc_zt=14&_nc_ht=scontent-phl2-1.xx&_nc_gid=n89xZAJYXBc8n59ZtD5rMA&_nc_ss=78389&oh=00_AQaZaj0UlvMrq4ht61H1lF3MlHWMu9v74zV30JI3N37f3Q&oe=6B38FBFF",
+     "image": "https://scontent-lga3-3.xx.fbcdn.net/v/t39.99422-6/982427903_2642049292902040_4482946664302314920_n.png?stp=dst-jpg_tt6&cstp=mx1346x1684&ctp=s1346x1684&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=hxuvlOowI28Q7kNvwFqMmex&_nc_oc=AdqA4yZKi9dLz9u39TCou9XWm8d4Svy1xDtOwkHP7mXzoM05VIJyMUdprMIyZgtcRB4&_nc_zt=14&_nc_ht=scontent-lga3-3.xx&_nc_gid=jb6Wmvr2g-rV__w-IHZ4fw&_nc_ss=78389&oh=00_AQYnl-UKzFbQC9uUSXbe3XLuP8HhRkB_ugcSz9J7TvvUcA&oe=6B38FBFF",
      "top_comments": [],
-     "reactions": 3725,
-     "comments": 1622,
-     "shares": 129,
-     "eng": 5476,
+     "reactions": 3884,
+     "comments": 1649,
+     "shares": 138,
+     "eng": 5671,
      "posted_at": "2026-12-28T15:00:09.000Z",
-     "age_h": 10.6,
-     "gain_4h": 2066,
-     "gain_1h": 289,
+     "age_h": 11.6,
+     "gain_4h": 1956,
+     "gain_1h": 195,
      "fast": false,
      "new_hit": false,
      "page_median": null,
      "vel_x": null,
-     "x_bar": 2.1
-    }
-   ]
-  },
-  {
-   "story": "Microsoft CEO admits he's not convinced AI is improving people's lives: \"I sometimes catch myself wondering whether any of this will actually leave people better off\"",
-   "sources": [
-    "reddit"
-   ],
-   "outlets": 1,
-   "x_bar": 1.9,
-   "posts": [
-    {
-     "source": "reddit",
-     "page": "r/technology",
-     "id": "rd-1yvs162",
-     "text_head": "Microsoft CEO admits he's not convinced AI is improving people's lives: \"I sometimes catch myself wondering whether any of this will actually leave people better off\"",
-     "url": "https://www.reddit.com/r/technology/comments/1yvs162/microsoft_ceo_admits_hes_not_convinced_ai_is/",
-     "link": "",
-     "eng": 3188,
-     "comments": 343,
-     "age_h": 6.7,
-     "gain_4h": 1899,
-     "page_median": 353,
-     "vel_x": 5.4,
-     "x_bar": 1.9
-    }
-   ]
-  },
-  {
-   "story": "I found an old friend on steam I hadn’t spoken to in a long time and they gifted me this",
-   "sources": [
-    "reddit"
-   ],
-   "outlets": 1,
-   "x_bar": 1.8,
-   "posts": [
-    {
-     "source": "reddit",
-     "page": "r/Steam",
-     "id": "rd-1yvjslo",
-     "text_head": "I found an old friend on steam I hadn’t spoken to in a long time and they gifted me this",
-     "url": "https://www.reddit.com/r/Steam/comments/1yvjslo/i_found_an_old_friend_on_steam_i_hadnt_spoken_to/",
-     "link": "",
-     "eng": 5830,
-     "comments": 133,
-     "age_h": 12.7,
-     "gain_4h": 1833,
-     "page_median": 1,
-     "vel_x": 1833.0,
-     "x_bar": 1.8
-    }
-   ]
-  },
-  {
-   "story": "Bro just let me play",
-   "sources": [
-    "reddit"
-   ],
-   "outlets": 1,
-   "x_bar": 1.6,
-   "posts": [
-    {
-     "source": "reddit",
-     "page": "r/pcmasterrace",
-     "id": "rd-1yvlbik",
-     "text_head": "Bro just let me play",
-     "url": "https://www.reddit.com/r/pcmasterrace/comments/1yvlbik/bro_just_let_me_play/",
-     "link": "",
-     "eng": 4667,
-     "comments": 56,
-     "age_h": 11.4,
-     "gain_4h": 1640,
-     "page_median": 294,
-     "vel_x": 5.6,
-     "x_bar": 1.6
-    }
-   ]
-  },
-  {
-   "story": "Don't Forget to bring Lucia with you when you're out hunting you can halve the trips back to the car and maintain your relationship.",
-   "sources": [
-    "reddit"
-   ],
-   "outlets": 1,
-   "x_bar": 1.6,
-   "posts": [
-    {
-     "source": "reddit",
-     "page": "r/GTA6",
-     "id": "rd-1yvnevh",
-     "text_head": "Don't Forget to bring Lucia with you when you're out hunting you can halve the trips back to the car and maintain your relationship.",
-     "url": "https://www.reddit.com/r/GTA6/comments/1yvnevh/dont_forget_to_bring_lucia_with_you_when_youre/",
-     "link": "",
-     "eng": 3991,
-     "comments": 227,
-     "age_h": 9.8,
-     "gain_4h": 1631,
-     "page_median": 255,
-     "vel_x": 6.4,
-     "x_bar": 1.6
-    }
-   ]
-  },
-  {
-   "story": "GTA6 outdated, literally unplayable",
-   "sources": [
-    "reddit"
-   ],
-   "outlets": 1,
-   "x_bar": 1.6,
-   "posts": [
-    {
-     "source": "reddit",
-     "page": "r/GTA6",
-     "id": "rd-1yvve1i",
-     "text_head": "GTA6 outdated, literally unplayable",
-     "url": "https://www.reddit.com/r/GTA6/comments/1yvve1i/gta6_outdated_literally_unplayable/",
-     "link": "",
-     "eng": 1813,
-     "comments": 197,
-     "age_h": 4.5,
-     "gain_4h": 1610,
-     "page_median": 255,
-     "vel_x": 6.3,
-     "x_bar": 1.6
+     "x_bar": 2.0
     }
    ]
   },
@@ -754,7 +213,7 @@
     "public"
    ],
    "outlets": 1,
-   "x_bar": 1.5,
+   "x_bar": 1.4,
    "posts": [
     {
      "source": "public",
@@ -763,137 +222,56 @@
      "url": "https://www.facebook.com/itsfoss/posts/pfbid05ySqLo7fRz2QDxoFx8mcHGyufRxQWz3FhgkvrqPp8nMjQMea586VhrHGF7XjpuB3l",
      "text_head": "Happy 57th birthday to Linus Torvalds, the legend who gave us Linux and Git! 🐧🎉 Wishing you a long, healthy, and happy life. Thank you for everything! 💚",
      "text": "Happy 57th birthday to Linus Torvalds, the legend who gave us Linux and Git! 🐧🎉 Wishing you a long, healthy, and happy life. Thank you for everything! 💚",
-     "image": "https://scontent-ord5-1.xx.fbcdn.net/v/t51.82787-15/982581978_18505270024110468_2838473896788562759_n.jpg?stp=dst-jpg_s1080x2048_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=ZhJvJHIDrMQQ7kNvwFBR-Rl&_nc_oc=AdoKlloieB9hpj-9k0svc9pWVH2yZnEfu3qudbnywF5eLsUNl4Yo0sk19hvLNXkg5Lk&_nc_zt=23&_nc_ht=scontent-ord5-1.xx&_nc_gid=br0ZlXOxPlUDMb7cF9hfiQ&_nc_ss=70389&oh=00_AQY8_QAuiznTJFIww6LmCd3jwM4pFU1Sh39XRs6kIZuuWg&oe=6B38D32A",
+     "image": "https://scontent-iad6-1.xx.fbcdn.net/v/t51.82787-15/982581978_18505270024110468_2838473896788562759_n.jpg?stp=dst-jpg_s1080x2048_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=ZhJvJHIDrMQQ7kNvwH7xp5W&_nc_oc=AdpcSKNsADiQ7YEqpnDu6gfxePa3BVn1qPaTn3uFURNYbC4a-i01TKMrjwqBhh1Kz6o&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&_nc_gid=N-avl-1lGDlGKJ36O5rNYg&_nc_ss=78389&oh=00_AQZagqWiXG-hLxtFeQLZlVB9V02xdvXln1KtAWZE9ns_bQ&oe=6B38D32A",
      "top_comments": [
       "What started as a fun experiment has become THE definitive kernel above ALL others.\nWhat a feather to have in one's cap...\nI take my hat off to you sir...\nHappy Birthday!"
      ],
-     "reactions": 5583,
-     "comments": 209,
-     "shares": 650,
-     "eng": 6442,
+     "reactions": 5700,
+     "comments": 215,
+     "shares": 657,
+     "eng": 6572,
      "posted_at": "2026-12-28T08:18:10.000Z",
-     "age_h": 17.3,
-     "gain_4h": 1489,
-     "gain_1h": 195,
+     "age_h": 18.3,
+     "gain_4h": 1437,
+     "gain_1h": 130,
      "fast": false,
      "new_hit": false,
      "page_median": null,
      "vel_x": null,
-     "x_bar": 1.5
-    }
-   ]
-  },
-  {
-   "story": "“We prefer to keep ownership over it”: Divinity, 007 First Light, and Control devs on the power of custom game engines",
-   "sources": [
-    "reddit"
-   ],
-   "outlets": 1,
-   "x_bar": 1.4,
-   "posts": [
-    {
-     "source": "reddit",
-     "page": "r/gaming",
-     "id": "rd-1yvp3k0",
-     "text_head": "“We prefer to keep ownership over it”: Divinity, 007 First Light, and Control devs on the power of custom game engines",
-     "url": "https://www.reddit.com/r/gaming/comments/1yvp3k0/we_prefer_to_keep_ownership_over_it_divinity_007/",
-     "link": "",
-     "eng": 3070,
-     "comments": 252,
-     "age_h": 8.6,
-     "gain_4h": 1422,
-     "page_median": 64,
-     "vel_x": 22.2,
      "x_bar": 1.4
     }
    ]
   },
   {
-   "story": "got professionally humbled",
+   "story": "This is how we remember Digimon World looking back in the day! 🥹 A dedicated fan has given the beloved PS1 classic Digimon World an unofficial remaster, bringing new life to File Island with improved ",
    "sources": [
-    "reddit"
+    "public"
    ],
    "outlets": 1,
-   "x_bar": 1.4,
+   "x_bar": 1.1,
    "posts": [
     {
-     "source": "reddit",
-     "page": "r/GTA6",
-     "id": "rd-1yvtc8l",
-     "text_head": "got professionally humbled",
-     "url": "https://www.reddit.com/r/GTA6/comments/1yvtc8l/got_professionally_humbled/",
-     "link": "",
-     "eng": 2068,
-     "comments": 32,
-     "age_h": 5.9,
-     "gain_4h": 1409,
-     "page_median": 255,
-     "vel_x": 5.5,
-     "x_bar": 1.4
-    }
-   ]
-  },
-  {
-   "story": "Meta CEO Mark Zuckerberg is building a sprawling, $100 million compound in Hawaii—complete with plans for a huge underground bunker.",
-   "sources": [
-    "reddit"
-   ],
-   "outlets": 1,
-   "x_bar": 1.3,
-   "posts": [
-    {
-     "source": "reddit",
-     "page": "r/technology",
-     "id": "rd-1yvp2yl",
-     "text_head": "Meta CEO Mark Zuckerberg is building a sprawling, $100 million compound in Hawaii—complete with plans for a huge underground bunker.",
-     "url": "https://www.reddit.com/r/technology/comments/1yvp2yl/meta_ceo_mark_zuckerberg_is_building_a_sprawling/",
-     "link": "",
-     "eng": 2903,
-     "comments": 403,
-     "age_h": 8.6,
-     "gain_4h": 1343,
-     "page_median": 353,
-     "vel_x": 3.8,
-     "x_bar": 1.3
-    }
-   ]
-  },
-  {
-   "story": "Unofficial fan-made remaster of PS1 Digimon World with visual upgrades.",
-   "sources": [
-    "feed"
-   ],
-   "outlets": 1,
-   "x_bar": 1.2,
-   "posts": [
-    {
-     "source": "feed",
+     "source": "public",
      "page": "GamingPH",
+     "id": "fp-1729225168571502",
      "url": "https://www.facebook.com/photo/?fbid=1729225168571502&set=a.448672893293409",
-     "text_head": "This is how we remember Digimon World lo",
-     "eng": 5754,
-     "prev_eng": null,
-     "new_since_last_read": false,
-     "gain": 5754,
-     "gain_4h": 1210,
+     "text_head": "This is how we remember Digimon World looking back in the day! 🥹 A dedicated fan has given the beloved PS1 classic Digimon World an unofficial remaster, bringing new life to File Island with improved ",
+     "text": "This is how we remember Digimon World looking back in the day! 🥹 A dedicated fan has given the beloved PS1 classic Digimon World an unofficial remaster, bringing new life to File Island with improved visuals while retaining the nostalgic charm of the original game.",
+     "image": "https://scontent-sjc3-1.xx.fbcdn.net/v/t39.99422-6/980796281_1968913194486505_6786016932198918640_n.png?stp=dst-jpg_tt6&cstp=mx2000x2000&ctp=s2000x2000&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=uO7ls-SaYSEQ7kNvwEAhou4&_nc_oc=AdpD4LHnaxLtEk0mq0yYJE6xZfBAVUV-A2Ai4q0SEuzc47alzEZwTlnpQnHw-T5sknI&_nc_zt=14&_nc_ht=scontent-sjc3-1.xx&_nc_gid=et-yOWOxGcUlVVZj92pRvg&_nc_ss=78389&oh=00_AQZP4UllU35PLnSedEVwRnbx17EuNVNZqeg9T8ASuldk_A&oe=6B38EC60",
+     "top_comments": [],
+     "reactions": 5174,
+     "comments": 358,
+     "shares": 535,
+     "eng": 6067,
+     "posted_at": "2026-12-28T05:07:22.000Z",
+     "age_h": 21.4,
+     "gain_4h": 1134,
+     "gain_1h": 96,
+     "fast": false,
+     "new_hit": false,
      "page_median": null,
      "vel_x": null,
-     "age_h": 19.02,
-     "author_url": "https://www.facebook.com/GamingPH",
-     "in_lane": true,
-     "id": "feed-7548495ae3",
-     "hit": true,
-     "image_local": "file:///desk/fbimg/feed-7548495ae3.jpg",
-     "qwen_card_worthy": false,
-     "qwen_reason": "Unofficial fan project, not real industry news.",
-     "tags": [
-      "Digimon",
-      "Fan Remake",
-      "Retro Gaming"
-     ],
-     "story": "Unofficial fan-made remaster of PS1 Digimon World with visual upgrades.",
-     "sensitive": "none",
-     "x_bar": 1.2
+     "x_bar": 1.1
     }
    ]
   }
