@@ -3429,6 +3429,209 @@
      "rebuttal": "You're right that a wording change doesn't prove a cancellation, so the card doesn't claim one. It says ASUS announced next-generation graphics cards for January and then erased the words, which is exactly what happened: the Dec 14 text is quoted by VideoCardz that day, and the press release on ASUS's own site today says 'innovative graphics card' under the same Dec 14 date. VideoCardz, Tom's Hardware, TechSpot, HotHardware and TechPowerUp all confirmed the edit Dec 27-28 2026. The before and after is the receipt. GPU buyers waiting on the next generation are the core of this page, and VideoCardz's post ran 6x its median with 60 comments on 169 reactions, so people are arguing about it."
     }
    ]
+  },
+  {
+   "id": "1229-2158-0ed3",
+   "round": 1,
+   "status": "open",
+   "created": "2026-12-29T21:58:24+00:00",
+   "dials": "# Daily dials for Tue Dec 29, 2026 (from the 3:17am review, written ~3:50am)\n\nVoyager scoreboard on time (pull 10:22Z, perfdesk matched). Card baseline is now 96.2K views (FB photo posts 48h-10.5d, n=60), up from 58.4K yesterday because the big Dec 22-26 days moved into the window. So every \"x\" below reads about 40% lower than the same card did yesterday. 28-day card $ median $8.39 (perfdesk, 36h+, n=161). Dec 28 cards are 6-22h old, so those calls are early. Dec 27 day cards are graded at 36-46h.\n\n## Yesterday in 3 lines\n- FB Mon Dec 28: 10 cards, target of 10 met (+5 videos, 3 of them clips). Cards $205.61 / 1.26M so far. By earning day the page made $772.65, photos $547.80, down from $1,355.93 the day before.\n- One card carried the new posts: Windows 11 on a 2004 chip, $141.66 / 849K at 16h (8.8x, 8.8K reactions). The other nine made $63.95. All five hit hunt cards sit under 1x early.\n- The day's real money was Gabe Newell in the Windows 3.1 code, posted 10:30pm Sunday because Zack asked for it: $227.63 / 1.92M at 29h (19.9x). X: 2 posts, both videos, 5.3K impressions.\n\n## Lean into (max 5, each with the evidence)\n1. THE COMPANY SAYS NO, SOMEBODY OUTSIDE DID IT ANYWAY, ON A PC YOU OWN. Windows 11 on a 2004 chip 8.8x early, WinRust closed 74x / $752.20, DOOM on a 1080 Ti closed 2.2x / $30.63. Outsiders unlocking Nvidia cards are 10 for 10 graded. Today's 6:25am RTX 4080 core unlock and 2:30pm free Photoshop clone are both this shape. Put the official \"no\" and the working pr",
+   "candidates": [
+    {
+     "n": 1,
+     "platform": "fb",
+     "slot": "11:30am",
+     "headline": "Nvidia never gave RTX 20 cards this speed boost. One guy just did it with a USB stick",
+     "story": "Nvidia launched Resizable BAR (lets the CPU reach the whole graphics memory at once) for RTX 30 cards and newer and left RTX 20 and GTX 16 cards out. A free open-source tool called Scorpion's Rebar, covered by Wccftech today (Dec 29 2026), turns it on from a bootable USB stick with no BIOS flash. One RTX 2070 owner went from 86 to 101 FPS in Dead Space (+17%, a best case); other games gain less or nothing. Pull the stick, restart, and the PC is exactly as before.",
+     "take": "The RTX 20 series gets an upgrade and nobody had to buy anything.",
+     "crowd": "Owners of older cards are thrilled to get free frames without risking a BIOS flash",
+     "top_comments": [],
+     "sources": [
+      "https://wccftech.com/enable-resizable-bar-rtx-20-gtx-16-without-bios-flash/",
+      "https://pro-gamer.gg/scorpions-rebar-rtx-20-gtx-16-usb/",
+      "https://github.com/Wallsy19/scorpions-rebar"
+     ],
+     "demand": 7,
+     "saga": "outsiders unlocking Nvidia cards",
+     "claude_case_for": "Community unlocks on Nvidia cards readers own are 10 for 10 graded above the page median, and this one needs no flash, only a USB stick. The official no plus working proof is the shape of yesterday's 849K-view Windows 11 card.",
+     "age_h": 9,
+     "lab_score": 5,
+     "lab_miss": [
+      "L4"
+     ],
+     "inspo": "Our own 2004 chip card: official no next to working proof, one real number big",
+     "tags": {
+      "archetype": "gamer-win",
+      "stakes": "direct",
+      "topic": "Nvidia",
+      "subject_type": "hardware",
+      "emotion": "hype"
+     }
+    },
+    {
+     "n": 2,
+     "platform": "fb",
+     "slot": "2:30pm",
+     "headline": "A studio cut its Xbox game from 100GB to 18GB without removing anything",
+     "story": "Warhounds, an XCOM-style game, launched on Xbox Dec 23 2026 at about 100GB. On Dec 28 the studio found one build setting that was bloating it and patched it down to 18GB, saying no content was removed and graphics were not downgraded.",
+     "take": "So they CAN make games smaller.",
+     "crowd": "Games are bloated because nobody makes devs optimize, and this proves it can be done",
+     "top_comments": [
+      "If anything, the slowdown of hardware availability will force developers to start to optimize games again. (2221)",
+      "If devs don't want to optimize for weaker hardware, then they don't deserve powerful hardware. (938)"
+     ],
+     "sources": [
+      "https://www.purexbox.com/news/2026/12/warhounds-dev-cuts-xbox-version-from-100gb-to-18gb-in-major-christmas-update",
+      "https://www.dualshockers.com/warhounds-new-xcom-spiritual-successor-install-size-patch/"
+     ],
+     "demand": 6,
+     "saga": "storage prices",
+     "claude_case_for": "The story isn't the small game, it's game size, which every reader fights on a full drive while SSD prices are up. 3.3K upvotes on r/gaming in 16 hours with the crowd all on one side.",
+     "age_h": 31,
+     "lab_score": 4,
+     "lab_miss": [
+      "L2",
+      "L1"
+     ],
+     "inspo": "none taking off",
+     "tags": {
+      "archetype": "gamer-win",
+      "stakes": "direct",
+      "topic": "Xbox",
+      "subject_type": "hardware",
+      "emotion": "outrage"
+     }
+    },
+    {
+     "n": 3,
+     "platform": "fb",
+     "slot": "2:30pm",
+     "headline": "China just showed a gaming card with 96GB of memory. Nvidia's RTX 5090 has 32GB",
+     "story": "Moore Threads unveiled the S180 graphics card on Dec 29 2026 with 96GB of memory and claims of beating an RTX 5080 in local AI. It demoed Cyberpunk 2077 but gave no gaming FPS figures, no price and no release date.",
+     "take": "Cool. Now show me one game running on it.",
+     "crowd": "Skeptical and joking: the 15x claims mean nothing without a baseline",
+     "top_comments": [
+      "15x and 50x sound impressive until you remember what they are multiplying from (564)",
+      "15x faster than drawing frames by hand (309)"
+     ],
+     "sources": [
+      "https://www.tomshardware.com/pc-components/gpus/moore-threads-s180-graphics-card-touts-rtx-5080-class-performance-with-96gb-of-vram-new-high-end-chinese-gpu-promises-to-do-it-all-for-gaming-and-local-ai",
+      "https://techpowerup.com/356135/moore-threads-teases-new-gaming-gpu-with-50x-ray-tracing-performance-and-64-gb-vram"
+     ],
+     "demand": 5,
+     "saga": "",
+     "claude_case_for": "A real card on stage, three times the memory of a 5090 while memory prices are up, and a crowd already making jokes about it.",
+     "age_h": 3,
+     "lab_score": 4,
+     "lab_miss": [
+      "L1",
+      "L4"
+     ],
+     "inspo": "none taking off",
+     "tags": {
+      "archetype": "hype-launch",
+      "stakes": "indirect",
+      "topic": "GPU",
+      "subject_type": "hardware",
+      "emotion": "curiosity"
+     }
+    },
+    {
+     "n": 4,
+     "platform": "fb",
+     "slot": "2:30pm",
+     "headline": "YouTube can show your channel name to anyone you send a video link to",
+     "story": "If you share a video from the YouTube phone app, the person who opens it in their app can see your channel and message you. It is on by default. The setting is Channel visibility for shared links, under Privacy.",
+     "take": "Nobody asked for this.",
+     "crowd": "Angry that it was switched on by default",
+     "top_comments": [
+      "Dexerto post on it: 27.5K likes on X"
+     ],
+     "sources": [
+      "https://www.engadget.com/2353644/",
+      "https://cybernews.com/security/youtube-link-sharing-feature/",
+      "https://support.google.com/youtube/answer/16650958"
+     ],
+     "demand": 5,
+     "saga": "",
+     "claude_case_for": "Everybody uses YouTube and shares links, the switch takes ten seconds, and Dexerto's post did 27.5K likes.",
+     "age_h": 50,
+     "lab_score": 4,
+     "lab_miss": [
+      "L2",
+      "L6"
+     ],
+     "inspo": "Dexerto X post, plain text",
+     "tags": {
+      "archetype": "psa-fix",
+      "stakes": "direct",
+      "topic": "YouTube",
+      "subject_type": "screenshot",
+      "emotion": "outrage"
+     }
+    },
+    {
+     "n": 5,
+     "platform": "fb",
+     "slot": "2:30pm",
+     "headline": "Nobody liked Nintendo's game-key cards, so this publisher puts the whole game on the cartridge",
+     "story": "PM Studios CEO Michael Yum told Nintendo Everything he knew from day one that nobody liked Switch 2 game-key cards, and that he talks partners out of using them.",
+     "take": "Imagine buying a game and getting the game.",
+     "crowd": "Players hate key cards and cheer anyone who skips them",
+     "top_comments": [],
+     "sources": [
+      "https://mynintendonews.com/2026/12/27/pm-studios-says-it-knew-from-day-1-that-nobody-liked-game-key-cards/",
+      "https://nintendoeverything.com/this-nintendo-switch-2-third-party-publisher-is-convincing-companies-to-avoid-game-key-cards/"
+     ],
+     "demand": 5,
+     "saga": "company vs ownership",
+     "claude_case_for": "Ownership is a steady lane and the take is a line people will repeat.",
+     "age_h": 60,
+     "lab_score": 4,
+     "lab_miss": [
+      "L2",
+      "L4"
+     ],
+     "inspo": "GGRecon post, 944 engagements",
+     "tags": {
+      "archetype": "gamer-win",
+      "stakes": "direct",
+      "topic": "Nintendo",
+      "subject_type": "hardware",
+      "emotion": "schadenfreude"
+     }
+    },
+    {
+     "n": 6,
+     "platform": "fb",
+     "slot": "2:30pm",
+     "headline": "Windows 11 took 8 minutes to find a file that was sitting on the PC",
+     "story": "Windows Latest searched for a picture in File Explorer. Taskbar search found it in a second, File Explorer was still going at eight minutes. Microsoft's Windows design lead now says the search indexer is a big area of focus.",
+     "take": "I could've driven to Best Buy.",
+     "crowd": "Fed up with Windows search",
+     "top_comments": [],
+     "sources": [
+      "https://www.windowslatest.com/2026/12/29/microsoft-says-its-working-on-windows-11s-buggy-search-indexer-as-file-explorer-can-take-over-8-minutes-to-find-a-file-taskbar-search-finds-in-a-second/"
+     ],
+     "demand": 5,
+     "saga": "Windows gripes",
+     "claude_case_for": "Daily annoyance on the PC everybody owns, with a number you can laugh at.",
+     "age_h": 10,
+     "lab_score": 4,
+     "lab_miss": [
+      "L2",
+      "L4"
+     ],
+     "inspo": "none taking off",
+     "tags": {
+      "archetype": "company-vs-gamers",
+      "stakes": "direct",
+      "topic": "Windows",
+      "subject_type": "screenshot",
+      "emotion": "schadenfreude"
+     }
+    }
+   ]
   }
  ]
 }
