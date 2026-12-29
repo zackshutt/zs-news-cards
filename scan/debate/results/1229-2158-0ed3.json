@@ -122,9 +122,107 @@
      "better_angle": ""
     }
    }
+  },
+  "2": {
+   "1": {
+    "brain": {
+     "verdict": "keep",
+     "survive": 6,
+     "why": "Claude directly refuted qwen's false premise that Nvidia already supports RTX 20 Resizable BAR via drivers, citing the new Dec 2026 USB tool and no-BIOS-flash distinction, while conceding brain's headline overstatement can be fixed with specific card/game numbers.",
+     "case_against_one_line": "Gains are narrow, game-specific, and on discontinued hardware, limiting broad appeal."
+    },
+    "qwen": {
+     "verdict": "keep",
+     "survive": 7,
+     "why": "Claude successfully refutes the technical inaccuracy regarding BIOS flashing but fails to address the core editorial objection that the performance gains are negligible and niche, leaving the 'dud card' risk intact.",
+     "case_against_one_line": "Performance gains are minimal and niche, wasting a high-value slot. (10 words)"
+    },
+    "survive_avg": 6.5,
+    "kills": 0
+   },
+   "2": {
+    "brain": {
+     "verdict": "kill",
+     "survive": 3,
+     "why": "Claude pivots to Reddit upvotes and a developer receipt but never fixes the paid-FB problems: Xbox-only audience, no villain/tribal hook, and a weak scroll-stopping headline.",
+     "case_against_one_line": "Obscure Xbox-only fix with no villain won't stop paid FB scrolls."
+    },
+    "qwen": {
+     "verdict": "kill",
+     "survive": 4,
+     "why": "Claude admits the lack of a villain and fails to explain how a niche game title overcomes the 'no named villain' scroll-stopping barrier.",
+     "case_against_one_line": "Obscure game lacks villain, risking low engagement despite the size stat."
+    },
+    "survive_avg": 3.5,
+    "kills": 2
+   },
+   "3": {
+    "brain": {
+     "verdict": "kill",
+     "survive": 1,
+     "why": "Claude conceded every objection rather than rebutting them, so it did not answer the strongest case against running the story.",
+     "case_against_one_line": "Unreleased, unpriced, no FPS, conflicting specs, no stakes for PC builders."
+    },
+    "qwen": {
+     "verdict": "kill",
+     "survive": 0,
+     "why": "Claude conceded the core objections and explicitly advised against running the story, rendering the rebuttal a failure.",
+     "case_against_one_line": "Unreleased, unpriced, no FPS data, and conflicting specs make it low-value business news."
+    },
+    "survive_avg": 0.5,
+    "kills": 2
+   },
+   "4": {
+    "brain": {
+     "verdict": "kill",
+     "survive": 2,
+     "why": "Claude conceded the story is not a gamer/PC story and merely demoted it to reserve, never answering the strongest objection that it is generic scroll-past tech news wasting a paid FB slot.",
+     "case_against_one_line": "Generic privacy PSA with no gamer/PC hook wastes a paid FB slot."
+    },
+    "qwen": {
+     "verdict": "kill",
+     "survive": 2,
+     "why": "Claude explicitly concedes the lack of a gamer/PC hook and dismisses the story's value, failing to refute the core objection.",
+     "case_against_one_line": "Generic privacy PSA with no gamer/PC hook or tribal villain."
+    },
+    "survive_avg": 2.0,
+    "kills": 2
+   },
+   "5": {
+    "brain": {
+     "verdict": "kill",
+     "survive": 2,
+     "why": "Claude merely conceded the niche, single-source weaknesses instead of rebutting the strongest objection, so the core case against stands unanswered.",
+     "case_against_one_line": "Unverified single-CEO claim on a niche platform risks embarrassment and low reach."
+    },
+    "qwen": {
+     "verdict": "kill",
+     "survive": 2,
+     "why": "Claude conceded the core weaknesses without providing any counter-evidence or strategic pivot to mitigate the risk.",
+     "case_against_one_line": "Unverified single-source claim with no consumer-facing stakes or verified demand."
+    },
+    "survive_avg": 2.0,
+    "kills": 2
+   },
+   "6": {
+    "brain": {
+     "verdict": "kill",
+     "survive": 2,
+     "why": "Claude conceded the single-source, no-fix weakness without offering a counter, so the rebuttal dodged rather than answered the strongest objection.",
+     "case_against_one_line": "Single-source anecdote with no fix or receipt won't stop scrolls."
+    },
+    "qwen": {
+     "verdict": "kill",
+     "survive": 2,
+     "why": "Claude conceded the fatal flaws of single-source reliance and lack of actionable fix, validating the kill.",
+     "case_against_one_line": "Single-source PR fluff with no fix or viral anger."
+    },
+    "survive_avg": 2.0,
+    "kills": 2
+   }
   }
  },
- "round": 1,
- "at": "2026-12-29T22:02:37+00:00",
- "secs": 233.0
+ "round": 2,
+ "at": "2026-12-29T22:06:06+00:00",
+ "secs": 75.7
 }
