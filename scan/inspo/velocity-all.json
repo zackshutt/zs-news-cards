@@ -1,6 +1,9 @@
 {
- "at": "2026-12-29T13:35:09+00:00",
- "health": [],
+ "at": "2026-12-29T14:35:24+00:00",
+ "health": [
+  "velocity-latest.json: stale, 129 min old",
+  "social-velocity.json: stale, 120 min old"
+ ],
  "stories": [
   {
    "story": "",
@@ -8,7 +11,7 @@
     "public"
    ],
    "outlets": 1,
-   "x_bar": 4.3,
+   "x_bar": 4.1,
    "posts": [
     {
      "source": "public",
@@ -17,118 +20,21 @@
      "url": "https://www.facebook.com/photo/?fbid=1767682611689515&set=a.803561874768265",
      "text_head": "",
      "text": "",
-     "image": "https://scontent-lax7-1.xx.fbcdn.net/v/t39.99422-6/982504384_1704903438091244_8175436955517211576_n.png?stp=dst-jpg_tt6&cstp=mx1080x1350&ctp=s1080x1350&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=AHrNgoc6jn4Q7kNvwGy6jPK&_nc_oc=Adrav7Xmf0MffbMfqmB35ojQBi_S8VvT97poRkeym_ZcQ0dxEfOe0gBvpCdx4qKlMS8&_nc_zt=14&_nc_ht=scontent-lax7-1.xx&_nc_gid=z4gSO3M2midI3sWRrLkV5A&_nc_ss=78389&oh=00_AQbrZ8-cPKOhs7O22WZaziYz_txXd3P-SFazQetcxw10IA&oe=6B3984B0",
+     "image": "https://scontent-phl2-1.xx.fbcdn.net/v/t39.99422-6/982504384_1704903438091244_8175436955517211576_n.png?stp=dst-jpg_tt6&cstp=mx1080x1350&ctp=s1080x1350&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=AHrNgoc6jn4Q7kNvwEdhQl2&_nc_oc=Adppqt726495OXwKhfglpx9gf6hrGaH4yOgQa-8NN5-tL2A0Tfyln829dhZ_HGmFsJc&_nc_zt=14&_nc_ht=scontent-phl2-1.xx&_nc_gid=wy9bDpI5a7mAmAAPME9VCQ&_nc_ss=78389&oh=00_AQZEBwi_H6GbkNn-yWnNGit3as2eP4Cpv3z9zRBOyCXUdA&oe=6B3984B0",
      "top_comments": [],
-     "reactions": 21108,
-     "comments": 1643,
+     "reactions": 21121,
+     "comments": 1644,
      "shares": 574,
-     "eng": 23325,
+     "eng": 23339,
      "posted_at": "2026-12-28T16:01:08.000Z",
-     "age_h": 21.6,
-     "gain_4h": 4319,
-     "gain_1h": 15,
+     "age_h": 22.6,
+     "gain_4h": 4131,
+     "gain_1h": 14,
      "fast": false,
      "new_hit": false,
      "page_median": null,
      "vel_x": null,
-     "x_bar": 4.3
-    }
-   ]
-  },
-  {
-   "story": "HBO's Harry Potter series premiere garnered 46.8 million viewers in its first three days.",
-   "sources": [
-    "fb"
-   ],
-   "outlets": 1,
-   "x_bar": 3.8,
-   "posts": [
-    {
-     "source": "fb",
-     "page": "IGN",
-     "url": "https://www.facebook.com/ign#img-984566741_1230510069298991_8559175554100",
-     "text_head": "HBO's Harry Potter series premiere conju",
-     "eng": 9085,
-     "prev_eng": 5318,
-     "new_since_last_read": false,
-     "gain": 3767,
-     "gain_4h": 1885,
-     "page_median": 559,
-     "vel_x": 3.4,
-     "hit": true,
-     "id": "7d1230ca56",
-     "image_local": "file:///desk/fbimg/7d1230ca56.jpg",
-     "qwen_card_worthy": false,
-     "qwen_reason": "TV show news, not PC hardware or gaming.",
-     "tags": [
-      "hbo",
-      "harry potter",
-      "streaming"
-     ],
-     "story": "HBO's Harry Potter series premiere garnered 46.8 million viewers in its first three days.",
-     "sensitive": "none",
-     "x_bar": 3.8
-    }
-   ]
-  },
-  {
-   "story": "AI-generated Demon Slayer fan film removed by Sony.",
-   "sources": [
-    "fb"
-   ],
-   "outlets": 1,
-   "x_bar": 3.6,
-   "posts": [
-    {
-     "source": "fb",
-     "page": "Kotaku",
-     "url": "https://www.facebook.com/kotaku#img-980837094_1528658575802415_6383104503129",
-     "text_head": "103-Minute AI-Generated Demon Slayer ‘Mo",
-     "eng": 6396,
-     "prev_eng": 2777,
-     "new_since_last_read": false,
-     "gain": 3619,
-     "gain_4h": 1811,
-     "page_median": 65,
-     "vel_x": 27.9,
-     "hit": true,
-     "id": "64da8259ea",
-     "image_local": "file:///desk/fbimg/64da8259ea.jpg",
-     "qwen_card_worthy": false,
-     "qwen_reason": "Anime news, not PC hardware or big tech.",
-     "tags": [
-      "anime",
-      "demon slayer"
-     ],
-     "story": "AI-generated Demon Slayer fan film removed by Sony.",
-     "sensitive": "none",
-     "x_bar": 3.6
-    }
-   ]
-  },
-  {
-   "story": "Flossie, the world's oldest living cat, turns 31 today\n\nHer owner says she wakes up early for breakfast and spends her day napping and playing https://t.co/6MBb63YgCP",
-   "sources": [
-    "x"
-   ],
-   "outlets": 1,
-   "x_bar": 3.2,
-   "posts": [
-    {
-     "source": "x",
-     "page": "@Dexerto",
-     "id": "x-2137881408244723776",
-     "text_head": "Flossie, the world's oldest living cat, turns 31 today\n\nHer owner says she wakes up early for breakfast and spends her day napping and playing https://t.co/6MBb63YgCP",
-     "url": "https://x.com/Dexerto/status/2137881408244723776",
-     "link": "",
-     "eng": 806,
-     "comments": 24,
-     "age_h": 1,
-     "gain_4h": 3224,
-     "page_median": null,
-     "vel_x": null,
-     "followers": 1458295,
-     "x_bar": 3.2
+     "x_bar": 4.1
     }
    ]
   },
@@ -138,7 +44,7 @@
     "public"
    ],
    "outlets": 1,
-   "x_bar": 2.5,
+   "x_bar": 3.8,
    "posts": [
     {
      "source": "public",
@@ -147,21 +53,21 @@
      "url": "https://www.facebook.com/photo/?fbid=1191174313833521&set=a.113607364923560",
      "text_head": "Tony Hawk is firmly on board with bringing back Tony Hawk's Underground. The skating legend recently revealed that he will push for a remake as much as he can, though he joked that the decision sits w",
      "text": "Tony Hawk is firmly on board with bringing back Tony Hawk's Underground. The skating legend recently revealed that he will push for a remake as much as he can, though he joked that the decision sits with a much bigger company that is a lot smarter than he is. Fun fact: the 2003 game was originally conceived as Tony Hawk's Pro Skater 5, before it was reworked into a story about an unknown skater trying to go pro. It also let players step off the board and explore on foot.",
-     "image": "https://scontent-lga3-3.xx.fbcdn.net/v/t39.99422-6/984633046_29997298159907155_2790814625481470746_n.png?stp=dst-jpg_tt6&cstp=mx1200x1500&ctp=s1200x1500&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=G8JooxjuHJ4Q7kNvwEYgOY2&_nc_oc=Adr60jrEIP0jVST4e4PFwUhfwdxvsg4gi8PdV6EjYG9Y8X8-3vr82_gLVzJJmJlfZNY&_nc_zt=14&_nc_ht=scontent-lga3-3.xx&_nc_gid=z9TtI_YJ-zLaO0ywgUeoCg&_nc_ss=78389&oh=00_AQa91E_Wecx3giZqL63sYGCG7q88BtZ0myiO6Q_oxMa_iw&oe=6B397EA3",
+     "image": "https://scontent-lax3-1.xx.fbcdn.net/v/t39.99422-6/984633046_29997298159907155_2790814625481470746_n.png?stp=dst-jpg_tt6&cstp=mx1200x1500&ctp=s1200x1500&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=G8JooxjuHJ4Q7kNvwH3-Raq&_nc_oc=AdpiVCCbchMLPEk86r1byzs6gcpysqPR7qO086OgI_5M24VQMQXzfdW5A-xzJLbqroA&_nc_zt=14&_nc_ht=scontent-lax3-1.xx&_nc_gid=6Hvx4-KPQsa7BciJQMNkVg&_nc_ss=78389&oh=00_AQYzpf5y7viLGYSIdlyjqMGlqDJWH8e4G3OEvlklEapf_g&oe=6B397EA3",
      "top_comments": [],
-     "reactions": 10000,
-     "comments": 1070,
-     "shares": 1150,
-     "eng": 12220,
+     "reactions": 17152,
+     "comments": 1083,
+     "shares": 1171,
+     "eng": 19406,
      "posted_at": "2026-12-28T18:17:52.000Z",
-     "age_h": 19.3,
-     "gain_4h": 2533,
-     "gain_1h": 34,
-     "fast": false,
+     "age_h": 20.3,
+     "gain_4h": 3824,
+     "gain_1h": 7161,
+     "fast": true,
      "new_hit": false,
      "page_median": null,
      "vel_x": null,
-     "x_bar": 2.5
+     "x_bar": 3.8
     }
    ]
   },
@@ -171,7 +77,7 @@
     "public"
    ],
    "outlets": 1,
-   "x_bar": 2.5,
+   "x_bar": 3.5,
    "posts": [
     {
      "source": "public",
@@ -180,100 +86,23 @@
      "url": "https://www.facebook.com/TopWarzoneMoments/posts/pfbid022kFykCbnmisKQw1aXksiV1t5KCVjuLGJsAgftSSQbVu325GsT5QyYx9zzF5rjbjLl",
      "text_head": "TimTheTatman has admitted that streamers have played a part in ruining gaming by constantly complaining about the games they play, including himself 😳 During a recent Fortnite stream with NICKMERCS an",
      "text": "TimTheTatman has admitted that streamers have played a part in ruining gaming by constantly complaining about the games they play, including himself 😳 During a recent Fortnite stream with NICKMERCS and Cloakzy, the conversation turned to whether developers were better off before they started listening to feedback from players and content creators. When Cloakzy suggested that streamers had killed gaming, Tim surprisingly agreed there was some truth to it. “There's some truth to that as a streamer myself, to be honest,” he said. Tim explained that everyone complains about video games, but the di",
-     "image": "https://scontent-phl2-1.xx.fbcdn.net/v/t39.30808-6/990410817_1884012659959092_7575166453809350917_n.jpg?stp=dst-jpg_s1080x2048_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=RTfa8Qvcn3UQ7kNvwHZDp9d&_nc_oc=AdrvNFMf8EOjLBgHabKUhjbF8okMS4-BLBWjJpkG9ZYL5xSz1gvwypqK6suToBwXrXg&_nc_zt=23&_nc_ht=scontent-phl2-1.xx&_nc_gid=GX7YbBxl3h7ZlQNn0cDEJQ&_nc_ss=78389&oh=00_AQYoQ8gAICn-wpXECMZIHbTjqAHEDWTeuKXSCenEQ0YezA&oe=6B399BC7",
+     "image": "https://scontent-lga3-1.xx.fbcdn.net/v/t39.30808-6/990410817_1884012659959092_7575166453809350917_n.jpg?stp=dst-jpg_s1080x2048_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=RTfa8Qvcn3UQ7kNvwHAcC-1&_nc_oc=AdqBnaq2pXJnCOo_nZh_nNDY_vN1ZR2RnrIsIzILNhZ1IJsFokzk_nyJ9lc-GV2TXYI&_nc_zt=23&_nc_ht=scontent-lga3-1.xx&_nc_gid=FL89yPTH7-Z-VpFwEOgxow&_nc_ss=78389&oh=00_AQaGAxD6MZFG5tGA9jNX68tDWbGKeq6qs35XJ141qH4Amw&oe=6B399BC7",
      "top_comments": [
       "That’s the pot calling the kettle black"
      ],
-     "reactions": 10000,
-     "comments": 2269,
-     "shares": 511,
-     "eng": 12780,
+     "reactions": 16111,
+     "comments": 2371,
+     "shares": 536,
+     "eng": 19018,
      "posted_at": "2026-12-28T17:00:10.000Z",
-     "age_h": 20.6,
-     "gain_4h": 2482,
-     "gain_1h": -1807,
-     "fast": false,
+     "age_h": 21.6,
+     "gain_4h": 3522,
+     "gain_1h": 6216,
+     "fast": true,
      "new_hit": false,
      "page_median": null,
      "vel_x": null,
-     "x_bar": 2.5
-    }
-   ]
-  },
-  {
-   "story": "Roblox players on Windows are being warned about a possible security issue that could put their accounts and computers at risk.\n\nPlayers report that simply joining certain games could allow hackers to",
-   "sources": [
-    "x"
-   ],
-   "outlets": 1,
-   "x_bar": 2.2,
-   "posts": [
-    {
-     "source": "x",
-     "page": "@Pirat_Nation",
-     "id": "x-2137860428344537460",
-     "text_head": "Roblox players on Windows are being warned about a possible security issue that could put their accounts and computers at risk.\n\nPlayers report that simply joining certain games could allow hackers to",
-     "url": "https://x.com/Pirat_Nation/status/2137860428344537460",
-     "link": "",
-     "eng": 1104,
-     "comments": 21,
-     "age_h": 2.0,
-     "gain_4h": 2246,
-     "page_median": null,
-     "vel_x": null,
-     "followers": 386108,
-     "x_bar": 2.2
-    }
-   ]
-  },
-  {
-   "story": "We abandoned this man 😭",
-   "sources": [
-    "reddit"
-   ],
-   "outlets": 1,
-   "x_bar": 2.1,
-   "posts": [
-    {
-     "source": "reddit",
-     "page": "r/GTA6",
-     "id": "rd-1yw2kck",
-     "text_head": "We abandoned this man 😭",
-     "url": "https://www.reddit.com/r/GTA6/comments/1yw2kck/we_abandoned_this_man/",
-     "link": "",
-     "eng": 5889,
-     "comments": 565,
-     "age_h": 11.4,
-     "gain_4h": 2064,
-     "page_median": 441,
-     "vel_x": 4.7,
-     "x_bar": 2.1
-    }
-   ]
-  },
-  {
-   "story": "Halo: The Master Chief Collection players are reporting suspicious activity during PC multiplayer matches.\n\nOne player claims that three people were affected while playing on a dedicated server, their",
-   "sources": [
-    "x"
-   ],
-   "outlets": 1,
-   "x_bar": 2.1,
-   "posts": [
-    {
-     "source": "x",
-     "page": "@Pirat_Nation",
-     "id": "x-2137851121758847088",
-     "text_head": "Halo: The Master Chief Collection players are reporting suspicious activity during PC multiplayer matches.\n\nOne player claims that three people were affected while playing on a dedicated server, their",
-     "url": "https://x.com/Pirat_Nation/status/2137851121758847088",
-     "link": "",
-     "eng": 1366,
-     "comments": 37,
-     "age_h": 2.6,
-     "gain_4h": 2116,
-     "page_median": null,
-     "vel_x": null,
-     "followers": 386108,
-     "x_bar": 2.1
+     "x_bar": 3.5
     }
    ]
   },
@@ -283,7 +112,7 @@
     "public"
    ],
    "outlets": 1,
-   "x_bar": 2.1,
+   "x_bar": 2.2,
    "posts": [
     {
      "source": "public",
@@ -292,99 +121,23 @@
      "url": "https://www.facebook.com/EpicWarzYT/posts/pfbid08577nZtbdo39R7PcEYpCwcYbn5Kjh5o5vCJ9EhvfF5VsrGrBgWQPczmfCySeFzqkl",
      "text_head": "Sean Astin has said he was paid around $75,000 per Lord of the Rings film, even though the trilogy made nearly $3 billion at the box office. He explained that his modest pay and major housing costs fo",
      "text": "Sean Astin has said he was paid around $75,000 per Lord of the Rings film, even though the trilogy made nearly $3 billion at the box office. He explained that his modest pay and major housing costs forced him to sell his house. Astin shared that there was a sharp gap between the attention his role as Samwise Gamgee brought and the money he took home. Signing on for three movies shot back-to-back meant the deal was locked in before the films became a massive hit. He played Sam across all three releases from 2001 to 2003 and has since noted that his financial situation is much more comfortable t",
-     "image": "https://scontent-lax3-1.xx.fbcdn.net/v/t39.30808-6/985687001_1211531114960276_6215449947309415427_n.jpg?_nc_cat=1&ccb=1-7&_nc_sid=127cfc&_nc_ohc=uG_ZgFxqGdEQ7kNvwGSUVM9&_nc_oc=Adq80QBifscl8BKHfjArBQgxbiRDTOr34NYKmJFXCroOwZhnMhX3WvE-UH5XfwKPLj0&_nc_zt=23&_nc_ht=scontent-lax3-1.xx&_nc_gid=ksMIIvfv-xOjKDAIDNIkMg&_nc_ss=70389&oh=00_AQbSw1rl7q3aO6PATfdHkZN2f7CY_WxgEK7Wu5IqF_J3hg&oe=6B399397",
+     "image": "https://scontent-phl2-1.xx.fbcdn.net/v/t39.30808-6/985687001_1211531114960276_6215449947309415427_n.jpg?_nc_cat=1&ccb=1-7&_nc_sid=127cfc&_nc_ohc=uG_ZgFxqGdEQ7kNvwFeW-FB&_nc_oc=AdoXZEi6LaF9jzNSdqIdhlNiw2SF5LcJN_m6EybYXBkx6UmkSbR5QuiLDy0kxFefizg&_nc_zt=23&_nc_ht=scontent-phl2-1.xx&_nc_gid=gv1c8hkiUSCUyQzqpdXXEg&_nc_ss=78389&oh=00_AQa9qBu7Nj0NkAcmuNyX2ckObBnkQBcYfxTGLKBYKshrgA&oe=6B399397",
      "top_comments": [
       "If a movie blows up like this that should be reflected in everyone’s pay because they’re the reason it blew up in the first place."
      ],
-     "reactions": 5196,
-     "comments": 806,
-     "shares": 108,
-     "eng": 6110,
+     "reactions": 5883,
+     "comments": 952,
+     "shares": 115,
+     "eng": 6950,
      "posted_at": "2026-12-29T01:49:03.000Z",
-     "age_h": 11.8,
-     "gain_4h": 2071,
-     "gain_1h": 880,
+     "age_h": 12.8,
+     "gain_4h": 2172,
+     "gain_1h": 837,
      "fast": true,
      "new_hit": false,
      "page_median": null,
      "vel_x": null,
-     "x_bar": 2.1
-    }
-   ]
-  },
-  {
-   "story": "A delivery driver who turned a lost dog into a social media star was sued by the pet’s original owner\n\nThe man demanded the dog’s immediate return and half the earnings from Yue’s content https://t.co",
-   "sources": [
-    "x"
-   ],
-   "outlets": 1,
-   "x_bar": 2.0,
-   "posts": [
-    {
-     "source": "x",
-     "page": "@Dexerto",
-     "id": "x-2137745639395954887",
-     "text_head": "A delivery driver who turned a lost dog into a social media star was sued by the pet’s original owner\n\nThe man demanded the dog’s immediate return and half the earnings from Yue’s content https://t.co",
-     "url": "https://x.com/Dexerto/status/2137745639395954887",
-     "link": "",
-     "eng": 4805,
-     "comments": 46,
-     "age_h": 9.6,
-     "gain_4h": 2009,
-     "page_median": null,
-     "vel_x": null,
-     "followers": 1458295,
-     "x_bar": 2.0
-    }
-   ]
-  },
-  {
-   "story": "This will never happen again haha",
-   "sources": [
-    "reddit"
-   ],
-   "outlets": 1,
-   "x_bar": 1.9,
-   "posts": [
-    {
-     "source": "reddit",
-     "page": "r/GTA6",
-     "id": "rd-1yw2enr",
-     "text_head": "This will never happen again haha",
-     "url": "https://www.reddit.com/r/GTA6/comments/1yw2enr/this_will_never_happen_again_haha/",
-     "link": "",
-     "eng": 5578,
-     "comments": 79,
-     "age_h": 11.5,
-     "gain_4h": 1934,
-     "page_median": 441,
-     "vel_x": 4.4,
-     "x_bar": 1.9
-    }
-   ]
-  },
-  {
-   "story": "Netherlands bans the sale of Meta glasses",
-   "sources": [
-    "reddit"
-   ],
-   "outlets": 1,
-   "x_bar": 1.8,
-   "posts": [
-    {
-     "source": "reddit",
-     "page": "r/technology",
-     "id": "rd-1ywbmz1",
-     "text_head": "Netherlands bans the sale of Meta glasses",
-     "url": "https://www.reddit.com/r/technology/comments/1ywbmz1/netherlands_bans_the_sale_of_meta_glasses/",
-     "link": "",
-     "eng": 1457,
-     "comments": 69,
-     "age_h": 3.3,
-     "gain_4h": 1771,
-     "page_median": 267,
-     "vel_x": 6.6,
-     "x_bar": 1.8
+     "x_bar": 2.2
     }
    ]
   },
@@ -394,7 +147,7 @@
     "public"
    ],
    "outlets": 1,
-   "x_bar": 1.8,
+   "x_bar": 1.7,
    "posts": [
     {
      "source": "public",
@@ -403,113 +156,23 @@
      "url": "https://www.facebook.com/hellhubofficial/posts/pfbid02CdwV43s1LYDPPvE6Wvqkqvjjka7ZkuePeTeyBdmA5kvcAWhAgHBQ7zbGEQpairyZl",
      "text_head": "The funny thing about Steam is that a lot of gamers actually hated it when it launched back in 2003... Steam started as a way for Valve to push updates for games like Counter-Strike, and folks started",
      "text": "The funny thing about Steam is that a lot of gamers actually hated it when it launched back in 2003... Steam started as a way for Valve to push updates for games like Counter-Strike, and folks started to become furious when games like Half-Life 2 required them to install it… Gabe Newell and his team still doubled-down and stuck with it, opened the platform to other developers, and gradually introduced things like seasonal sales, cloud saves, community features, and mod support. Over time, Steam became so convenient that PC gamers almost felt like they had no other choice than to utilize it. Fa",
-     "image": "https://scontent-lga3-2.xx.fbcdn.net/v/t39.30808-6/925636995_122209060460873215_1819889969489918237_n.jpg?stp=dst-jpg_s1080x2048_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=D_miOkK4jp0Q7kNvwEgP4yD&_nc_oc=AdrCZ2AIIPTKBRBJSrYiEXq94Gu4kturAet2heOC2gvqjGR9xkHKvrIwJQeomifzXLQ&_nc_zt=23&_nc_ht=scontent-lga3-2.xx&_nc_gid=uzh_Z6w3QOTfyhF-6ytAaA&_nc_ss=78389&oh=00_AQbeOOIipevOPsojMPsQaR0UsDYPOWzc0pq4C1But-Vhpg&oe=6B39864E",
+     "image": "https://scontent-phl2-1.xx.fbcdn.net/v/t39.30808-6/925636995_122209060460873215_1819889969489918237_n.jpg?stp=dst-jpg_s1080x2048_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=D_miOkK4jp0Q7kNvwFb_nSc&_nc_oc=AdpE--oiSBbdt6kbChc5y-pWZ3sW9063SHFNtbsPRE9tfM54fZs4f0L7rqZjHCu7HZs&_nc_zt=23&_nc_ht=scontent-phl2-1.xx&_nc_gid=xt3Jq8_jRH4WBgWTwm9LUQ&_nc_ss=78389&oh=00_AQaOe7SSk5FyXEhmy-2erqT2VKk2j2oe8rH-m6O1PiGDqQ&oe=6B39864E",
      "top_comments": [
       "Imagine such a novel idea as making a platform that does everything it needs to do, and it also gives you a free hat."
      ],
-     "reactions": 6091,
-     "comments": 334,
-     "shares": 303,
-     "eng": 6728,
+     "reactions": 6191,
+     "comments": 336,
+     "shares": 306,
+     "eng": 6833,
      "posted_at": "2026-12-28T22:17:22.000Z",
-     "age_h": 15.3,
-     "gain_4h": 1759,
-     "gain_1h": 109,
+     "age_h": 16.3,
+     "gain_4h": 1677,
+     "gain_1h": 105,
      "fast": false,
      "new_hit": false,
      "page_median": null,
      "vel_x": null,
-     "x_bar": 1.8
-    }
-   ]
-  },
-  {
-   "story": "Basically Jason and Lucia (animation by @Keith_Garces)",
-   "sources": [
-    "reddit"
-   ],
-   "outlets": 1,
-   "x_bar": 1.4,
-   "posts": [
-    {
-     "source": "reddit",
-     "page": "r/GTA6",
-     "id": "rd-1yw3htg",
-     "text_head": "Basically Jason and Lucia (animation by @Keith_Garces)",
-     "url": "https://www.reddit.com/r/GTA6/comments/1yw3htg/basically_jason_and_lucia_animation_by_keith/",
-     "link": "",
-     "eng": 3744,
-     "comments": 71,
-     "age_h": 10.6,
-     "gain_4h": 1407,
-     "page_median": 441,
-     "vel_x": 3.2,
-     "x_bar": 1.4
-    }
-   ]
-  },
-  {
-   "story": "Android is about to make sideloading much harder.\n\nStarting next week, Google will begin rolling out new rules requiring devs to register their apps and verify their identity.\n\nThe change will eventua",
-   "sources": [
-    "x"
-   ],
-   "outlets": 1,
-   "x_bar": 1.3,
-   "posts": [
-    {
-     "source": "x",
-     "page": "@Pirat_Nation",
-     "id": "x-2137762281626698090",
-     "text_head": "Android is about to make sideloading much harder.\n\nStarting next week, Google will begin rolling out new rules requiring devs to register their apps and verify their identity.\n\nThe change will eventua",
-     "url": "https://x.com/Pirat_Nation/status/2137762281626698090",
-     "link": "",
-     "eng": 2826,
-     "comments": 189,
-     "age_h": 8.5,
-     "gain_4h": 1335,
-     "page_median": null,
-     "vel_x": null,
-     "followers": 386108,
-     "x_bar": 1.3
-    }
-   ]
-  },
-  {
-   "story": "Linux man pages maintainer Alexey Dobriyan announces project is no longer maintained due to lack of funding.",
-   "sources": [
-    "feed"
-   ],
-   "outlets": 1,
-   "x_bar": 1.2,
-   "posts": [
-    {
-     "source": "feed",
-     "page": "nixCraft",
-     "url": "https://www.facebook.com/photo/?fbid=1626620642830270&set=a.555490033276675",
-     "text_head": "Linux man pages project is no longer mai",
-     "eng": 2568,
-     "prev_eng": null,
-     "new_since_last_read": false,
-     "gain": 2568,
-     "gain_4h": 1182,
-     "page_median": null,
-     "vel_x": null,
-     "age_h": 8.69,
-     "author_url": "https://www.facebook.com/nixcraft",
-     "in_lane": true,
-     "id": "feed-90f423795b",
-     "hit": true,
-     "image_local": "file:///desk/fbimg/feed-90f423795b.jpg",
-     "qwen_card_worthy": true,
-     "qwen_reason": "Open source infrastructure collapse sparks tech debate.",
-     "tags": [
-      "Linux",
-      "Open Source",
-      "Tech News"
-     ],
-     "story": "Linux man pages maintainer Alexey Dobriyan announces project is no longer maintained due to lack of funding.",
-     "sensitive": "none",
-     "x_bar": 1.2
+     "x_bar": 1.7
     }
    ]
   }
