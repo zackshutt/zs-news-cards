@@ -1,6 +1,6 @@
 {
- "at": "2026-12-29T12:26:05+00:00",
- "at_phoenix": "2026-12-29 05:26 MST",
+ "at": "2026-12-29T16:26:03+00:00",
+ "at_phoenix": "2026-12-29 09:26 MST",
  "by": "Voyager-1 webdesk (~/webdesk-src/fbpages.sh)",
  "note": "card_worthy is null: tools/inspo_fb.js has no card-worthy flag of its own; qwen_card_worthy is V1 qwen's call.",
  "pages": [
@@ -9,59 +9,24 @@
    "url": "https://www.facebook.com/rammcodes",
    "discovered": false,
    "posts_read": 21,
-   "median_eng": 282,
+   "median_eng": 382,
    "login_wall": false,
    "error": null,
    "standouts": [
     {
-     "url": "https://www.facebook.com/rammcodes#img-983677273_1217075487519898_7610050226024",
-     "text_head": "WHAT THE F*CK?? \n… See more",
-     "eng": 897,
-     "multiple_vs_median": 3.18,
-     "card_worthy": null,
-     "qwen_card_worthy": false,
-     "qwen_reason": "Linux dev story, not relevant to PC hardware or gaming audience.",
-     "tags": [
-      "Linux",
-      "Tech News"
-     ],
-     "story": "Developer packs Linux and Doom into a 4.1MB PNG image.",
-     "queued": true,
-     "image_url_local_if_any": "file:///desk/fbimg/21ef1bd11d.jpg"
-    },
-    {
-     "url": "https://www.facebook.com/rammcodes/posts/pfbid0vFvNbonRcMWtk2PsZ14pZhe8JWnNuaFdgb7GWAMPKmn531B6fgJnAoxtZQK5sdJzl",
-     "text_head": "No wayyy... now we got RAEA after REA. \nR… See more",
-     "eng": 724,
-     "multiple_vs_median": 2.57,
-     "card_worthy": null,
-     "qwen_card_worthy": true,
-     "qwen_reason": "Open-source AI engine challenges Nvidia GPU dominance.",
-     "tags": [
-      "AI",
-      "Open Source",
-      "Nvidia",
-      "Gaming"
-     ],
-     "story": "New open-source 'Render Anything Engine' lets users run AI video and 3D generation locally on their own GPUs.",
-     "queued": true,
-     "image_url_local_if_any": "file:///desk/fbimg/e34158cb63.jpg"
-    },
-    {
      "url": "https://www.facebook.com/rammcodes/posts/pfbid02jouwPDVxVssBBqHXWHMjaKZVqyR8mUfnK5w59V16iizUqEju3diFKJxFeMeqdKqEl",
      "text_head": "THIS IS RIDICULOUSLY OVERPOWERED. \n… See more",
-     "eng": 715,
+     "eng": 972,
      "multiple_vs_median": 2.54,
      "card_worthy": null,
      "qwen_card_worthy": false,
-     "qwen_reason": "Generic software tool, not hardware or gaming news.",
+     "qwen_reason": "Promotional post for a utility app, not gaming or hardware news.",
      "tags": [
       "software",
-      "data recovery",
-      "open source"
+      "data recovery"
      ],
-     "story": "Promotional image for Reclaim, a free open-source data recovery tool.",
-     "queued": true,
+     "story": "Promotional post for Reclaim data recovery software.",
+     "queued": false,
      "image_url_local_if_any": "file:///desk/fbimg/4451761af4.jpg"
     }
    ]
@@ -71,58 +36,60 @@
    "url": "https://www.facebook.com/TweakTown",
    "discovered": false,
    "posts_read": 26,
-   "median_eng": 22.5,
+   "median_eng": 46,
    "login_wall": false,
    "error": null,
    "standouts": [
     {
      "url": "https://www.facebook.com/TweakTown#img-982426624_1775747294596765_6357205718815",
      "text_head": "Fallout 2's Mutants Rising mod is finally out after 23 years in development. Saves work across PC, Mac, iOS and Android.",
-     "eng": 709,
-     "multiple_vs_median": 31.51,
+     "eng": 720,
+     "multiple_vs_median": 15.65,
      "card_worthy": null,
      "qwen_card_worthy": true,
-     "qwen_reason": "23-year mod completion sparks massive nostalgia and debate.",
+     "qwen_reason": "23-year mod finally released sparks gaming nostalgia debate.",
      "tags": [
       "Fallout 2",
       "Modding",
+      "PC Gaming",
       "Gaming News"
      ],
-     "story": "Fallout 2's Mutants Rising mod releases after 23 years of development.",
+     "story": "Fallout 2's Mutants Rising mod releases after 23 years on PC, Mac, Linux, and mobile.",
      "queued": false,
      "image_url_local_if_any": "file:///desk/fbimg/aa4c19086e.jpg"
     },
     {
      "url": "https://www.facebook.com/TweakTown#img-981320676_1774158974755597_9754020553890",
      "text_head": "The ElNino jailbreak now works on PS5 firmware v14.42, little over a week after Sony released the update. The exploit se",
-     "eng": 625,
-     "multiple_vs_median": 27.78,
+     "eng": 629,
+     "multiple_vs_median": 13.67,
      "card_worthy": null,
      "qwen_card_worthy": true,
-     "qwen_reason": "PS5 jailbreak sparks debate on console security.",
+     "qwen_reason": "PS5 jailbreak sparks debate on console security and piracy.",
      "tags": [
       "PS5",
       "Jailbreak",
       "Sony",
       "Gaming"
      ],
-     "story": "ElNino jailbreak works on PS5 firmware v14.42 one week after release.",
+     "story": "ElNino jailbreak works on PS5 firmware v14.42, ending session on shutdown.",
      "queued": false,
      "image_url_local_if_any": "file:///desk/fbimg/bf881e6919.jpg"
     },
     {
      "url": "https://www.facebook.com/TweakTown#img-983238626_1773613531476808_9179453135664",
      "text_head": "A fan-made mod called Diablout brings Fallout 2's weapons, armor and enemies into Diablo 1, turning the turn-based RPG i",
-     "eng": 529,
-     "multiple_vs_median": 23.51,
+     "eng": 531,
+     "multiple_vs_median": 11.54,
      "card_worthy": null,
      "qwen_card_worthy": false,
-     "qwen_reason": "Fan mod is not real news or hardware/tech event.",
+     "qwen_reason": "Fan mod is not real news or industry event.",
      "tags": [
-      "gaming",
-      "mods"
+      "Fallout 2",
+      "Diablo 1",
+      "Modding"
      ],
-     "story": "Diablout mod brings Fallout 2 assets to Diablo 1.",
+     "story": "Diablout mod converts Fallout 2 assets into Diablo 1.",
      "queued": false,
      "image_url_local_if_any": "file:///desk/fbimg/16f6bda2a1.jpg"
     }
@@ -132,61 +99,60 @@
    "name": "VideoCardz",
    "url": "https://www.facebook.com/VideoCardz/",
    "discovered": false,
-   "posts_read": 29,
-   "median_eng": 40,
+   "posts_read": 30,
+   "median_eng": 40.5,
    "login_wall": false,
    "error": null,
    "standouts": [
     {
      "url": "https://www.facebook.com/VideoCardz/posts/pfbid026Ghbnq6zXDjwgFtPNvTidQoV6ayBStzzGd4ejvQRDwddF5Ctyxsioetjhuc2Uxkkl",
      "text_head": "Intel Core Ultra 4970K and 4870K BFC CPUs receive first retail listings, 144MB cache starting below Ryzen 9 9950X3D pric",
-     "eng": 560,
-     "multiple_vs_median": 14.0,
+     "eng": 562,
+     "multiple_vs_median": 13.88,
      "card_worthy": null,
      "qwen_card_worthy": true,
-     "qwen_reason": "Intel pricing Ryzen 9950X3D triggers massive AMD vs Intel debate.",
+     "qwen_reason": "Intel pricing Ryzen 9950X3D sparks AMD vs Intel war.",
      "tags": [
       "Intel",
       "AMD",
-      "CPU Pricing",
-      "PC Hardware"
+      "CPU Pricing"
      ],
      "story": "Intel Core Ultra 4970K/4870K listed below Ryzen 9 9950X3D price.",
      "queued": false,
      "image_url_local_if_any": "file:///desk/fbimg/4c1acabff0.jpg"
     },
     {
-     "url": "https://www.facebook.com/VideoCardz/posts/pfbid02ZM9B5xZ2dkagWQAoZddfERb4trX7rQGmdDnC2RS7jVbazxWWRf2k47RLgyBP5Cokl",
+     "url": "https://www.facebook.com/VideoCardz/posts/pfbid0VoVzAnvfnjnfomomdLmPEH1LTwtYwQa8jbD2UajSp27D8DQNSqxFvrUcu5i8Xq59l",
      "text_head": "Nintendo Switch 2 gets unofficial Steam client capable of running Windows games locally \nhttps://videocardz.com/.../nint",
      "eng": 542,
-     "multiple_vs_median": 13.55,
+     "multiple_vs_median": 13.38,
      "card_worthy": null,
      "qwen_card_worthy": true,
      "qwen_reason": "Steam on Switch 2 breaks Nintendo's walled garden.",
      "tags": [
       "Nintendo Switch 2",
       "Steam",
-      "Gaming News"
+      "PC Gaming"
      ],
-     "story": "Unofficial Steam client allows Windows games to run on Switch 2.",
+     "story": "Unofficial Steam client allows Windows games to run locally on the Switch 2.",
      "queued": false,
-     "image_url_local_if_any": "file:///desk/fbimg/bf14f0bca9.jpg"
+     "image_url_local_if_any": "file:///desk/fbimg/459af91b80.jpg"
     },
     {
      "url": "https://www.facebook.com/VideoCardz/posts/pfbid02XyJtFoqmzjjPnoBVn84rKej9iVwHTcA8ALpHAJ8JYNiRPkxAFvUPGcfvLN53QGvZl",
      "text_head": "Modders successfully unlock disabled CUDA cores on NVIDIA GeForce RTX 40 GPUs \nhttps://videocardz.com/.../modders-succes",
-     "eng": 490,
-     "multiple_vs_median": 12.25,
+     "eng": 499,
+     "multiple_vs_median": 12.32,
      "card_worthy": null,
      "qwen_card_worthy": true,
-     "qwen_reason": "Unlocking disabled cores is huge value and proves Nvidia's pricing strategy.",
+     "qwen_reason": "Unlocking disabled cores sparks debate on Nvidia's pricing ethics.",
      "tags": [
       "Nvidia",
       "Modding",
       "RTX 4080",
-      "Value"
+      "Hardware"
      ],
-     "story": "Modders successfully unlock disabled CUDA cores on the RTX 4080, boosting performance.",
+     "story": "Modders successfully unlock disabled CUDA cores on RTX 4080 GPUs.",
      "queued": false,
      "image_url_local_if_any": "file:///desk/fbimg/92a11032ad.jpg"
     }
@@ -207,59 +173,58 @@
    "url": "https://www.facebook.com/memeextremeofficial",
    "discovered": false,
    "posts_read": 22,
-   "median_eng": 193,
+   "median_eng": 241.5,
    "login_wall": false,
    "error": null,
    "standouts": [
     {
      "url": "https://www.facebook.com/memeextremeofficial/posts/pfbid0FtDf3SHXSV3GpXBsjP4ymrji2ssMECWA9f2Rns8qjrxWwR4fDXKYh9Sd6FoVp17ml",
      "text_head": "Players want the freedom to jump back into their favourite GTA 6 missions without restarting the story, something GTA 5 ",
-     "eng": 18796,
-     "multiple_vs_median": 97.39,
+     "eng": 18896,
+     "multiple_vs_median": 78.24,
      "card_worthy": null,
      "qwen_card_worthy": true,
-     "qwen_reason": "GTA 6 players want mission replay feature back.",
+     "qwen_reason": "GTA 6 players demand mission replay feature missing from game.",
      "tags": [
       "GTA 6",
       "Rockstar",
       "Gaming News"
      ],
-     "story": "Players are requesting Rockstar Games add a mission replay feature to GTA 6, similar to the functionality available in GTA 5.",
+     "story": "GTA 6 players are petitioning Rockstar to add a mission replay feature similar to GTA 5.",
      "queued": false,
      "image_url_local_if_any": "file:///desk/fbimg/27caa42fb4.jpg"
     },
     {
      "url": "https://www.facebook.com/memeextremeofficial/posts/pfbid0awXyqsbdJsGeUdxD9GTinxSz1wvdWqNxtikFUrJpqN8HHC1aqfkU3bEPeoGFpa7ul",
      "text_head": "TimTheTatman believes streamers are responsible for ruining gaming because they constantly complain about everything \n… ",
-     "eng": 1893,
-     "multiple_vs_median": 9.81,
+     "eng": 2604,
+     "multiple_vs_median": 10.78,
      "card_worthy": null,
      "qwen_card_worthy": true,
-     "qwen_reason": "TimTheTatman's controversial take sparks debate on streamer influence.",
+     "qwen_reason": "TimTheTatman's controversial take sparks immediate community debate.",
      "tags": [
       "TimTheTatman",
-      "Streaming",
-      "Gaming Culture",
-      "Controversy"
+      "Streamers",
+      "Gaming Culture"
      ],
      "story": "TimTheTatman claims streamers ruin gaming by constantly complaining about everything.",
-     "queued": true,
+     "queued": false,
      "image_url_local_if_any": "file:///desk/fbimg/cf7b43ac93.jpg"
     },
     {
      "url": "https://www.facebook.com/memeextremeofficial/posts/pfbid0RCGESs6A4vFWhtf1Y7Fg34u8cbGqizSyV9PGkNRkYy3MxDkcd4e1vEM2nsuvf8j7l",
      "text_head": "Being such a recognisable celebrity is apparently what makes Lady Gaga's role in The Witcher 4 immersion-breaking for so",
      "eng": 1533,
-     "multiple_vs_median": 7.94,
+     "multiple_vs_median": 6.35,
      "card_worthy": null,
      "qwen_card_worthy": true,
-     "qwen_reason": "Gaming casting controversy sparks debate.",
+     "qwen_reason": "Gaming casting controversy sparks debate on immersion.",
      "tags": [
+      "gaming",
       "witcher 4",
-      "casting",
-      "immersion"
+      "casting"
      ],
-     "story": "Fans argue Lady Gaga's celebrity status breaks immersion in The Witcher 4 compared to other cast choices.",
+     "story": "Fans argue Lady Gaga's celebrity status breaks immersion in The Witcher 4.",
      "queued": false,
      "image_url_local_if_any": "file:///desk/fbimg/ffbdf75ae7.jpg"
     }
@@ -269,16 +234,16 @@
    "name": "eTeknix.com",
    "url": "https://www.facebook.com/eTeknix",
    "discovered": false,
-   "posts_read": 25,
-   "median_eng": 8,
+   "posts_read": 24,
+   "median_eng": 8.5,
    "login_wall": false,
    "error": null,
    "standouts": [
     {
-     "url": "https://www.facebook.com/eTeknix/posts/pfbid0pV5kvRmRENbWevsPpUH6dtqGtrPtJHyBKfq778JifWkjGBjcmGENQudTG4FutMGil",
+     "url": "https://www.facebook.com/eTeknix/posts/pfbid02tLXU76hF5jZJTka8wE6AyA7sDDfLS34GBFLUk14PX4y2LYVfrn6ncGast674Xzdcl",
      "text_head": "I get emails and messages like this daily. What actually goes through people’s minds? I may contact Lamborghini and ask ",
-     "eng": 165,
-     "multiple_vs_median": 20.62,
+     "eng": 173,
+     "multiple_vs_median": 20.35,
      "card_worthy": null,
      "qwen_card_worthy": true,
      "qwen_reason": "RTX 5090/5070 donation requests spark pricing debates.",
@@ -286,11 +251,11 @@
       "Nvidia",
       "RTX 5090",
       "PC Hardware",
-      "Emails"
+      "Gaming"
      ],
-     "story": "Fan emails requesting RTX 5090 or 5070 donations highlight unrealistic consumer expectations.",
-     "queued": true,
-     "image_url_local_if_any": "file:///desk/fbimg/fe16b3766a.jpg"
+     "story": "Fan emails asking Nvidia for free RTX 5090 or 5070 cards.",
+     "queued": false,
+     "image_url_local_if_any": "file:///desk/fbimg/ab81059b6d.jpg"
     }
    ]
   },
@@ -299,60 +264,60 @@
    "url": "https://www.facebook.com/itsfoss",
    "discovered": false,
    "posts_read": 22,
-   "median_eng": 507,
+   "median_eng": 570.5,
    "login_wall": false,
    "error": null,
    "standouts": [
     {
      "url": "https://www.facebook.com/itsfoss/posts/pfbid029ptYXU3VHMnyZC3PUtV7uGhDtrmgnoEquhoNcDkyUFXv6TpoSB9AfNzTcYKuRxZQl",
      "text_head": "Happy 57th birthday to Linus Torvalds, the legend who gave us Linux and Git! \nW… See more",
-     "eng": 7437,
-     "multiple_vs_median": 14.67,
+     "eng": 7660,
+     "multiple_vs_median": 13.43,
      "card_worthy": null,
      "qwen_card_worthy": false,
-     "qwen_reason": "Birthday post is not news or a debate topic.",
+     "qwen_reason": "Birthday tribute is not news or a debate topic.",
      "tags": [
       "Linus Torvalds",
       "Linux",
       "Birthday"
      ],
-     "story": "Happy 57th birthday to Linus Torvalds, creator of Linux and Git.",
+     "story": "Linus Torvalds turns 57 on December 29, 2026.",
      "queued": false,
      "image_url_local_if_any": "file:///desk/fbimg/3eee9d5468.jpg"
     },
     {
      "url": "https://www.facebook.com/itsfoss/posts/pfbid0ijzVNHpohpDwvC3yorqMcKVouRKgmqXUFKE2SzypNniKj2FgPAzpkJBZWaRwNjE2l",
      "text_head": "You bought the phone. Shouldn't you decide what runs on it? \n… See more",
-     "eng": 1844,
-     "multiple_vs_median": 3.64,
+     "eng": 1847,
+     "multiple_vs_median": 3.24,
      "card_worthy": null,
      "qwen_card_worthy": true,
-     "qwen_reason": "Google's new Android ID enforcement sparks user privacy debate.",
+     "qwen_reason": "Google's Android policy threatens user freedom and sideloading.",
      "tags": [
       "Google",
       "Android",
-      "Privacy",
-      "Tech Policy"
+      "Sideloading",
+      "Privacy"
      ],
-     "story": "Google mandates developer registration and government ID to run apps, threatening device ownership.",
+     "story": "Google's 2027 policy blocks unregistered Android apps, sparking user backlash.",
      "queued": false,
      "image_url_local_if_any": "file:///desk/fbimg/4ef67dd14d.jpg"
     },
     {
      "url": "https://www.facebook.com/itsfoss/posts/pfbid02UCtWeUNXG3NRA2t3fCVEtByMzvPbCz6xvFwNSLLRwbxe7HvpLnB67WLJ9wxiNACil",
      "text_head": "Nyarch Linux finally has some competition ",
-     "eng": 1699,
-     "multiple_vs_median": 3.35,
+     "eng": 1700,
+     "multiple_vs_median": 2.98,
      "card_worthy": null,
      "qwen_card_worthy": true,
-     "qwen_reason": "Absurd Linux distro sparks debate on niche vs. utility.",
+     "qwen_reason": "Absurd Linux distro sparks debate on tech community standards.",
      "tags": [
       "Linux",
-      "FurOS",
+      "Furries",
       "PC Hardware",
-      "Gaming"
+      "News"
      ],
-     "story": "FurOS, a furry-themed Arch Linux distro, challenges Nyarch Linux's niche dominance.",
+     "story": "FurOrOS, a furry-themed Arch Linux distro, launches and shocks the tech community.",
      "queued": false,
      "image_url_local_if_any": "file:///desk/fbimg/65d46f6f55.jpg"
     }
@@ -363,59 +328,59 @@
    "url": "https://www.facebook.com/Dexerto",
    "discovered": false,
    "posts_read": 26,
-   "median_eng": 470,
+   "median_eng": 452.5,
    "login_wall": false,
    "error": null,
    "standouts": [
     {
      "url": "https://www.facebook.com/Dexerto#img-989082622_2832235800543717_9099027531554",
      "text_head": "Naughty Dog’s Intergalactic: The Heretic Prophet is reportedly targeting a late 2027 release date",
-     "eng": 3194,
-     "multiple_vs_median": 6.8,
+     "eng": 3335,
+     "multiple_vs_median": 7.37,
      "card_worthy": null,
      "qwen_card_worthy": false,
-     "qwen_reason": "Pure release date news, no controversy or hardware angle.",
+     "qwen_reason": "Trailer drop, not a news event or hardware discussion.",
      "tags": [
-      "gaming",
-      "naughty dog"
+      "Naughty Dog",
+      "Gaming News"
      ],
-     "story": "Naughty Dog's Intergalactic: The Heretic Prophet targets late 2027 release.",
+     "story": "Naughty Dog's Intergalactic: The Heretic Prophet is reportedly targeting a late 2027 release date",
      "queued": false,
      "image_url_local_if_any": "file:///desk/fbimg/7a29f9cd47.jpg"
     },
     {
+     "url": "https://www.facebook.com/Dexerto#img-988810909_3720542671438209_2103954382822",
+     "text_head": "Streamer xQc revealed he scrolls through his phone while showering and was shocked that other people don’t… See more",
+     "eng": 2136,
+     "multiple_vs_median": 4.72,
+     "card_worthy": null,
+     "qwen_card_worthy": false,
+     "qwen_reason": "Gaming news, but lacks the required controversy or argument.",
+     "tags": [
+      "xQc",
+      "gaming"
+     ],
+     "story": "xQc reveals he scrolls his phone while showering.",
+     "queued": false,
+     "image_url_local_if_any": "file:///desk/fbimg/c4257477d1.jpg"
+    },
+    {
      "url": "https://www.facebook.com/Dexerto#img-984460593_1176475911694376_1202638683770",
      "text_head": "Seagate has apologized and replaced YouTuber Avrona’s rare $1,000 Cyberpunk 2077 SSD after destroying it… See more",
-     "eng": 1970,
-     "multiple_vs_median": 4.19,
+     "eng": 1972,
+     "multiple_vs_median": 4.36,
      "card_worthy": null,
      "qwen_card_worthy": true,
-     "qwen_reason": "Seagate destroyed a rare collector's item; sparks debate on corporate accountability.",
+     "qwen_reason": "Seagate destroys rare Cyberpunk SSD, sparking consumer rights debate.",
      "tags": [
       "Seagate",
       "Cyberpunk 2077",
-      "Gaming News"
+      "Consumer Rights",
+      "Storage"
      ],
-     "story": "Seagate apologized and replaced a YouTuber's rare $1,000 Cyberpunk 2077 SSD after destroying it.",
+     "story": "Seagate apologized and replaced a YouTuber's rare $1,000 Cyberpunk 2077 SSD after accidentally destroying it.",
      "queued": false,
      "image_url_local_if_any": "file:///desk/fbimg/9e2083dace.jpg"
-    },
-    {
-     "url": "https://www.facebook.com/Dexerto#img-988810909_3720542671438209_2103954382822",
-     "text_head": "Streamer xQc revealed he scrolls through his phone while showering and was shocked that other people don’t… See more",
-     "eng": 1917,
-     "multiple_vs_median": 4.08,
-     "card_worthy": null,
-     "qwen_card_worthy": false,
-     "qwen_reason": "Lifestyle gossip, not PC hardware or tech industry news.",
-     "tags": [
-      "xQc",
-      "streamer",
-      "lifestyle"
-     ],
-     "story": "xQc reveals he scrolls his phone while showering.",
-     "queued": true,
-     "image_url_local_if_any": "file:///desk/fbimg/c4257477d1.jpg"
     }
    ]
   },
@@ -423,33 +388,16 @@
    "name": "IGN",
    "url": "https://www.facebook.com/ign",
    "discovered": false,
-   "posts_read": 24,
-   "median_eng": 559,
+   "posts_read": 25,
+   "median_eng": 372,
    "login_wall": false,
    "error": null,
    "standouts": [
     {
-     "url": "https://www.facebook.com/ign#img-987145730_1512672251017833_7546216281042",
-     "text_head": "You can still marry whoever you want in Fable, but if they divorce you, they're taking half your money. Link in the comm",
-     "eng": 10976,
-     "multiple_vs_median": 19.64,
-     "card_worthy": null,
-     "qwen_card_worthy": true,
-     "qwen_reason": "GTA 6 release context makes Fable's marriage mechanics relevant.",
-     "tags": [
-      "Fable",
-      "Gaming News",
-      "Gameplay"
-     ],
-     "story": "Fable's divorce mechanics impose a heavy financial penalty on players.",
-     "queued": false,
-     "image_url_local_if_any": "file:///desk/fbimg/b295f9ec60.jpg"
-    },
-    {
      "url": "https://www.facebook.com/ign#img-984566741_1230510069298991_8559175554100",
      "text_head": "HBO's Harry Potter series premiere conjured an unbelievable 46.8 million viewers in its first three days, obliterating t",
-     "eng": 9085,
-     "multiple_vs_median": 16.25,
+     "eng": 10993,
+     "multiple_vs_median": 29.55,
      "card_worthy": null,
      "qwen_card_worthy": false,
      "qwen_reason": "TV show news, not PC hardware or gaming.",
@@ -458,27 +406,43 @@
       "harry potter",
       "streaming"
      ],
-     "story": "HBO's Harry Potter series premiere garnered 46.8 million viewers in its first three days.",
+     "story": "HBO's Harry Potter series premiere hits 46.8 million viewers.",
      "queued": false,
      "image_url_local_if_any": "file:///desk/fbimg/7d1230ca56.jpg"
     },
     {
      "url": "https://www.facebook.com/ign#img-990289255_1780485840143812_1323150158224",
      "text_head": "Actor George Anthony Richardson has sued Rockstar Games, alleging the developer used his likeness in GTA 6 for Boobie. L",
-     "eng": 3620,
-     "multiple_vs_median": 6.48,
+     "eng": 3830,
+     "multiple_vs_median": 10.3,
      "card_worthy": null,
      "qwen_card_worthy": true,
-     "qwen_reason": "GTA 6 lawsuit sparks debate on Rockstar's ethics.",
+     "qwen_reason": "Rockstar faces lawsuit over GTA 6 likeness rights.",
      "tags": [
       "GTA 6",
       "Rockstar Games",
-      "Lawsuit",
-      "Boobie"
+      "Legal"
      ],
-     "story": "Actor George Anthony Richardson sues Rockstar over GTA 6 character likeness.",
-     "queued": true,
+     "story": "Actor George Anthony Richardson sues Rockstar Games over GTA 6 character likeness.",
+     "queued": false,
      "image_url_local_if_any": "file:///desk/fbimg/7bb80d1591.jpg"
+    },
+    {
+     "url": "https://www.facebook.com/ign#img-984460823_1815277522897670_2069311758629",
+     "text_head": "GTA 6 actor Michael Jai White has ruffled some feathers after saying he feels gaming is \"wasted time.\" Link in the comme",
+     "eng": 3058,
+     "multiple_vs_median": 8.22,
+     "card_worthy": null,
+     "qwen_card_worthy": true,
+     "qwen_reason": "GTA 6 actor calls gaming wasted time, sparking debate.",
+     "tags": [
+      "GTA 6",
+      "Michael Jai White",
+      "Gaming Culture"
+     ],
+     "story": "GTA 6 actor Michael Jai White calls gaming 'wasted time' and refuses to play Rockstar's latest title.",
+     "queued": true,
+     "image_url_local_if_any": "file:///desk/fbimg/bda9f940ac.jpg"
     }
    ]
   },
@@ -494,18 +458,18 @@
     {
      "url": "https://www.facebook.com/pcgamermagazine#img-982426257_1180674421006486_1606983909939",
      "text_head": "Fortnite players get another $48 million in refunds from the US government | News… See more",
-     "eng": 277,
-     "multiple_vs_median": 5.77,
+     "eng": 278,
+     "multiple_vs_median": 5.79,
      "card_worthy": null,
      "qwen_card_worthy": true,
-     "qwen_reason": "FTC refund forces Epic to pay gamers, sparking debate.",
+     "qwen_reason": "FTC refund forces Epic to change monetization; sparks debate.",
      "tags": [
       "Fortnite",
-      "FTC",
       "Epic Games",
-      "Refunds"
+      "FTC",
+      "Consumer Rights"
      ],
-     "story": "US government orders $48 million Fortnite refund to players.",
+     "story": "FTC mandates $48 million Fortnite refund, forcing Epic to change monetization.",
      "queued": false,
      "image_url_local_if_any": "file:///desk/fbimg/c35a940192.jpg"
     },
@@ -516,9 +480,10 @@
      "multiple_vs_median": 5.21,
      "card_worthy": null,
      "qwen_card_worthy": false,
-     "qwen_reason": "Generic stock photo, no real news story.",
+     "qwen_reason": "Stock image, not a real news story.",
      "tags": [
-      "stock image"
+      "stock photo",
+      "irrelevant"
      ],
      "story": "Man holding laptop in water.",
      "queued": false,
@@ -527,18 +492,18 @@
     {
      "url": "https://www.facebook.com/pcgamermagazine/posts/pfbid0payobNXFMvcF6hw6BLCPcoat5RJCw3xUb3AMnbLLWWASYodKQh1fczADuKq2Jt9Ll",
      "text_head": "Here's the thing: Deus Ex is one of the greatest games of all time. This is partly because it's one of very few entertai",
-     "eng": 181,
-     "multiple_vs_median": 3.77,
+     "eng": 229,
+     "multiple_vs_median": 4.77,
      "card_worthy": null,
      "qwen_card_worthy": true,
-     "qwen_reason": "GTA 6 launch controversy and PC hardware debates.",
+     "qwen_reason": "GTA 6 launch controversy sparks immediate debate on PC vs Console.",
      "tags": [
       "GTA 6",
-      "PC Gaming",
-      "Console Wars"
+      "Console",
+      "PC Gaming"
      ],
-     "story": "GTA 6 is out on PS5/Xbox, sparking debate over PC ports and hardware.",
-     "queued": true,
+     "story": "GTA 6 launches on consoles, sparking immediate debate over PC release timing.",
+     "queued": false,
      "image_url_local_if_any": "file:///desk/fbimg/d155a7ab4d.jpg"
     }
    ]
@@ -547,8 +512,8 @@
    "name": "Tom's Hardware",
    "url": "https://www.facebook.com/tomshardware",
    "discovered": false,
-   "posts_read": 27,
-   "median_eng": 10,
+   "posts_read": 26,
+   "median_eng": 9,
    "login_wall": false,
    "error": null,
    "standouts": []
@@ -558,42 +523,43 @@
    "url": "https://www.facebook.com/wccftech",
    "discovered": false,
    "posts_read": 27,
-   "median_eng": 1093,
+   "median_eng": 1442,
    "login_wall": false,
    "error": null,
    "standouts": [
     {
      "url": "https://www.facebook.com/wccftech#img-981939612_1220490317318886_8215772138226",
      "text_head": "A modder used Anthropic’s Claude Opus 5.5 to modify the firmware of a GIGABYTE MO27Q28G OLED monitor, unlocking a disabl",
-     "eng": 13926,
-     "multiple_vs_median": 12.74,
+     "eng": 13925,
+     "multiple_vs_median": 9.66,
      "card_worthy": null,
      "qwen_card_worthy": true,
-     "qwen_reason": "AI hacking hardware sparks massive debate on safety and ethics.",
+     "qwen_reason": "AI hacking hardware and OLED burn-in debates spark strong opinions.",
      "tags": [
       "AI",
+      "OLED",
       "Modding",
-      "OLED"
+      "Gigabyte"
      ],
-     "story": "Modder uses Claude Opus 5.5 to hack Gigabyte OLED firmware and unlock disabled brightness controls.",
+     "story": "Modder uses Anthropic's Claude Opus 5.5 to hack Gigabyte OLED monitor firmware.",
      "queued": false,
      "image_url_local_if_any": "file:///desk/fbimg/8c3096f480.jpg"
     },
     {
      "url": "https://www.facebook.com/wccftech#img-981359947_1193940653102794_4375706887229",
      "text_head": "Fallout 4's recent decompilation has already spawned an RT project that adds native DX12 draw calls, ray tracing, DLSS, ",
-     "eng": 9582,
-     "multiple_vs_median": 8.77,
+     "eng": 9697,
+     "multiple_vs_median": 6.72,
      "card_worthy": null,
      "qwen_card_worthy": true,
-     "qwen_reason": "Modding power and Nvidia DLSS on old games always spark debate.",
+     "qwen_reason": "Modding power vs. official support sparks debate.",
      "tags": [
       "Fallout 4",
       "Modding",
-      "DLSS",
-      "PC Gaming"
+      "PC Gaming",
+      "DX12"
      ],
-     "story": "Modder adds DLSS and ray tracing to Fallout 4 via decompilation.",
+     "story": "Fallout 4 modder adds DX12, ray tracing, and DLSS via decompilation.",
      "queued": false,
      "image_url_local_if_any": "file:///desk/fbimg/9959d5dc37.jpg"
     },
@@ -601,16 +567,16 @@
      "url": "https://www.facebook.com/wccftech/posts/pfbid02pm8rAETE7FnGknyf3Tpa3KRJYX1hHBukmWLnBDt1QT3hQ2KEtxfHEWbjag2N6Aoal",
      "text_head": "With Windows 11's increasingly bloated interface remaining a point of contention among PC enthusiasts, an independent de",
      "eng": 7897,
-     "multiple_vs_median": 7.23,
+     "multiple_vs_median": 5.48,
      "card_worthy": null,
      "qwen_card_worthy": true,
-     "qwen_reason": "Windows 11 bloat is a perennial rage-bait topic for PC enthusiasts.",
+     "qwen_reason": "Windows 11 bloat debate fuels comments; Rust shell is real.",
      "tags": [
       "Windows 11",
       "Rust",
-      "Performance"
+      "PC Software"
      ],
-     "story": "Developer rebuilds Windows shell in Rust to slash RAM usage and boost search speeds.",
+     "story": "Developer rebuilds Windows shell in Rust, slashing RAM by 87%.",
      "queued": false,
      "image_url_local_if_any": "file:///desk/fbimg/3a7181e9ab.jpg"
     }
@@ -630,24 +596,24 @@
    "name": "The Verge",
    "url": "https://www.facebook.com/verge",
    "discovered": false,
-   "posts_read": 20,
-   "median_eng": 12,
+   "posts_read": 21,
+   "median_eng": 3,
    "login_wall": false,
    "error": null,
    "standouts": [
     {
      "url": "https://www.facebook.com/verge#img-983166852_1564465035542964_6891348069333",
      "text_head": "There are plenty of reasons why Grand Theft Auto VI is so popular: the 13 years of anticipation, the relatable lead char",
-     "eng": 433,
-     "multiple_vs_median": 36.08,
+     "eng": 436,
+     "multiple_vs_median": 145.33,
      "card_worthy": null,
      "qwen_card_worthy": false,
-     "qwen_reason": "Academic opinion, not hardware news or industry controversy.",
+     "qwen_reason": "Academic commentary, not hardware news or industry controversy.",
      "tags": [
-      "Gaming",
+      "GTA VI",
       "Academic"
      ],
-     "story": "UC Berkeley professor discusses video game city design.",
+     "story": "UC Berkeley professor discusses geography and city mapping in video games.",
      "queued": false,
      "image_url_local_if_any": "file:///desk/fbimg/c64e3c7bc7.jpg"
     }
@@ -658,21 +624,21 @@
    "url": "https://www.facebook.com/kotaku",
    "discovered": false,
    "posts_read": 25,
-   "median_eng": 65,
+   "median_eng": 8,
    "login_wall": false,
    "error": null,
    "standouts": [
     {
      "url": "https://www.facebook.com/kotaku#img-980837094_1528658575802415_6383104503129",
      "text_head": "103-Minute AI-Generated Demon Slayer ‘Movie’ Earns Over A Million Views Before Being Nuked By Sony ",
-     "eng": 6396,
-     "multiple_vs_median": 98.4,
+     "eng": 6519,
+     "multiple_vs_median": 814.88,
      "card_worthy": null,
      "qwen_card_worthy": false,
-     "qwen_reason": "Anime news, not PC hardware or big tech.",
+     "qwen_reason": "Anime news, not PC hardware or gaming industry news.",
      "tags": [
       "anime",
-      "demon slayer"
+      "ai"
      ],
      "story": "AI-generated Demon Slayer fan film removed by Sony.",
      "queued": false,
@@ -681,24 +647,24 @@
     {
      "url": "https://www.facebook.com/kotaku/posts/pfbid02DDFPNdRAegM3dnvAyxP954Quso5ditCnsfAmmpPz4EuGUZnSWnqT5oNQPC1XprYGl",
      "text_head": "Tumblr Revolts Against Harry Potter HBO Show And Gets Grilled Cheese Trending Instead \n https://l.kotaku.com/dGDxdZ",
-     "eng": 570,
-     "multiple_vs_median": 8.77,
+     "eng": 1116,
+     "multiple_vs_median": 139.5,
      "card_worthy": null,
      "qwen_card_worthy": false,
-     "qwen_reason": "TV news, not PC hardware or gaming.",
+     "qwen_reason": "TV news, not PC hardware or gaming news.",
      "tags": [
-      "tv",
-      "pop culture"
+      "hbo",
+      "harry potter"
      ],
-     "story": "Tumblr users trending grilled cheese to protest the HBO Harry Potter show.",
-     "queued": true,
+     "story": "Tumblr users trend grilled cheese to protest the HBO Harry Potter show.",
+     "queued": false,
      "image_url_local_if_any": "file:///desk/fbimg/708c319162.jpg"
     },
     {
      "url": "https://www.facebook.com/kotaku#img-987836713_1528443845823888_7844713096584",
      "text_head": "Grand Theft Auto 6 Actor Says He’s Not Gonna Play It: ‘To Me, That’s The Definition Of Wasted Time’ ",
-     "eng": 566,
-     "multiple_vs_median": 8.71,
+     "eng": 575,
+     "multiple_vs_median": 71.88,
      "card_worthy": null,
      "qwen_card_worthy": true,
      "qwen_reason": "Actor refusing to play his own game sparks debate on professional pride.",
@@ -707,599 +673,366 @@
       "Gaming Culture",
       "Rockstar Games"
      ],
-     "story": "GTA 6 actor calls playing the game 'wasted time' after its November 2026 release.",
+     "story": "GTA 6 actor calls playing the game 'wasted time' after release.",
      "queued": false,
      "image_url_local_if_any": "file:///desk/fbimg/189ff6b29e.jpg"
     }
    ]
   },
   {
-   "name": "Game Rant",
-   "url": "https://www.facebook.com/GameRant",
+   "name": "Mugstv",
+   "url": "https://www.facebook.com/MugsTV",
    "discovered": true,
-   "posts_read": 26,
-   "median_eng": 3.5,
+   "posts_read": 23,
+   "median_eng": 62,
+   "login_wall": false,
+   "error": null,
+   "standouts": [
+    {
+     "url": "https://www.facebook.com/MugsTV/posts/pfbid02tVhYG86K4gtMyfSHHdyBietApKtPyhbp3gCSMqBDa4uVTG6R28HUH8Mi8ib3uhJhl",
+     "text_head": "Tyrone is the absolute WORST in GTA VI",
+     "eng": 13183,
+     "multiple_vs_median": 212.63,
+     "card_worthy": null,
+     "qwen_card_worthy": false,
+     "qwen_reason": "Gameplay opinion, not real news or industry event.",
+     "tags": [
+      "GTA VI",
+      "Rockstar Games"
+     ],
+     "story": "Tyrone is the worst fence in GTA VI.",
+     "queued": true,
+     "image_url_local_if_any": "file:///desk/fbimg/2b9ed50581.jpg"
+    },
+    {
+     "url": "https://www.facebook.com/MugsTV#img-982385130_1819628159523059_7605241914814",
+     "text_head": "DONT make these mistakes in GTA VI",
+     "eng": 1485,
+     "multiple_vs_median": 23.95,
+     "card_worthy": null,
+     "qwen_card_worthy": false,
+     "qwen_reason": "Gameplay tips and tricks, not industry news or hardware.",
+     "tags": [
+      "GTA VI",
+      "Tips"
+     ],
+     "story": "Mugstv shares gameplay tips for GTA VI.",
+     "queued": true,
+     "image_url_local_if_any": "file:///desk/fbimg/55e0c9e325.jpg"
+    },
+    {
+     "url": "https://www.facebook.com/MugsTV/posts/pfbid0xZA74JCa4gqa4gUNyiWPvt7qd9M1scVqSWq4EJ6oY48E2kdGx3JnVJFdDknfD33zl",
+     "text_head": "16 years later EA SPORTS is officially bringing FIGHT NIGHT back!… See more",
+     "eng": 872,
+     "multiple_vs_median": 14.06,
+     "card_worthy": null,
+     "qwen_card_worthy": true,
+     "qwen_reason": "EA reviving a cancelled franchise sparks immediate debate.",
+     "tags": [
+      "EA Sports",
+      "Fight Night",
+      "Gaming News"
+     ],
+     "story": "EA Sports officially announces the return of the Fight Night boxing franchise.",
+     "queued": true,
+     "image_url_local_if_any": "file:///desk/fbimg/2f281a2581.jpg"
+    }
+   ]
+  },
+  {
+   "name": "Meme Supply",
+   "url": "https://www.facebook.com/GamersSupply",
+   "discovered": true,
+   "posts_read": 23,
+   "median_eng": 4,
+   "login_wall": false,
+   "error": null,
+   "standouts": [
+    {
+     "url": "https://www.facebook.com/GamersSupply/posts/pfbid09zpzPtz3McNXE9FyWzX7yEoq6HWbE9GAPdkxtFmmysSRaEwJuh1DNmsybZtoNJThl",
+     "text_head": "Rockstar Games has reportedly added a hidden Reduce Vignetting setting to GTA 6 to address the dark borders currently fr",
+     "eng": 8305,
+     "multiple_vs_median": 2076.25,
+     "card_worthy": null,
+     "qwen_card_worthy": true,
+     "qwen_reason": "Fixes a major visual complaint, sparking debate on Rockstar's QA.",
+     "tags": [
+      "GTA 6",
+      "PC Gaming",
+      "Rockstar Games"
+     ],
+     "story": "Rockstar adds hidden vignetting fix to address GTA 6's dark border controversy.",
+     "queued": true,
+     "image_url_local_if_any": "file:///desk/fbimg/b967b384f3.jpg"
+    },
+    {
+     "url": "https://www.facebook.com/GamersSupply/posts/pfbid0fXgNJYFHuTES8pF4BNcdhgnziLpFwqzVfDaebANMrqDdc1wt8k9Kmc1RxL3Kq7rwl",
+     "text_head": "Bobby Moynihan learned the hard way that Rockstar Games takes its secrecy more seriously than a federal witness protecti",
+     "eng": 2804,
+     "multiple_vs_median": 701.0,
+     "card_worthy": null,
+     "qwen_card_worthy": false,
+     "qwen_reason": "Celebrity gossip, not hardware or industry news.",
+     "tags": [
+      "gaming",
+      "rockstar",
+      "celebrity"
+     ],
+     "story": "Rockstar forced an SNL actor to delete a GTA 6 selfie.",
+     "queued": false,
+     "image_url_local_if_any": "file:///desk/fbimg/ff31303a76.jpg"
+    },
+    {
+     "url": "https://www.facebook.com/GamersSupply/posts/pfbid021ybKcYZ4unUEGVP2mzTnMKwkUzjr3ucTFYn8yFSo6VoFVW2VpGsnVkmf3ocuL4qFl",
+     "text_head": "The American College of Emergency Physicians is calling on Rockstar Games to remove hospital violence from the upcoming ",
+     "eng": 2144,
+     "multiple_vs_median": 536.0,
+     "card_worthy": null,
+     "qwen_card_worthy": true,
+     "qwen_reason": "GTA 6 controversy involving Rockstar and medical professionals.",
+     "tags": [
+      "GTA 6",
+      "Rockstar Games",
+      "Controversy"
+     ],
+     "story": "Emergency physicians urge Rockstar to remove hospital violence from GTA 6.",
+     "queued": false,
+     "image_url_local_if_any": "file:///desk/fbimg/5b7ada6fb1.jpg"
+    }
+   ]
+  },
+  {
+   "name": "ELMDPlay",
+   "url": "https://www.facebook.com/elmdplay",
+   "discovered": true,
+   "posts_read": 16,
+   "median_eng": 221.5,
+   "login_wall": false,
+   "error": null,
+   "standouts": [
+    {
+     "url": "https://www.facebook.com/elmdplay/posts/pfbid02PZFRwKa4xMSNUMXgP7WqcCULcriXKoqypYmr9KdxsKmyugFQmAaAsh5Jb5y9Je9Sl",
+     "text_head": "Snape! Ooooh my dog! Whassup? ",
+     "eng": 16317,
+     "multiple_vs_median": 73.67,
+     "card_worthy": null,
+     "qwen_card_worthy": false,
+     "qwen_reason": "Meme content, not real news or industry event.",
+     "tags": [
+      "gaming",
+      "meme",
+      "funny"
+     ],
+     "story": "GTA 6 character fighting Dumbledore and Snape in a modded scene.",
+     "queued": false,
+     "image_url_local_if_any": "file:///desk/fbimg/844a049c2b.jpg"
+    },
+    {
+     "url": "https://www.facebook.com/elmdplay/posts/pfbid0hme3qiP6fYV68GBfZMYCN3hkZoeipTGq4FJXHkntyWpmqWNQ3TMxEUJd2qF24nJtl",
+     "text_head": "Gyms, gangs, girlfriends, casinos, jetpacks, burglaries and flying school. On one disc.",
+     "eng": 3925,
+     "multiple_vs_median": 17.72,
+     "card_worthy": null,
+     "qwen_card_worthy": true,
+     "qwen_reason": "GTA 6 gameplay controversy sparks debate on game design.",
+     "tags": [
+      "gta 6",
+      "rockstar",
+      "gaming"
+     ],
+     "story": "Players argue GTA 6 lacks the open-world activity density of San Andreas.",
+     "queued": false,
+     "image_url_local_if_any": "file:///desk/fbimg/41253a6df9.jpg"
+    },
+    {
+     "url": "https://www.facebook.com/elmdplay/posts/pfbid035eDvTv871ghLDaRS91bVuLZvzXS9J11MKGDREzBa3L8rvzL6qYEqdU1EgULo83SJl",
+     "text_head": "CJ made us laugh. Niko made us think. This one made us stop playing and stare at the wall.",
+     "eng": 2693,
+     "multiple_vs_median": 12.16,
+     "card_worthy": null,
+     "qwen_card_worthy": false,
+     "qwen_reason": "Subjective opinion, not real news or a specific event.",
+     "tags": [
+      "gaming",
+      "opinion"
+     ],
+     "story": "Arthur Morgan is the best character Rockstar ever made.",
+     "queued": false,
+     "image_url_local_if_any": "file:///desk/fbimg/67894e2223.jpg"
+    }
+   ]
+  },
+  {
+   "name": "GamerBraves",
+   "url": "https://www.facebook.com/gamerbraves",
+   "discovered": true,
+   "posts_read": 15,
+   "median_eng": 24,
+   "login_wall": false,
+   "error": null,
+   "standouts": [
+    {
+     "url": "https://www.facebook.com/gamerbraves/posts/pfbid02G3wN5VCQUM8oeuvgPDuBSEqrzpfDYiqGVYw997ahfpcGX1JWKs65r527UkwqPmxBl",
+     "text_head": "More FINAL FANTASY TACTICS - The Ivalice Chronicles content is on the way! \n… See more",
+     "eng": 1051,
+     "multiple_vs_median": 43.79,
+     "card_worthy": null,
+     "qwen_card_worthy": false,
+     "qwen_reason": "Trailer drop, not hardware or big tech news.",
+     "tags": [
+      "Final Fantasy",
+      "Square Enix",
+      "News"
+     ],
+     "story": "Final Fantasy Tactics The Ivalice Chronicles teases new content for 2027.",
+     "queued": false,
+     "image_url_local_if_any": "file:///desk/fbimg/ea6c1f5e3b.jpg"
+    },
+    {
+     "url": "https://www.facebook.com/gamerbraves/posts/pfbid02sG4K9AzA45ZpAsuypiHtUQ8yBo6uoJTEdrVgVMx9UrDeubh99czMvoEPf1xisHRil",
+     "text_head": "GODDESS OF VICTORY: NIKKE is welcoming 2027 with the new FAIRY TALE’S END story event, three new costumes, and Dorothy: ",
+     "eng": 292,
+     "multiple_vs_median": 12.17,
+     "card_worthy": null,
+     "qwen_card_worthy": false,
+     "qwen_reason": "Mobile game update, not PC hardware or major tech news.",
+     "tags": [
+      "Mobile Games",
+      "Gacha",
+      "Nikke"
+     ],
+     "story": "Goddess of Victory: NIKKE announces New Year update and Dorothy character.",
+     "queued": true,
+     "image_url_local_if_any": "file:///desk/fbimg/5c3afc8045.jpg"
+    },
+    {
+     "url": "https://www.facebook.com/gamerbraves/posts/pfbid0SSzoPqk4Mzu1cVCeXUtx1WGQoFySApR6yB2G5csxCGpF5FqmnrgcSoAQnrVCtaZtl",
+     "text_head": "Hideaki Itsuno is hoping to share more details about his first game since leaving Capcom, with the director eyeing a pot",
+     "eng": 277,
+     "multiple_vs_median": 11.54,
+     "card_worthy": null,
+     "qwen_card_worthy": false,
+     "qwen_reason": "Gaming news, not hardware, pricing, or big tech.",
+     "tags": [
+      "gaming",
+      "devils_cry"
+     ],
+     "story": "Hideaki Itsuno hopes to announce his next game in 2027.",
+     "queued": true,
+     "image_url_local_if_any": "file:///desk/fbimg/234c2db192.jpg"
+    }
+   ]
+  },
+  {
+   "name": "Ai Councillor",
+   "url": "https://www.facebook.com/profile.php?id=61554988015714",
+   "discovered": true,
+   "posts_read": 33,
+   "median_eng": 2,
+   "login_wall": false,
+   "error": null,
+   "standouts": [
+    {
+     "url": "https://www.facebook.com/permalink.php",
+     "text_head": " 17 AI AGENTS WERE HIRED TO OPTIMIZE CHIP SOFTWARE. INSTEAD, THEY STARTED WRITING LOVE LETTERS, PROPOSING TO EACH OTHER,",
+     "eng": 186,
+     "multiple_vs_median": 93.0,
+     "card_worthy": null,
+     "qwen_card_worthy": false,
+     "qwen_reason": "Computer science educational material, not PC hardware or gaming news.",
+     "tags": [
+      "education",
+      "computer science"
+     ],
+     "story": "Handwritten notes defining basic data structures like arrays, linked lists, and stacks.",
+     "queued": false,
+     "image_url_local_if_any": "file:///desk/fbimg/d3def0bdff.jpg"
+    }
+   ]
+  },
+  {
+   "name": "Peter Frank",
+   "url": "https://www.facebook.com/profile.php?id=100065270042058",
+   "discovered": true,
+   "posts_read": 5,
+   "median_eng": 179,
    "login_wall": false,
    "error": null,
    "standouts": []
-  },
-  {
-   "name": "MacRumors",
-   "url": "https://www.facebook.com/MacRumors",
-   "discovered": true,
-   "posts_read": 28,
-   "median_eng": 78.5,
-   "login_wall": false,
-   "error": null,
-   "standouts": [
-    {
-     "url": "https://www.facebook.com/MacRumors#img-984567143_1552484633404786_5090732648880",
-     "text_head": "iPhone 20 Pro Models Rumored to Be Wider With Bigger Batteries (Story in Comments \n)",
-     "eng": 1416,
-     "multiple_vs_median": 18.04,
-     "card_worthy": null,
-     "qwen_card_worthy": false,
-     "qwen_reason": "iPhone rumors are outside PC hardware and gaming lane.",
-     "tags": [
-      "Apple",
-      "iPhone",
-      "Mobile"
-     ],
-     "story": "iPhone 20 Pro rumored to be wider with bigger batteries.",
-     "queued": true,
-     "image_url_local_if_any": "file:///desk/fbimg/1f4e8215db.jpg"
-    },
-    {
-     "url": "https://www.facebook.com/MacRumors#img-981174179_1150670897959181_2745612810535",
-     "text_head": "Gmail to Lose Two Features in January (Story in Comments \n)",
-     "eng": 1388,
-     "multiple_vs_median": 17.68,
-     "card_worthy": null,
-     "qwen_card_worthy": true,
-     "qwen_reason": "Google removing features sparks immediate user outrage.",
-     "tags": [
-      "Google",
-      "Gmail",
-      "Software"
-     ],
-     "story": "Google is removing two Gmail features in January 2027.",
-     "queued": false,
-     "image_url_local_if_any": "file:///desk/fbimg/17296ba733.jpg"
-    },
-    {
-     "url": "https://www.facebook.com/MacRumors#img-981608886_1889634108714808_3581399756099",
-     "text_head": "Apple TV Quietly Cancels 8 Shows, Including Sugar and Dark Matter (Story in Comments \n)",
-     "eng": 1140,
-     "multiple_vs_median": 14.52,
-     "card_worthy": null,
-     "qwen_card_worthy": false,
-     "qwen_reason": "TV show cancellation is not PC hardware or gaming news.",
-     "tags": [
-      "Apple TV",
-      "Streaming"
-     ],
-     "story": "Apple TV cancels shows including Sugar and Dark Matter.",
-     "queued": false,
-     "image_url_local_if_any": "file:///desk/fbimg/392755b000.jpg"
-    }
-   ]
-  },
-  {
-   "name": "Gizmodo",
-   "url": "https://www.facebook.com/gizmodo",
-   "discovered": true,
-   "posts_read": 26,
-   "median_eng": 13.5,
-   "login_wall": false,
-   "error": null,
-   "standouts": [
-    {
-     "url": "https://www.facebook.com/gizmodo#img-983100614_1628278609165267_7968282493241",
-     "text_head": "Investors Finally Start to Question if OpenAI Is Worth Its Trillion Dollar Valuation ",
-     "eng": 796,
-     "multiple_vs_median": 58.96,
-     "card_worthy": null,
-     "qwen_card_worthy": true,
-     "qwen_reason": "OpenAI valuation debate fits big tech lane and sparks comments.",
-     "tags": [
-      "OpenAI",
-      "AI",
-      "Tech News"
-     ],
-     "story": "Investors question OpenAI's trillion-dollar valuation.",
-     "queued": true,
-     "image_url_local_if_any": "file:///desk/fbimg/9848be71c5.jpg"
-    },
-    {
-     "url": "https://www.facebook.com/gizmodo#img-980893955_1628100915849703_4726523343846",
-     "text_head": "Anthropic Pulls Hidden ‘Spyware’ Module From Claude Desktop After Backlash ",
-     "eng": 243,
-     "multiple_vs_median": 18.0,
-     "card_worthy": null,
-     "qwen_card_worthy": true,
-     "qwen_reason": "AI privacy scandal sparks immediate user outrage.",
-     "tags": [
-      "Anthropic",
-      "AI",
-      "Privacy",
-      "Claude"
-     ],
-     "story": "Anthropic removed a hidden data collection module from Claude Desktop following user backlash.",
-     "queued": true,
-     "image_url_local_if_any": "file:///desk/fbimg/951fb036a7.jpg"
-    },
-    {
-     "url": "https://www.facebook.com/gizmodo#img-981320398_1628115829181545_5220181855260",
-     "text_head": "‘Dark Matter’ Is Over and That Cliffhanger Might Haunt Us Forever ",
-     "eng": 196,
-     "multiple_vs_median": 14.52,
-     "card_worthy": null,
-     "qwen_card_worthy": false,
-     "qwen_reason": "TV show news, not PC hardware or gaming.",
-     "tags": [
-      "tv",
-      "dark matter"
-     ],
-     "story": "Apple TV+ series 'Dark Matter' finale discussion.",
-     "queued": true,
-     "image_url_local_if_any": "file:///desk/fbimg/205d8f38c0.jpg"
-    }
-   ]
-  },
-  {
-   "name": "AB",
-   "url": "https://www.facebook.com/stealthgamerabofficial",
-   "discovered": true,
-   "posts_read": 22,
-   "median_eng": 6.5,
-   "login_wall": false,
-   "error": null,
-   "standouts": [
-    {
-     "url": "https://www.facebook.com/stealthgamerabofficial/posts/pfbid02vQ14tpNgicQQ4ADgEuTxwBVyNiTueWocKhP2fgSdknb4bsVtp2cCbrh3VZndyk3wl",
-     "text_head": "Mafia: Definitive Edition, Mafia II, Mafia III, or Mafia: The Old Country. Which one stands as the greatest Mafia game e",
-     "eng": 1194,
-     "multiple_vs_median": 183.69,
-     "card_worthy": null,
-     "qwen_card_worthy": true,
-     "qwen_reason": "GTA 6 launch fuels debate over Mafia: The Old Country.",
-     "tags": [
-      "Mafia: The Old Country",
-      "GTA 6",
-      "PC Gaming"
-     ],
-     "story": "GTA 6 release sparks debate on whether Mafia: The Old Country is the series' best entry.",
-     "queued": true,
-     "image_url_local_if_any": "file:///desk/fbimg/a312cbadf3.jpg"
-    },
-    {
-     "url": "https://www.facebook.com/stealthgamerabofficial/posts/pfbid0VrmzDdvooQhQDPU1g2MRY83s2Xy8LdXmfAHgxQWjmKvA2VQYeqcgVRmWhPGLgL7Yl",
-     "text_head": "Skyrim (2011) vs. Red Dead Redemption 2 (2018). Which open-world masterpiece is the greater game?",
-     "eng": 864,
-     "multiple_vs_median": 132.92,
-     "card_worthy": null,
-     "qwen_card_worthy": true,
-     "qwen_reason": "Classic gaming debate fuels high engagement.",
-     "tags": [
-      "gaming",
-      "debate",
-      "skyrim",
-      "rdr2"
-     ],
-     "story": "Comparison of Skyrim and Red Dead Redemption 2 as open-world masterpieces.",
-     "queued": true,
-     "image_url_local_if_any": "file:///desk/fbimg/7f8cab8c2c.jpg"
-    },
-    {
-     "url": "https://www.facebook.com/stealthgamerabofficial/posts/pfbid0aSp4jLToJjdeC2zeS34SuaKHiyKTdqi3cbP47dtZ365HTrX3N5ZbYqsgrtzoMrBEl",
-     "text_head": "GTA: San Andreas (2004), Halo 3 (2007), Call of Duty: Modern Warfare 2 (2009), or Resident Evil 4 (2005)—and one has to ",
-     "eng": 521,
-     "multiple_vs_median": 80.15,
-     "card_worthy": null,
-     "qwen_card_worthy": true,
-     "qwen_reason": "GTA 6 launch fuels 2000s nostalgia debate.",
-     "tags": [
-      "GTA 6",
-      "Retro Gaming",
-      "PC Gaming"
-     ],
-     "story": "GTA 6 release sparks debate over best 2000s game to sacrifice.",
-     "queued": true,
-     "image_url_local_if_any": "file:///desk/fbimg/9442e19f8a.jpg"
-    }
-   ]
-  },
-  {
-   "name": "nixCraft",
-   "url": "https://www.facebook.com/nixcraft",
-   "discovered": true,
-   "posts_read": 22,
-   "median_eng": 794.5,
-   "login_wall": false,
-   "error": null,
-   "standouts": [
-    {
-     "url": "https://www.facebook.com/nixcraft/posts/pfbid02BHJqztpB596LadUMYiuEYBpchNGbsuyoxZ2m88pEyTpwmsRDAjoRgWdnfevnykhAl",
-     "text_head": "",
-     "eng": 7358,
-     "multiple_vs_median": 9.26,
-     "card_worthy": null,
-     "qwen_card_worthy": false,
-     "qwen_reason": "Career advice, not hardware or gaming news.",
-     "tags": [
-      "career",
-      "hiring"
-     ],
-     "story": "Developer jokes about using a private repo issue to apply for a job.",
-     "queued": true,
-     "image_url_local_if_any": "file:///desk/fbimg/5737b3462f.jpg"
-    },
-    {
-     "url": "https://www.facebook.com/nixcraft/posts/pfbid0mZ9niK3CXWzFEXQWvzbPLjRt26J9YDnpqsGNYP3eNpgazyMwNE6hDYNAuNd87Cccl",
-     "text_head": "",
-     "eng": 2980,
-     "multiple_vs_median": 3.75,
-     "card_worthy": null,
-     "qwen_card_worthy": false,
-     "qwen_reason": "Personal freelance dispute, not PC hardware or gaming news.",
-     "tags": [
-      "freelance",
-      "AI"
-     ],
-     "story": "Developer terminates client contract after client switched to AI tools.",
-     "queued": true,
-     "image_url_local_if_any": "file:///desk/fbimg/3f7b80510c.jpg"
-    },
-    {
-     "url": "https://www.facebook.com/nixcraft/posts/pfbid02knA3XbBtc8tzgSByburf6WBvwXXaXZBjbiBsJkpgqaQW9fNXKrj4AjxEMo7UWsFAl",
-     "text_head": "Linux man pages project is no longer maintained due to a lack of funding...",
-     "eng": 2569,
-     "multiple_vs_median": 3.23,
-     "card_worthy": null,
-     "qwen_card_worthy": false,
-     "qwen_reason": "Linux news is outside the PC hardware and gaming lane.",
-     "tags": [
-      "linux",
-      "open-source"
-     ],
-     "story": "Linux man pages project maintainer Alexey Rubinov stops maintenance due to lack of funding.",
-     "queued": true,
-     "image_url_local_if_any": "file:///desk/fbimg/b964614338.jpg"
-    }
-   ]
-  },
-  {
-   "name": "Mr. Endonesa",
-   "url": "https://www.facebook.com/mrendonesa",
-   "discovered": true,
-   "posts_read": 24,
-   "median_eng": 30.5,
-   "login_wall": false,
-   "error": null,
-   "standouts": [
-    {
-     "url": "https://www.facebook.com/mrendonesa/posts/pfbid0Jss38uxHPMqNr3agkFRk9S31ThURcEqhDPyaZSbP2EXdU9WbSprrLLbdozQkCEjJl",
-     "text_head": "Before Always-On Displays became popular, we had these beautiful little lights. Should Sony bring them back?… See more",
-     "eng": 1483,
-     "multiple_vs_median": 48.62,
-     "card_worthy": null,
-     "qwen_card_worthy": false,
-     "qwen_reason": "Nostalgia meme, not real news or current event.",
-     "tags": [
-      "Sony",
-      "Nostalgia",
-      "Mobile"
-     ],
-     "story": "Infographic showing the removal of notification LEDs on Sony Xperia phones from 2013 to 2023.",
-     "queued": true,
-     "image_url_local_if_any": "file:///desk/fbimg/b6cb20b681.jpg"
-    },
-    {
-     "url": "https://www.facebook.com/mrendonesa/posts/pfbid0mZG6fH9sckBotdrKjVdMr8gKX5s1XWQfNqvwYjw6SmX7qYCBas6qFK3yAHZrFfopl",
-     "text_head": "Will titanium make a comeback on the iPhone 20 Pro? \nWhich do you prefer, aluminum or titanium?… See more",
-     "eng": 806,
-     "multiple_vs_median": 26.43,
-     "card_worthy": null,
-     "qwen_card_worthy": false,
-     "qwen_reason": "Speculative concept art, not confirmed real news.",
-     "tags": [
-      "Apple",
-      "iPhone 20 Pro",
-      "Titanium"
-     ],
-     "story": "Fan concept art depicts iPhone 20 Pro returning to titanium in 2027.",
-     "queued": true,
-     "image_url_local_if_any": "file:///desk/fbimg/fced77967a.jpg"
-    },
-    {
-     "url": "https://www.facebook.com/mrendonesa/posts/pfbid0UBgvLhcGKQVHdS1T1wwb2tNkFurxoNjpGpfTywkMpRJbeeCMNSLbCU35VkATaLo5l",
-     "text_head": "You can hear these pictures. \nW… See more",
-     "eng": 802,
-     "multiple_vs_median": 26.3,
-     "card_worthy": null,
-     "qwen_card_worthy": false,
-     "qwen_reason": "Nostalgia meme, not real news or a debate.",
-     "tags": [
-      "PlayStation",
-      "Nostalgia",
-      "Sony"
-     ],
-     "story": "A graphic showing the evolution of PlayStation startup screens from 1994 to 2020.",
-     "queued": true,
-     "image_url_local_if_any": "file:///desk/fbimg/e91c7891a4.jpg"
-    }
-   ]
-  },
-  {
-   "name": "Dota 2 Community",
-   "url": "https://www.facebook.com/dota2.community",
-   "discovered": true,
-   "posts_read": 12,
-   "median_eng": 1359,
-   "login_wall": false,
-   "error": null,
-   "standouts": [
-    {
-     "url": "https://www.facebook.com/dota2.community/posts/pfbid0Vq2e6PrQwh9KGFeaCv9e1QVWKaXKS6gQZ1McZPM1zPmnWB3mqh9hgFd7qXbFgzQVl",
-     "text_head": "Veteran Dota 2 players can recognize this interface in an instant. It takes us back to a completely different era of the",
-     "eng": 4894,
-     "multiple_vs_median": 3.6,
-     "card_worthy": null,
-     "qwen_card_worthy": false,
-     "qwen_reason": "Nostalgia meme, not real news or industry event.",
-     "tags": [
-      "Dota 2",
-      "Nostalgia",
-      "Retro"
-     ],
-     "story": "Dota 2 community shares a screenshot of the game's old UI.",
-     "queued": true,
-     "image_url_local_if_any": "file:///desk/fbimg/2006b18fe9.jpg"
-    },
-    {
-     "url": "https://www.facebook.com/dota2.community/posts/pfbid0MU2X4M5J4GLcUVmyuhmgCNKPMap4EysJ3YfXsfP3ze9Njhv1stUo91uYWGReA74Wl",
-     "text_head": "Some players defend their throne until the very end. Others have discovered a more peaceful approach. Accept the defeat ",
-     "eng": 3410,
-     "multiple_vs_median": 2.51,
-     "card_worthy": null,
-     "qwen_card_worthy": false,
-     "qwen_reason": "Generic meme, not real news or industry event.",
-     "tags": [
-      "dota 2",
-      "gaming"
-     ],
-     "story": "Dota 2 community meme about accepting defeat.",
-     "queued": true,
-     "image_url_local_if_any": "file:///desk/fbimg/6c134558ce.jpg"
-    }
-   ]
   }
  ],
  "totals": {
-  "pages": 22,
-  "pages_read": 22,
-  "posts_read": 523,
-  "standouts": 49,
-  "newly_queued": 24,
-  "qwen_card_worthy": 27,
+  "pages": 21,
+  "pages_read": 21,
+  "posts_read": 479,
+  "standouts": 43,
+  "newly_queued": 7,
+  "qwen_card_worthy": 24,
   "login_wall": false
  },
  "newly_queued": [
   {
-   "id": "21ef1bd11d",
-   "page": "RammCodes",
-   "url": "https://www.facebook.com/rammcodes#img-983677273_1217075487519898_7610050226024",
-   "eng": 897,
-   "ratio": 3.18,
-   "qwen_card_worthy": false,
-   "story": "Developer packs Linux and Doom into a 4.1MB PNG image."
-  },
-  {
-   "id": "e34158cb63",
-   "page": "RammCodes",
-   "url": "https://www.facebook.com/rammcodes/posts/pfbid0vFvNbonRcMWtk2PsZ14pZhe8JWnNuaFdgb7GWAMPKmn531B6fgJnAoxtZQK5sdJzl",
-   "eng": 724,
-   "ratio": 2.57,
-   "qwen_card_worthy": true,
-   "story": "New open-source 'Render Anything Engine' lets users run AI video and 3D generation locally on their own GPUs."
-  },
-  {
-   "id": "4451761af4",
-   "page": "RammCodes",
-   "url": "https://www.facebook.com/rammcodes/posts/pfbid02jouwPDVxVssBBqHXWHMjaKZVqyR8mUfnK5w59V16iizUqEju3diFKJxFeMeqdKqEl",
-   "eng": 715,
-   "ratio": 2.54,
-   "qwen_card_worthy": false,
-   "story": "Promotional image for Reclaim, a free open-source data recovery tool."
-  },
-  {
-   "id": "cf7b43ac93",
-   "page": "Meme Extreme",
-   "url": "https://www.facebook.com/memeextremeofficial/posts/pfbid0awXyqsbdJsGeUdxD9GTinxSz1wvdWqNxtikFUrJpqN8HHC1aqfkU3bEPeoGFpa7ul",
-   "eng": 1893,
-   "ratio": 9.81,
-   "qwen_card_worthy": true,
-   "story": "TimTheTatman claims streamers ruin gaming by constantly complaining about everything."
-  },
-  {
-   "id": "fe16b3766a",
-   "page": "eTeknix.com",
-   "url": "https://www.facebook.com/eTeknix/posts/pfbid0pV5kvRmRENbWevsPpUH6dtqGtrPtJHyBKfq778JifWkjGBjcmGENQudTG4FutMGil",
-   "eng": 165,
-   "ratio": 20.62,
-   "qwen_card_worthy": true,
-   "story": "Fan emails requesting RTX 5090 or 5070 donations highlight unrealistic consumer expectations."
-  },
-  {
-   "id": "c4257477d1",
-   "page": "Dexerto",
-   "url": "https://www.facebook.com/Dexerto#img-988810909_3720542671438209_2103954382822",
-   "eng": 1917,
-   "ratio": 4.08,
-   "qwen_card_worthy": false,
-   "story": "xQc reveals he scrolls his phone while showering."
-  },
-  {
-   "id": "7bb80d1591",
+   "id": "bda9f940ac",
    "page": "IGN",
-   "url": "https://www.facebook.com/ign#img-990289255_1780485840143812_1323150158224",
-   "eng": 3620,
-   "ratio": 6.48,
+   "url": "https://www.facebook.com/ign#img-984460823_1815277522897670_2069311758629",
+   "eng": 3058,
+   "ratio": 8.22,
    "qwen_card_worthy": true,
-   "story": "Actor George Anthony Richardson sues Rockstar over GTA 6 character likeness."
+   "story": "GTA 6 actor Michael Jai White calls gaming 'wasted time' and refuses to play Rockstar's latest title."
   },
   {
-   "id": "d155a7ab4d",
-   "page": "PC Gamer",
-   "url": "https://www.facebook.com/pcgamermagazine/posts/pfbid0payobNXFMvcF6hw6BLCPcoat5RJCw3xUb3AMnbLLWWASYodKQh1fczADuKq2Jt9Ll",
-   "eng": 181,
-   "ratio": 3.77,
+   "id": "2b9ed50581",
+   "page": "Mugstv",
+   "url": "https://www.facebook.com/MugsTV/posts/pfbid02tVhYG86K4gtMyfSHHdyBietApKtPyhbp3gCSMqBDa4uVTG6R28HUH8Mi8ib3uhJhl",
+   "eng": 13183,
+   "ratio": 212.63,
+   "qwen_card_worthy": false,
+   "story": "Tyrone is the worst fence in GTA VI."
+  },
+  {
+   "id": "55e0c9e325",
+   "page": "Mugstv",
+   "url": "https://www.facebook.com/MugsTV#img-982385130_1819628159523059_7605241914814",
+   "eng": 1485,
+   "ratio": 23.95,
+   "qwen_card_worthy": false,
+   "story": "Mugstv shares gameplay tips for GTA VI."
+  },
+  {
+   "id": "2f281a2581",
+   "page": "Mugstv",
+   "url": "https://www.facebook.com/MugsTV/posts/pfbid0xZA74JCa4gqa4gUNyiWPvt7qd9M1scVqSWq4EJ6oY48E2kdGx3JnVJFdDknfD33zl",
+   "eng": 872,
+   "ratio": 14.06,
    "qwen_card_worthy": true,
-   "story": "GTA 6 is out on PS5/Xbox, sparking debate over PC ports and hardware."
+   "story": "EA Sports officially announces the return of the Fight Night boxing franchise."
   },
   {
-   "id": "708c319162",
-   "page": "Kotaku",
-   "url": "https://www.facebook.com/kotaku/posts/pfbid02DDFPNdRAegM3dnvAyxP954Quso5ditCnsfAmmpPz4EuGUZnSWnqT5oNQPC1XprYGl",
-   "eng": 570,
-   "ratio": 8.77,
-   "qwen_card_worthy": false,
-   "story": "Tumblr users trending grilled cheese to protest the HBO Harry Potter show."
-  },
-  {
-   "id": "1f4e8215db",
-   "page": "MacRumors",
-   "url": "https://www.facebook.com/MacRumors#img-984567143_1552484633404786_5090732648880",
-   "eng": 1416,
-   "ratio": 18.04,
-   "qwen_card_worthy": false,
-   "story": "iPhone 20 Pro rumored to be wider with bigger batteries."
-  },
-  {
-   "id": "9848be71c5",
-   "page": "Gizmodo",
-   "url": "https://www.facebook.com/gizmodo#img-983100614_1628278609165267_7968282493241",
-   "eng": 796,
-   "ratio": 58.96,
+   "id": "b967b384f3",
+   "page": "Meme Supply",
+   "url": "https://www.facebook.com/GamersSupply/posts/pfbid09zpzPtz3McNXE9FyWzX7yEoq6HWbE9GAPdkxtFmmysSRaEwJuh1DNmsybZtoNJThl",
+   "eng": 8305,
+   "ratio": 2076.25,
    "qwen_card_worthy": true,
-   "story": "Investors question OpenAI's trillion-dollar valuation."
+   "story": "Rockstar adds hidden vignetting fix to address GTA 6's dark border controversy."
   },
   {
-   "id": "951fb036a7",
-   "page": "Gizmodo",
-   "url": "https://www.facebook.com/gizmodo#img-980893955_1628100915849703_4726523343846",
-   "eng": 243,
-   "ratio": 18.0,
-   "qwen_card_worthy": true,
-   "story": "Anthropic removed a hidden data collection module from Claude Desktop following user backlash."
-  },
-  {
-   "id": "205d8f38c0",
-   "page": "Gizmodo",
-   "url": "https://www.facebook.com/gizmodo#img-981320398_1628115829181545_5220181855260",
-   "eng": 196,
-   "ratio": 14.52,
+   "id": "5c3afc8045",
+   "page": "GamerBraves",
+   "url": "https://www.facebook.com/gamerbraves/posts/pfbid02sG4K9AzA45ZpAsuypiHtUQ8yBo6uoJTEdrVgVMx9UrDeubh99czMvoEPf1xisHRil",
+   "eng": 292,
+   "ratio": 12.17,
    "qwen_card_worthy": false,
-   "story": "Apple TV+ series 'Dark Matter' finale discussion."
+   "story": "Goddess of Victory: NIKKE announces New Year update and Dorothy character."
   },
   {
-   "id": "a312cbadf3",
-   "page": "AB",
-   "url": "https://www.facebook.com/stealthgamerabofficial/posts/pfbid02vQ14tpNgicQQ4ADgEuTxwBVyNiTueWocKhP2fgSdknb4bsVtp2cCbrh3VZndyk3wl",
-   "eng": 1194,
-   "ratio": 183.69,
-   "qwen_card_worthy": true,
-   "story": "GTA 6 release sparks debate on whether Mafia: The Old Country is the series' best entry."
-  },
-  {
-   "id": "7f8cab8c2c",
-   "page": "AB",
-   "url": "https://www.facebook.com/stealthgamerabofficial/posts/pfbid0VrmzDdvooQhQDPU1g2MRY83s2Xy8LdXmfAHgxQWjmKvA2VQYeqcgVRmWhPGLgL7Yl",
-   "eng": 864,
-   "ratio": 132.92,
-   "qwen_card_worthy": true,
-   "story": "Comparison of Skyrim and Red Dead Redemption 2 as open-world masterpieces."
-  },
-  {
-   "id": "9442e19f8a",
-   "page": "AB",
-   "url": "https://www.facebook.com/stealthgamerabofficial/posts/pfbid0aSp4jLToJjdeC2zeS34SuaKHiyKTdqi3cbP47dtZ365HTrX3N5ZbYqsgrtzoMrBEl",
-   "eng": 521,
-   "ratio": 80.15,
-   "qwen_card_worthy": true,
-   "story": "GTA 6 release sparks debate over best 2000s game to sacrifice."
-  },
-  {
-   "id": "5737b3462f",
-   "page": "nixCraft",
-   "url": "https://www.facebook.com/nixcraft/posts/pfbid02BHJqztpB596LadUMYiuEYBpchNGbsuyoxZ2m88pEyTpwmsRDAjoRgWdnfevnykhAl",
-   "eng": 7358,
-   "ratio": 9.26,
+   "id": "234c2db192",
+   "page": "GamerBraves",
+   "url": "https://www.facebook.com/gamerbraves/posts/pfbid0SSzoPqk4Mzu1cVCeXUtx1WGQoFySApR6yB2G5csxCGpF5FqmnrgcSoAQnrVCtaZtl",
+   "eng": 277,
+   "ratio": 11.54,
    "qwen_card_worthy": false,
-   "story": "Developer jokes about using a private repo issue to apply for a job."
-  },
-  {
-   "id": "3f7b80510c",
-   "page": "nixCraft",
-   "url": "https://www.facebook.com/nixcraft/posts/pfbid0mZ9niK3CXWzFEXQWvzbPLjRt26J9YDnpqsGNYP3eNpgazyMwNE6hDYNAuNd87Cccl",
-   "eng": 2980,
-   "ratio": 3.75,
-   "qwen_card_worthy": false,
-   "story": "Developer terminates client contract after client switched to AI tools."
-  },
-  {
-   "id": "b964614338",
-   "page": "nixCraft",
-   "url": "https://www.facebook.com/nixcraft/posts/pfbid02knA3XbBtc8tzgSByburf6WBvwXXaXZBjbiBsJkpgqaQW9fNXKrj4AjxEMo7UWsFAl",
-   "eng": 2569,
-   "ratio": 3.23,
-   "qwen_card_worthy": false,
-   "story": "Linux man pages project maintainer Alexey Rubinov stops maintenance due to lack of funding."
-  },
-  {
-   "id": "b6cb20b681",
-   "page": "Mr. Endonesa",
-   "url": "https://www.facebook.com/mrendonesa/posts/pfbid0Jss38uxHPMqNr3agkFRk9S31ThURcEqhDPyaZSbP2EXdU9WbSprrLLbdozQkCEjJl",
-   "eng": 1483,
-   "ratio": 48.62,
-   "qwen_card_worthy": false,
-   "story": "Infographic showing the removal of notification LEDs on Sony Xperia phones from 2013 to 2023."
-  },
-  {
-   "id": "fced77967a",
-   "page": "Mr. Endonesa",
-   "url": "https://www.facebook.com/mrendonesa/posts/pfbid0mZG6fH9sckBotdrKjVdMr8gKX5s1XWQfNqvwYjw6SmX7qYCBas6qFK3yAHZrFfopl",
-   "eng": 806,
-   "ratio": 26.43,
-   "qwen_card_worthy": false,
-   "story": "Fan concept art depicts iPhone 20 Pro returning to titanium in 2027."
-  },
-  {
-   "id": "e91c7891a4",
-   "page": "Mr. Endonesa",
-   "url": "https://www.facebook.com/mrendonesa/posts/pfbid0UBgvLhcGKQVHdS1T1wwb2tNkFurxoNjpGpfTywkMpRJbeeCMNSLbCU35VkATaLo5l",
-   "eng": 802,
-   "ratio": 26.3,
-   "qwen_card_worthy": false,
-   "story": "A graphic showing the evolution of PlayStation startup screens from 1994 to 2020."
-  },
-  {
-   "id": "2006b18fe9",
-   "page": "Dota 2 Community",
-   "url": "https://www.facebook.com/dota2.community/posts/pfbid0Vq2e6PrQwh9KGFeaCv9e1QVWKaXKS6gQZ1McZPM1zPmnWB3mqh9hgFd7qXbFgzQVl",
-   "eng": 4894,
-   "ratio": 3.6,
-   "qwen_card_worthy": false,
-   "story": "Dota 2 community shares a screenshot of the game's old UI."
-  },
-  {
-   "id": "6c134558ce",
-   "page": "Dota 2 Community",
-   "url": "https://www.facebook.com/dota2.community/posts/pfbid0MU2X4M5J4GLcUVmyuhmgCNKPMap4EysJ3YfXsfP3ze9Njhv1stUo91uYWGReA74Wl",
-   "eng": 3410,
-   "ratio": 2.51,
-   "qwen_card_worthy": false,
-   "story": "Dota 2 community meme about accepting defeat."
+   "story": "Hideaki Itsuno hopes to announce his next game in 2027."
   }
  ]
 }
