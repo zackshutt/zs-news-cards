@@ -1,0 +1,40 @@
+{
+ "id": "1229-0127-b987",
+ "card": "2026-12-28-lab-nadella-better-off-fb.png",
+ "round": 1,
+ "mode": "enforce",
+ "at": "2026-12-29T01:28:02+00:00",
+ "checks": {
+  "story": [
+   4,
+   "Tribal (PC gamers vs Microsoft), direct stakes (Windows/search on the viewer's own PC), a winning kind (villain CEO quote + new chapter of the forced-AI-in-Windows saga), and none of the loser categories."
+  ],
+  "subject": [
+   2,
+   "Satya Nadella's face fills the frame and is instantly readable at phone size, with the quote card and logo still fitting around it."
+  ],
+  "receipt": [
+   1,
+   "Only one readable proof clip—the Nadella X quote card. The Reddit upvotes, X views, and broken-search evidence from the story are not shown as clips."
+  ],
+  "headline": [
+   1,
+   "Big and readable, but it opens with 'MICROSOFT PUT AI IN NOTEPAD' instead of the famous name or the quote, so it misses the 'famous name/quote in the first words' rule."
+  ],
+  "punch": [
+   2,
+   "Dark saturated field, yellow highlight, and a large face give it scroll-stopping contrast comparable to the bangers."
+  ]
+ },
+ "score": 8.3,
+ "verdict": "maybe",
+ "one_line": "The Nadella face and quote stop the scroll, but the headline buries the CEO name and there's only one thin receipt, so it won't match the top references.",
+ "fixes": [
+  "Lead the headline with the name/quote: 'SATYA NADELLA: \"I sometimes wonder whether any of this will actually leave people better off.\"'",
+  "Add a second readable receipt clip (Reddit upvotes/X views or a broken Windows search screenshot) to prove the story.",
+  "Tighten the layout so the face dominates and the quote card/take bar don't compete for the same half-second."
+ ],
+ "closest_reference": "Most like the Sony PS6 banger (giant subject + CEO circle + one quote + big headline); weaker because the headline doesn't open with Nadella and the receipt is thinner.",
+ "refs": 7,
+ "secs": 35.2
+}
