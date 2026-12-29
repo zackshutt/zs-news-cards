@@ -1,31 +1,30 @@
 {
- "at": "2026-12-29T15:35:43+00:00",
- "health": [
-  "velocity-latest.json: stale, 190 min old"
- ],
+ "at": "2026-12-29T16:36:20+00:00",
+ "health": [],
  "stories": [
   {
-   "story": "Every BuckMe Ad in GTAVI is Unhinged",
+   "story": "PlayStation has changed its privacy policy to allow Sony to use players’ personal information to train AI models\n\nThere is currently no dedicated option to opt out of AI training https://t.co/aTBGElDa",
    "sources": [
-    "reddit"
+    "x"
    ],
    "outlets": 1,
-   "x_bar": 5.3,
+   "x_bar": 30.6,
    "posts": [
     {
-     "source": "reddit",
-     "page": "r/GTA6",
-     "id": "rd-1ywfu5l",
-     "text_head": "Every BuckMe Ad in GTAVI is Unhinged",
-     "url": "https://www.reddit.com/r/GTA6/comments/1ywfu5l/every_buckme_ad_in_gtavi_is_unhinged/",
+     "source": "x",
+     "page": "@Dexerto",
+     "id": "x-2137926709152203221",
+     "text_head": "PlayStation has changed its privacy policy to allow Sony to use players’ personal information to train AI models\n\nThere is currently no dedicated option to opt out of AI training https://t.co/aTBGElDa",
+     "url": "https://x.com/Dexerto/status/2137926709152203221",
      "link": "",
-     "eng": 1874,
-     "comments": 42,
-     "age_h": 1.4,
-     "gain_4h": 5282,
-     "page_median": 483,
-     "vel_x": 10.9,
-     "x_bar": 5.3
+     "eng": 12232,
+     "comments": 317,
+     "age_h": 1.6,
+     "gain_4h": 30645,
+     "page_median": null,
+     "vel_x": null,
+     "followers": 1458337,
+     "x_bar": 30.6
     }
    ]
   },
@@ -35,7 +34,7 @@
     "reddit"
    ],
    "outlets": 1,
-   "x_bar": 5.2,
+   "x_bar": 8.5,
    "posts": [
     {
      "source": "reddit",
@@ -44,13 +43,38 @@
      "text_head": "Firefox, the little browser that could, now drives an $800 million business: ‘When you are given the option to remove the Big Tech monopoly, suddenly things shift’",
      "url": "https://www.reddit.com/r/technology/comments/1ywgdox/firefox_the_little_browser_that_could_now_drives/",
      "link": "",
-     "eng": 1309,
-     "comments": 73,
-     "age_h": 1,
-     "gain_4h": 5236,
-     "page_median": 440,
-     "vel_x": 11.9,
-     "x_bar": 5.2
+     "eng": 6070,
+     "comments": 307,
+     "age_h": 2.9,
+     "gain_4h": 8515,
+     "page_median": 525,
+     "vel_x": 16.2,
+     "x_bar": 8.5
+    }
+   ]
+  },
+  {
+   "story": "Every BuckMe Ad in GTAVI is Unhinged",
+   "sources": [
+    "reddit"
+   ],
+   "outlets": 1,
+   "x_bar": 7.4,
+   "posts": [
+    {
+     "source": "reddit",
+     "page": "r/GTA6",
+     "id": "rd-1ywfu5l",
+     "text_head": "Every BuckMe Ad in GTAVI is Unhinged",
+     "url": "https://www.reddit.com/r/GTA6/comments/1ywfu5l/every_buckme_ad_in_gtavi_is_unhinged/",
+     "link": "",
+     "eng": 6061,
+     "comments": 104,
+     "age_h": 3.3,
+     "gain_4h": 7362,
+     "page_median": 494,
+     "vel_x": 14.9,
+     "x_bar": 7.4
     }
    ]
   },
@@ -84,6 +108,42 @@
      "page_median": null,
      "vel_x": null,
      "x_bar": 4.0
+    }
+   ]
+  },
+  {
+   "story": "HBO's Harry Potter series premiere hits 46.8 million viewers.",
+   "sources": [
+    "fb"
+   ],
+   "outlets": 1,
+   "x_bar": 3.8,
+   "posts": [
+    {
+     "source": "fb",
+     "page": "IGN",
+     "url": "https://www.facebook.com/ign#img-984566741_1230510069298991_8559175554100",
+     "text_head": "HBO's Harry Potter series premiere conju",
+     "eng": 10993,
+     "prev_eng": 9085,
+     "new_since_last_read": false,
+     "gain": 1908,
+     "gain_4h": 1908,
+     "page_median": 372,
+     "vel_x": 5.1,
+     "hit": true,
+     "id": "7d1230ca56",
+     "image_local": "file:///desk/fbimg/7d1230ca56.jpg",
+     "qwen_card_worthy": false,
+     "qwen_reason": "TV show news, not PC hardware or gaming.",
+     "tags": [
+      "hbo",
+      "harry potter",
+      "streaming"
+     ],
+     "story": "HBO's Harry Potter series premiere hits 46.8 million viewers.",
+     "sensitive": "none",
+     "x_bar": 3.8
     }
    ]
   },
@@ -128,7 +188,7 @@
     "reddit"
    ],
    "outlets": 1,
-   "x_bar": 3.1,
+   "x_bar": 3.5,
    "posts": [
     {
      "source": "reddit",
@@ -137,13 +197,98 @@
      "text_head": "Netherlands bans the sale of Meta glasses",
      "url": "https://www.reddit.com/r/technology/comments/1ywbmz1/netherlands_bans_the_sale_of_meta_glasses/",
      "link": "",
-     "eng": 4204,
-     "comments": 168,
-     "age_h": 5.4,
-     "gain_4h": 3093,
-     "page_median": 440,
-     "vel_x": 7.0,
-     "x_bar": 3.1
+     "eng": 6382,
+     "comments": 221,
+     "age_h": 7.3,
+     "gain_4h": 3491,
+     "page_median": 525,
+     "vel_x": 6.6,
+     "x_bar": 3.5
+    }
+   ]
+  },
+  {
+   "story": "Michael C. Hall comments on Dexter.",
+   "sources": [
+    "fb"
+   ],
+   "outlets": 1,
+   "x_bar": 2.7,
+   "posts": [
+    {
+     "source": "fb",
+     "page": "IGN",
+     "url": "https://www.facebook.com/ign#img-982485137_1785962169809091_7260288644076",
+     "text_head": "Dexter actor Michael C. Hall believes th",
+     "eng": 2655,
+     "prev_eng": 1294,
+     "new_since_last_read": false,
+     "gain": 1361,
+     "gain_4h": 1361,
+     "page_median": 372,
+     "vel_x": 3.7,
+     "hit": true,
+     "id": "9ae60d0bfe",
+     "image_local": null,
+     "qwen_card_worthy": false,
+     "qwen_reason": "Celebrity news, not PC hardware or gaming industry.",
+     "tags": [
+      "celebrity",
+      "entertainment"
+     ],
+     "story": "Michael C. Hall comments on Dexter.",
+     "sensitive": "none",
+     "x_bar": 2.7
+    }
+   ]
+  },
+  {
+   "story": "Where's the girls?",
+   "sources": [
+    "reddit"
+   ],
+   "outlets": 1,
+   "x_bar": 2.7,
+   "posts": [
+    {
+     "source": "reddit",
+     "page": "r/GTA6",
+     "id": "rd-1ywip3a",
+     "text_head": "Where's the girls?",
+     "url": "https://www.reddit.com/r/GTA6/comments/1ywip3a/wheres_the_girls/",
+     "link": "",
+     "eng": 810,
+     "comments": 51,
+     "age_h": 1.2,
+     "gain_4h": 2708,
+     "page_median": 494,
+     "vel_x": 5.5,
+     "x_bar": 2.7
+    }
+   ]
+  },
+  {
+   "story": "US dramatically expands Tesla door handle investigation to include all 5 models",
+   "sources": [
+    "reddit"
+   ],
+   "outlets": 1,
+   "x_bar": 2.5,
+   "posts": [
+    {
+     "source": "reddit",
+     "page": "r/technology",
+     "id": "rd-1ywicd8",
+     "text_head": "US dramatically expands Tesla door handle investigation to include all 5 models",
+     "url": "https://www.reddit.com/r/technology/comments/1ywicd8/us_dramatically_expands_tesla_door_handle/",
+     "link": "",
+     "eng": 901,
+     "comments": 63,
+     "age_h": 1.4,
+     "gain_4h": 2509,
+     "page_median": 525,
+     "vel_x": 4.8,
+     "x_bar": 2.5
     }
    ]
   },
@@ -216,52 +361,27 @@
    ]
   },
   {
-   "story": "We abandoned this man 😭",
+   "story": "gta 6 mod Returning to earth from space station",
    "sources": [
     "reddit"
    ],
    "outlets": 1,
-   "x_bar": 1.9,
+   "x_bar": 2.2,
    "posts": [
     {
      "source": "reddit",
-     "page": "r/GTA6",
-     "id": "rd-1yw2kck",
-     "text_head": "We abandoned this man 😭",
-     "url": "https://www.reddit.com/r/GTA6/comments/1yw2kck/we_abandoned_this_man/",
+     "page": "r/pcmasterrace",
+     "id": "rd-1ywci1r",
+     "text_head": "gta 6 mod Returning to earth from space station",
+     "url": "https://www.reddit.com/r/pcmasterrace/comments/1ywci1r/gta_6_mod_returning_to_earth_from_space_station/",
      "link": "",
-     "eng": 6610,
-     "comments": 632,
-     "age_h": 13.6,
-     "gain_4h": 1950,
-     "page_median": 483,
-     "vel_x": 4.0,
-     "x_bar": 1.9
-    }
-   ]
-  },
-  {
-   "story": "This will never happen again haha",
-   "sources": [
-    "reddit"
-   ],
-   "outlets": 1,
-   "x_bar": 1.9,
-   "posts": [
-    {
-     "source": "reddit",
-     "page": "r/GTA6",
-     "id": "rd-1yw2enr",
-     "text_head": "This will never happen again haha",
-     "url": "https://www.reddit.com/r/GTA6/comments/1yw2enr/this_will_never_happen_again_haha/",
-     "link": "",
-     "eng": 6445,
-     "comments": 85,
-     "age_h": 13.7,
-     "gain_4h": 1884,
-     "page_median": 483,
-     "vel_x": 3.9,
-     "x_bar": 1.9
+     "eng": 3525,
+     "comments": 272,
+     "age_h": 6.4,
+     "gain_4h": 2202,
+     "page_median": 133,
+     "vel_x": 16.6,
+     "x_bar": 2.2
     }
    ]
   },
@@ -271,7 +391,7 @@
     "reddit"
    ],
    "outlets": 1,
-   "x_bar": 1.9,
+   "x_bar": 1.6,
    "posts": [
     {
      "source": "reddit",
@@ -280,13 +400,13 @@
      "text_head": "Absolute Cinema",
      "url": "https://www.reddit.com/r/GTA6/comments/1ywdkn5/absolute_cinema/",
      "link": "",
-     "eng": 1604,
-     "comments": 32,
-     "age_h": 3.5,
-     "gain_4h": 1852,
-     "page_median": 483,
-     "vel_x": 3.8,
-     "x_bar": 1.9
+     "eng": 2088,
+     "comments": 39,
+     "age_h": 5.3,
+     "gain_4h": 1564,
+     "page_median": 494,
+     "vel_x": 3.2,
+     "x_bar": 1.6
     }
    ]
   },
@@ -326,27 +446,128 @@
    ]
   },
   {
-   "story": "Basically Jason and Lucia (animation by @Keith_Garces)",
+   "story": "Comparison of GTA 6's content density to GTA San Andreas.",
    "sources": [
-    "reddit"
+    "feed"
    ],
    "outlets": 1,
    "x_bar": 1.5,
    "posts": [
     {
-     "source": "reddit",
-     "page": "r/GTA6",
-     "id": "rd-1yw3htg",
-     "text_head": "Basically Jason and Lucia (animation by @Keith_Garces)",
-     "url": "https://www.reddit.com/r/GTA6/comments/1yw3htg/basically_jason_and_lucia_animation_by_keith/",
-     "link": "",
-     "eng": 4783,
-     "comments": 91,
-     "age_h": 12.8,
-     "gain_4h": 1496,
-     "page_median": 483,
-     "vel_x": 3.1,
+     "source": "feed",
+     "page": "ELMDPlay",
+     "url": "https://www.facebook.com/photo/?fbid=122142386127248875&set=a.122106953841248875",
+     "text_head": "Gyms, gangs, girlfriends, casinos, jetpa",
+     "eng": 3652,
+     "prev_eng": null,
+     "new_since_last_read": false,
+     "gain": 3652,
+     "gain_4h": 1489,
+     "page_median": null,
+     "vel_x": null,
+     "age_h": 9.81,
+     "author_url": "https://www.facebook.com/elmdplay",
+     "in_lane": true,
+     "id": "feed-5e98c6e443",
+     "hit": true,
+     "image_local": "file:///desk/fbimg/feed-5e98c6e443.jpg",
+     "qwen_card_worthy": true,
+     "qwen_reason": "GTA 6 content criticism sparks debate on game scope.",
+     "tags": [
+      "gaming",
+      "gta 6",
+      "rockstar"
+     ],
+     "story": "Comparison of GTA 6's content density to GTA San Andreas.",
+     "sensitive": "none",
      "x_bar": 1.5
+    }
+   ]
+  },
+  {
+   "story": "Intel’s optional telemetry software is reportedly writing 11.5 GB of data to SSDs every day.\n\nAn investigation found that Intel’s CIP which collects system usage data, generated 11.5 GB of background ",
+   "sources": [
+    "x"
+   ],
+   "outlets": 1,
+   "x_bar": 1.3,
+   "posts": [
+    {
+     "source": "x",
+     "page": "@Pirat_Nation",
+     "id": "x-2137912522271539229",
+     "text_head": "Intel’s optional telemetry software is reportedly writing 11.5 GB of data to SSDs every day.\n\nAn investigation found that Intel’s CIP which collects system usage data, generated 11.5 GB of background ",
+     "url": "https://x.com/Pirat_Nation/status/2137912522271539229",
+     "link": "",
+     "eng": 810,
+     "comments": 32,
+     "age_h": 2.5,
+     "gain_4h": 1278,
+     "page_median": null,
+     "vel_x": null,
+     "followers": 386264,
+     "x_bar": 1.3
+    }
+   ]
+  },
+  {
+   "story": "Tumblr users trend grilled cheese to protest the HBO Harry Potter show.",
+   "sources": [
+    "fb"
+   ],
+   "outlets": 1,
+   "x_bar": 1.1,
+   "posts": [
+    {
+     "source": "fb",
+     "page": "Kotaku",
+     "url": "https://www.facebook.com/kotaku/posts/pfbid02DDFPNdRAegM3dnvAyxP954Quso5ditCnsfAmmpPz4EuGUZnSWnqT5oNQPC1XprYGl",
+     "text_head": "Tumblr Revolts Against Harry Potter HBO",
+     "eng": 1116,
+     "prev_eng": 570,
+     "new_since_last_read": false,
+     "gain": 546,
+     "gain_4h": 546,
+     "page_median": 8,
+     "vel_x": 68.3,
+     "hit": true,
+     "id": "708c319162",
+     "image_local": "file:///desk/fbimg/708c319162.jpg",
+     "qwen_card_worthy": false,
+     "qwen_reason": "TV news, not PC hardware or gaming news.",
+     "tags": [
+      "hbo",
+      "harry potter"
+     ],
+     "story": "Tumblr users trend grilled cheese to protest the HBO Harry Potter show.",
+     "sensitive": "none",
+     "x_bar": 1.1
+    }
+   ]
+  },
+  {
+   "story": "ASUS is warning users not to use 239 older laptop models because of a security flaw in their touchpad drivers.\n\nThe vulnerability allow hackers with access to a limited user account to run malicious p",
+   "sources": [
+    "x"
+   ],
+   "outlets": 1,
+   "x_bar": 1.0,
+   "posts": [
+    {
+     "source": "x",
+     "page": "@Pirat_Nation",
+     "id": "x-2137941723833901199",
+     "text_head": "ASUS is warning users not to use 239 older laptop models because of a security flaw in their touchpad drivers.\n\nThe vulnerability allow hackers with access to a limited user account to run malicious p",
+     "url": "https://x.com/Pirat_Nation/status/2137941723833901199",
+     "link": "",
+     "eng": 254,
+     "comments": 14,
+     "age_h": 1,
+     "gain_4h": 1016,
+     "page_median": null,
+     "vel_x": null,
+     "followers": 386264,
+     "x_bar": 1.0
     }
    ]
   },
