@@ -1,343 +1,40 @@
 {
- "at": "2026-12-29T04:35:21+00:00",
- "health": [],
+ "at": "2026-12-29T11:35:32+00:00",
+ "health": [
+  "velocity-latest.json: stale, 429 min old",
+  "social-velocity.json: stale, 421 min old"
+ ],
  "stories": [
   {
-   "story": "AI-generated Demon Slayer fan film removed by Sony.",
+   "story": "",
    "sources": [
-    "fb",
     "public"
    ],
-   "outlets": 2,
-   "x_bar": 4.7,
+   "outlets": 1,
+   "x_bar": 4.8,
    "posts": [
-    {
-     "source": "fb",
-     "page": "Kotaku",
-     "url": "https://www.facebook.com/kotaku#img-980837094_1528658575802415_6383104503129",
-     "text_head": "103-Minute AI-Generated Demon Slayer ‘Mo",
-     "eng": 2777,
-     "prev_eng": 403,
-     "new_since_last_read": false,
-     "gain": 2374,
-     "gain_4h": 2371,
-     "page_median": 53,
-     "vel_x": 44.7,
-     "hit": true,
-     "id": "64da8259ea",
-     "image_local": "file:///desk/fbimg/64da8259ea.jpg",
-     "qwen_card_worthy": false,
-     "qwen_reason": "Anime news, not PC hardware or big tech.",
-     "tags": [
-      "anime",
-      "demon slayer"
-     ],
-     "story": "AI-generated Demon Slayer fan film removed by Sony.",
-     "sensitive": "none",
-     "x_bar": 4.7
-    },
     {
      "source": "public",
-     "page": "IGN",
-     "id": "fp-1769750341473430",
-     "url": "https://www.facebook.com/ign/posts/pfbid035Kf5xEBKMPbgF9ZYmz4nrbZBNoUShxAxmjfMqUqB7wAk4aAifHUSBmjanpH8CZmEl",
-     "text_head": "The creator of a popular AI Demon Slayer movie has spoken out after Sony Pictures stepped in to have the full 103-minute video taken down. Link in the comments for more info.",
-     "text": "The creator of a popular AI Demon Slayer movie has spoken out after Sony Pictures stepped in to have the full 103-minute video taken down. Link in the comments for more info.",
-     "image": "https://scontent-phl2-1.xx.fbcdn.net/v/t39.30808-6/989038921_1769750311473433_6912083828188502902_n.jpg?_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=6CCMJPqPr8IQ7kNvwFHGwQu&_nc_oc=AdqVR5VSb-FrvIwx6YmhFkx8FTcMLol32-m-OVklq5cPygNsBIrotWtZmO2xYd6TEBo&_nc_zt=23&_nc_ht=scontent-phl2-1.xx&_nc_gid=i-pVJ3FJUziQShudqGDg3A&_nc_ss=78389&oh=00_AQZCHNToggNvvFBM3gP4HFw27DdWMIzJYvMd4rSz5eCccA&oe=6B38E29C",
-     "top_comments": [],
-     "reactions": 603,
-     "comments": 316,
-     "shares": 48,
-     "eng": 967,
-     "posted_at": "2026-12-29T01:30:25.000Z",
-     "age_h": 2.1,
-     "gain_4h": 1842,
-     "gain_1h": 412,
-     "fast": true,
-     "new_hit": false,
-     "page_median": null,
-     "vel_x": null,
-     "x_bar": 1.8
-    }
-   ]
-  },
-  {
-   "story": "Suspicious bets on Cuba strike flagged on Polymarket",
-   "sources": [
-    "reddit"
-   ],
-   "outlets": 1,
-   "x_bar": 9.6,
-   "posts": [
-    {
-     "source": "reddit",
-     "page": "r/technology",
-     "id": "rd-1yvsfom",
-     "text_head": "Suspicious bets on Cuba strike flagged on Polymarket",
-     "url": "https://www.reddit.com/r/technology/comments/1yvsfom/suspicious_bets_on_cuba_strike_flagged_on/",
-     "link": "",
-     "eng": 25212,
-     "comments": 642,
-     "age_h": 10.5,
-     "gain_4h": 9639,
-     "page_median": 406,
-     "vel_x": 23.7,
-     "x_bar": 9.6
-    }
-   ]
-  },
-  {
-   "story": "Fable's divorce mechanic is so expensive it discourages marrying multiple NPCs.",
-   "sources": [
-    "fb"
-   ],
-   "outlets": 1,
-   "x_bar": 8.3,
-   "posts": [
-    {
-     "source": "fb",
-     "page": "IGN",
-     "url": "https://www.facebook.com/ign#img-987145730_1512672251017833_7546216281042",
-     "text_head": "You can still marry whoever you want in",
-     "eng": 8539,
-     "prev_eng": 4386,
-     "new_since_last_read": false,
-     "gain": 4153,
-     "gain_4h": 4148,
-     "page_median": 446,
-     "vel_x": 9.3,
-     "hit": true,
-     "id": "b295f9ec60",
-     "image_local": "file:///desk/fbimg/b295f9ec60.jpg",
-     "qwen_card_worthy": true,
-     "qwen_reason": "GTA 6 is out, making Fable's divorce mechanics a relevant comparison.",
-     "tags": [
-      "Fable",
-      "GTA 6",
-      "Gameplay",
-      "Obsidian"
-     ],
-     "story": "Fable's divorce mechanic is so expensive it discourages marrying multiple NPCs.",
-     "sensitive": "none",
-     "x_bar": 8.3
-    }
-   ]
-  },
-  {
-   "story": "The Netherlands bans Meta's Ray-Ban smart glasses due to privacy concerns.",
-   "sources": [
-    "feed"
-   ],
-   "outlets": 1,
-   "x_bar": 7.6,
-   "posts": [
-    {
-     "source": "feed",
      "page": "IFLScience",
+     "id": "fp-1767682611689515",
      "url": "https://www.facebook.com/photo/?fbid=1767682611689515&set=a.803561874768265",
-     "text_head": "May be an image of eyeglasses and text",
-     "eng": 23080,
-     "prev_eng": null,
-     "new_since_last_read": false,
-     "gain": 23080,
-     "gain_4h": 7617,
+     "text_head": "",
+     "text": "",
+     "image": "https://scontent-lga3-3.xx.fbcdn.net/v/t39.99422-6/982504384_1704903438091244_8175436955517211576_n.png?stp=dst-jpg_tt6&cstp=mx1080x1350&ctp=s1080x1350&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=AHrNgoc6jn4Q7kNvwG-nzWV&_nc_oc=AdrQ4IvfNj3iE6ekgPiCUmNS1Hu8ZlniJx8WFoty1OhhSOL_cfnwuhhRphLEfbj87FQ&_nc_zt=14&_nc_ht=scontent-lga3-3.xx&_nc_gid=4xGHSCVSSlDNcsSpn5G9rA&_nc_ss=78389&oh=00_AQZnJ19FbJzI__xO0Be7CsiPfaQhhVExqZ1ExTnW0d58DQ&oe=6B3984B0",
+     "top_comments": [],
+     "reactions": 21082,
+     "comments": 1640,
+     "shares": 573,
+     "eng": 23295,
+     "posted_at": "2026-12-28T16:01:08.000Z",
+     "age_h": 19.6,
+     "gain_4h": 4754,
+     "gain_1h": null,
+     "fast": false,
+     "new_hit": true,
      "page_median": null,
      "vel_x": null,
-     "age_h": 12.12,
-     "author_url": "https://www.facebook.com/IFLScience",
-     "in_lane": true,
-     "id": "feed-ec5bc98ec2",
-     "hit": true,
-     "image_local": "file:///desk/fbimg/feed-ec5bc98ec2.jpg",
-     "qwen_card_worthy": true,
-     "qwen_reason": "Meta hardware ban sparks privacy vs innovation debate.",
-     "tags": [
-      "Meta",
-      "Privacy",
-      "Hardware",
-      "News"
-     ],
-     "story": "The Netherlands bans Meta's Ray-Ban smart glasses due to privacy concerns.",
-     "sensitive": "politics",
-     "x_bar": 7.6
-    }
-   ]
-  },
-  {
-   "story": "HBO Harry Potter series premiere viewership numbers.",
-   "sources": [
-    "fb",
-    "x"
-   ],
-   "outlets": 1,
-   "x_bar": 6.9,
-   "posts": [
-    {
-     "source": "fb",
-     "page": "IGN",
-     "url": "https://www.facebook.com/ign#img-984566741_1230510069298991_8559175554100",
-     "text_head": "HBO's Harry Potter series premiere conju",
-     "eng": 5318,
-     "prev_eng": 1871,
-     "new_since_last_read": false,
-     "gain": 3447,
-     "gain_4h": 3442,
-     "page_median": 446,
-     "vel_x": 7.7,
-     "hit": true,
-     "id": "7d1230ca56",
-     "image_local": "file:///desk/fbimg/7d1230ca56.jpg",
-     "qwen_card_worthy": false,
-     "qwen_reason": "TV show news is outside the PC hardware and gaming lane.",
-     "tags": [
-      "hbo",
-      "harry potter",
-      "streaming"
-     ],
-     "story": "HBO Harry Potter series premiere viewership numbers.",
-     "sensitive": "none",
-     "x_bar": 6.9
-    },
-    {
-     "source": "x",
-     "page": "@IGN",
-     "id": "x-2137677735476539566",
-     "text_head": "HBO's Harry Potter series premiere conjured an unbelievable 46.8 million viewers in its first three days, obliterating the network's previous records in the process. https://t.co/micOgm9kMv https://t.",
-     "url": "https://x.com/IGN/status/2137677735476539566",
-     "link": "",
-     "eng": 2684,
-     "comments": 67,
-     "age_h": 6.1,
-     "gain_4h": 1770,
-     "page_median": null,
-     "vel_x": null,
-     "followers": 10366132,
-     "x_bar": 1.8
-    }
-   ]
-  },
-  {
-   "story": "Tony Hawk wants a remake of Tony Hawk's Underground.",
-   "sources": [
-    "feed"
-   ],
-   "outlets": 1,
-   "x_bar": 6.4,
-   "posts": [
-    {
-     "source": "feed",
-     "page": "CoveredGeekly",
-     "url": "https://www.facebook.com/photo/?fbid=1191174313833521&set=a.113607364923560",
-     "text_head": "Tony Hawk is firmly on board with bringi",
-     "eng": 15657,
-     "prev_eng": null,
-     "new_since_last_read": false,
-     "gain": 15657,
-     "gain_4h": 6352,
-     "page_median": null,
-     "vel_x": null,
-     "age_h": 9.86,
-     "author_url": "https://www.facebook.com/CoveredGeeklyOfficial",
-     "in_lane": true,
-     "id": "feed-472508bc5a",
-     "hit": true,
-     "image_local": "file:///desk/fbimg/feed-472508bc5a.jpg",
-     "qwen_card_worthy": false,
-     "qwen_reason": "Celebrity gaming news, not hardware or tech industry news.",
-     "tags": [
-      "gaming",
-      "remakes"
-     ],
-     "story": "Tony Hawk wants a remake of Tony Hawk's Underground.",
-     "sensitive": "none",
-     "x_bar": 6.4
-    }
-   ]
-  },
-  {
-   "story": "Indie devs released an official Roblox version of their game early to get ahead of AI clones\n\nDraw a Lie releases on Steam on January 14, but you can play it on Roblox now https://t.co/ia05oKpWnM",
-   "sources": [
-    "x"
-   ],
-   "outlets": 1,
-   "x_bar": 5.8,
-   "posts": [
-    {
-     "source": "x",
-     "page": "@Dexerto",
-     "id": "x-2137685182404505764",
-     "text_head": "Indie devs released an official Roblox version of their game early to get ahead of AI clones\n\nDraw a Lie releases on Steam on January 14, but you can play it on Roblox now https://t.co/ia05oKpWnM",
-     "url": "https://x.com/Dexerto/status/2137685182404505764",
-     "link": "",
-     "eng": 8066,
-     "comments": 81,
-     "age_h": 5.6,
-     "gain_4h": 5790,
-     "page_median": null,
-     "vel_x": null,
-     "followers": 1458351,
-     "x_bar": 5.8
-    }
-   ]
-  },
-  {
-   "story": "Seagate apologizes for destroying YouTuber’s $1,000 Cyberpunk SSD but he’s still calling them out",
-   "sources": [
-    "reddit"
-   ],
-   "outlets": 1,
-   "x_bar": 5.1,
-   "posts": [
-    {
-     "source": "reddit",
-     "page": "r/technology",
-     "id": "rd-1yvpb9c",
-     "text_head": "Seagate apologizes for destroying YouTuber’s $1,000 Cyberpunk SSD but he’s still calling them out",
-     "url": "https://www.reddit.com/r/technology/comments/1yvpb9c/seagate_apologizes_for_destroying_youtubers_1000/",
-     "link": "",
-     "eng": 16092,
-     "comments": 341,
-     "age_h": 12.5,
-     "gain_4h": 5147,
-     "page_median": 406,
-     "vel_x": 12.7,
-     "x_bar": 5.1
-    }
-   ]
-  },
-  {
-   "story": "Actor George Anthony Richardson sues over GTA 6.",
-   "sources": [
-    "fb"
-   ],
-   "outlets": 1,
-   "x_bar": 4.7,
-   "posts": [
-    {
-     "source": "fb",
-     "page": "IGN",
-     "url": "https://www.facebook.com/ign#img-990289255_1780485840143812_1323150158224",
-     "text_head": "Actor George Anthony Richardson has sued",
-     "eng": 2362,
-     "prev_eng": null,
-     "new_since_last_read": true,
-     "gain": 2362,
-     "gain_4h": 2359,
-     "page_median": 446,
-     "vel_x": 5.3,
-     "hit": true,
-     "id": "7bb80d1591",
-     "image_local": null,
-     "qwen_card_worthy": true,
-     "qwen_reason": "GTA 6 lawsuit fits hardware/gaming news lane.",
-     "tags": [
-      "gta6",
-      "lawsuit",
-      "rockstar"
-     ],
-     "story": "Actor George Anthony Richardson sues over GTA 6.",
-     "sensitive": "none",
-     "x_bar": 4.7
+     "x_bar": 4.8
     }
    ]
   },
@@ -347,7 +44,7 @@
     "public"
    ],
    "outlets": 1,
-   "x_bar": 4.4,
+   "x_bar": 3.5,
    "posts": [
     {
      "source": "public",
@@ -356,23 +53,56 @@
      "url": "https://www.facebook.com/TopWarzoneMoments/posts/pfbid022kFykCbnmisKQw1aXksiV1t5KCVjuLGJsAgftSSQbVu325GsT5QyYx9zzF5rjbjLl",
      "text_head": "TimTheTatman has admitted that streamers have played a part in ruining gaming by constantly complaining about the games they play, including himself 😳 During a recent Fortnite stream with NICKMERCS an",
      "text": "TimTheTatman has admitted that streamers have played a part in ruining gaming by constantly complaining about the games they play, including himself 😳 During a recent Fortnite stream with NICKMERCS and Cloakzy, the conversation turned to whether developers were better off before they started listening to feedback from players and content creators. When Cloakzy suggested that streamers had killed gaming, Tim surprisingly agreed there was some truth to it. “There's some truth to that as a streamer myself, to be honest,” he said. Tim explained that everyone complains about video games, but the di",
-     "image": "https://scontent.fsac1-2.fna.fbcdn.net/v/t39.30808-6/990410817_1884012659959092_7575166453809350917_n.jpg?stp=dst-jpg_s1080x2048_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=4pX-Q4w8z8UQ7kNvwFjaZCy&_nc_oc=AdpqscuhMW5qlWxBCYwGBvuCkRpgdc52bm8BPRABbyTBbnwSL9TQ81LAO2fLvAEKwN4&_nc_zt=23&_nc_ht=scontent.fsac1-2.fna&_nc_gid=lYeihfqYCDvdWUBYgWQ7OA&_nc_ss=78389&oh=00_AQZlcFpMlDCzOQTN_YeI3Uimc35eZgNRFR0xGMRqk_pukQ&oe=6B38F307",
+     "image": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.30808-6/990410817_1884012659959092_7575166453809350917_n.jpg?stp=dst-jpg_s1080x2048_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=RTfa8Qvcn3UQ7kNvwHi6Os2&_nc_oc=AdrnGiimbR0ovc9VBHamrNZQbmFjzoUcdzvBJoJk00-jMLTNtTIq1ZxwtPNMiLoMtmI&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&_nc_gid=ti-hrAshJcRmjMR1hu7-kw&_nc_ss=70389&oh=00_AQbiyOUJo9nnfstnDbCbhdxxniSpD7rVpqWoJ96zTf8NZQ&oe=6B396387",
      "top_comments": [
       "That’s the pot calling the kettle black"
      ],
-     "reactions": 9695,
-     "comments": 1658,
-     "shares": 351,
-     "eng": 11704,
+     "reactions": 13814,
+     "comments": 2114,
+     "shares": 462,
+     "eng": 16390,
      "posted_at": "2026-12-28T17:00:10.000Z",
-     "age_h": 10.6,
-     "gain_4h": 4417,
-     "gain_1h": 1372,
-     "fast": true,
+     "age_h": 18.6,
+     "gain_4h": 3525,
+     "gain_1h": null,
+     "fast": false,
      "new_hit": false,
      "page_median": null,
      "vel_x": null,
-     "x_bar": 4.4
+     "x_bar": 3.5
+    }
+   ]
+  },
+  {
+   "story": "Tony Hawk is firmly on board with bringing back Tony Hawk's Underground. The skating legend recently revealed that he will push for a remake as much as he can, though he joked that the decision sits w",
+   "sources": [
+    "public"
+   ],
+   "outlets": 1,
+   "x_bar": 2.8,
+   "posts": [
+    {
+     "source": "public",
+     "page": "CoveredGeekly",
+     "id": "fp-1191174313833521",
+     "url": "https://www.facebook.com/photo/?fbid=1191174313833521&set=a.113607364923560",
+     "text_head": "Tony Hawk is firmly on board with bringing back Tony Hawk's Underground. The skating legend recently revealed that he will push for a remake as much as he can, though he joked that the decision sits w",
+     "text": "Tony Hawk is firmly on board with bringing back Tony Hawk's Underground. The skating legend recently revealed that he will push for a remake as much as he can, though he joked that the decision sits with a much bigger company that is a lot smarter than he is. Fun fact: the 2003 game was originally conceived as Tony Hawk's Pro Skater 5, before it was reworked into a story about an unknown skater trying to go pro. It also let players step off the board and explore on foot.",
+     "image": "https://scontent.fsac1-1.fna.fbcdn.net/v/t39.99422-6/984633046_29997298159907155_2790814625481470746_n.png?stp=dst-jpg_tt6&cstp=mx1200x1500&ctp=s1200x1500&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=G8JooxjuHJ4Q7kNvwFEfShZ&_nc_oc=Adq26UvA57GgQf3YL5hLQj9EBnHaNOgH6hr6lpju7RP9rBBVXDnKTHc7TMyZsG8H5UU&_nc_zt=14&_nc_ht=scontent.fsac1-1.fna&_nc_gid=_vc92pD4ULkMUo5VMWkAYA&_nc_ss=78389&oh=00_AQbQNPk_J8Ufn_qmSugDRxmCNUAr7LpyqsfFj48rmc84Mw&oe=6B397EA3",
+     "top_comments": [],
+     "reactions": 10000,
+     "comments": 1035,
+     "shares": 1117,
+     "eng": 12152,
+     "posted_at": "2026-12-28T18:17:52.000Z",
+     "age_h": 17.3,
+     "gain_4h": 2810,
+     "gain_1h": null,
+     "fast": false,
+     "new_hit": true,
+     "page_median": null,
+     "vel_x": null,
+     "x_bar": 2.8
     }
    ]
   },
@@ -382,651 +112,72 @@
     "public"
    ],
    "outlets": 1,
-   "x_bar": 3.9,
+   "x_bar": 2.0,
    "posts": [
     {
      "source": "public",
      "page": "Hell Hub",
      "id": "fp-122209060742873215",
-     "url": "https://www.facebook.com/hellhubofficial/posts/pfbid08nVmsNwBV96TF59ozXPc7YAT96d9rgcRHfku5N4haY7y4miLjRYRJ8uJtfKkPdVzl",
+     "url": "https://www.facebook.com/hellhubofficial/posts/pfbid02CdwV43s1LYDPPvE6Wvqkqvjjka7ZkuePeTeyBdmA5kvcAWhAgHBQ7zbGEQpairyZl",
      "text_head": "The funny thing about Steam is that a lot of gamers actually hated it when it launched back in 2003... Steam started as a way for Valve to push updates for games like Counter-Strike, and folks started",
      "text": "The funny thing about Steam is that a lot of gamers actually hated it when it launched back in 2003... Steam started as a way for Valve to push updates for games like Counter-Strike, and folks started to become furious when games like Half-Life 2 required them to install it… Gabe Newell and his team still doubled-down and stuck with it, opened the platform to other developers, and gradually introduced things like seasonal sales, cloud saves, community features, and mod support. Over time, Steam became so convenient that PC gamers almost felt like they had no other choice than to utilize it. Fa",
-     "image": "https://scontent-lga3-2.xx.fbcdn.net/v/t39.30808-6/925636995_122209060460873215_1819889969489918237_n.jpg?stp=dst-jpg_s1080x2048_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=D_miOkK4jp0Q7kNvwGPvZ4d&_nc_oc=AdpBpwRLk1Bhxk_rQPT4Ox7KwhW_1ZhCQu6uWzxl-ijR4qo0kuR9ZMgJN_By0ibJ3io&_nc_zt=23&_nc_ht=scontent-lga3-2.xx&_nc_gid=BvCb9knBhSuBafVahun4Bw&_nc_ss=70389&oh=00_AQYoyuhh-WvONYds4qZjO6nskxaSHEdTthkEAs9ii4YrPg&oe=6B3915CE",
+     "image": "https://scontent-phl2-1.xx.fbcdn.net/v/t39.30808-6/925636995_122209060460873215_1819889969489918237_n.jpg?stp=dst-jpg_s1080x2048_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=D_miOkK4jp0Q7kNvwHmapCc&_nc_oc=Adohcsf5mk5xcs70o2CftqI6NOlHlNeq2yFtai3SW7WRmVcMv_9MOV6aqptQqJOqhHA&_nc_zt=23&_nc_ht=scontent-phl2-1.xx&_nc_gid=sPnC8ZEXPobJGx2qjICbow&_nc_ss=78389&oh=00_AQY-NAm1A1CYp66-9_vq88QLYgYYN_2HZOT3QA3i9UrY_Q&oe=6B39864E",
      "top_comments": [
       "Imagine such a novel idea as making a platform that does everything it needs to do, and it also gives you a free hat."
      ],
-     "reactions": 4628,
-     "comments": 263,
-     "shares": 224,
-     "eng": 5115,
+     "reactions": 5898,
+     "comments": 324,
+     "shares": 289,
+     "eng": 6511,
      "posted_at": "2026-12-28T22:17:22.000Z",
-     "age_h": 5.3,
-     "gain_4h": 3860,
-     "gain_1h": 380,
+     "age_h": 13.3,
+     "gain_4h": 1958,
+     "gain_1h": null,
      "fast": false,
      "new_hit": false,
      "page_median": null,
      "vel_x": null,
-     "x_bar": 3.9
+     "x_bar": 2.0
     }
    ]
   },
   {
-   "story": "My girlfriend painted me the Valve guy for Christmas",
-   "sources": [
-    "reddit"
-   ],
-   "outlets": 1,
-   "x_bar": 3.0,
-   "posts": [
-    {
-     "source": "reddit",
-     "page": "r/pcmasterrace",
-     "id": "rd-1yvq51d",
-     "text_head": "My girlfriend painted me the Valve guy for Christmas",
-     "url": "https://www.reddit.com/r/pcmasterrace/comments/1yvq51d/my_girlfriend_painted_me_the_valve_guy_for/",
-     "link": "",
-     "eng": 8906,
-     "comments": 116,
-     "age_h": 12.0,
-     "gain_4h": 2979,
-     "page_median": 245,
-     "vel_x": 12.2,
-     "x_bar": 3.0
-    }
-   ]
-  },
-  {
-   "story": "Linus Torvalds v57.0 released today. 🐧 The man who gave us Linux, Git, and a fear of submitting bad pull requests. Happy birthday, Linus!",
+   "story": "Sean Astin has said he was paid around $75,000 per Lord of the Rings film, even though the trilogy made nearly $3 billion at the box office. He explained that his modest pay and major housing costs fo",
    "sources": [
     "public"
-   ],
-   "outlets": 1,
-   "x_bar": 3.0,
-   "posts": [
-    {
-     "source": "public",
-     "page": "GitHub Projects",
-     "id": "fp-122293452944252314",
-     "url": "https://www.facebook.com/photo/?fbid=122293452944252314&set=a.122279511806252314",
-     "text_head": "Linus Torvalds v57.0 released today. 🐧 The man who gave us Linux, Git, and a fear of submitting bad pull requests. Happy birthday, Linus!",
-     "text": "Linus Torvalds v57.0 released today. 🐧 The man who gave us Linux, Git, and a fear of submitting bad pull requests. Happy birthday, Linus!",
-     "image": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.30808-6/982031137_122293452950252314_6181364486877251539_n.jpg?stp=dst-jpg_tt6&cstp=mx1254x1254&ctp=s1254x1254&_nc_cat=1&ccb=1-7&_nc_sid=833d8c&_nc_ohc=NRIwzl4Bk7UQ7kNvwF_TnsH&_nc_oc=AdqcYqCMksn0-8dJ8zfVA-IsRRtDg6yiJxymNmbEsM3b1tYidyTDiA9AvcQs6QzAbFk&_nc_zt=23&_nc_ht=scontent-sea5-1.xx&_nc_gid=ZaW9ZOSgib9oUq-HzG7S2A&_nc_ss=78389&oh=00_AQasTUtBOQkA4X7Ko3_xC2v4YoJej42kvbNiPFa7a_s4-w&oe=6B38E7F2",
-     "top_comments": [],
-     "reactions": 9518,
-     "comments": 151,
-     "shares": 632,
-     "eng": 10301,
-     "posted_at": "2026-12-28T13:46:14.000Z",
-     "age_h": 13.8,
-     "gain_4h": 2986,
-     "gain_1h": 596,
-     "fast": true,
-     "new_hit": false,
-     "page_median": null,
-     "vel_x": null,
-     "x_bar": 3.0
-    }
-   ]
-  },
-  {
-   "story": "We abandoned this man 😭",
-   "sources": [
-    "reddit"
-   ],
-   "outlets": 1,
-   "x_bar": 2.9,
-   "posts": [
-    {
-     "source": "reddit",
-     "page": "r/GTA6",
-     "id": "rd-1yw2kck",
-     "text_head": "We abandoned this man 😭",
-     "url": "https://www.reddit.com/r/GTA6/comments/1yw2kck/we_abandoned_this_man/",
-     "link": "",
-     "eng": 2481,
-     "comments": 320,
-     "age_h": 3.4,
-     "gain_4h": 2909,
-     "page_median": 524,
-     "vel_x": 5.6,
-     "x_bar": 2.9
-    }
-   ]
-  },
-  {
-   "story": "Elon Musk says Tesla's Optimus robot could be tackling dirty dishes within 12–18 months, if that prediction actually lands. Imagine a robot that could not only pick up a dirty plate but also remove le",
-   "sources": [
-    "public"
-   ],
-   "outlets": 1,
-   "x_bar": 2.9,
-   "posts": [
-    {
-     "source": "public",
-     "page": "50 Nerds of Grey",
-     "id": "fp-1719687222863660",
-     "url": "https://www.facebook.com/photo/?fbid=1719687222863660&set=a.761755095323549",
-     "text_head": "Elon Musk says Tesla's Optimus robot could be tackling dirty dishes within 12–18 months, if that prediction actually lands. Imagine a robot that could not only pick up a dirty plate but also remove le",
-     "text": "Elon Musk says Tesla's Optimus robot could be tackling dirty dishes within 12–18 months, if that prediction actually lands. Imagine a robot that could not only pick up a dirty plate but also remove leftover food, wash it, dry it, and put it safely back in the cupboard. If Tesla gets there, it would be a big step toward making household robots practical. But Musk acknowledged the challenge—he said no humanoid robot could then complete this entire dishwashing process, and fine motor control in the hands and forearms is a major hurdle. He also said Optimus could handle tasks like taking out the t",
-     "image": "https://scontent-bos5-1.xx.fbcdn.net/v/t39.99422-6/982384860_2052793602069669_1357621376381975324_n.png?stp=dst-jpg_tt6&cstp=mx1080x1350&ctp=s1080x1350&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=RaXlUpea_LIQ7kNvwGbu68c&_nc_oc=Ado_-CFp1Wrr1UORKWgV1DieMTtn2C0ygZhkgYwVpJKmR9vzCIIyFI72mKWAneHx72E&_nc_zt=14&_nc_ht=scontent-bos5-1.xx&_nc_gid=eH58CNXco_vr-Zg-ywM6cQ&_nc_ss=78389&oh=00_AQaAXEQfnCIwMs4G2eSALQhuFIp6Hy8v6L-u1yKD7p2KRg&oe=6B38E469",
-     "top_comments": [],
-     "reactions": 10000,
-     "comments": 3468,
-     "shares": 770,
-     "eng": 14238,
-     "posted_at": "2026-12-28T08:03:05.000Z",
-     "age_h": 19.5,
-     "gain_4h": 2921,
-     "gain_1h": -3298,
-     "fast": false,
-     "new_hit": false,
-     "page_median": null,
-     "vel_x": null,
-     "x_bar": 2.9
-    }
-   ]
-  },
-  {
-   "story": "This will never happen again haha",
-   "sources": [
-    "reddit"
-   ],
-   "outlets": 1,
-   "x_bar": 2.8,
-   "posts": [
-    {
-     "source": "reddit",
-     "page": "r/GTA6",
-     "id": "rd-1yw2enr",
-     "text_head": "This will never happen again haha",
-     "url": "https://www.reddit.com/r/GTA6/comments/1yw2enr/this_will_never_happen_again_haha/",
-     "link": "",
-     "eng": 2454,
-     "comments": 47,
-     "age_h": 3.5,
-     "gain_4h": 2777,
-     "page_median": 524,
-     "vel_x": 5.3,
-     "x_bar": 2.8
-    }
-   ]
-  },
-  {
-   "story": "Did anyone else have a similar progression?",
-   "sources": [
-    "reddit"
-   ],
-   "outlets": 1,
-   "x_bar": 2.4,
-   "posts": [
-    {
-     "source": "reddit",
-     "page": "r/pcmasterrace",
-     "id": "rd-1yvofxb",
-     "text_head": "Did anyone else have a similar progression?",
-     "url": "https://www.reddit.com/r/pcmasterrace/comments/1yvofxb/did_anyone_else_have_a_similar_progression/",
-     "link": "",
-     "eng": 7868,
-     "comments": 1860,
-     "age_h": 13.1,
-     "gain_4h": 2405,
-     "page_median": 245,
-     "vel_x": 9.8,
-     "x_bar": 2.4
-    }
-   ]
-  },
-  {
-   "story": "GTA 6 - Vicky",
-   "sources": [
-    "reddit"
-   ],
-   "outlets": 1,
-   "x_bar": 2.2,
-   "posts": [
-    {
-     "source": "reddit",
-     "page": "r/GTA6",
-     "id": "rd-1yvyrep",
-     "text_head": "GTA 6 - Vicky",
-     "url": "https://www.reddit.com/r/GTA6/comments/1yvyrep/gta_6_vicky/",
-     "link": "",
-     "eng": 3401,
-     "comments": 71,
-     "age_h": 6.2,
-     "gain_4h": 2202,
-     "page_median": 524,
-     "vel_x": 4.2,
-     "x_bar": 2.2
-    }
-   ]
-  },
-  {
-   "story": "Viral monkey Punch is set to be immortalized with a bronze statue at the Japanese zoo where he lived\n\nThe announcement comes after fans called for a permanent memorial following his death on December ",
-   "sources": [
-    "x"
-   ],
-   "outlets": 1,
-   "x_bar": 2.1,
-   "posts": [
-    {
-     "source": "x",
-     "page": "@Dexerto",
-     "id": "x-2137715363110412519",
-     "text_head": "Viral monkey Punch is set to be immortalized with a bronze statue at the Japanese zoo where he lived\n\nThe announcement comes after fans called for a permanent memorial following his death on December ",
-     "url": "https://x.com/Dexerto/status/2137715363110412519",
-     "link": "",
-     "eng": 1915,
-     "comments": 60,
-     "age_h": 3.6,
-     "gain_4h": 2144,
-     "page_median": null,
-     "vel_x": null,
-     "followers": 1458351,
-     "x_bar": 2.1
-    }
-   ]
-  },
-  {
-   "story": "NICKMERCS says he only enjoyed GTA 6 for around three days and had more fun playing The Legend of Zelda: Ocarina of Time 😳 The streamer admitted that despite initially enjoying Rockstar's latest relea",
-   "sources": [
-    "public"
-   ],
-   "outlets": 1,
-   "x_bar": 1.9,
-   "posts": [
-    {
-     "source": "public",
-     "page": "GameHero",
-     "id": "fp-1884012926625732",
-     "url": "https://www.facebook.com/photo/?fbid=1884012926625732&set=a.343766800650360",
-     "text_head": "NICKMERCS says he only enjoyed GTA 6 for around three days and had more fun playing The Legend of Zelda: Ocarina of Time 😳 The streamer admitted that despite initially enjoying Rockstar's latest relea",
-     "text": "NICKMERCS says he only enjoyed GTA 6 for around three days and had more fun playing The Legend of Zelda: Ocarina of Time 😳 The streamer admitted that despite initially enjoying Rockstar's latest release, he eventually lost interest and never went back to finish the main story. “I thought it was fun, you know. I had a good time till about day three,” he said. His initial reaction to GTA 6 was considerably more positive, with one of his first livestreams even titled “MY FIRST GTA EVER... AND I'M ALREADY HOOKED!” After his comments started gaining attention online, NICKMERCS responded to fans on ",
-     "image": "https://scontent-hou1-1.xx.fbcdn.net/v/t39.99422-6/982427903_2642049292902040_4482946664302314920_n.png?stp=dst-jpg_tt6&cstp=mx1346x1684&ctp=s1346x1684&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=hxuvlOowI28Q7kNvwFY-gZs&_nc_oc=AdrVPhMM96tSSGl-LN0aH5rAkeBbMUxZF9d5vD5EMv588dtwTSBLMDMWpSaulbC9-uI&_nc_zt=14&_nc_ht=scontent-hou1-1.xx&_nc_gid=upN3KoPniA-GJ7tF9ZEWWw&_nc_ss=78389&oh=00_AQZIlbCk14It75d-WCoHcGDUPjeoGhfL3jn3gFGz2-NXXQ&oe=6B38FBFF",
-     "top_comments": [],
-     "reactions": 4051,
-     "comments": 1680,
-     "shares": 140,
-     "eng": 5871,
-     "posted_at": "2026-12-28T15:00:09.000Z",
-     "age_h": 12.6,
-     "gain_4h": 1864,
-     "gain_1h": 200,
-     "fast": false,
-     "new_hit": false,
-     "page_median": null,
-     "vel_x": null,
-     "x_bar": 1.9
-    }
-   ]
-  },
-  {
-   "story": "Egypt has arrested and deported an Italian YouTuber for illegally climbing to the top of the Great Pyramid of Giza\n\nDedelate defended the stunt because he was “quiet” and didn’t “damage or ruin anythi",
-   "sources": [
-    "x"
    ],
    "outlets": 1,
    "x_bar": 1.8,
    "posts": [
     {
-     "source": "x",
-     "page": "@Dexerto",
-     "id": "x-2137654940545822932",
-     "text_head": "Egypt has arrested and deported an Italian YouTuber for illegally climbing to the top of the Great Pyramid of Giza\n\nDedelate defended the stunt because he was “quiet” and didn’t “damage or ruin anythi",
-     "url": "https://x.com/Dexerto/status/2137654940545822932",
-     "link": "",
-     "eng": 3427,
-     "comments": 75,
-     "age_h": 7.6,
-     "gain_4h": 1810,
+     "source": "public",
+     "page": "Epic Warz",
+     "id": "fp-1211796178267103",
+     "url": "https://www.facebook.com/EpicWarzYT/posts/pfbid08577nZtbdo39R7PcEYpCwcYbn5Kjh5o5vCJ9EhvfF5VsrGrBgWQPczmfCySeFzqkl",
+     "text_head": "Sean Astin has said he was paid around $75,000 per Lord of the Rings film, even though the trilogy made nearly $3 billion at the box office. He explained that his modest pay and major housing costs fo",
+     "text": "Sean Astin has said he was paid around $75,000 per Lord of the Rings film, even though the trilogy made nearly $3 billion at the box office. He explained that his modest pay and major housing costs forced him to sell his house. Astin shared that there was a sharp gap between the attention his role as Samwise Gamgee brought and the money he took home. Signing on for three movies shot back-to-back meant the deal was locked in before the films became a massive hit. He played Sam across all three releases from 2001 to 2003 and has since noted that his financial situation is much more comfortable t",
+     "image": "https://scontent-lga3-3.xx.fbcdn.net/v/t39.30808-6/985687001_1211531114960276_6215449947309415427_n.jpg?_nc_cat=1&ccb=1-7&_nc_sid=127cfc&_nc_ohc=uG_ZgFxqGdEQ7kNvwH50zKc&_nc_oc=Adpux1nUm9R8ZCdZpt-x_QxQlVGJuPjGBuFuflxn-cvLZzXWd5aBX5r1wKnldDEB2LU&_nc_zt=23&_nc_ht=scontent-lga3-3.xx&_nc_gid=e1BCVhQAAjjDZ9Wf_JvYUQ&_nc_ss=78389&oh=00_AQZWx_zSbpoeNZko8922QT1e4pNI_-qJhlsIEM9TRhNL6g&oe=6B395B57",
+     "top_comments": [
+      "If a movie blows up like this that should be reflected in everyone’s pay because they’re the reason it blew up in the first place."
+     ],
+     "reactions": 3694,
+     "comments": 576,
+     "shares": 81,
+     "eng": 4351,
+     "posted_at": "2026-12-29T01:49:03.000Z",
+     "age_h": 9.8,
+     "gain_4h": 1776,
+     "gain_1h": null,
+     "fast": false,
+     "new_hit": true,
      "page_median": null,
      "vel_x": null,
-     "followers": 1458351,
      "x_bar": 1.8
     }
    ]
   },
   {
-   "story": "Microsoft CEO admits he's not convinced AI is improving people's lives: \"I sometimes catch myself wondering whether any of this will actually leave people better off\"",
-   "sources": [
-    "reddit"
-   ],
-   "outlets": 1,
-   "x_bar": 1.7,
-   "posts": [
-    {
-     "source": "reddit",
-     "page": "r/technology",
-     "id": "rd-1yvs162",
-     "text_head": "Microsoft CEO admits he's not convinced AI is improving people's lives: \"I sometimes catch myself wondering whether any of this will actually leave people better off\"",
-     "url": "https://www.reddit.com/r/technology/comments/1yvs162/microsoft_ceo_admits_hes_not_convinced_ai_is/",
-     "link": "",
-     "eng": 4446,
-     "comments": 391,
-     "age_h": 10.7,
-     "gain_4h": 1659,
-     "page_median": 406,
-     "vel_x": 4.1,
-     "x_bar": 1.7
-    }
-   ]
-  },
-  {
-   "story": "EZTV’s malware problem has spread to The Pirate Bay, with at least 98 malicious torrents appearing on the platform.\n\nAccording to TorrentFreak, the torrents were uploaded by a VIP account called “jaja",
-   "sources": [
-    "x"
-   ],
-   "outlets": 1,
-   "x_bar": 1.7,
-   "posts": [
-    {
-     "source": "x",
-     "page": "@Pirat_Nation",
-     "id": "x-2137653591804608800",
-     "text_head": "EZTV’s malware problem has spread to The Pirate Bay, with at least 98 malicious torrents appearing on the platform.\n\nAccording to TorrentFreak, the torrents were uploaded by a VIP account called “jaja",
-     "url": "https://x.com/Pirat_Nation/status/2137653591804608800",
-     "link": "",
-     "eng": 3330,
-     "comments": 97,
-     "age_h": 7.7,
-     "gain_4h": 1738,
-     "page_median": null,
-     "vel_x": null,
-     "followers": 385983,
-     "x_bar": 1.7
-    }
-   ]
-  },
-  {
-   "story": "Robert Eggers knows you want him to make a Dark Souls or Bloodborne movie, but he's not particularly interested. https://t.co/Gol3DHszFQ https://t.co/Jw7VJ1zQJC",
-   "sources": [
-    "x"
-   ],
-   "outlets": 1,
-   "x_bar": 1.5,
-   "posts": [
-    {
-     "source": "x",
-     "page": "@IGN",
-     "id": "x-2137692828981444879",
-     "text_head": "Robert Eggers knows you want him to make a Dark Souls or Bloodborne movie, but he's not particularly interested. https://t.co/Gol3DHszFQ https://t.co/Jw7VJ1zQJC",
-     "url": "https://x.com/IGN/status/2137692828981444879",
-     "link": "",
-     "eng": 1874,
-     "comments": 62,
-     "age_h": 5.1,
-     "gain_4h": 1480,
-     "page_median": null,
-     "vel_x": null,
-     "followers": 10366132,
-     "x_bar": 1.5
-    }
-   ]
-  },
-  {
-   "story": "TimTheTatman claims streamers are responsible for game respawns.",
-   "sources": [
-    "fb"
-   ],
-   "outlets": 1,
-   "x_bar": 1.4,
-   "posts": [
-    {
-     "source": "fb",
-     "page": "Meme Extreme",
-     "url": "https://www.facebook.com/memeextremeofficial/posts/pfbid02eVBAm3Dz9z48LfpGSFg7vgfmFYGvCSuhoSVuF4zqghZ4PXF7SrTWpwPCu814cP6Jl",
-     "text_head": "TimTheTatman believes streamers are resp",
-     "eng": 888,
-     "prev_eng": 165,
-     "new_since_last_read": false,
-     "gain": 723,
-     "gain_4h": 722,
-     "page_median": 193,
-     "vel_x": 3.7,
-     "hit": true,
-     "id": "e55a6b1606",
-     "image_local": null,
-     "qwen_card_worthy": true,
-     "qwen_reason": "TimTheTatman's streamer opinion sparks community debate.",
-     "tags": [
-      "streaming",
-      "gaming",
-      "opinion"
-     ],
-     "story": "TimTheTatman claims streamers are responsible for game respawns.",
-     "sensitive": "none",
-     "x_bar": 1.4
-    }
-   ]
-  },
-  {
-   "story": "Windows 3.1 source code leak reveals 'sneaky as gaben' comment and bootable builds.",
-   "sources": [
-    "fb"
-   ],
-   "outlets": 1,
-   "x_bar": 1.4,
-   "posts": [
-    {
-     "source": "fb",
-     "page": "UFD Tech",
-     "url": "https://www.facebook.com/UFDTech/posts/pfbid0g8dJoPmAywGUygz3foR9icujFuYMedtXbNhHxk4TJdcP45ifanDfieqRsfTAm86kl",
-     "text_head": "Engineers' comments in the Windows 3.1 s",
-     "eng": 1128,
-     "prev_eng": 445,
-     "new_since_last_read": false,
-     "gain": 683,
-     "gain_4h": 682,
-     "page_median": 5,
-     "vel_x": 136.4,
-     "hit": true,
-     "id": "d1a88c04a4",
-     "image_local": "file:///desk/fbimg/d1a88c04a4.jpg",
-     "qwen_card_worthy": true,
-     "qwen_reason": "Windows 3.1 leak sparks nostalgia and debate on Microsoft's history.",
-     "tags": [
-      "Microsoft",
-      "Windows 3.1",
-      "PC History",
-      "Gaming"
-     ],
-     "story": "Windows 3.1 source code leak reveals 'sneaky as gaben' comment and bootable builds.",
-     "sensitive": "none",
-     "x_bar": 1.4
-    }
-   ]
-  },
-  {
-   "story": "The U.S. government is removing Chinese RAM maker CXMT from its restricted companies list.\n\nThis could allow major brands like Apple, ASUS, Lenovo, HP and Dell to buy memory chips from CXMT more easil",
-   "sources": [
-    "x"
-   ],
-   "outlets": 1,
-   "x_bar": 1.4,
-   "posts": [
-    {
-     "source": "x",
-     "page": "@Pirat_Nation",
-     "id": "x-2137715976712159649",
-     "text_head": "The U.S. government is removing Chinese RAM maker CXMT from its restricted companies list.\n\nThis could allow major brands like Apple, ASUS, Lenovo, HP and Dell to buy memory chips from CXMT more easil",
-     "url": "https://x.com/Pirat_Nation/status/2137715976712159649",
-     "link": "",
-     "eng": 1217,
-     "comments": 34,
-     "age_h": 3.5,
-     "gain_4h": 1378,
-     "page_median": null,
-     "vel_x": null,
-     "followers": 385983,
-     "x_bar": 1.4
-    }
-   ]
-  },
-  {
-   "story": "Happy 57th birthday to Linus Torvalds, the legend who gave us Linux and Git! 🐧🎉 Wishing you a long, healthy, and happy life. Thank you for everything! 💚",
-   "sources": [
-    "public"
-   ],
-   "outlets": 1,
-   "x_bar": 1.4,
-   "posts": [
-    {
-     "source": "public",
-     "page": "It's FOSS",
-     "id": "fp-1476569564584092",
-     "url": "https://www.facebook.com/itsfoss/posts/pfbid05ySqLo7fRz2QDxoFx8mcHGyufRxQWz3FhgkvrqPp8nMjQMea586VhrHGF7XjpuB3l",
-     "text_head": "Happy 57th birthday to Linus Torvalds, the legend who gave us Linux and Git! 🐧🎉 Wishing you a long, healthy, and happy life. Thank you for everything! 💚",
-     "text": "Happy 57th birthday to Linus Torvalds, the legend who gave us Linux and Git! 🐧🎉 Wishing you a long, healthy, and happy life. Thank you for everything! 💚",
-     "image": "https://scontent.fboi1-1.fna.fbcdn.net/v/t51.82787-15/982581978_18505270024110468_2838473896788562759_n.jpg?stp=dst-jpg_s1080x2048_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=ZhJvJHIDrMQQ7kNvwGq5QC5&_nc_oc=AdovGmRtQy9jUhaBKbVIsBArQX9tAlYfo5LNjSUIUH6lE7PTIFdUD7ULrmkgjQt3S0k&_nc_zt=23&_nc_ht=scontent.fboi1-1.fna&_nc_gid=aijqaWcbgMPL4_UliEtSEg&_nc_ss=70389&oh=00_AQYNCMrZkJKQJSGRX6suLmz-Lr_FjkY8z7wpKKnWeb5fUQ&oe=6B390B6A",
-     "top_comments": [
-      "What started as a fun experiment has become THE definitive kernel above ALL others.\nWhat a feather to have in one's cap...\nI take my hat off to you sir...\nHappy Birthday!"
-     ],
-     "reactions": 5846,
-     "comments": 221,
-     "shares": 661,
-     "eng": 6728,
-     "posted_at": "2026-12-28T08:18:10.000Z",
-     "age_h": 19.3,
-     "gain_4h": 1394,
-     "gain_1h": 156,
-     "fast": false,
-     "new_hit": false,
-     "page_median": null,
-     "vel_x": null,
-     "x_bar": 1.4
-    }
-   ]
-  },
-  {
-   "story": "22 Years of Service",
-   "sources": [
-    "reddit"
-   ],
-   "outlets": 1,
-   "x_bar": 1.2,
-   "posts": [
-    {
-     "source": "reddit",
-     "page": "r/Steam",
-     "id": "rd-1yw5a40",
-     "text_head": "22 Years of Service",
-     "url": "https://www.reddit.com/r/Steam/comments/1yw5a40/22_years_of_service/",
-     "link": "",
-     "eng": 347,
-     "comments": 57,
-     "age_h": 1.2,
-     "gain_4h": 1165,
-     "page_median": 1,
-     "vel_x": 1165.0,
-     "x_bar": 1.2
-    }
-   ]
-  },
-  {
-   "story": "Been wondering what actually happened to this Florida Joker parody in GTA VI?\n\nI haven’t seen him once in this game https://t.co/hdeZ8w8QtO",
-   "sources": [
-    "x"
-   ],
-   "outlets": 1,
-   "x_bar": 1.2,
-   "posts": [
-    {
-     "source": "x",
-     "page": "@NikTek",
-     "id": "x-2137708930000368046",
-     "text_head": "Been wondering what actually happened to this Florida Joker parody in GTA VI?\n\nI haven’t seen him once in this game https://t.co/hdeZ8w8QtO",
-     "url": "https://x.com/NikTek/status/2137708930000368046",
-     "link": "",
-     "eng": 1240,
-     "comments": 39,
-     "age_h": 4.0,
-     "gain_4h": 1240,
-     "page_median": null,
-     "vel_x": null,
-     "followers": 85679,
-     "x_bar": 1.2
-    }
-   ]
-  },
-  {
-   "story": "A delivery driver who turned a lost dog into a social media star was sued by the pet’s original owner\n\nThe man demanded the dog’s immediate return and half the earnings from Yue’s content https://t.co",
-   "sources": [
-    "x"
-   ],
-   "outlets": 1,
-   "x_bar": 1.2,
-   "posts": [
-    {
-     "source": "x",
-     "page": "@Dexerto",
-     "id": "x-2137745639395954887",
-     "text_head": "A delivery driver who turned a lost dog into a social media star was sued by the pet’s original owner\n\nThe man demanded the dog’s immediate return and half the earnings from Yue’s content https://t.co",
-     "url": "https://x.com/Dexerto/status/2137745639395954887",
-     "link": "",
-     "eng": 484,
-     "comments": 23,
-     "age_h": 1.6,
-     "gain_4h": 1234,
-     "page_median": null,
-     "vel_x": null,
-     "followers": 1458351,
-     "x_bar": 1.2
-    }
-   ]
-  },
-  {
-   "story": "“We prefer to keep ownership over it”: Divinity, 007 First Light, and Control devs on the power of custom game engines",
-   "sources": [
-    "reddit"
-   ],
-   "outlets": 1,
-   "x_bar": 1.1,
-   "posts": [
-    {
-     "source": "reddit",
-     "page": "r/gaming",
-     "id": "rd-1yvp3k0",
-     "text_head": "“We prefer to keep ownership over it”: Divinity, 007 First Light, and Control devs on the power of custom game engines",
-     "url": "https://www.reddit.com/r/gaming/comments/1yvp3k0/we_prefer_to_keep_ownership_over_it_divinity_007/",
-     "link": "",
-     "eng": 3630,
-     "comments": 289,
-     "age_h": 12.6,
-     "gain_4h": 1149,
-     "page_median": 4,
-     "vel_x": 287.2,
-     "x_bar": 1.1
-    }
-   ]
-  },
-  {
-   "story": "Warhounds Dev Cuts Xbox Version From 100GB To 18GB In Major Christmas Update",
-   "sources": [
-    "reddit"
-   ],
-   "outlets": 1,
-   "x_bar": 1.1,
-   "posts": [
-    {
-     "source": "reddit",
-     "page": "r/gaming",
-     "id": "rd-1yvvxu0",
-     "text_head": "Warhounds Dev Cuts Xbox Version From 100GB To 18GB In Major Christmas Update",
-     "url": "https://www.reddit.com/r/gaming/comments/1yvvxu0/warhounds_dev_cuts_xbox_version_from_100gb_to/",
-     "link": "",
-     "eng": 2234,
-     "comments": 199,
-     "age_h": 8.1,
-     "gain_4h": 1098,
-     "page_median": 4,
-     "vel_x": 274.5,
-     "x_bar": 1.1
-    }
-   ]
-  },
-  {
-   "story": "This is how we remember Digimon World looking back in the day! 🥹 A dedicated fan has given the beloved PS1 classic Digimon World an unofficial remaster, bringing new life to File Island with improved ",
+   "story": "Moore Threads has finally introduced its next-gen Gaming GPU, the MTT S180, which tackles AI and Gaming workloads with 96 GB of memory.",
    "sources": [
     "public"
    ],
@@ -1035,23 +186,23 @@
    "posts": [
     {
      "source": "public",
-     "page": "GamingPH",
-     "id": "fp-1729225168571502",
-     "url": "https://www.facebook.com/photo/?fbid=1729225168571502&set=a.448672893293409",
-     "text_head": "This is how we remember Digimon World looking back in the day! 🥹 A dedicated fan has given the beloved PS1 classic Digimon World an unofficial remaster, bringing new life to File Island with improved ",
-     "text": "This is how we remember Digimon World looking back in the day! 🥹 A dedicated fan has given the beloved PS1 classic Digimon World an unofficial remaster, bringing new life to File Island with improved visuals while retaining the nostalgic charm of the original game.",
-     "image": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.99422-6/980796281_1968913194486505_6786016932198918640_n.png?stp=dst-jpg_tt6&cstp=mx2000x2000&ctp=s2000x2000&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=uO7ls-SaYSEQ7kNvwGYl7yN&_nc_oc=AdpX4Oyrz7s7mIyy8BnK_lpNOFYhrayIBMYNLYtzRVbcYhbFWNsB6HRtL6QPJx_8wts&_nc_zt=14&_nc_ht=scontent-iad3-1.xx&_nc_gid=J941nEmv8AhXDjWT1--9AQ&_nc_ss=78389&oh=00_AQbTlwaeQV4giT5dn_Ahtqw7AYpknJfSw73zi5UKXTAnKQ&oe=6B38EC60",
+     "page": "Wccftech",
+     "id": "fp-1777688177691433",
+     "url": "https://www.facebook.com/wccftech/posts/pfbid02fAvqY3b3vPjvi2SMz7UXGiVDTGXV5CwKRMquHJDHV87CwuBtEKRYGrEsNr7yFbaVl",
+     "text_head": "Moore Threads has finally introduced its next-gen Gaming GPU, the MTT S180, which tackles AI and Gaming workloads with 96 GB of memory.",
+     "text": "Moore Threads has finally introduced its next-gen Gaming GPU, the MTT S180, which tackles AI and Gaming workloads with 96 GB of memory.",
+     "image": "https://scontent-lga3-2.xx.fbcdn.net/v/t39.30808-6/989439876_1777718767688374_4048884664811251309_n.jpg?_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=BsYXoFCHOuIQ7kNvwE0rz3H&_nc_oc=AdrNWS7cy2oNI4LLYsitFeMTyUrWjgs8otGD7sRNCX8j7yV6zP0mzwmrldnufrpgIyg&_nc_zt=23&_nc_ht=scontent-lga3-2.xx&_nc_gid=wKXwKZnRP-YqX32woQhICA&_nc_ss=78389&oh=00_AQaMpuDw6yDnwFWs08v79SUsaxs9rNGeox8Q9lEulvdH_Q&oe=6B398073",
      "top_comments": [],
-     "reactions": 5251,
-     "comments": 366,
-     "shares": 541,
-     "eng": 6158,
-     "posted_at": "2026-12-28T05:07:22.000Z",
-     "age_h": 22.4,
-     "gain_4h": 1100,
-     "gain_1h": 91,
+     "reactions": 742,
+     "comments": 165,
+     "shares": 74,
+     "eng": 981,
+     "posted_at": "2026-12-29T07:56:23.000Z",
+     "age_h": 3.6,
+     "gain_4h": 1090,
+     "gain_1h": null,
      "fast": false,
-     "new_hit": false,
+     "new_hit": true,
      "page_median": null,
      "vel_x": null,
      "x_bar": 1.1
