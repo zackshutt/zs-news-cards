@@ -160,9 +160,43 @@
      "better_angle": ""
     }
    }
+  },
+  "2": {
+   "1": {
+    "brain": {
+     "verdict": "kill",
+     "survive": 4,
+     "why": "Claude softened wording but did not resolve that most GTX 1650s are TU117 and cannot unlock, leaving a one-run, reset-on-restart demo likely to mislead readers.",
+     "case_against_one_line": "Most 1650s are TU117 and can't unlock; one-run proof is thin."
+    },
+    "qwen": {
+     "verdict": "keep",
+     "survive": 7,
+     "why": "Claude successfully addressed the overgeneralization and redundancy objections by adding necessary qualifiers and confirming the novelty of the specific unlock results.",
+     "case_against_one_line": "Single-owner anecdote with no restart stability remains weak evidence."
+    },
+    "survive_avg": 5.5,
+    "kills": 1
+   },
+   "2": {
+    "brain": {
+     "verdict": "kill",
+     "survive": 2,
+     "why": "Claude concedes the policy is months old and merely reaffirms the no-opt-out claim without explaining why it is urgent or fresh news for Zack's audience now.",
+     "case_against_one_line": "Stale September policy recirc with no new receipt, fix, or timely angle."
+    },
+    "qwen": {
+     "verdict": "kill",
+     "survive": 3,
+     "why": "Claude admits the story is a 'reserve card' and fails to refute the core objection that it is stale news lacking the urgency or fresh evidence required for a top desk slot.",
+     "case_against_one_line": "Stale policy change lacks urgency, fresh evidence, or breaking angle."
+    },
+    "survive_avg": 2.5,
+    "kills": 2
+   }
   }
  },
- "round": 1,
- "at": "2026-12-30T22:03:35+00:00",
- "secs": 398.9
+ "round": 2,
+ "at": "2026-12-30T22:06:38+00:00",
+ "secs": 47.9
 }
