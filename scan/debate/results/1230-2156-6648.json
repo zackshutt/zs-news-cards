@@ -1,0 +1,168 @@
+{
+ "id": "1230-2156-6648",
+ "rounds": {
+  "1": {
+   "1": {
+    "brain": {
+     "against": "It overgeneralizes a rare variant: only TU106-based GTX 1650s can unlock to 2,304 cores, most 1650s are TU117 and cannot, and the proof is one card, one run per mode that resets on restart—so Zack's \"you had an RTX all along\" take will mislead most readers and invite \"mine doesn't work\" comments.",
+     "other_risks": [
+      "Flashing GPU UEFI can brick cards or void warranties, and most readers' 1650s aren't the unlockable TU106 model.",
+      "Single-owner anecdote with no independent replication could be debunked, leaving the card looking gullible."
+     ],
+     "kill": 5,
+     "better_angle": "Narrow it to the rare TU106 1650: \"Only some GTX 1650s hide an RTX 2070 chip—here's how to check if yours is unlockable\" with a TU106 vs TU117 ID tip."
+    },
+    "qwen": {
+     "against": "The story is a stale recirculation of a known hardware quirk that has already been covered extensively in the 'outsiders unlocking Nvidia cards' saga, making it redundant rather than a fresh win.",
+     "other_risks": [
+      "The 'free tool' angle carries significant liability risk if users brick their cards, contradicting the 'winning kind' rule by creating a PSA/fix scenario that invites blame rather than celebration.",
+      "The headline implies a universal hack ('A free tool turned them on'), but the story explicitly limits this to specific TU106 chips, which is a nuance that will likely be missed by the general audience, leading to backlash when it fails on their hardware."
+     ],
+     "kill": 7,
+     "better_angle": ""
+    }
+   },
+   "2": {
+    "brain": {
+     "against": "The load-bearing “no opt-out” claim is a months-old, single-outlet privacy-policy recirc (effective Sept. 29) with no new screenshot/email receipt or actionable fix, so it reads as stale AI outrage rather than urgent news for Zack’s PC/gamer audience.",
+     "other_risks": [
+      "PlayStation-only policy may underperform with a PC-builder-heavy FB/X desk despite broad gamer anger;",
+      "AI/privacy posts are high-comment but low-share/click fatigue, risking engagement without revenue."
+     ],
+     "kill": 4,
+     "better_angle": "Lead with Sony’s actual email/notice and a concrete reader action—exact privacy/data settings, PSN data request, or regional opt-out/GDPR-CCPA path—headlined with Sony or a quote from the notice, not a vague no-opt-out claim."
+    },
+    "qwen": {
+     "against": "The story is stale news effective September 29 that has already been fully exhausted by major outlets, meaning the 'no opt-out' angle is now a known fact rather than a breaking revelation, causing it to fail the 'winning kind' requirement for a fresh villain quote or leak.",
+     "other_risks": [
+      "High niche cap: This is a console-specific privacy policy update that does not directly impact PC hardware, game performance, or immediate wallet costs, limiting the tribal gamer reaction.",
+      "Low engagement velocity: Without a new visual hook or exclusive data, this reads as a corporate press release recap, which historically underperforms against the 'Company Says No, Someone Did It' dial."
+     ],
+     "kill": 7,
+     "better_angle": ""
+    }
+   },
+   "3": {
+    "brain": {
+     "against": "It’s a niche, synthetic-benchmark one-off about dead SLI on two ultra-expensive RTX 5090s that reportedly doesn’t work in actual games, so it hits the niche cap and the top comment already states the fatal scroll-past skepticism.",
+     "other_risks": [
+      "Headline starts with “Nvidia,” not a name or quote, costing a demand point; the “power bill” take works against a crowd asking if it works in modern games.",
+      "Sources are second-hand tech press recirculating the same modder/3DMark claim, so it risks looking like stale recirc if the benchmark result is limited or unverified."
+     ],
+     "kill": 7,
+     "better_angle": "PSA/fix angle: “Don’t buy two RTX 5090s expecting SLI—modder’s 3DMark trick doesn’t run modern games,” leading with the warning/consumer stakes instead of the benchmark flex."
+    },
+    "qwen": {
+     "against": "The story is factually broken because SLI (Scalable Link Interface) was officially discontinued by Nvidia in 2020 and is technically incompatible with the RTX 50-series architecture, meaning the 'unlock' is either a mislabeled NVLink bridge test, a fake benchmark, or a misunderstanding of modern multi-GPU scaling, making it a 'fake news' trap that will embarrass the page when gamers correct it.",
+     "other_risks": [
+      "The 'SLI' keyword triggers immediate skepticism from the core PC building audience who know it's dead, leading to negative engagement (corrections) rather than the 'tribal win' needed for Facebook's algorithm.",
+      "The headline promises a specific technology (SLI) that doesn't exist on the hardware, which violates the 'honesty' rule and risks long-term trust erosion if the link is clicked and found to be clickbait."
+     ],
+     "kill": 9,
+     "better_angle": "Drop the 'SLI' claim entirely; reframe as 'Modder achieves world's first dual RTX 5090 benchmark' or 'RTX 5090 Multi-GPU scaling test reveals reality,' focusing on the raw power and the 'is it worth it?' debate rather than a defunct feature."
+    }
+   },
+   "4": {
+    "brain": {
+     "against": "The load-bearing claim that Sony ended discs for new games is false or unsubstantiated and rests on a single Facebook image post, so the card would mislead gamers and embarrass Zack when corrected.",
+     "other_risks": [
+      "Single-source/stale recirc from TopWarzoneMoments with no readable article receipt; headline starts with “PlayStation’s old boss” rather than a name or quote and demand is only 5, likely niche/platform-capped."
+     ],
+     "kill": 8,
+     "better_angle": "Lead with Shawn Layden’s actual quote and a readable screenshot of a digital-only game or PS5 Digital Edition: “Shawn Layden: an all-disc-less future is depressing—if you can’t sell it, you don’t own it.”"
+    },
+    "qwen": {
+     "against": "The story relies on a single opinion from a former executive (Shawn Layden) rather than a concrete product change or immediate consumer impact, making it feel like generic industry commentary that lacks the 'us vs. them' tribal urgency required for high engagement.",
+     "other_risks": [
+      "The 'depressing' sentiment is subjective and likely to polarize the audience into a low-engagement debate rather than a unified reaction, failing the 'winning kind' criterion.",
+      "Shawn Layden is not a current decision-maker, so his quote carries no immediate stakes for the viewer's wallet or library, unlike a confirmed disc removal announcement."
+     ],
+     "kill": 7,
+     "better_angle": "Focus on the immediate financial impact: 'Sony confirms disc-less future: Here’s what your existing library means for resale value and ownership rights' (shifts from nostalgia to direct financial stake)."
+    }
+   },
+   "5": {
+    "brain": {
+     "against": "It's a single-source Its FOSS Facebook post about office software with no villain, no direct gamer/PC-builder stake, and an unverified \"setting records\" claim, so it hits the niche cap (max 4) and will scroll past a gaming audience.",
+     "other_risks": [
+      "load-bearing \"records\" claim rests on one Its FOSS post, not a readable receipt",
+      "office-suite business news with no villain fails the winning-kind test for this desk"
+     ],
+     "kill": 6,
+     "better_angle": ""
+    },
+    "qwen": {
+     "against": "The story is a generic software update announcement with no direct hardware stakes, no villain, and no 'us vs them' tribal conflict, making it a low-demand niche item that will fail to compete with the high-engagement 'hacked hardware' and 'Windows 11 on old chips' narratives dominating the current feed.",
+     "other_risks": [
+      "The 'No AI' sentiment is already saturated; without a specific, shocking quote or a tangible benefit (like a speed boost or privacy win), it reads as corporate PR rather than a gamer win.",
+      "LibreOffice is not a primary interest for the core PC builder/gamer demographic, limiting the audience to a small subset of productivity-focused users rather than the broad gaming community."
+     ],
+     "kill": 7,
+     "better_angle": ""
+    }
+   },
+   "6": {
+    "brain": {
+     "against": "It rests on a single unverified Facebook/Wccftech complaint with no readable receipt, so Zack would be repeating an uncorroborated claim as fact—weak demand, low shareability, and real defamation/embarrassment risk if Dell disputes it.",
+     "other_risks": [
+      "Generic \"buy from people who pick up the phone\" take isn't a villain quote, PSA, or tribal trigger, so scrollers likely won't react or share.",
+      "If the Alienware owner is a private individual, naming or amplifying the complaint could create blowback and looks like a one-off business gripe rather than a gamer stakes story."
+     ],
+     "kill": 6,
+     "better_angle": "Run only as a no-question reader-warning PSA with a readable receipt/unboxing clip, e.g. \"Inspect your Dell replacement before signing for it\"; otherwise drop."
+    },
+    "qwen": {
+     "against": "This is a generic consumer complaint with no tribal villainy or hardware stakes, failing the 'lean into' rule for Windows/NVIDIA/PC-building narratives and likely flopping like the Roblox and Xerox niche stories.",
+     "other_risks": [
+      "The Wccftech source link is a Facebook post, not a primary article, making it a low-value recirculation that adds no new evidence.",
+      "The 'take' is subjective advice rather than a factual revelation, which performs poorly compared to the 'company says no, outsider did it' format that drove yesterday's top earner."
+     ],
+     "kill": 8,
+     "better_angle": ""
+    }
+   },
+   "7": {
+    "brain": {
+     "against": "The claim rests on a single WCCFTech report and one owner's unverified \"says it caught fire\" while the crowd's own top comment is \"if this is true,\" so Zack's take (\"I'm going back to a wired mouse\") ignores what readers actually want—a Razer recall—and it burns the 11:30am slot that belongs to the proven RTX 20 USB-stick winner.",
+     "other_risks": [
+      "Single-source fire allegation could draw defamation/blowback if Razer disputes it;",
+      "Single-product (Viper V2 Pro) story is niche-capped at demand 4 and cannot take a morning slot."
+     ],
+     "kill": 7,
+     "better_angle": "Razer won't confirm a recall after a Viper V2 Pro allegedly caught fire while charging—lead with the company-vs-gamers accountability angle, not a personal switch to wired."
+    },
+    "qwen": {
+     "against": "The source is Wccftech, a site with a known history of sensationalized or unverified hardware anecdotes, making the 'melted mouse' claim low-trust and likely to be dismissed by the audience as clickbait rather than a genuine safety hazard.",
+     "other_risks": [
+      "The 'take' (going back to wired) is a generic opinion that doesn't leverage the specific tribal anger needed for high engagement, failing the 'winning kind' criterion.",
+      "Single-source anecdote with no official recall or widespread reports, making it a 'niche' story about one person's bad luck rather than a systemic industry villain."
+     ],
+     "kill": 7,
+     "better_angle": ""
+    }
+   },
+   "8": {
+    "brain": {
+     "against": "It’s a single-source WCCFTech leaked CPU-Z screenshot of an unreleased 52-core/474W halo CPU—unverifiable, likely stale, and niche for enthusiasts/workstations rather than mainstream gamers, so under the niche cap it scores 4 at most and cannot fill the 11:30am morning slot.",
+     "other_risks": [
+      "Headline starts with “Intel’s” rather than a name/quote and merely repeats the top-comment power joke; if the CPU-Z image is fake or doctored, Zack risks publishing an unconfirmed leak as fact."
+     ],
+     "kill": 6,
+     "better_angle": "Skip the leak; if used, reframe as a PSU/wattage PSA for builders: “A 474W Intel chip needs a PSU reality check, not a preorder.”"
+    },
+    "qwen": {
+     "against": "The story is a stale, single-source rumor (WCCFTech) of a speculative 52-core chip that lacks the immediate, tangible 'hacker' or 'company vs. gamer' tribal conflict driving today's top performers, making it a low-stakes niche leak that fails the 'direct stakes' requirement.",
+     "other_risks": [
+      "The 'electricity bill' take is generic and fails to leverage the specific 'winning kind' of a company mistake or gamer victory, resulting in a passive reaction rather than engagement.",
+      "With a demand score of 5, it is capped at a maximum of 5 points due to the niche-audience rule (specific high-end hardware rumor), preventing it from competing in the morning slot against the 96.8K baseline."
+     ],
+     "kill": 7,
+     "better_angle": ""
+    }
+   }
+  }
+ },
+ "round": 1,
+ "at": "2026-12-30T22:03:35+00:00",
+ "secs": 398.9
+}
