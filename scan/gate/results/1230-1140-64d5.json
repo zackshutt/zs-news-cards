@@ -1,0 +1,39 @@
+{
+ "id": "1230-1140-64d5",
+ "card": "2026-12-30-starlink-hack-100k-c-fb.png",
+ "round": 1,
+ "mode": "enforce",
+ "at": "2026-12-30T11:41:27+00:00",
+ "checks": {
+  "story": [
+   3,
+   "Elon/SpaceX is tribal (love/hate figure) and it's an underdog-beats-company win story, not a loser category; but it doesn't directly hit the viewer's own PC/console/games/data/money, so no direct-stakes point"
+  ],
+  "subject": [
+   1,
+   "Real Starlink dish hardware plus the students, but Elon is only a small inset circle and nothing fills the frame or reads instantly like the bangers' giant hardware/faces"
+  ],
+  "receipt": [
+   0,
+   "No readable receipt clip proving the hack or the $100k payment; the yellow badge is just a design label, not evidence"
+  ],
+  "headline": [
+   2,
+   "Starts with the famous name (Elon's SpaceX) and the stakes ($100,000, hacking), big and readable at phone size"
+  ],
+  "punch": [
+   1,
+   "Bright yellow badge pops, but the press photo with inset circle and page logo is busier and less scroll-stopping than the reference bangers"
+  ]
+ },
+ "score": 5.8,
+ "verdict": "maybe",
+ "one_line": "The Elon + $100,000 headline is strong, but no readable receipt clips and a cluttered press photo keep it from banger level.",
+ "fixes": [
+  "add a readable receipt clip proving the story (the disclosure email, payment notice, or dish takeover UI) as a second clip",
+  "make the known face/hardware dominate the frame and drop the small Zack inset so it reads in half a second",
+  "tighten contrast/saturation to match the bangers and reduce the busy press-photo background"
+ ],
+ "refs": 7,
+ "secs": 101.3
+}
