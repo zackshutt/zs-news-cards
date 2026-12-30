@@ -1,0 +1,40 @@
+{
+ "id": "1230-1144-ce20",
+ "card": "2026-12-30-starlink-hack-100k-d-fb.png",
+ "round": 1,
+ "mode": "enforce",
+ "at": "2026-12-30T11:44:29+00:00",
+ "checks": {
+  "story": [
+   4,
+   "Underdog students beat Elon's SpaceX; tribal (gamers vs Musk), direct stakes (Starlink/internet in millions of homes), winning kind (gamer/company win), not a loser category"
+  ],
+  "subject": [
+   2,
+   "Known face (Elon in circle) plus real Starlink dish hardware and the two students; readable at phone size and not game key art filling the frame"
+  ],
+  "receipt": [
+   1,
+   "One readable receipt clip (The Record, $100,000 bug bounty from SpaceX) proves the payout, but needs a second clip showing the actual hack/dish control to fully prove the scene"
+  ],
+  "headline": [
+   2,
+   "Famous name first (ELON'S SPACEX), villain + stakes ($100,000, Starlink dish), big and readable at phone size"
+  ],
+  "punch": [
+   1,
+   "High contrast orange/yellow/black, but busier and more homemade than the clean references; multiple competing elements (Elon circle, students, dish, receipt, Zack logo) dilute the stop"
+  ]
+ },
+ "score": 8.3,
+ "verdict": "maybe",
+ "one_line": "Strong story and headline, but the layout is cluttered next to the clean banger references and only has one receipt, so it scrolls past instead of stopping.",
+ "fixes": [
+  "shrink the Elon circle and Zack logo, make the Starlink dish/students the dominant subject so it reads in half a second",
+  "add a second readable receipt clip showing the hacked dish/control or patch to prove the story",
+  "tighten the headline into a take/jab (underdogs vs Elon) rather than a straight summary"
+ ],
+ "closest_reference": "most like the Sony CEO/PS5 banger (giant hardware + face circle + receipt); weaker because it is busier and has only one text receipt instead of circled social proof",
+ "refs": 7,
+ "secs": 63.4
+}
