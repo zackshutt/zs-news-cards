@@ -3638,6 +3638,274 @@
      "rebuttal": "Conceded. One outlet and no fix to give people."
     }
    ]
+  },
+  {
+   "id": "1230-2156-6648",
+   "round": 1,
+   "status": "open",
+   "created": "2026-12-30T21:56:26+00:00",
+   "dials": "# Daily dials for Wed Dec 30, 2026 (from the 3:17am review, written ~3:45am)\n\nVoyager scoreboard on time (pull 10:22Z, perfdesk matched). Card baseline is 96.8K views (FB photo posts 48h-10.5d, n=65), the same as yesterday's 96.2K, so x values compare cleanly. 28-day card $ median $8.89 (perfdesk, 36h+, n=171). Dec 29 cards are 6-22h old, so those calls are early. All Dec 28 day cards are now graded.\n\n## Yesterday in 3 lines\n- FB Tue Dec 29: 9 cards against 10 (+6 videos, 3 of them clips). Cards $58.33 / 438K so far, the slowest start since Dec 21. By earning day the page made $355.27, photos $191.79, after $772.67 and $1,355.93 the two days before.\n- No card hit. The only one over 1x early is the RTX 4080 core unlock, $24.49 / 178K (1.84x). Second is the free Photoshop clone, $10.82 / 84K at 13h (0.87x). The other seven made $23.02.\n- The slide is old hits fading with nothing new behind them. The biggest earner yesterday was still Monday's 2004 chip card ($61.31 of the day, now 1.25M / $190.73). X: 5 posts, 10.6K impressions.\n\n## Lean into (max 5, each with the evidence)\n1. THE COMPANY SAYS NO, SOMEBODY OUTSIDE DID IT ANYWAY, ON WINDOWS OR A NORMAL NVIDIA CARD. Windows 11 on a 2004 chip closed at 12.95x, WinRust 74x, SteamOS on an RTX 4060 29.8x, DOOM on a 1080 Ti 2.37x. Yesterday's two best cards were both this shape. Today's 11:30am RTX 20 USB stick card is too, so it's the best bet on the board.\n2. LET THE PICTURE FILL THE CARD ON HIT REMAKES. Graded in the last week: ful",
+   "candidates": [
+    {
+     "n": 1,
+     "platform": "fb",
+     "slot": "11:30am",
+     "headline": "Nvidia hid an RTX 2070's worth of cores in a GTX 1650. A free tool turned them on",
+     "story": "Some GTX 1650s use the TU106 chip from the RTX 2060/2070 with most of it switched off. On Dec 30 an owner used the free nv-uefi-unlocker USB stick tool to go from 896 to 2,304 cores (the RTX 2070's count). His own test on the same card: Cyberpunk 2077 at 1080p went from 42.76 to 59.28 FPS average with DLSS off. DLSS and ray tracing now work too. One card, one run per mode, resets each restart; only TU106 versions of the 1650 can do it.",
+     "take": "You had an RTX card the whole time.",
+     "crowd": "Amazed owners: 'GTX card literally turned into an RTX card', 'huge upgrade', 'finally have a reason to mess with my 1650'",
+     "top_comments": [
+      "WTF the GTX card literally turned into an RTX CARD???????",
+      "Holy what that's a huge upgrade lol congrats",
+      "Behold the first 1660Ti with 4Gb and 128bit. I'm actually amazed (57)"
+     ],
+     "sources": [
+      "https://github.com/physicsdolphin/nv-uefi-unlocker/issues/449",
+      "https://www.notebookcheck.net/Free-tool-unlocks-all-2-304-CUDA-cores-on-an-Nvidia-GTX-1650-as-many-as-the-RTX-2070-has.1492325.0.html",
+      "https://wccftech.com/nvidia-gpu-unlocking-craze-continues-gtx-1650-gets-71-more-cuda-cores-rtx-4050-laptop-gpu-doubles-ai-compute-throughput/"
+     ],
+     "demand": 7,
+     "saga": "outsiders unlocking Nvidia cards",
+     "claude_case_for": "Outsiders unlocking Nvidia hardware is 10 for 10 at 2x+ on this page (dial #1), and the 1650 is one of the most owned budget cards ever, with a real game FPS number, unlike the RTX 4080 card's 2.6%.",
+     "age_h": 9,
+     "tags": {
+      "archetype": "gamer-win",
+      "stakes": "own-hardware",
+      "topic": "nvidia",
+      "subject_type": "hardware",
+      "emotion": "awe"
+     },
+     "lab_score": 5,
+     "lab_miss": [
+      "L4"
+     ],
+     "inspo": ""
+    },
+    {
+     "n": 2,
+     "platform": "fb",
+     "slot": "11:30am",
+     "headline": "PlayStation can now use your personal info to train AI. There's no opt-out",
+     "story": "Sony is emailing PlayStation account holders about a privacy policy that lets it use personal information to develop AI powered tools. PC Gamer found no opt-out in account settings, the support page or the policy. The change was effective September 29, months before the emails.",
+     "take": "They told us three months later.",
+     "crowd": "Furious at no opt-out",
+     "top_comments": [
+      "(636) Playstation has understood that they do whatever they want and people will still be buying their console",
+      "(187) I hope someone finds a way to opt out of this because I am so, so sick of AI crap being forced upon me"
+     ],
+     "sources": [
+      "https://www.pcgamer.com/software/ai/sony-updates-playstation-privacy-policy-allowing-it-to-develop-and-train-ai-on-users-data-with-no-way-to-opt-out/",
+      "https://www.dexerto.com/gaming/playstation-announces-policy-change-to-train-ai-with-your-personal-info-3439877/"
+     ],
+     "demand": 6,
+     "saga": "PlayStation vs its own players",
+     "claude_case_for": "Something gets taken from the reader, by the saga's villain, in its own words (dial #4). The own-public-words shape is 5 for 5 with Sony.",
+     "age_h": 34,
+     "tags": {
+      "archetype": "company-vs-gamers",
+      "stakes": "privacy",
+      "topic": "playstation",
+      "subject_type": "console",
+      "emotion": "anger"
+     },
+     "lab_score": 4,
+     "lab_miss": [
+      "L2",
+      "L4"
+     ],
+     "inspo": ""
+    },
+    {
+     "n": 3,
+     "platform": "fb",
+     "slot": "11:30am",
+     "headline": "Nvidia killed SLI. A modder just got it running on two RTX 5090s",
+     "story": "An overclocker unlocked unofficial SLI on two RTX 5090s and took third in a 3DMark Fire Strike Extreme ranking.",
+     "take": "Two 5090s. My power bill just got scared.",
+     "crowd": "Curious but skeptical about games",
+     "top_comments": [
+      "Finally, but will it actually work in modern games?"
+     ],
+     "sources": [
+      "https://wccftech.com/nvidia-sli-reportedly-unlocked-on-geforce-rtx-50-series-gpus-dual-rtx-5090s-secure-third-place-in-3dmark-hall-of-fame/",
+      "https://www.tomshardware.com/pc-components/gpus/modder-uses-two-rtx-5090-cards-in-sli-to-nearly-top-the-3dmark-fire-strike-extreme-leaderboards-modded-setup-leverages-a-pair-of-gpus-for-a-world-first"
+     ],
+     "demand": 5,
+     "saga": "outsiders unlocking Nvidia cards",
+     "claude_case_for": "Nvidia unlock shape plus SLI nostalgia, two huge cards in the picture.",
+     "age_h": 10,
+     "tags": {
+      "archetype": "gamer-win",
+      "stakes": "spectacle",
+      "topic": "nvidia",
+      "subject_type": "hardware",
+      "emotion": "awe"
+     },
+     "lab_score": 4,
+     "lab_miss": [
+      "L4",
+      "L1"
+     ],
+     "inspo": ""
+    },
+    {
+     "n": 4,
+     "platform": "fb",
+     "slot": "11:30am",
+     "headline": "PlayStation's old boss calls a future without discs 'depressing'",
+     "story": "Former PlayStation boss Shawn Layden called a future without physical games depressing but solvable, after Sony's decision to end discs for new games.",
+     "take": "He's right. Bring the discs back.",
+     "crowd": "Side with Layden on ownership",
+     "top_comments": [
+      "(120) Finally someone said it. Physical media is the only way to truly own games."
+     ],
+     "sources": [
+      "https://www.facebook.com/TopWarzoneMoments#img-981575820_1016798947786315_5932260054526"
+     ],
+     "demand": 5,
+     "saga": "PlayStation discs",
+     "claude_case_for": "Ran at 6.4K engagements on GameHero.",
+     "age_h": 30,
+     "tags": {
+      "archetype": "villain-quote",
+      "stakes": "ownership",
+      "topic": "playstation",
+      "subject_type": "face",
+      "emotion": "sad"
+     },
+     "lab_score": 4,
+     "lab_miss": [
+      "L2",
+      "L4"
+     ],
+     "inspo": ""
+    },
+    {
+     "n": 5,
+     "platform": "fb",
+     "slot": "11:30am",
+     "headline": "LibreOffice says 'No AI is now a feature', and it's working",
+     "story": "LibreOffice launched 26.8 with the slogan 'No AI is now a feature' and It's FOSS says it is setting records.",
+     "take": "Imagine that. People wanted the thing without the AI.",
+     "crowd": "Side with no forced AI",
+     "top_comments": [],
+     "sources": [
+      "https://www.facebook.com/itsfoss/posts/pfbid02wx6o9FfrTo6B2y9gQhdt2cbaVMMQywNjDXiiJG8q83LkSp7wjUiYWLq8eev44rU7l"
+     ],
+     "demand": 5,
+     "saga": "free replacements",
+     "claude_case_for": "Free replacement for something you pay Microsoft for.",
+     "age_h": 20,
+     "tags": {
+      "archetype": "company-vs-gamers",
+      "stakes": "money",
+      "topic": "software",
+      "subject_type": "logo",
+      "emotion": "approval"
+     },
+     "lab_score": 3,
+     "lab_miss": [
+      "L2",
+      "L4",
+      "L3"
+     ],
+     "inspo": ""
+    },
+    {
+     "n": 6,
+     "platform": "fb",
+     "slot": "11:30am",
+     "headline": "Dell sent an Alienware owner a broken replacement after weeks of failed repairs",
+     "story": "An Alienware owner says a replacement laptop from Dell arrived damaged after weeks of failed repairs.",
+     "take": "Buy from people who pick up the phone.",
+     "crowd": "Side with the customer",
+     "top_comments": [],
+     "sources": [
+      "https://www.facebook.com/wccftech#img-938410252_1674278774452279_1735389199874"
+     ],
+     "demand": 5,
+     "saga": "brand vs one customer",
+     "claude_case_for": "4.9K engagements on Wccftech.",
+     "age_h": 20,
+     "tags": {
+      "archetype": "brand-vs-customer",
+      "stakes": "own-hardware",
+      "topic": "dell",
+      "subject_type": "hardware",
+      "emotion": "anger"
+     },
+     "lab_score": 4,
+     "lab_miss": [
+      "L4",
+      "L3"
+     ],
+     "inspo": ""
+    },
+    {
+     "n": 7,
+     "platform": "fb",
+     "slot": "11:30am",
+     "headline": "A Razer mouse melted while charging, and the owner says it almost took the house",
+     "story": "A Razer Viper V2 Pro owner says the mouse caught fire while charging next to a $2,500 PC.",
+     "take": "I'm going back to a wired mouse.",
+     "crowd": "Worried, some doubt",
+     "top_comments": [
+      "Razer needs to issue an immediate recall if this is true."
+     ],
+     "sources": [
+      "https://wccftech.com/razer-viper-pro-v2-usb-c-melting-fire-hazard/"
+     ],
+     "demand": 5,
+     "saga": "",
+     "claude_case_for": "Real melted hardware photo, something on every desk.",
+     "age_h": 10,
+     "tags": {
+      "archetype": "brand-vs-customer",
+      "stakes": "safety",
+      "topic": "peripherals",
+      "subject_type": "hardware",
+      "emotion": "shock"
+     },
+     "lab_score": 4,
+     "lab_miss": [
+      "L1",
+      "L4"
+     ],
+     "inspo": ""
+    },
+    {
+     "n": 8,
+     "platform": "fb",
+     "slot": "11:30am",
+     "headline": "Intel's 52-core CPU leaked, and it pulls 474 watts",
+     "story": "Leaked CPU-Z shot of the Core Ultra 9 4990X shows 52 cores and a 474W TDP.",
+     "take": "My electricity bill is already crying.",
+     "crowd": "Excited but joking about power",
+     "top_comments": [
+      "(150) 474W TDP? My electricity bill is already crying."
+     ],
+     "sources": [
+      "https://wccftech.com/leaked-cpu-z-screenshot-confirms-16324-core-configuration-for-flagship-ultra-9-4990x-bfc/"
+     ],
+     "demand": 5,
+     "saga": "",
+     "claude_case_for": "Intel's 52-core card did 1.29M once.",
+     "age_h": 12,
+     "tags": {
+      "archetype": "leak-rumor",
+      "stakes": "own-hardware",
+      "topic": "intel",
+      "subject_type": "hardware",
+      "emotion": "shock"
+     },
+     "lab_score": 4,
+     "lab_miss": [
+      "L1",
+      "L4"
+     ],
+     "inspo": ""
+    }
+   ]
   }
  ]
 }
