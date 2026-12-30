@@ -1,10 +1,93 @@
 {
- "at": "2026-12-30T11:35:29+00:00",
- "health": [
-  "velocity-latest.json: stale, 429 min old",
-  "social-velocity.json: stale, 1071 min old"
- ],
+ "at": "2026-12-30T12:36:00+00:00",
+ "health": [],
  "stories": [
+  {
+   "story": "Spider-Man: Brand New Day extended version released on Netflix.",
+   "sources": [
+    "fb"
+   ],
+   "outlets": 1,
+   "x_bar": 6.8,
+   "posts": [
+    {
+     "source": "fb",
+     "page": "IGN",
+     "url": "https://www.facebook.com/ign#img-981578245_1478565057764710_8705714849123",
+     "text_head": "The extended version of Spider-Man: Bran",
+     "eng": 9882,
+     "prev_eng": 3059,
+     "new_since_last_read": false,
+     "gain": 6823,
+     "gain_4h": 3413,
+     "page_median": 559,
+     "vel_x": 6.1,
+     "hit": true,
+     "id": "9adeee5252",
+     "image_local": "file:///desk/fbimg/9adeee5252.jpg",
+     "qwen_card_worthy": false,
+     "qwen_reason": "Movie news, not PC hardware or gaming industry news.",
+     "tags": [
+      "movies",
+      "streaming"
+     ],
+     "story": "Spider-Man: Brand New Day extended version released on Netflix.",
+     "sensitive": "none",
+     "x_bar": 6.8
+    }
+   ]
+  },
+  {
+   "story": "Lionel Messi has offered to help a flooded town in Argentina after an 11-year-old girl’s letter to him went viral\n\nInstead of asking for a signed jersey for Christmas, she asked for food, water, mattr",
+   "sources": [
+    "x"
+   ],
+   "outlets": 1,
+   "x_bar": 4.4,
+   "posts": [
+    {
+     "source": "x",
+     "page": "@Dexerto",
+     "id": "x-2138123061371060732",
+     "text_head": "Lionel Messi has offered to help a flooded town in Argentina after an 11-year-old girl’s letter to him went viral\n\nInstead of asking for a signed jersey for Christmas, she asked for food, water, mattr",
+     "url": "https://x.com/Dexerto/status/2138123061371060732",
+     "link": "",
+     "eng": 9528,
+     "comments": 59,
+     "age_h": 8.6,
+     "gain_4h": 4439,
+     "page_median": null,
+     "vel_x": null,
+     "followers": 1458359,
+     "x_bar": 4.4
+    }
+   ]
+  },
+  {
+   "story": "Vicki cosplay (GTA 6) from India",
+   "sources": [
+    "reddit"
+   ],
+   "outlets": 1,
+   "x_bar": 4.1,
+   "posts": [
+    {
+     "source": "reddit",
+     "page": "r/GTA6",
+     "id": "rd-1yx8dxu",
+     "text_head": "Vicki cosplay (GTA 6) from India",
+     "url": "https://www.reddit.com/r/GTA6/comments/1yx8dxu/vicki_cosplay_gta_6_from_india/",
+     "link": "",
+     "eng": 1021,
+     "comments": 91,
+     "age_h": 1,
+     "gain_4h": 4084,
+     "page_median": 707,
+     "vel_x": 5.8,
+     "x_bar": 4.1
+    }
+   ]
+  },
   {
    "story": "Two cybersecurity students from TU Wien in Austria found a way to take full control of a Starlink satellite dish without physically opening it. The students, Georg Felber and Johannes Berndorfer, pres",
    "sources": [
@@ -39,6 +122,68 @@
    ]
   },
   {
+   "story": "Modders have successfully launched a 512-player multiplayer mode for GTA 6.",
+   "sources": [
+    "fb"
+   ],
+   "outlets": 1,
+   "x_bar": 3.3,
+   "posts": [
+    {
+     "source": "fb",
+     "page": "Meme Extreme",
+     "url": "https://www.facebook.com/memeextremeofficial/posts/pfbid02t5M3LARfsyLbekJ63VNhMCC5NyBtedG7srAanrixGzPyJrpE45a5tT7r2bJ1GvLkl",
+     "text_head": "Servers capable of supporting up to 512",
+     "eng": 5919,
+     "prev_eng": 2653,
+     "new_since_last_read": false,
+     "gain": 3266,
+     "gain_4h": 1634,
+     "page_median": 211.5,
+     "vel_x": 7.7,
+     "hit": true,
+     "id": "166891aaed",
+     "image_local": "file:///desk/fbimg/166891aaed.jpg",
+     "qwen_card_worthy": true,
+     "qwen_reason": "Modders beating official servers is a huge win for the community.",
+     "tags": [
+      "GTA 6",
+      "Modding",
+      "Multiplayer"
+     ],
+     "story": "Modders have successfully launched a 512-player multiplayer mode for GTA 6.",
+     "sensitive": "none",
+     "x_bar": 3.3
+    }
+   ]
+  },
+  {
+   "story": "Twitch streamers are making thousands by just replaying their old broadcasts 24/7\n\nStreamer Gladd made $54,000 in nine months, and AdmiralBahroo described it as “basically free money” https://t.co/n2S",
+   "sources": [
+    "x"
+   ],
+   "outlets": 1,
+   "x_bar": 3.1,
+   "posts": [
+    {
+     "source": "x",
+     "page": "@Dexerto",
+     "id": "x-2138236192072110558",
+     "text_head": "Twitch streamers are making thousands by just replaying their old broadcasts 24/7\n\nStreamer Gladd made $54,000 in nine months, and AdmiralBahroo described it as “basically free money” https://t.co/n2S",
+     "url": "https://x.com/Dexerto/status/2138236192072110558",
+     "link": "",
+     "eng": 840,
+     "comments": 64,
+     "age_h": 1.1,
+     "gain_4h": 3071,
+     "page_median": null,
+     "vel_x": null,
+     "followers": 1458359,
+     "x_bar": 3.1
+    }
+   ]
+  },
+  {
    "story": "An unofficial version of GTA 6 Online has already been launched by modders, with support for up to 512 players per server 🤯 Named ZexM, the FiveM-inspired project aims to allow players to build their ",
    "sources": [
     "public"
@@ -68,6 +213,308 @@
      "page_median": null,
      "vel_x": null,
      "x_bar": 3.0
+    }
+   ]
+  },
+  {
+   "story": "Google warned AI model, now raided by hackers, could cause 'harm at severe scale'",
+   "sources": [
+    "reddit"
+   ],
+   "outlets": 1,
+   "x_bar": 2.8,
+   "posts": [
+    {
+     "source": "reddit",
+     "page": "r/technology",
+     "id": "rd-1yx5djh",
+     "text_head": "Google warned AI model, now raided by hackers, could cause 'harm at severe scale'",
+     "url": "https://www.reddit.com/r/technology/comments/1yx5djh/google_warned_ai_model_now_raided_by_hackers/",
+     "link": "",
+     "eng": 2625,
+     "comments": 429,
+     "age_h": 3.8,
+     "gain_4h": 2764,
+     "page_median": 491,
+     "vel_x": 5.6,
+     "x_bar": 2.8
+    }
+   ]
+  },
+  {
+   "story": "If you get the car bomb text and have Scooterbros bring you a new car, they actually react to it",
+   "sources": [
+    "reddit"
+   ],
+   "outlets": 1,
+   "x_bar": 2.6,
+   "posts": [
+    {
+     "source": "reddit",
+     "page": "r/GTA6",
+     "id": "rd-1ywz80l",
+     "text_head": "If you get the car bomb text and have Scooterbros bring you a new car, they actually react to it",
+     "url": "https://www.reddit.com/r/GTA6/comments/1ywz80l/if_you_get_the_car_bomb_text_and_have_scooterbros/",
+     "link": "",
+     "eng": 6314,
+     "comments": 139,
+     "age_h": 9.5,
+     "gain_4h": 2649,
+     "page_median": 707,
+     "vel_x": 3.7,
+     "x_bar": 2.6
+    }
+   ]
+  },
+  {
+   "story": "Google reports a hacker stole code from two of its Gemini AI models.",
+   "sources": [
+    "feed"
+   ],
+   "outlets": 1,
+   "x_bar": 2.3,
+   "posts": [
+    {
+     "source": "feed",
+     "page": "Yahoo Finance",
+     "url": "https://www.facebook.com/photo/?fbid=1548019690526137&set=a.646062470721868",
+     "text_head": "Someone got into one of Google’s testing",
+     "eng": 11878,
+     "prev_eng": null,
+     "new_since_last_read": false,
+     "gain": 11878,
+     "gain_4h": 2299,
+     "page_median": null,
+     "vel_x": null,
+     "age_h": 20.67,
+     "author_url": "https://www.facebook.com/yahoofinance",
+     "in_lane": true,
+     "id": "feed-9baf8d4231",
+     "hit": true,
+     "image_local": "file:///desk/fbimg/feed-9baf8d4231.jpg",
+     "qwen_card_worthy": true,
+     "qwen_reason": "Major AI security breach involving Google and Gemini.",
+     "tags": [
+      "Google",
+      "AI",
+      "Security",
+      "Gemini"
+     ],
+     "story": "Google reports a hacker stole code from two of its Gemini AI models.",
+     "sensitive": "none",
+     "x_bar": 2.3
+    }
+   ]
+  },
+  {
+   "story": "GTA 6 actress Manni L. Perez reveals she drives a used car and isn't a millionaire.",
+   "sources": [
+    "fb"
+   ],
+   "outlets": 1,
+   "x_bar": 1.9,
+   "posts": [
+    {
+     "source": "fb",
+     "page": "Meme Extreme",
+     "url": "https://www.facebook.com/memeextremeofficial/posts/pfbid0UQ93R3HfzTPd4t9fUGCyzY4ts31FAC2EMdPFN7TdXZpsYe2iajEQfhQNZBCmBZTYl",
+     "text_head": "Driving a second-hand car and not being",
+     "eng": 8139,
+     "prev_eng": 6253,
+     "new_since_last_read": false,
+     "gain": 1886,
+     "gain_4h": 943,
+     "page_median": 211.5,
+     "vel_x": 4.5,
+     "hit": true,
+     "id": "9e2c7849ce",
+     "image_local": "file:///desk/fbimg/9e2c7849ce.jpg",
+     "qwen_card_worthy": false,
+     "qwen_reason": "Celebrity gossip, not PC hardware or gaming news.",
+     "tags": [
+      "GTA 6",
+      "Celebrity"
+     ],
+     "story": "GTA 6 actress Manni L. Perez reveals she drives a used car and isn't a millionaire.",
+     "sensitive": "gossip",
+     "x_bar": 1.9
+    }
+   ]
+  },
+  {
+   "story": "Kingdom Come director Daniel Vávra has used AI to build an open-world RPG prototype all by himself in three weeks\n\nHe called it the “sloppiest AI slop” https://t.co/x4XzJk2bWl",
+   "sources": [
+    "x"
+   ],
+   "outlets": 1,
+   "x_bar": 1.7,
+   "posts": [
+    {
+     "source": "x",
+     "page": "@Dexerto",
+     "id": "x-2138228626474570210",
+     "text_head": "Kingdom Come director Daniel Vávra has used AI to build an open-world RPG prototype all by himself in three weeks\n\nHe called it the “sloppiest AI slop” https://t.co/x4XzJk2bWl",
+     "url": "https://x.com/Dexerto/status/2138228626474570210",
+     "link": "",
+     "eng": 675,
+     "comments": 46,
+     "age_h": 1.6,
+     "gain_4h": 1693,
+     "page_median": null,
+     "vel_x": null,
+     "followers": 1458359,
+     "x_bar": 1.7
+    }
+   ]
+  },
+  {
+   "story": "A Microsoft support technician used an unofficial Windows activation tool to activate a customer’s genuine Windows 11 Pro copy.\n\nThe customer contacted Microsoft because Windows stopped activating aft",
+   "sources": [
+    "x"
+   ],
+   "outlets": 1,
+   "x_bar": 1.6,
+   "posts": [
+    {
+     "source": "x",
+     "page": "@Pirat_Nation",
+     "id": "x-2138078364695183476",
+     "text_head": "A Microsoft support technician used an unofficial Windows activation tool to activate a customer’s genuine Windows 11 Pro copy.\n\nThe customer contacted Microsoft because Windows stopped activating aft",
+     "url": "https://x.com/Pirat_Nation/status/2138078364695183476",
+     "link": "",
+     "eng": 4746,
+     "comments": 112,
+     "age_h": 11.5,
+     "gain_4h": 1644,
+     "page_median": null,
+     "vel_x": null,
+     "followers": 386627,
+     "x_bar": 1.6
+    }
+   ]
+  },
+  {
+   "story": "A new multiplayer mod for Final Fantasy VII Rebirth lets up to 9 players play together. Modder Claymore has shared 20 minutes of gameplay.\n\nThe mod lets players:\n\n-Host public or private rooms.\n-Play ",
+   "sources": [
+    "x"
+   ],
+   "outlets": 1,
+   "x_bar": 1.6,
+   "posts": [
+    {
+     "source": "x",
+     "page": "@Pirat_Nation",
+     "id": "x-2138199160994357385",
+     "text_head": "A new multiplayer mod for Final Fantasy VII Rebirth lets up to 9 players play together. Modder Claymore has shared 20 minutes of gameplay.\n\nThe mod lets players:\n\n-Host public or private rooms.\n-Play ",
+     "url": "https://x.com/Pirat_Nation/status/2138199160994357385",
+     "link": "",
+     "eng": 1407,
+     "comments": 20,
+     "age_h": 3.5,
+     "gain_4h": 1587,
+     "page_median": null,
+     "vel_x": null,
+     "followers": 386627,
+     "x_bar": 1.6
+    }
+   ]
+  },
+  {
+   "story": "Andrew Webster argues GTA 6 and the new Zelda prove the modern gaming industry has lost its way.",
+   "sources": [
+    "fb"
+   ],
+   "outlets": 1,
+   "x_bar": 1.5,
+   "posts": [
+    {
+     "source": "fb",
+     "page": "The Verge",
+     "url": "https://www.facebook.com/verge#img-982385619_1566586901997444_3014040842822",
+     "text_head": "GTA VI and the Ocarina of Time remake ar",
+     "eng": 2979,
+     "prev_eng": 1486,
+     "new_since_last_read": false,
+     "gain": 1493,
+     "gain_4h": 747,
+     "page_median": 7,
+     "vel_x": 106.7,
+     "hit": true,
+     "id": "78e58805ca",
+     "image_local": "file:///desk/fbimg/78e58805ca.jpg",
+     "qwen_card_worthy": true,
+     "qwen_reason": "GTA 6 success fuels industry debate on risk and innovation.",
+     "tags": [
+      "gta 6",
+      "industry trends",
+      "zelda",
+      "gaming news"
+     ],
+     "story": "Andrew Webster argues GTA 6 and the new Zelda prove the modern gaming industry has lost its way.",
+     "sensitive": "none",
+     "x_bar": 1.5
+    }
+   ]
+  },
+  {
+   "story": "Meta AI boss calls people 'retards' in leaked internal discussion.",
+   "sources": [
+    "fb"
+   ],
+   "outlets": 1,
+   "x_bar": 1.3,
+   "posts": [
+    {
+     "source": "fb",
+     "page": "Kotaku",
+     "url": "https://www.facebook.com/kotaku/posts/pfbid028XXyprv6YcCYvUZ87PEHh3zcv7HzaGa53SSkh9BGDybZMr52BNFFNkhB489AdSS8l",
+     "text_head": "Meta AI Boss Says People Are ‘Retards,’",
+     "eng": 1773,
+     "prev_eng": 462,
+     "new_since_last_read": false,
+     "gain": 1311,
+     "gain_4h": 656,
+     "page_median": 60,
+     "vel_x": 10.9,
+     "hit": true,
+     "id": "9c65d72b1f",
+     "image_local": null,
+     "qwen_card_worthy": true,
+     "qwen_reason": "Meta AI controversy fits big tech and gaming audience.",
+     "tags": [
+      "Meta",
+      "AI",
+      "Tech News"
+     ],
+     "story": "Meta AI boss calls people 'retards' in leaked internal discussion.",
+     "sensitive": "none",
+     "x_bar": 1.3
+    }
+   ]
+  },
+  {
+   "story": "A Samsung 980 PRO 2TB SSD has failed after 856 TB of writes, locking itself into read-only mode.\n\nThe drive showed:\n\n- 75,899 media errors\n- 0% available spare capacity\n- Only 19% reported health usag",
+   "sources": [
+    "x"
+   ],
+   "outlets": 1,
+   "x_bar": 1.1,
+   "posts": [
+    {
+     "source": "x",
+     "page": "@Pirat_Nation",
+     "id": "x-2138123411260162433",
+     "text_head": "A Samsung 980 PRO 2TB SSD has failed after 856 TB of writes, locking itself into read-only mode.\n\nThe drive showed:\n\n- 75,899 media errors\n- 0% available spare capacity\n- Only 19% reported health usag",
+     "url": "https://x.com/Pirat_Nation/status/2138123411260162433",
+     "link": "",
+     "eng": 2319,
+     "comments": 75,
+     "age_h": 8.6,
+     "gain_4h": 1083,
+     "page_median": null,
+     "vel_x": null,
+     "followers": 386627,
+     "x_bar": 1.1
     }
    ]
   }
