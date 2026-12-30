@@ -1,0 +1,39 @@
+{
+ "id": "1230-2202-b1fd",
+ "card": "2026-12-31-gtx1650-unlock-fb.png",
+ "round": 1,
+ "mode": "enforce",
+ "at": "2026-12-30T22:03:45+00:00",
+ "checks": {
+  "story": [
+   4,
+   "Gamers vs Nvidia (tribal), hits the viewer's own GPU (direct stakes), a gamer-win/company-vs-gamers fix (winning kind), and none of the loser categories."
+  ],
+  "subject": [
+   2,
+   "Real GTX 1650 hardware fills the top half, readable at phone size, leaving the FPS receipt area below."
+  ],
+  "receipt": [
+   1,
+   "The 43→59 FPS Cyberpunk clip is large and readable, but the actual core unlock (896→2,304) isn't shown as a second receipt clip, so the headline's core claim is under-proven visually."
+  ],
+  "headline": [
+   2,
+   "Nvidia/RTX 2070/GTX 1650 names lead with the villain (Nvidia hid them) and the stakes (your card), large and phone-readable."
+  ],
+  "punch": [
+   2,
+   "High-contrast dark field, saturated green 59 FPS, red circle; scroll-stopping and on par with the bangers, not quieter or homemade."
+  ]
+ },
+ "score": 9.2,
+ "verdict": "banger",
+ "one_line": "The Nvidia-vs-gamers hidden-cores story with a big readable FPS receipt will stop the scroll, though it only proves the FPS gain, not the core unlock itself.",
+ "fixes": [
+  "add a second readable receipt clip showing 896→2,304 cores (e.g., GPU-Z/sensor screenshot) to prove the actual unlock",
+  "keep the hardware subject and FPS card as-is; they already read at phone size"
+ ],
+ "closest_reference": "our GTA 6 modders banger (image 3) — same real-screenshot/game-receipt style; this is slightly weaker because it visualizes FPS but not the core-count unlock.",
+ "refs": 7,
+ "secs": 115.8
+}
