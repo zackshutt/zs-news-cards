@@ -1,0 +1,197 @@
+{
+ "id": "1230-0250-b2d6",
+ "subject": "an anonymous gamer in a hoodie lying face down in tall grass, grieving, above a deep cutaway of brown soil with roots",
+ "rounds": [
+  {
+   "round": 1,
+   "model": "z-image-turbo",
+   "format": "fb",
+   "generated": 16,
+   "scored": 16,
+   "eligible": 5,
+   "best_score": 8.5,
+   "brain": "ok",
+   "advice": "Next round: keep the face-down small figure at top but add the requested rounded hollow, pebbles, and thinner roots in the lower earth.",
+   "secs": 632.7,
+   "gen_secs": 578.2,
+   "direction": "vintage storybook watercolor, sad and tender, person small at the very top, the lower three quarters is just brown earth with thin roots and pebbles, and an empty rounded hollow near the bottom center",
+   "concepts": [
+    "claude-1: vintage storybook watercolor and ink illustration, vertical cutaway cross-section of the ground, at the very top a young man in a dark hoodie with a gaming headset lies face down on the grass, face hidden in his folded arms, pale sky and tall reeds behind him, below him the lower three quarters of the picture is deep brown soil with thin winding roots and small stones, fine pencil texture, muted earthy colors, melancholic, soft aged paper look, cinematic photograph, shallow depth of field, dramatic lighting, high detail",
+    "claude-2: vintage storybook watercolor and ink illustration, vertical cutaway cross-section of the ground, top quarter shows a person in a purple hoodie lying flat on their stomach on the grass with their cheek on the ground, face hidden by hair, tall grass, pale evening sky, everything below is a huge wall of brown earth with thin roots, and an empty rounded burrow chamber near the bottom center, fine pencil texture, muted earthy colors, melancholic, soft aged paper look, cinematic photograph, shallow depth of field, dramatic lighting, high detail",
+    "claude-3: vintage storybook watercolor and ink illustration, vertical cutaway cross-section of the ground, a lonely person in a black hoodie and headphones curled up on their side on the grassy surface at the top, seen from behind, tall reeds, cream sky, beneath them deep brown underground soil with delicate roots and pebbles reaching down to a dark empty oval hollow near the bottom, fine pencil texture, muted earthy colors, melancholic, soft aged paper look, cinematic photograph, shallow depth of field, dramatic lighting, high detail",
+    "claude-4: vintage storybook watercolor and ink illustration, vertical cutaway cross-section of the ground, side view, a person in a dark hoodie lying face down on a grass line across the top, one arm reaching down and hand pressed to the ground, pale sky, the rest of the tall picture is brown dirt layers with fine twisting roots, fine pencil texture, muted earthy colors, melancholic, soft aged paper look, cinematic photograph, shallow depth of field, dramatic lighting, high detail"
+   ],
+   "all": [
+    {
+     "n": 1,
+     "score": 1.0,
+     "concept": "claude-1",
+     "note": "Excellent composition and mood, but the roots are slightly too thick and stylized, and the soil texture is a bit uniform.",
+     "face": true
+    },
+    {
+     "n": 2,
+     "score": 1.0,
+     "concept": "claude-2",
+     "note": "Perfect composition and mood, but the face is partially obscured by hair and shadow, making it slightly harder to read at a glance.",
+     "face": true
+    },
+    {
+     "n": 3,
+     "score": 1.0,
+     "concept": "claude-3",
+     "note": "Excellent mood and composition, but the subject is wearing headphones which slightly conflicts with the 'grieving' narrative direction.",
+     "face": true
+    },
+    {
+     "n": 4,
+     "score": 8.5,
+     "concept": "claude-4",
+     "note": "Perfect composition and mood, but the hand is slightly distorted and the face is completely hidden by the hood.",
+     "face": false
+    },
+    {
+     "n": 5,
+     "score": 1.0,
+     "concept": "claude-1",
+     "note": "Excellent composition and mood, but the 'empty rounded hollow' near the bottom center is missing, replaced by a large rock.",
+     "face": true
+    },
+    {
+     "n": 6,
+     "score": 1.0,
+     "concept": "claude-2",
+     "note": "Perfectly captures the specific composition and mood, but the muted vintage palette may lack the punch needed to stop a fast-moving feed.",
+     "face": true
+    },
+    {
+     "n": 7,
+     "score": 1.0,
+     "concept": "claude-3",
+     "note": "The image perfectly captures the requested composition and mood, though the subject's face is partially obscured by the angle and hair.",
+     "face": true
+    },
+    {
+     "n": 8,
+     "score": 8.5,
+     "concept": "claude-4",
+     "note": "Perfect composition and mood, but the face is hidden by the hood and grass, failing the specific 'face visible' requirement.",
+     "face": false
+    },
+    {
+     "n": 9,
+     "score": 1.0,
+     "concept": "claude-1",
+     "note": "Excellent mood and composition, but the subject is wearing headphones which contradicts the 'anonymous gamer' direction and suggests a listener rather than a player.",
+     "face": true
+    },
+    {
+     "n": 10,
+     "score": 1.0,
+     "concept": "claude-2",
+     "note": "Perfect composition and mood, but the face is partially obscured by hair and shadow, reducing emotional impact.",
+     "face": true
+    },
+    {
+     "n": 11,
+     "score": 1.0,
+     "concept": "claude-3",
+     "note": "Perfectly matches the surreal prompt with high-quality vintage illustration style, though the subject is slightly small for mobile impact.",
+     "face": true
+    },
+    {
+     "n": 12,
+     "score": 8.3,
+     "concept": "claude-4",
+     "note": "The mood and composition are perfect, but the hand is slightly distorted (fingers merge) and the face is completely obscured by the hood.",
+     "face": false
+    },
+    {
+     "n": 13,
+     "score": 1.0,
+     "concept": "claude-1",
+     "note": "Excellent composition and mood, but the headphone cable is visually disconnected from the device and the roots lack the specific 'empty rounded hollow' requested.",
+     "face": true
+    },
+    {
+     "n": 14,
+     "score": 1.0,
+     "concept": "claude-2",
+     "note": "Perfectly captures the surreal cross-section concept and vintage style, though the subject is slightly small relative to the vast earth section.",
+     "face": true
+    },
+    {
+     "n": 15,
+     "score": 8.3,
+     "concept": "claude-3",
+     "note": "The image perfectly captures the mood and composition, but the subject's face is hidden by their hair and posture, failing the 'recognizable face' requirement.",
+     "face": false
+    },
+    {
+     "n": 16,
+     "score": 8.2,
+     "concept": "claude-4",
+     "note": "Perfectly captures the surreal mood and composition, but the hand is slightly distorted and the face is completely hidden by the hood.",
+     "face": false
+    }
+   ],
+   "sheet": "assets/art/1230-0250-b2d6/r1-sheet.jpg",
+   "candidates": [
+    {
+     "file": "assets/art/1230-0250-b2d6/r1a.jpg",
+     "rank": 1,
+     "score": 8.3,
+     "match": 9,
+     "scroll_stop": 8,
+     "clean": 7,
+     "headline_room": 9,
+     "note": "The mood and composition are perfect, but the hand is slightly distorted (fingers merge) and the face is completely obscured by the hood.",
+     "brain_why": "Clearest read: small hooded figure at top, hand merging into a single root gives instant drama and metaphor for a lost brand.",
+     "concept": "claude-4",
+     "prompt": "vintage storybook watercolor and ink illustration, vertical cutaway cross-section of the ground, side view, a person in a dark hoodie lying face down on a grass line across the top, one arm reaching down and hand pressed to the ground, pale sky, the rest of the tall picture is brown dirt layers with fine twisting roots, fine pencil texture, muted earthy colors, melancholic, soft aged paper look, cinematic photograph, shallow depth of field, dramatic lighting, high detail",
+     "seed": 542864185,
+     "option": 12,
+     "source": "ai:z-image-turbo",
+     "size": "1088x1360"
+    },
+    {
+     "file": "assets/art/1230-0250-b2d6/r1b.jpg",
+     "rank": 2,
+     "score": 8.5,
+     "match": 9,
+     "scroll_stop": 8,
+     "clean": 8,
+     "headline_room": 9,
+     "note": "Perfect composition and mood, but the hand is slightly distorted and the face is completely hidden by the hood.",
+     "brain_why": "Face-down grieving pose with arm into soil reads immediately as mourning; earth fills the lower frame for headline overlay.",
+     "concept": "claude-4",
+     "prompt": "vintage storybook watercolor and ink illustration, vertical cutaway cross-section of the ground, side view, a person in a dark hoodie lying face down on a grass line across the top, one arm reaching down and hand pressed to the ground, pale sky, the rest of the tall picture is brown dirt layers with fine twisting roots, fine pencil texture, muted earthy colors, melancholic, soft aged paper look, cinematic photograph, shallow depth of field, dramatic lighting, high detail",
+     "seed": 542848347,
+     "option": 4,
+     "source": "ai:z-image-turbo",
+     "size": "1088x1360"
+    },
+    {
+     "file": "assets/art/1230-0250-b2d6/r1c.jpg",
+     "rank": 3,
+     "score": 8.2,
+     "match": 9,
+     "scroll_stop": 7,
+     "clean": 8,
+     "headline_room": 9,
+     "note": "Perfectly captures the surreal mood and composition, but the hand is slightly distorted and the face is completely hidden by the hood.",
+     "brain_why": "Similar strong composition to option 4 with a clean hand-into-earth focal point and watercolor tone.",
+     "concept": "claude-4",
+     "prompt": "vintage storybook watercolor and ink illustration, vertical cutaway cross-section of the ground, side view, a person in a dark hoodie lying face down on a grass line across the top, one arm reaching down and hand pressed to the ground, pale sky, the rest of the tall picture is brown dirt layers with fine twisting roots, fine pencil texture, muted earthy colors, melancholic, soft aged paper look, cinematic photograph, shallow depth of field, dramatic lighting, high detail",
+     "seed": 542872104,
+     "option": 16,
+     "source": "ai:z-image-turbo",
+     "size": "1088x1360"
+    }
+   ]
+  }
+ ],
+ "round": 1,
+ "status": "answered",
+ "at": "2026-12-30T03:02:13+00:00"
+}
