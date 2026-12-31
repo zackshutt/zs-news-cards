@@ -1,9 +1,59 @@
 {
- "at": "2026-12-30T23:34:32+00:00",
- "health": [
-  "velocity-latest.json: stale, 188 min old"
- ],
+ "at": "2026-12-31T00:34:58+00:00",
+ "health": [],
  "stories": [
+  {
+   "story": "Warhammer 40k community pushes back against flood of AI-generated animations.",
+   "sources": [
+    "fb",
+    "reddit"
+   ],
+   "outlets": 2,
+   "x_bar": 4.7,
+   "posts": [
+    {
+     "source": "fb",
+     "page": "IGN",
+     "url": "https://www.facebook.com/ign#img-982383579_1845358180929601_3071093077827",
+     "text_head": "It was inevitable that the AI animations",
+     "eng": 2355,
+     "prev_eng": null,
+     "new_since_last_read": true,
+     "gain": 2355,
+     "gain_4h": 2353,
+     "page_median": 273,
+     "vel_x": 8.6,
+     "hit": true,
+     "id": "a3bc689a2e",
+     "image_local": "file:///desk/fbimg/a3bc689a2e.jpg",
+     "qwen_card_worthy": true,
+     "qwen_reason": "AI in gaming sparks intense community debate.",
+     "tags": [
+      "AI",
+      "Warhammer 40k",
+      "Gaming"
+     ],
+     "story": "Warhammer 40k community pushes back against flood of AI-generated animations.",
+     "sensitive": "none",
+     "x_bar": 4.7
+    },
+    {
+     "source": "reddit",
+     "page": "r/pcgaming",
+     "id": "rd-1yx9qzp",
+     "text_head": "'Abominable Intelligence Is Heresy Brother' — the Warhammer 40,000 Community Is Pushing Back Against the Flood of AI-generated Animations",
+     "url": "https://www.reddit.com/r/pcgaming/comments/1yx9qzp/abominable_intelligence_is_heresy_brother_the/",
+     "link": "",
+     "eng": 4407,
+     "comments": 393,
+     "age_h": 11.5,
+     "gain_4h": 1535,
+     "page_median": 6,
+     "vel_x": 255.8,
+     "x_bar": 1.5
+    }
+   ]
+  },
   {
    "story": "These are 10 of the most requested features for GTA 6 that players want Rockstar to add in future updates. 👇 1. Buying houses and mansions to use as permanent safehouses across Leonida. 2. Renting hot",
    "sources": [
@@ -78,7 +128,7 @@
     "reddit"
    ],
    "outlets": 1,
-   "x_bar": 5.7,
+   "x_bar": 5.2,
    "posts": [
     {
      "source": "reddit",
@@ -87,13 +137,65 @@
      "text_head": "Peak Rockstar 💀",
      "url": "https://www.reddit.com/r/GTA6/comments/1yx9zss/peak_rockstar/",
      "link": "",
-     "eng": 13369,
-     "comments": 398,
-     "age_h": 9.4,
-     "gain_4h": 5671,
-     "page_median": 514,
-     "vel_x": 11.0,
-     "x_bar": 5.7
+     "eng": 14690,
+     "comments": 417,
+     "age_h": 11.3,
+     "gain_4h": 5207,
+     "page_median": 628,
+     "vel_x": 8.3,
+     "x_bar": 5.2
+    }
+   ]
+  },
+  {
+   "story": "Some Japanese fans want Pokemon Bank shut down early to keep rare event Pokemon away from Western players\n\nA fan-made revival of Black and White’s Dream World brought back old giveaways, including a l",
+   "sources": [
+    "x"
+   ],
+   "outlets": 1,
+   "x_bar": 4.9,
+   "posts": [
+    {
+     "source": "x",
+     "page": "@Dexerto",
+     "id": "x-2138372126432276626",
+     "text_head": "Some Japanese fans want Pokemon Bank shut down early to keep rare event Pokemon away from Western players\n\nA fan-made revival of Black and White’s Dream World brought back old giveaways, including a l",
+     "url": "https://x.com/Dexerto/status/2138372126432276626",
+     "link": "",
+     "eng": 5013,
+     "comments": 123,
+     "age_h": 4.1,
+     "gain_4h": 4921,
+     "page_median": null,
+     "vel_x": null,
+     "followers": 1458479,
+     "x_bar": 4.9
+    }
+   ]
+  },
+  {
+   "story": "Asmongold is launching an AI Game Jam with $100,000 in cash prizes and 5,000 gifted Twitch subscriptions.\n\nDevs will have 28 days to build the most fun game they can, starting January 1, 2027 and must",
+   "sources": [
+    "x"
+   ],
+   "outlets": 1,
+   "x_bar": 4.8,
+   "posts": [
+    {
+     "source": "x",
+     "page": "@Pirat_Nation",
+     "id": "x-2138408111887036440",
+     "text_head": "Asmongold is launching an AI Game Jam with $100,000 in cash prizes and 5,000 gifted Twitch subscriptions.\n\nDevs will have 28 days to build the most fun game they can, starting January 1, 2027 and must",
+     "url": "https://x.com/Pirat_Nation/status/2138408111887036440",
+     "link": "",
+     "eng": 2011,
+     "comments": 106,
+     "age_h": 1.7,
+     "gain_4h": 4755,
+     "page_median": null,
+     "vel_x": null,
+     "followers": 386845,
+     "x_bar": 4.8
     }
    ]
   },
@@ -103,7 +205,7 @@
     "reddit"
    ],
    "outlets": 1,
-   "x_bar": 5.2,
+   "x_bar": 4.6,
    "posts": [
     {
      "source": "reddit",
@@ -112,13 +214,13 @@
      "text_head": "Oh Look, ‘Smart’ TVs Found Spying On Users, Again",
      "url": "https://www.reddit.com/r/technology/comments/1yxcoaw/oh_look_smart_tvs_found_spying_on_users_again/",
      "link": "",
-     "eng": 9597,
-     "comments": 641,
-     "age_h": 7.4,
-     "gain_4h": 5155,
-     "page_median": 374,
-     "vel_x": 13.8,
-     "x_bar": 5.2
+     "eng": 10684,
+     "comments": 699,
+     "age_h": 9.3,
+     "gain_4h": 4595,
+     "page_median": 354,
+     "vel_x": 13.0,
+     "x_bar": 4.6
     }
    ]
   },
@@ -128,7 +230,7 @@
     "reddit"
    ],
    "outlets": 1,
-   "x_bar": 4.8,
+   "x_bar": 4.2,
    "posts": [
     {
      "source": "reddit",
@@ -137,38 +239,13 @@
      "text_head": "hoyl",
      "url": "https://www.reddit.com/r/GTA6/comments/1yxi3nk/hoyl/",
      "link": "",
-     "eng": 4634,
-     "comments": 197,
-     "age_h": 3.9,
-     "gain_4h": 4787,
-     "page_median": 514,
-     "vel_x": 9.3,
-     "x_bar": 4.8
-    }
-   ]
-  },
-  {
-   "story": "Vicki cosplay (GTA 6) from India",
-   "sources": [
-    "reddit"
-   ],
-   "outlets": 1,
-   "x_bar": 4.0,
-   "posts": [
-    {
-     "source": "reddit",
-     "page": "r/GTA6",
-     "id": "rd-1yx8dxu",
-     "text_head": "Vicki cosplay (GTA 6) from India",
-     "url": "https://www.reddit.com/r/GTA6/comments/1yx8dxu/vicki_cosplay_gta_6_from_india/",
-     "link": "",
-     "eng": 10930,
-     "comments": 404,
-     "age_h": 10.8,
-     "gain_4h": 4037,
-     "page_median": 514,
-     "vel_x": 7.9,
-     "x_bar": 4.0
+     "eng": 5962,
+     "comments": 246,
+     "age_h": 5.7,
+     "gain_4h": 4165,
+     "page_median": 628,
+     "vel_x": 6.6,
+     "x_bar": 4.2
     }
    ]
   },
@@ -208,12 +285,37 @@
    ]
   },
   {
+   "story": "Vicki cosplay (GTA 6) from India",
+   "sources": [
+    "reddit"
+   ],
+   "outlets": 1,
+   "x_bar": 3.7,
+   "posts": [
+    {
+     "source": "reddit",
+     "page": "r/GTA6",
+     "id": "rd-1yx8dxu",
+     "text_head": "Vicki cosplay (GTA 6) from India",
+     "url": "https://www.reddit.com/r/GTA6/comments/1yx8dxu/vicki_cosplay_gta_6_from_india/",
+     "link": "",
+     "eng": 11777,
+     "comments": 419,
+     "age_h": 12.7,
+     "gain_4h": 3714,
+     "page_median": 628,
+     "vel_x": 5.9,
+     "x_bar": 3.7
+    }
+   ]
+  },
+  {
    "story": "I feel attacked",
    "sources": [
     "reddit"
    ],
    "outlets": 1,
-   "x_bar": 3.9,
+   "x_bar": 3.5,
    "posts": [
     {
      "source": "reddit",
@@ -222,38 +324,13 @@
      "text_head": "I feel attacked",
      "url": "https://www.reddit.com/r/pcmasterrace/comments/1yxbxp6/i_feel_attacked/",
      "link": "",
-     "eng": 7770,
-     "comments": 125,
-     "age_h": 8.0,
-     "gain_4h": 3906,
-     "page_median": 176,
-     "vel_x": 22.2,
-     "x_bar": 3.9
-    }
-   ]
-  },
-  {
-   "story": "Google warned AI model, now raided by hackers, could cause 'harm at severe scale'",
-   "sources": [
-    "reddit"
-   ],
-   "outlets": 1,
-   "x_bar": 3.2,
-   "posts": [
-    {
-     "source": "reddit",
-     "page": "r/technology",
-     "id": "rd-1yx5djh",
-     "text_head": "Google warned AI model, now raided by hackers, could cause 'harm at severe scale'",
-     "url": "https://www.reddit.com/r/technology/comments/1yx5djh/google_warned_ai_model_now_raided_by_hackers/",
-     "link": "",
-     "eng": 11200,
-     "comments": 1269,
-     "age_h": 13.9,
-     "gain_4h": 3216,
-     "page_median": 374,
-     "vel_x": 8.6,
-     "x_bar": 3.2
+     "eng": 8524,
+     "comments": 136,
+     "age_h": 9.8,
+     "gain_4h": 3475,
+     "page_median": 183,
+     "vel_x": 19.0,
+     "x_bar": 3.5
     }
    ]
   },
@@ -263,7 +340,7 @@
     "reddit"
    ],
    "outlets": 1,
-   "x_bar": 2.9,
+   "x_bar": 2.8,
    "posts": [
     {
      "source": "reddit",
@@ -272,13 +349,178 @@
      "text_head": "SpaceX Engineers Caught Secretly Training Grok On Anthropic’s Claude, Report Says",
      "url": "https://www.reddit.com/r/technology/comments/1yxh6vs/spacex_engineers_caught_secretly_training_grok_on/",
      "link": "",
-     "eng": 3249,
-     "comments": 109,
-     "age_h": 4.5,
-     "gain_4h": 2910,
-     "page_median": 374,
+     "eng": 4344,
+     "comments": 128,
+     "age_h": 6.3,
+     "gain_4h": 2750,
+     "page_median": 354,
      "vel_x": 7.8,
-     "x_bar": 2.9
+     "x_bar": 2.8
+    }
+   ]
+  },
+  {
+   "story": "A former Rockstar dev says the original GTA’s publisher paid a publicist $64,000 to campaign against its own game\n\nHe says the backlash reached British Parliament and helped sell more copies https://t",
+   "sources": [
+    "x"
+   ],
+   "outlets": 1,
+   "x_bar": 2.7,
+   "posts": [
+    {
+     "source": "x",
+     "page": "@Dexerto",
+     "id": "x-2138394778249163041",
+     "text_head": "A former Rockstar dev says the original GTA’s publisher paid a publicist $64,000 to campaign against its own game\n\nHe says the backlash reached British Parliament and helped sell more copies https://t",
+     "url": "https://x.com/Dexerto/status/2138394778249163041",
+     "link": "",
+     "eng": 1731,
+     "comments": 56,
+     "age_h": 2.6,
+     "gain_4h": 2689,
+     "page_median": null,
+     "vel_x": null,
+     "followers": 1458479,
+     "x_bar": 2.7
+    }
+   ]
+  },
+  {
+   "story": "Kirby - I Don't t-shirt (by Lucia Sancho) is $24 at The Yetee (today only) https://t.co/o8b3cIoJiY #ad https://t.co/1Um9ApqgiA",
+   "sources": [
+    "x"
+   ],
+   "outlets": 1,
+   "x_bar": 2.6,
+   "posts": [
+    {
+     "source": "x",
+     "page": "@Wario64",
+     "id": "x-2138360227607056645",
+     "text_head": "Kirby - I Don't t-shirt (by Lucia Sancho) is $24 at The Yetee (today only) https://t.co/o8b3cIoJiY #ad https://t.co/1Um9ApqgiA",
+     "url": "https://x.com/Wario64/status/2138360227607056645",
+     "link": "",
+     "eng": 3207,
+     "comments": 3,
+     "age_h": 4.9,
+     "gain_4h": 2638,
+     "page_median": null,
+     "vel_x": null,
+     "followers": 1687202,
+     "x_bar": 2.6
+    }
+   ]
+  },
+  {
+   "story": "Came across some posts from Johannes Zuch Snapmatic profile\n\n\"AAA studios spend millions to simulate reality. I spend nothing to remind you it was never real\"\n\n\"Thinking about capping the game to 24FP",
+   "sources": [
+    "x"
+   ],
+   "outlets": 1,
+   "x_bar": 2.6,
+   "posts": [
+    {
+     "source": "x",
+     "page": "@NikTek",
+     "id": "x-2138400018801283441",
+     "text_head": "Came across some posts from Johannes Zuch Snapmatic profile\n\n\"AAA studios spend millions to simulate reality. I spend nothing to remind you it was never real\"\n\n\"Thinking about capping the game to 24FP",
+     "url": "https://x.com/NikTek/status/2138400018801283441",
+     "link": "",
+     "eng": 1468,
+     "comments": 13,
+     "age_h": 2.2,
+     "gain_4h": 2636,
+     "page_median": null,
+     "vel_x": null,
+     "followers": 85657,
+     "x_bar": 2.6
+    }
+   ]
+  },
+  {
+   "story": "My brother couldn't find a steam gift card at the store for his friend, so I drew him one",
+   "sources": [
+    "reddit"
+   ],
+   "outlets": 1,
+   "x_bar": 2.4,
+   "posts": [
+    {
+     "source": "reddit",
+     "page": "r/Steam",
+     "id": "rd-1yxnv88",
+     "text_head": "My brother couldn't find a steam gift card at the store for his friend, so I drew him one",
+     "url": "https://www.reddit.com/r/Steam/comments/1yxnv88/my_brother_couldnt_find_a_steam_gift_card_at_the/",
+     "link": "",
+     "eng": 999,
+     "comments": 35,
+     "age_h": 1.7,
+     "gain_4h": 2364,
+     "page_median": 1,
+     "vel_x": 2364.0,
+     "x_bar": 2.4
+    }
+   ]
+  },
+  {
+   "story": "Japanese Steam users spend significantly longer playing games before leaving reviews than English-speaking players, according to new research.\n\nA study of 29 games found that:\n\n> Japanese users played",
+   "sources": [
+    "x"
+   ],
+   "outlets": 1,
+   "x_bar": 2.3,
+   "posts": [
+    {
+     "source": "x",
+     "page": "@Pirat_Nation",
+     "id": "x-2138395706012680218",
+     "text_head": "Japanese Steam users spend significantly longer playing games before leaving reviews than English-speaking players, according to new research.\n\nA study of 29 games found that:\n\n> Japanese users played",
+     "url": "https://x.com/Pirat_Nation/status/2138395706012680218",
+     "link": "",
+     "eng": 1420,
+     "comments": 41,
+     "age_h": 2.5,
+     "gain_4h": 2260,
+     "page_median": null,
+     "vel_x": null,
+     "followers": 386845,
+     "x_bar": 2.3
+    }
+   ]
+  },
+  {
+   "story": "UK police patrolling streets (text cut off).",
+   "sources": [
+    "fb"
+   ],
+   "outlets": 1,
+   "x_bar": 2.2,
+   "posts": [
+    {
+     "source": "fb",
+     "page": "Dexerto",
+     "url": "https://www.facebook.com/Dexerto#img-980950859_1870807064119642_6066983612208",
+     "text_head": "UK police are patrolling the streets for",
+     "eng": 1317,
+     "prev_eng": 233,
+     "new_since_last_read": false,
+     "gain": 1084,
+     "gain_4h": 1083,
+     "page_median": 330,
+     "vel_x": 3.3,
+     "hit": true,
+     "id": "fa3b63e2d4",
+     "image_local": null,
+     "qwen_card_worthy": false,
+     "qwen_reason": "Incomplete text and likely crime/politics, not hardware news.",
+     "tags": [
+      "politics",
+      "crime",
+      "incomplete"
+     ],
+     "story": "UK police patrolling streets (text cut off).",
+     "sensitive": "crime",
+     "x_bar": 2.2
     }
    ]
   },
@@ -288,7 +530,7 @@
     "reddit"
    ],
    "outlets": 1,
-   "x_bar": 2.1,
+   "x_bar": 1.9,
    "posts": [
     {
      "source": "reddit",
@@ -297,13 +539,38 @@
      "text_head": "Residents sue Vantage Data Centers under federal racketeering laws over noisy onsite gas turbines — 59-page complaint alleges firm hid 40+ diesel generators and eight gas turbines",
      "url": "https://www.reddit.com/r/technology/comments/1yx9xpv/residents_sue_vantage_data_centers_under_federal/",
      "link": "",
-     "eng": 4958,
-     "comments": 165,
-     "age_h": 9.5,
-     "gain_4h": 2093,
-     "page_median": 374,
-     "vel_x": 5.6,
-     "x_bar": 2.1
+     "eng": 5272,
+     "comments": 180,
+     "age_h": 11.3,
+     "gain_4h": 1861,
+     "page_median": 354,
+     "vel_x": 5.3,
+     "x_bar": 1.9
+    }
+   ]
+  },
+  {
+   "story": "Arthas Menethil from the Warcraft/WoW franchise is one of the best modern examples of the fallen hero trope",
+   "sources": [
+    "reddit"
+   ],
+   "outlets": 1,
+   "x_bar": 1.9,
+   "posts": [
+    {
+     "source": "reddit",
+     "page": "r/gaming",
+     "id": "rd-1yxntf7",
+     "text_head": "Arthas Menethil from the Warcraft/WoW franchise is one of the best modern examples of the fallen hero trope",
+     "url": "https://www.reddit.com/r/gaming/comments/1yxntf7/arthas_menethil_from_the_warcraftwow_franchise_is/",
+     "link": "",
+     "eng": 800,
+     "comments": 189,
+     "age_h": 1.7,
+     "gain_4h": 1850,
+     "page_median": 14,
+     "vel_x": 137.0,
+     "x_bar": 1.9
     }
    ]
   },
@@ -341,52 +608,190 @@
    ]
   },
   {
-   "story": "Ah shit, here we go again...",
+   "story": "Project Zomboid dev defends Steam's 30% cut citing early infrastructure support.",
    "sources": [
-    "reddit"
+    "feed"
    ],
    "outlets": 1,
    "x_bar": 1.8,
    "posts": [
     {
-     "source": "reddit",
-     "page": "r/GTA6",
-     "id": "rd-1yx6gap",
-     "text_head": "Ah shit, here we go again...",
-     "url": "https://www.reddit.com/r/GTA6/comments/1yx6gap/ah_shit_here_we_go_again/",
-     "link": "",
-     "eng": 5815,
-     "comments": 62,
-     "age_h": 12.8,
-     "gain_4h": 1820,
-     "page_median": 514,
-     "vel_x": 3.5,
+     "source": "feed",
+     "page": "Hell Hub",
+     "url": "https://www.facebook.com/photo/?fbid=122209343138873215&set=a.122098024604873215",
+     "text_head": "Project Zomboid’s lead developer said he",
+     "eng": 1337,
+     "prev_eng": null,
+     "new_since_last_read": true,
+     "gain": 1337,
+     "gain_4h": 1819,
+     "page_median": null,
+     "vel_x": null,
+     "age_h": 2.94,
+     "author_url": "https://www.facebook.com/hellhubofficial",
+     "in_lane": true,
+     "id": "feed-d02ebd4dbe",
+     "hit": true,
+     "image_local": "file:///desk/fbimg/feed-d02ebd4dbe.jpg",
+     "qwen_card_worthy": true,
+     "qwen_reason": "Steam 30% cut debate sparks immediate developer vs. publisher arguments.",
+     "tags": [
+      "Steam",
+      "Project Zomboid",
+      "Valve",
+      "Game Dev"
+     ],
+     "story": "Project Zomboid dev defends Steam's 30% cut citing early infrastructure support.",
+     "sensitive": "none",
      "x_bar": 1.8
     }
    ]
   },
   {
-   "story": "'Abominable Intelligence Is Heresy Brother' — the Warhammer 40,000 Community Is Pushing Back Against the Flood of AI-generated Animations",
+   "story": "Modders have already enabled 512-player multiplayer servers for GTA 6.",
+   "sources": [
+    "fb"
+   ],
+   "outlets": 1,
+   "x_bar": 1.8,
+   "posts": [
+    {
+     "source": "fb",
+     "page": "Meme Extreme",
+     "url": "https://www.facebook.com/memeextremeofficial/posts/pfbid0pXhrQzoK2q7jxBUNdFFxBtwg5nAFdkBnfh29Z8gCuVysNYedBwHzWhpN5xY9MfpUl",
+     "text_head": "Servers capable of supporting up to 512",
+     "eng": 10222,
+     "prev_eng": 9330,
+     "new_since_last_read": false,
+     "gain": 892,
+     "gain_4h": 891,
+     "page_median": 205,
+     "vel_x": 4.3,
+     "hit": true,
+     "id": "c01052ea6f",
+     "image_local": "file:///desk/fbimg/c01052ea6f.jpg",
+     "qwen_card_worthy": true,
+     "qwen_reason": "Modders bypassing Rockstar's official multiplayer launch.",
+     "tags": [
+      "GTA 6",
+      "Modding",
+      "Rockstar"
+     ],
+     "story": "Modders have already enabled 512-player multiplayer servers for GTA 6.",
+     "sensitive": "none",
+     "x_bar": 1.8
+    }
+   ]
+  },
+  {
+   "story": "A NYC bar issued a four-page apology after staff received death threats for playing the new Harry Potter series\n\nThe backlash started after a customer asked a bartender to put the show on and shared a",
+   "sources": [
+    "x"
+   ],
+   "outlets": 1,
+   "x_bar": 1.5,
+   "posts": [
+    {
+     "source": "x",
+     "page": "@Dexerto",
+     "id": "x-2138364568401293474",
+     "text_head": "A NYC bar issued a four-page apology after staff received death threats for playing the new Harry Potter series\n\nThe backlash started after a customer asked a bartender to put the show on and shared a",
+     "url": "https://x.com/Dexerto/status/2138364568401293474",
+     "link": "",
+     "eng": 1768,
+     "comments": 69,
+     "age_h": 4.6,
+     "gain_4h": 1546,
+     "page_median": null,
+     "vel_x": null,
+     "followers": 1458479,
+     "x_bar": 1.5
+    }
+   ]
+  },
+  {
+   "story": "A two-story houseboat washed up beside a runway at Boston Logan Airport\n\nIt broke loose during a storm and dragged a dock and another boat along with it https://t.co/oTCyuGPxki",
+   "sources": [
+    "x"
+   ],
+   "outlets": 1,
+   "x_bar": 1.5,
+   "posts": [
+    {
+     "source": "x",
+     "page": "@Dexerto",
+     "id": "x-2138402352214212678",
+     "text_head": "A two-story houseboat washed up beside a runway at Boston Logan Airport\n\nIt broke loose during a storm and dragged a dock and another boat along with it https://t.co/oTCyuGPxki",
+     "url": "https://x.com/Dexerto/status/2138402352214212678",
+     "link": "",
+     "eng": 774,
+     "comments": 27,
+     "age_h": 2.1,
+     "gain_4h": 1493,
+     "page_median": null,
+     "vel_x": null,
+     "followers": 1458479,
+     "x_bar": 1.5
+    }
+   ]
+  },
+  {
+   "story": "GTA 6 Made Over $200 Million During Christmas Week With 65 Million Copies Sold",
    "sources": [
     "reddit"
    ],
    "outlets": 1,
-   "x_bar": 1.7,
+   "x_bar": 1.4,
    "posts": [
     {
      "source": "reddit",
-     "page": "r/pcgaming",
-     "id": "rd-1yx9qzp",
-     "text_head": "'Abominable Intelligence Is Heresy Brother' — the Warhammer 40,000 Community Is Pushing Back Against the Flood of AI-generated Animations",
-     "url": "https://www.reddit.com/r/pcgaming/comments/1yx9qzp/abominable_intelligence_is_heresy_brother_the/",
+     "page": "r/PS5",
+     "id": "rd-1yxboxm",
+     "text_head": "GTA 6 Made Over $200 Million During Christmas Week With 65 Million Copies Sold",
+     "url": "https://www.reddit.com/r/PS5/comments/1yxboxm/gta_6_made_over_200_million_during_christmas_week/",
      "link": "",
-     "eng": 4102,
-     "comments": 370,
-     "age_h": 9.6,
-     "gain_4h": 1704,
-     "page_median": 7,
-     "vel_x": 243.4,
-     "x_bar": 1.7
+     "eng": 3373,
+     "comments": 512,
+     "age_h": 10.0,
+     "gain_4h": 1351,
+     "page_median": 28,
+     "vel_x": 49.1,
+     "x_bar": 1.4
+    }
+   ]
+  },
+  {
+   "story": "GTA 6 actress Manni L. Perez reveals she drives a used car.",
+   "sources": [
+    "fb"
+   ],
+   "outlets": 1,
+   "x_bar": 1.3,
+   "posts": [
+    {
+     "source": "fb",
+     "page": "Meme Extreme",
+     "url": "https://www.facebook.com/memeextremeofficial/posts/pfbid0UQ93R3HfzTPd4t9fUGCyzY4ts31FAC2EMdPFN7TdXZpsYe2iajEQfhQNZBCmBZTYl",
+     "text_head": "Driving a second-hand car and not being",
+     "eng": 10591,
+     "prev_eng": 9945,
+     "new_since_last_read": false,
+     "gain": 646,
+     "gain_4h": 645,
+     "page_median": 205,
+     "vel_x": 3.1,
+     "hit": true,
+     "id": "9e2c7849ce",
+     "image_local": "file:///desk/fbimg/9e2c7849ce.jpg",
+     "qwen_card_worthy": false,
+     "qwen_reason": "Celebrity gossip, not PC hardware or gaming news.",
+     "tags": [
+      "GTA 6",
+      "celebrity"
+     ],
+     "story": "GTA 6 actress Manni L. Perez reveals she drives a used car.",
+     "sensitive": "gossip",
+     "x_bar": 1.3
     }
    ]
   },
@@ -396,7 +801,7 @@
     "reddit"
    ],
    "outlets": 1,
-   "x_bar": 1.6,
+   "x_bar": 1.3,
    "posts": [
     {
      "source": "reddit",
@@ -405,73 +810,39 @@
      "text_head": "Another live service shooter is shutting down (Terminull Brigade, by Pew Pew Games)",
      "url": "https://www.reddit.com/r/gaming/comments/1yxkqor/another_live_service_shooter_is_shutting_down/",
      "link": "",
-     "eng": 821,
-     "comments": 177,
-     "age_h": 2.1,
-     "gain_4h": 1562,
-     "page_median": 13,
-     "vel_x": 120.2,
-     "x_bar": 1.6
+     "eng": 1282,
+     "comments": 231,
+     "age_h": 4.0,
+     "gain_4h": 1296,
+     "page_median": 14,
+     "vel_x": 96.0,
+     "x_bar": 1.3
     }
    ]
   },
   {
-   "story": "Project Zomboid’s lead developer said he’s never had a problem with Steam taking a 30% cut of game sales because of how much Valve helped the studio early on… When Zomboid started gaining popularity, ",
+   "story": "Viral squirrel Maxine has died after being hit by a car on Christmas Day\n\n“When depression clouded my mind, you brought peace to it,” wrote Derrick Downey Jr., who spent five years caring for her http",
    "sources": [
-    "public"
+    "x"
    ],
    "outlets": 1,
-   "x_bar": 1.6,
+   "x_bar": 1.3,
    "posts": [
     {
-     "source": "public",
-     "page": "Hell Hub",
-     "id": "fp-122209344026873215",
-     "url": "https://www.facebook.com/hellhubofficial/posts/pfbid0dN68PBDmoKnDYaRfKk7QC4KrSmRtnSCUKS3UxR93KWWRczfkttawy6TtiTFNDc8Jl",
-     "text_head": "Project Zomboid’s lead developer said he’s never had a problem with Steam taking a 30% cut of game sales because of how much Valve helped the studio early on… When Zomboid started gaining popularity, ",
-     "text": "Project Zomboid’s lead developer said he’s never had a problem with Steam taking a 30% cut of game sales because of how much Valve helped the studio early on… When Zomboid started gaining popularity, the team’s server costs kept climbing, so Valve stepped in and offered to let them use Steam’s servers. The game’s lead developer, Andy Hodgetts, joked that Valve probably felt bad for them, but he’s remained grateful ever since. Despite being in Early Access since November 2013, Project Zomboid has maintained a monthly peak of at least 20,000 concurrent players since Build 41 launched in 2021. St",
-     "image": "https://scontent-phl2-1.xx.fbcdn.net/v/t39.30808-6/928221572_122209343144873215_8471179853316076826_n.jpg?stp=dst-jpg_s1080x2048_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=VrOlOp5pvnAQ7kNvwHk6Nti&_nc_oc=Adqeo9alzoJkv9wrYImu589hP0u2ZoTzQGPEE80Kl7N-KYLnS4DOb1cLwcvzzTQwdP8&_nc_zt=23&_nc_ht=scontent-phl2-1.xx&_nc_gid=_RR3a3-gfHHnPgjSRz3Twg&_nc_ss=78389&oh=00_AQbJ-tIcYBOXp6vBXoD-h5Eadx4TS-92T_QuWtVypoc83A&oe=6B3B4E74",
-     "top_comments": [
-      "When I say \"eat the rich\" this DOES NOT include Gabe"
-     ],
-     "reactions": 844,
-     "comments": 45,
-     "shares": 64,
-     "eng": 953,
-     "posted_at": "2026-12-30T21:12:50.000Z",
-     "age_h": 2.4,
-     "gain_4h": 1588,
-     "gain_1h": 529,
-     "fast": true,
-     "new_hit": true,
+     "source": "x",
+     "page": "@Dexerto",
+     "id": "x-2138379695343194303",
+     "text_head": "Viral squirrel Maxine has died after being hit by a car on Christmas Day\n\n“When depression clouded my mind, you brought peace to it,” wrote Derrick Downey Jr., who spent five years caring for her http",
+     "url": "https://x.com/Dexerto/status/2138379695343194303",
+     "link": "",
+     "eng": 1185,
+     "comments": 15,
+     "age_h": 3.6,
+     "gain_4h": 1326,
      "page_median": null,
      "vel_x": null,
-     "x_bar": 1.6
-    }
-   ]
-  },
-  {
-   "story": "Wtf was Jason watching on his phone?",
-   "sources": [
-    "reddit"
-   ],
-   "outlets": 1,
-   "x_bar": 1.5,
-   "posts": [
-    {
-     "source": "reddit",
-     "page": "r/GTA6",
-     "id": "rd-1yxdnbf",
-     "text_head": "Wtf was Jason watching on his phone?",
-     "url": "https://www.reddit.com/r/GTA6/comments/1yxdnbf/wtf_was_jason_watching_on_his_phone/",
-     "link": "",
-     "eng": 2601,
-     "comments": 73,
-     "age_h": 6.8,
-     "gain_4h": 1531,
-     "page_median": 514,
-     "vel_x": 3.0,
-     "x_bar": 1.5
+     "followers": 1458479,
+     "x_bar": 1.3
     }
    ]
   },
