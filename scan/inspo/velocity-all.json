@@ -1,40 +1,530 @@
 {
- "at": "2026-12-31T19:34:42+00:00",
- "health": [
-  "velocity-latest.json: stale, 188 min old",
-  "social-velocity.json: stale, 179 min old"
- ],
+ "at": "2026-12-31T20:34:43+00:00",
+ "health": [],
  "stories": [
   {
-   "story": "DDR5 memory prices have finally dropped for the first time in months, falling 9.8% in December. NAND prices have also declined by 20.8% over the past two months, offering the first signs of relief aft",
+   "story": "Sony Sues Trump Government To Get Its Full Tariff Refund Back",
    "sources": [
-    "public"
+    "reddit"
+   ],
+   "outlets": 2,
+   "x_bar": 2.1,
+   "posts": [
+    {
+     "source": "reddit",
+     "page": "r/PS5",
+     "id": "rd-1yy6h5m",
+     "text_head": "Sony Sues Trump Government To Get Its Full Tariff Refund Back",
+     "url": "https://www.reddit.com/r/PS5/comments/1yy6h5m/sony_sues_trump_government_to_get_its_full_tariff/",
+     "link": "",
+     "eng": 2689,
+     "comments": 51,
+     "age_h": 5.2,
+     "gain_4h": 2068,
+     "page_median": 58,
+     "vel_x": 35.7,
+     "x_bar": 2.1
+    },
+    {
+     "source": "reddit",
+     "page": "r/technology",
+     "id": "rd-1yya1cb",
+     "text_head": "Sony Sues U.S. Government to Get Full Tariff Refund Back",
+     "url": "https://www.reddit.com/r/technology/comments/1yya1cb/sony_sues_us_government_to_get_full_tariff_refund/",
+     "link": "",
+     "eng": 1240,
+     "comments": 130,
+     "age_h": 2.6,
+     "gain_4h": 1898,
+     "page_median": 496,
+     "vel_x": 3.8,
+     "x_bar": 1.9
+    }
+   ]
+  },
+  {
+   "story": "4chan has now banned real pornography site-wide",
+   "sources": [
+    "reddit"
+   ],
+   "outlets": 1,
+   "x_bar": 16.0,
+   "posts": [
+    {
+     "source": "reddit",
+     "page": "r/technology",
+     "id": "rd-1yy7wfa",
+     "text_head": "4chan has now banned real pornography site-wide",
+     "url": "https://www.reddit.com/r/technology/comments/1yy7wfa/4chan_has_now_banned_real_pornography_sitewide/",
+     "link": "",
+     "eng": 16742,
+     "comments": 3378,
+     "age_h": 4.2,
+     "gain_4h": 16044,
+     "page_median": 496,
+     "vel_x": 32.3,
+     "x_bar": 16.0
+    }
+   ]
+  },
+  {
+   "story": "In 2016 Ubisoft devs were faced with the challenge of adding grenades to their prehistoric Far Cry (Primal) and chose to give the player a throwable bag of bees.",
+   "sources": [
+    "reddit"
+   ],
+   "outlets": 1,
+   "x_bar": 14.8,
+   "posts": [
+    {
+     "source": "reddit",
+     "page": "r/gaming",
+     "id": "rd-1yy8ojf",
+     "text_head": "In 2016 Ubisoft devs were faced with the challenge of adding grenades to their prehistoric Far Cry (Primal) and chose to give the player a throwable bag of bees.",
+     "url": "https://www.reddit.com/r/gaming/comments/1yy8ojf/in_2016_ubisoft_devs_were_faced_with_the/",
+     "link": "",
+     "eng": 13311,
+     "comments": 509,
+     "age_h": 3.6,
+     "gain_4h": 14799,
+     "page_median": 21,
+     "vel_x": 704.7,
+     "x_bar": 14.8
+    }
+   ]
+  },
+  {
+   "story": "DDR5 memory prices have dropped as of Dec 31, 2026.",
+   "sources": [
+    "fb"
+   ],
+   "outlets": 1,
+   "x_bar": 5.3,
+   "posts": [
+    {
+     "source": "fb",
+     "page": "Wccftech",
+     "url": "https://www.facebook.com/wccftech#img-981467374_1148727631500082_5964392674754",
+     "text_head": "DDR5 memory prices have finally dropped",
+     "eng": 3375,
+     "prev_eng": 719,
+     "new_since_last_read": false,
+     "gain": 2656,
+     "gain_4h": 2655,
+     "page_median": 860,
+     "vel_x": 3.1,
+     "hit": true,
+     "id": "f157cfc2e8",
+     "image_local": null,
+     "qwen_card_worthy": true,
+     "qwen_reason": "DDR5 price drop is major hardware news.",
+     "tags": [
+      "DDR5",
+      "PC Hardware",
+      "Prices"
+     ],
+     "story": "DDR5 memory prices have dropped as of Dec 31, 2026.",
+     "sensitive": "none",
+     "x_bar": 5.3
+    }
+   ]
+  },
+  {
+   "story": "'This is my last PlayStation': Sony’s new policy lets it train AI with your personal info — and gamers are furious",
+   "sources": [
+    "reddit"
+   ],
+   "outlets": 1,
+   "x_bar": 5.1,
+   "posts": [
+    {
+     "source": "reddit",
+     "page": "r/technology",
+     "id": "rd-1yy42tf",
+     "text_head": "'This is my last PlayStation': Sony’s new policy lets it train AI with your personal info — and gamers are furious",
+     "url": "https://www.reddit.com/r/technology/comments/1yy42tf/this_is_my_last_playstation_sonys_new_policy_lets/",
+     "link": "",
+     "eng": 8975,
+     "comments": 990,
+     "age_h": 7.1,
+     "gain_4h": 5077,
+     "page_median": 496,
+     "vel_x": 10.2,
+     "x_bar": 5.1
+    }
+   ]
+  },
+  {
+   "story": "Japanese idol group BIG ANGEL goes viral for their backstory.",
+   "sources": [
+    "fb"
+   ],
+   "outlets": 1,
+   "x_bar": 4.9,
+   "posts": [
+    {
+     "source": "fb",
+     "page": "Dexerto",
+     "url": "https://www.facebook.com/Dexerto#img-990459804_1733421878192873_7581282751351",
+     "text_head": "Japanese idol group BIG ANGEL has gone v",
+     "eng": 3597,
+     "prev_eng": 1165,
+     "new_since_last_read": false,
+     "gain": 2432,
+     "gain_4h": 2431,
+     "page_median": 275,
+     "vel_x": 8.8,
+     "hit": true,
+     "id": "8a4eeab35f",
+     "image_local": "file:///desk/fbimg/8a4eeab35f.jpg",
+     "qwen_card_worthy": false,
+     "qwen_reason": "Celebrity news, not PC hardware or gaming.",
+     "tags": [
+      "idol group",
+      "viral"
+     ],
+     "story": "Japanese idol group BIG ANGEL goes viral for their backstory.",
+     "sensitive": "none",
+     "x_bar": 4.9
+    }
+   ]
+  },
+  {
+   "story": "Is there anything the Duke 1922 can't do?",
+   "sources": [
+    "reddit"
+   ],
+   "outlets": 1,
+   "x_bar": 4.9,
+   "posts": [
+    {
+     "source": "reddit",
+     "page": "r/GTA6",
+     "id": "rd-1yy9zgu",
+     "text_head": "Is there anything the Duke 1922 can't do?",
+     "url": "https://www.reddit.com/r/GTA6/comments/1yy9zgu/is_there_anything_the_duke_1922_cant_do/",
+     "link": "",
+     "eng": 3243,
+     "comments": 706,
+     "age_h": 2.7,
+     "gain_4h": 4889,
+     "page_median": 404,
+     "vel_x": 12.1,
+     "x_bar": 4.9
+    }
+   ]
+  },
+  {
+   "story": "Arcades in Japan are now letting players win groceries from claw machines, with some saying it’s cheaper than supermarkets\n\nOne player won enough vegetables to make an entire curry and some machines e",
+   "sources": [
+    "x"
+   ],
+   "outlets": 1,
+   "x_bar": 3.8,
+   "posts": [
+    {
+     "source": "x",
+     "page": "@Dexerto",
+     "id": "x-2138712074674909604",
+     "text_head": "Arcades in Japan are now letting players win groceries from claw machines, with some saying it’s cheaper than supermarkets\n\nOne player won enough vegetables to make an entire curry and some machines e",
+     "url": "https://x.com/Dexerto/status/2138712074674909604",
+     "link": "",
+     "eng": 1477,
+     "comments": 41,
+     "age_h": 1.6,
+     "gain_4h": 3798,
+     "page_median": null,
+     "vel_x": null,
+     "followers": 1458437,
+     "x_bar": 3.8
+    }
+   ]
+  },
+  {
+   "story": "How Unsanitary...",
+   "sources": [
+    "reddit"
+   ],
+   "outlets": 1,
+   "x_bar": 3.3,
+   "posts": [
+    {
+     "source": "reddit",
+     "page": "r/GTA6",
+     "id": "rd-1yy3p2l",
+     "text_head": "How Unsanitary...",
+     "url": "https://www.reddit.com/r/GTA6/comments/1yy3p2l/how_unsanitary/",
+     "link": "",
+     "eng": 6166,
+     "comments": 327,
+     "age_h": 7.4,
+     "gain_4h": 3332,
+     "page_median": 404,
+     "vel_x": 8.2,
+     "x_bar": 3.3
+    }
+   ]
+  },
+  {
+   "story": "GTA 6 ends 2026 with an estimated 65.4 million copies and almost $6 billion in revenue",
+   "sources": [
+    "reddit"
+   ],
+   "outlets": 1,
+   "x_bar": 2.8,
+   "posts": [
+    {
+     "source": "reddit",
+     "page": "r/technology",
+     "id": "rd-1yxycgv",
+     "text_head": "GTA 6 ends 2026 with an estimated 65.4 million copies and almost $6 billion in revenue",
+     "url": "https://www.reddit.com/r/technology/comments/1yxycgv/gta_6_ends_2026_with_an_estimated_654_million/",
+     "link": "",
+     "eng": 9159,
+     "comments": 1127,
+     "age_h": 12.9,
+     "gain_4h": 2839,
+     "page_median": 496,
+     "vel_x": 5.7,
+     "x_bar": 2.8
+    }
+   ]
+  },
+  {
+   "story": "GTA 6 Chapter 3 has a secret death cutscene most players completely missed\n\nIf you kill Gil Reynolds during the Safe Word mission, Nicole talks to his wife on the phone instead and tells her to “enjoy",
+   "sources": [
+    "x"
+   ],
+   "outlets": 1,
+   "x_bar": 2.6,
+   "posts": [
+    {
+     "source": "x",
+     "page": "@Dexerto",
+     "id": "x-2138727029985906821",
+     "text_head": "GTA 6 Chapter 3 has a secret death cutscene most players completely missed\n\nIf you kill Gil Reynolds during the Safe Word mission, Nicole talks to his wife on the phone instead and tells her to “enjoy",
+     "url": "https://x.com/Dexerto/status/2138727029985906821",
+     "link": "",
+     "eng": 654,
+     "comments": 8,
+     "age_h": 1,
+     "gain_4h": 2616,
+     "page_median": null,
+     "vel_x": null,
+     "followers": 1458437,
+     "x_bar": 2.6
+    }
+   ]
+  },
+  {
+   "story": "Apparently you don’t need a debit card in GTA 6 😂",
+   "sources": [
+    "reddit"
+   ],
+   "outlets": 1,
+   "x_bar": 1.9,
+   "posts": [
+    {
+     "source": "reddit",
+     "page": "r/GTA6",
+     "id": "rd-1yy35rw",
+     "text_head": "Apparently you don’t need a debit card in GTA 6 😂",
+     "url": "https://www.reddit.com/r/GTA6/comments/1yy35rw/apparently_you_dont_need_a_debit_card_in_gta_6/",
+     "link": "",
+     "eng": 3786,
+     "comments": 336,
+     "age_h": 7.9,
+     "gain_4h": 1922,
+     "page_median": 404,
+     "vel_x": 4.8,
+     "x_bar": 1.9
+    }
+   ]
+  },
+  {
+   "story": "Firefox gained 8 million users from the EU’s browser choice rules",
+   "sources": [
+    "reddit"
+   ],
+   "outlets": 1,
+   "x_bar": 1.9,
+   "posts": [
+    {
+     "source": "reddit",
+     "page": "r/technology",
+     "id": "rd-1yxxv8q",
+     "text_head": "Firefox gained 8 million users from the EU’s browser choice rules",
+     "url": "https://www.reddit.com/r/technology/comments/1yxxv8q/firefox_gained_8_million_users_from_the_eus/",
+     "link": "",
+     "eng": 6427,
+     "comments": 199,
+     "age_h": 13.4,
+     "gain_4h": 1921,
+     "page_median": 496,
+     "vel_x": 3.9,
+     "x_bar": 1.9
+    }
+   ]
+  },
+  {
+   "story": "ChatGPT Desktop is reportedly sending users' private code to OpenAI, even when they have turned off both data collection for AI training and analytics.\n\nAccording to an investigation by Mooth, the app",
+   "sources": [
+    "x"
+   ],
+   "outlets": 1,
+   "x_bar": 1.9,
+   "posts": [
+    {
+     "source": "x",
+     "page": "@Pirat_Nation",
+     "id": "x-2138711798455181795",
+     "text_head": "ChatGPT Desktop is reportedly sending users' private code to OpenAI, even when they have turned off both data collection for AI training and analytics.\n\nAccording to an investigation by Mooth, the app",
+     "url": "https://x.com/Pirat_Nation/status/2138711798455181795",
+     "link": "",
+     "eng": 742,
+     "comments": 34,
+     "age_h": 1.6,
+     "gain_4h": 1886,
+     "page_median": null,
+     "vel_x": null,
+     "followers": 387162,
+     "x_bar": 1.9
+    }
+   ]
+  },
+  {
+   "story": "Why has the US banned Chinese cars?",
+   "sources": [
+    "reddit"
    ],
    "outlets": 1,
    "x_bar": 1.8,
    "posts": [
     {
-     "source": "public",
-     "page": "Wccftech",
-     "id": "fp-1780234350770149",
-     "url": "https://www.facebook.com/wccftech/posts/pfbid02hf639GkrtbENw6Wv7FkcWVBcX44Y6kJrPaEbbwHRTW74gqCL7KztSobqWDthpiD3l",
-     "text_head": "DDR5 memory prices have finally dropped for the first time in months, falling 9.8% in December. NAND prices have also declined by 20.8% over the past two months, offering the first signs of relief aft",
-     "text": "DDR5 memory prices have finally dropped for the first time in months, falling 9.8% in December. NAND prices have also declined by 20.8% over the past two months, offering the first signs of relief after nearly two years of consecutive price increases.",
-     "image": "https://scontent-lga3-3.xx.fbcdn.net/v/t39.30808-6/990460478_1780234200770164_3682534065991682357_n.jpg?_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=zRjNf4q7GoAQ7kNvwEFhL__&_nc_oc=Adpep1bEC5wywDX5EtkpTfdzoTc54mr3fdfVzyRkb2dsZEobffBAI5pF3j9r0GDc4_0&_nc_zt=23&_nc_ht=scontent-lga3-3.xx&_nc_gid=8YBxiilRBDCKwwIp5a3WeA&_nc_ss=78389&oh=00_AQbXsGczG89OX_EyHNqX9eoDA-EsYFU6VpSO9stkm1qcIg&oe=6B3C77C7",
-     "top_comments": [],
-     "reactions": 2523,
-     "comments": 383,
-     "shares": 144,
-     "eng": 3050,
-     "posted_at": "2026-12-31T12:56:28.000Z",
-     "age_h": 6.6,
-     "gain_4h": 1848,
-     "gain_1h": 633,
-     "fast": true,
-     "new_hit": false,
+     "source": "reddit",
+     "page": "r/technology",
+     "id": "rd-1yy73qw",
+     "text_head": "Why has the US banned Chinese cars?",
+     "url": "https://www.reddit.com/r/technology/comments/1yy73qw/why_has_the_us_banned_chinese_cars/",
+     "link": "",
+     "eng": 2132,
+     "comments": 1976,
+     "age_h": 4.7,
+     "gain_4h": 1801,
+     "page_median": 496,
+     "vel_x": 3.6,
+     "x_bar": 1.8
+    }
+   ]
+  },
+  {
+   "story": "BF refuses to replace mouse",
+   "sources": [
+    "reddit"
+   ],
+   "outlets": 1,
+   "x_bar": 1.8,
+   "posts": [
+    {
+     "source": "reddit",
+     "page": "r/pcmasterrace",
+     "id": "rd-1yy2jjf",
+     "text_head": "BF refuses to replace mouse",
+     "url": "https://www.reddit.com/r/pcmasterrace/comments/1yy2jjf/bf_refuses_to_replace_mouse/",
+     "link": "",
+     "eng": 3751,
+     "comments": 3189,
+     "age_h": 8.5,
+     "gain_4h": 1769,
+     "page_median": 152,
+     "vel_x": 11.6,
+     "x_bar": 1.8
+    }
+   ]
+  },
+  {
+   "story": "SSD prices could drop in early 2027, while RAM price increases are expected to slow down abccording to TrendForce:\n\n> SSD prices could fall by 3% to 8% in Q1 2027.\n> RAM prices could still increase by",
+   "sources": [
+    "x"
+   ],
+   "outlets": 1,
+   "x_bar": 1.8,
+   "posts": [
+    {
+     "source": "x",
+     "page": "@Pirat_Nation",
+     "id": "x-2138727642937369033",
+     "text_head": "SSD prices could drop in early 2027, while RAM price increases are expected to slow down abccording to TrendForce:\n\n> SSD prices could fall by 3% to 8% in Q1 2027.\n> RAM prices could still increase by",
+     "url": "https://x.com/Pirat_Nation/status/2138727642937369033",
+     "link": "",
+     "eng": 456,
+     "comments": 13,
+     "age_h": 1,
+     "gain_4h": 1824,
      "page_median": null,
      "vel_x": null,
+     "followers": 387162,
      "x_bar": 1.8
+    }
+   ]
+  },
+  {
+   "story": "Sony is suing the Trump administration to recover all the money it paid in illegal import tariffs. The company wants a full refund, including interest, after the US Supreme Court struck down Trump's t",
+   "sources": [
+    "x"
+   ],
+   "outlets": 1,
+   "x_bar": 1.8,
+   "posts": [
+    {
+     "source": "x",
+     "page": "@Pirat_Nation",
+     "id": "x-2138674040982159641",
+     "text_head": "Sony is suing the Trump administration to recover all the money it paid in illegal import tariffs. The company wants a full refund, including interest, after the US Supreme Court struck down Trump's t",
+     "url": "https://x.com/Pirat_Nation/status/2138674040982159641",
+     "link": "",
+     "eng": 1791,
+     "comments": 255,
+     "age_h": 4.1,
+     "gain_4h": 1758,
+     "page_median": null,
+     "vel_x": null,
+     "followers": 387162,
+     "x_bar": 1.8
+    }
+   ]
+  },
+  {
+   "story": "Michael Jai White calls video games wasted time for adults.",
+   "sources": [
+    "feed"
+   ],
+   "outlets": 1,
+   "x_bar": 1.5,
+   "posts": [
+    {
+     "source": "feed",
+     "page": "Gamer Things",
+     "url": "https://www.facebook.com/verybestgamers/posts/pfbid0etSWWNSYgxr7R4GVV9JgDE72dBwzpFELoxLFFFBJTVr3SuqbRQ2hn9x9JP8xTxiwl",
+     "text_head": "Michael Jai White, who stars in GTA 6, d",
+     "eng": 50740,
+     "prev_eng": 49254,
+     "new_since_last_read": false,
+     "gain": 1486,
+     "gain_4h": 1485,
+     "page_median": 323,
+     "vel_x": 4.6,
+     "hit": true,
+     "id": "93e6cb3488",
+     "image_local": "file:///desk/fbimg/93e6cb3488.jpg",
+     "qwen_card_worthy": false,
+     "qwen_reason": "Celebrity opinion, not hardware, pricing, or tech news.",
+     "tags": [
+      "celebrity",
+      "gaming"
+     ],
+     "story": "Michael Jai White calls video games wasted time for adults.",
+     "sensitive": "none",
+     "x_bar": 1.5
     }
    ]
   },
@@ -74,6 +564,95 @@
    ]
   },
   {
+   "story": "Moore Threads MTT S180 scores near RTX 5060 in 3DMark despite RTX 5080 claims.",
+   "sources": [
+    "fb"
+   ],
+   "outlets": 1,
+   "x_bar": 1.4,
+   "posts": [
+    {
+     "source": "fb",
+     "page": "UFD Tech",
+     "url": "https://www.facebook.com/UFDTech/posts/pfbid0rmfZPQaDdWWTLcMaaNnjfUSqte1jeKeXLa9RUSEwZX9KLKFDMZsEsmamcdptQwYVl",
+     "text_head": "Moore Threads says the S180 has RTX 5080",
+     "eng": 745,
+     "prev_eng": 26,
+     "new_since_last_read": false,
+     "gain": 719,
+     "gain_4h": 719,
+     "page_median": 8,
+     "vel_x": 89.8,
+     "hit": true,
+     "id": "8d7d4c740e",
+     "image_local": "file:///desk/fbimg/8d7d4c740e.jpg",
+     "qwen_card_worthy": true,
+     "qwen_reason": "Moore Threads vs Nvidia benchmark war sparks debate.",
+     "tags": [
+      "Moore Threads",
+      "Nvidia",
+      "GPU Benchmark",
+      "MTT S180"
+     ],
+     "story": "Moore Threads MTT S180 scores near RTX 5060 in 3DMark despite RTX 5080 claims.",
+     "sensitive": "none",
+     "x_bar": 1.4
+    }
+   ]
+  },
+  {
+   "story": "Payday 3 is free on Epic Games Store https://t.co/G9XPeomCji \n\nMark of the Deep is free on mobile:\niOS https://t.co/NfNGqhiyQN \nAndroid https://t.co/idrGQ0Q8RP https://t.co/YfW2fxqlWa",
+   "sources": [
+    "x"
+   ],
+   "outlets": 1,
+   "x_bar": 1.4,
+   "posts": [
+    {
+     "source": "x",
+     "page": "@Wario64",
+     "id": "x-2138668467096023168",
+     "text_head": "Payday 3 is free on Epic Games Store https://t.co/G9XPeomCji \n\nMark of the Deep is free on mobile:\niOS https://t.co/NfNGqhiyQN \nAndroid https://t.co/idrGQ0Q8RP https://t.co/YfW2fxqlWa",
+     "url": "https://x.com/Wario64/status/2138668467096023168",
+     "link": "",
+     "eng": 1583,
+     "comments": 36,
+     "age_h": 4.4,
+     "gain_4h": 1425,
+     "page_median": null,
+     "vel_x": null,
+     "followers": 1687074,
+     "x_bar": 1.4
+    }
+   ]
+  },
+  {
+   "story": "AI has discovered a glitch in the original Super Mario Bros that beats the game in less than 1 minute\n\nMikola Lysenko triggered the ending in just 56.8 seconds, sparking debate over AI’s role in speed",
+   "sources": [
+    "x"
+   ],
+   "outlets": 1,
+   "x_bar": 1.4,
+   "posts": [
+    {
+     "source": "x",
+     "page": "@Dexerto",
+     "id": "x-2138696985783808150",
+     "text_head": "AI has discovered a glitch in the original Super Mario Bros that beats the game in less than 1 minute\n\nMikola Lysenko triggered the ending in just 56.8 seconds, sparking debate over AI’s role in speed",
+     "url": "https://x.com/Dexerto/status/2138696985783808150",
+     "link": "",
+     "eng": 876,
+     "comments": 88,
+     "age_h": 2.6,
+     "gain_4h": 1371,
+     "page_median": null,
+     "vel_x": null,
+     "followers": 1458437,
+     "x_bar": 1.4
+    }
+   ]
+  },
+  {
    "story": "From Avengers: Secret Wars and Man of Tomorrow to The Mummy: Book of the Dead and Shrek 5, here are the 43 biggest upcoming movies to watch in 2027! Link in the comments for more.",
    "sources": [
     "public"
@@ -103,6 +682,66 @@
      "page_median": null,
      "vel_x": null,
      "x_bar": 1.3
+    }
+   ]
+  },
+  {
+   "story": "GTA 6 fans hoping for something from Rockstar.",
+   "sources": [
+    "feed"
+   ],
+   "outlets": 1,
+   "x_bar": 1.2,
+   "posts": [
+    {
+     "source": "feed",
+     "page": "Gamer Things",
+     "url": "https://www.facebook.com/verybestgamers/posts/pfbid0vj7fDydcJ6Sn1cPg5shtCY4r5kCApXJs7RovvByFxP3HrVqbknZ2B3j4eR9FLAu9l",
+     "text_head": "GTA 6 fans are hoping Rockstar gives pla",
+     "eng": 1207,
+     "prev_eng": 16,
+     "new_since_last_read": false,
+     "gain": 1191,
+     "gain_4h": 1191,
+     "page_median": 323,
+     "vel_x": 3.7,
+     "hit": true,
+     "id": "0c8aa46724",
+     "image_local": null,
+     "qwen_card_worthy": false,
+     "qwen_reason": "Incomplete text and lacks specific news event.",
+     "tags": [
+      "gaming"
+     ],
+     "story": "GTA 6 fans hoping for something from Rockstar.",
+     "sensitive": "none",
+     "x_bar": 1.2
+    }
+   ]
+  },
+  {
+   "story": "Asmongold is offering over $100,000 in prizes to anyone who can make a better game than Concord in 28 days\n\nThe winners will be decided by public vote, with a separate category for content creators to",
+   "sources": [
+    "x"
+   ],
+   "outlets": 1,
+   "x_bar": 1.1,
+   "posts": [
+    {
+     "source": "x",
+     "page": "@Dexerto",
+     "id": "x-2138681803690889608",
+     "text_head": "Asmongold is offering over $100,000 in prizes to anyone who can make a better game than Concord in 28 days\n\nThe winners will be decided by public vote, with a separate category for content creators to",
+     "url": "https://x.com/Dexerto/status/2138681803690889608",
+     "link": "",
+     "eng": 1005,
+     "comments": 75,
+     "age_h": 3.6,
+     "gain_4h": 1129,
+     "page_median": null,
+     "vel_x": null,
+     "followers": 1458437,
+     "x_bar": 1.1
     }
    ]
   },
