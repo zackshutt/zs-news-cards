@@ -1,15 +1,17 @@
 {
- "at": "2026-12-31T21:34:55+00:00",
- "health": [],
+ "at": "2026-12-31T22:35:34+00:00",
+ "health": [
+  "velocity-latest.json: stale, 129 min old",
+  "social-velocity.json: stale, 121 min old"
+ ],
  "stories": [
   {
    "story": "Sony is suing the Trump Administration for its full tariff refund, but there's still no sign that PlayStation will pass the money back to customers. Link in the comments for more.",
    "sources": [
-    "public",
-    "reddit"
+    "public"
    ],
-   "outlets": 3,
-   "x_bar": 2.9,
+   "outlets": 1,
+   "x_bar": 3.4,
    "posts": [
     {
      "source": "public",
@@ -18,324 +20,21 @@
      "url": "https://www.facebook.com/ign/posts/pfbid0SiBKuia2vWbh2UdsD6xCac6dwJVYTiZwGpQ5EAjkYNC3Xdvbn6qgWy3jhCZaV6pEl",
      "text_head": "Sony is suing the Trump Administration for its full tariff refund, but there's still no sign that PlayStation will pass the money back to customers. Link in the comments for more.",
      "text": "Sony is suing the Trump Administration for its full tariff refund, but there's still no sign that PlayStation will pass the money back to customers. Link in the comments for more.",
-     "image": "https://scontent-lga3-2.xx.fbcdn.net/v/t39.30808-6/990499311_1773024077812723_2148430350880899564_n.jpg?stp=dst-jpg_s1080x2048_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=1klUwG6q-tQQ7kNvwGFhXQy&_nc_oc=AdpEpmJ7LPWShrnG8WNhu4x5sOBcabmSILwZ-2YwQLhUwOe77m3I97MxpKGDAjXUubI&_nc_zt=23&_nc_ht=scontent-lga3-2.xx&_nc_gid=X4u2iN9--ep6uR7zOkTW9w&_nc_ss=78389&oh=00_AQZ8pfpVL3kxpX6ZOXeOXzq7FtnVH4wOC8fk9MlV88p6Bw&oe=6B3CA885",
+     "image": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.30808-6/990499311_1773024077812723_2148430350880899564_n.jpg?stp=dst-jpg_s1080x2048_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=1klUwG6q-tQQ7kNvwEe-fNs&_nc_oc=Adpmy2TjiJfrHo2fWuqo0qNBr5CcOdreB92_-fOYeOgslzgrhkh9GRJvILiPy9NJqgs&_nc_zt=23&_nc_ht=scontent-ord5-1.xx&_nc_gid=4ui_mG-B775MVm5uHme_Xw&_nc_ss=70389&oh=00_AQbojMh42W_hhnwat8oWZJ2ZlHr9xK03CZbDQunOfS9w9A&oe=6B3CA885",
      "top_comments": [],
-     "reactions": 437,
-     "comments": 214,
-     "shares": 62,
-     "eng": 713,
+     "reactions": 870,
+     "comments": 394,
+     "shares": 107,
+     "eng": 1371,
      "posted_at": "2026-12-31T21:00:24.000Z",
-     "age_h": 0.6,
-     "gain_4h": 2852,
-     "gain_1h": null,
-     "fast": false,
-     "new_hit": true,
-     "page_median": null,
-     "vel_x": null,
-     "x_bar": 2.9
-    },
-    {
-     "source": "reddit",
-     "page": "r/PS5",
-     "id": "rd-1yy6h5m",
-     "text_head": "Sony Sues Trump Government To Get Its Full Tariff Refund Back",
-     "url": "https://www.reddit.com/r/PS5/comments/1yy6h5m/sony_sues_trump_government_to_get_its_full_tariff/",
-     "link": "",
-     "eng": 2689,
-     "comments": 51,
-     "age_h": 5.2,
-     "gain_4h": 2068,
-     "page_median": 58,
-     "vel_x": 35.7,
-     "x_bar": 2.1
-    },
-    {
-     "source": "reddit",
-     "page": "r/technology",
-     "id": "rd-1yya1cb",
-     "text_head": "Sony Sues U.S. Government to Get Full Tariff Refund Back",
-     "url": "https://www.reddit.com/r/technology/comments/1yya1cb/sony_sues_us_government_to_get_full_tariff_refund/",
-     "link": "",
-     "eng": 1240,
-     "comments": 130,
-     "age_h": 2.6,
-     "gain_4h": 1898,
-     "page_median": 496,
-     "vel_x": 3.8,
-     "x_bar": 1.9
-    }
-   ]
-  },
-  {
-   "story": "4chan has now banned real pornography site-wide",
-   "sources": [
-    "reddit"
-   ],
-   "outlets": 1,
-   "x_bar": 16.0,
-   "posts": [
-    {
-     "source": "reddit",
-     "page": "r/technology",
-     "id": "rd-1yy7wfa",
-     "text_head": "4chan has now banned real pornography site-wide",
-     "url": "https://www.reddit.com/r/technology/comments/1yy7wfa/4chan_has_now_banned_real_pornography_sitewide/",
-     "link": "",
-     "eng": 16742,
-     "comments": 3378,
-     "age_h": 4.2,
-     "gain_4h": 16044,
-     "page_median": 496,
-     "vel_x": 32.3,
-     "x_bar": 16.0
-    }
-   ]
-  },
-  {
-   "story": "In 2016 Ubisoft devs were faced with the challenge of adding grenades to their prehistoric Far Cry (Primal) and chose to give the player a throwable bag of bees.",
-   "sources": [
-    "reddit"
-   ],
-   "outlets": 1,
-   "x_bar": 14.8,
-   "posts": [
-    {
-     "source": "reddit",
-     "page": "r/gaming",
-     "id": "rd-1yy8ojf",
-     "text_head": "In 2016 Ubisoft devs were faced with the challenge of adding grenades to their prehistoric Far Cry (Primal) and chose to give the player a throwable bag of bees.",
-     "url": "https://www.reddit.com/r/gaming/comments/1yy8ojf/in_2016_ubisoft_devs_were_faced_with_the/",
-     "link": "",
-     "eng": 13311,
-     "comments": 509,
-     "age_h": 3.6,
-     "gain_4h": 14799,
-     "page_median": 21,
-     "vel_x": 704.7,
-     "x_bar": 14.8
-    }
-   ]
-  },
-  {
-   "story": "DDR5 memory prices have dropped as of Dec 31, 2026.",
-   "sources": [
-    "fb"
-   ],
-   "outlets": 1,
-   "x_bar": 5.3,
-   "posts": [
-    {
-     "source": "fb",
-     "page": "Wccftech",
-     "url": "https://www.facebook.com/wccftech#img-981467374_1148727631500082_5964392674754",
-     "text_head": "DDR5 memory prices have finally dropped",
-     "eng": 3375,
-     "prev_eng": 719,
-     "new_since_last_read": false,
-     "gain": 2656,
-     "gain_4h": 2655,
-     "page_median": 860,
-     "vel_x": 3.1,
-     "hit": true,
-     "id": "f157cfc2e8",
-     "image_local": null,
-     "qwen_card_worthy": true,
-     "qwen_reason": "DDR5 price drop is major hardware news.",
-     "tags": [
-      "DDR5",
-      "PC Hardware",
-      "Prices"
-     ],
-     "story": "DDR5 memory prices have dropped as of Dec 31, 2026.",
-     "sensitive": "none",
-     "x_bar": 5.3
-    }
-   ]
-  },
-  {
-   "story": "'This is my last PlayStation': Sony’s new policy lets it train AI with your personal info — and gamers are furious",
-   "sources": [
-    "reddit"
-   ],
-   "outlets": 1,
-   "x_bar": 5.1,
-   "posts": [
-    {
-     "source": "reddit",
-     "page": "r/technology",
-     "id": "rd-1yy42tf",
-     "text_head": "'This is my last PlayStation': Sony’s new policy lets it train AI with your personal info — and gamers are furious",
-     "url": "https://www.reddit.com/r/technology/comments/1yy42tf/this_is_my_last_playstation_sonys_new_policy_lets/",
-     "link": "",
-     "eng": 8975,
-     "comments": 990,
-     "age_h": 7.1,
-     "gain_4h": 5077,
-     "page_median": 496,
-     "vel_x": 10.2,
-     "x_bar": 5.1
-    }
-   ]
-  },
-  {
-   "story": "Japanese idol group BIG ANGEL goes viral for their backstory.",
-   "sources": [
-    "fb"
-   ],
-   "outlets": 1,
-   "x_bar": 4.9,
-   "posts": [
-    {
-     "source": "fb",
-     "page": "Dexerto",
-     "url": "https://www.facebook.com/Dexerto#img-990459804_1733421878192873_7581282751351",
-     "text_head": "Japanese idol group BIG ANGEL has gone v",
-     "eng": 3597,
-     "prev_eng": 1165,
-     "new_since_last_read": false,
-     "gain": 2432,
-     "gain_4h": 2431,
-     "page_median": 275,
-     "vel_x": 8.8,
-     "hit": true,
-     "id": "8a4eeab35f",
-     "image_local": "file:///desk/fbimg/8a4eeab35f.jpg",
-     "qwen_card_worthy": false,
-     "qwen_reason": "Celebrity news, not PC hardware or gaming.",
-     "tags": [
-      "idol group",
-      "viral"
-     ],
-     "story": "Japanese idol group BIG ANGEL goes viral for their backstory.",
-     "sensitive": "none",
-     "x_bar": 4.9
-    }
-   ]
-  },
-  {
-   "story": "Is there anything the Duke 1922 can't do?",
-   "sources": [
-    "reddit"
-   ],
-   "outlets": 1,
-   "x_bar": 4.9,
-   "posts": [
-    {
-     "source": "reddit",
-     "page": "r/GTA6",
-     "id": "rd-1yy9zgu",
-     "text_head": "Is there anything the Duke 1922 can't do?",
-     "url": "https://www.reddit.com/r/GTA6/comments/1yy9zgu/is_there_anything_the_duke_1922_cant_do/",
-     "link": "",
-     "eng": 3243,
-     "comments": 706,
-     "age_h": 2.7,
-     "gain_4h": 4889,
-     "page_median": 404,
-     "vel_x": 12.1,
-     "x_bar": 4.9
-    }
-   ]
-  },
-  {
-   "story": "Arcades in Japan are now letting players win groceries from claw machines, with some saying it’s cheaper than supermarkets\n\nOne player won enough vegetables to make an entire curry and some machines e",
-   "sources": [
-    "x"
-   ],
-   "outlets": 1,
-   "x_bar": 3.8,
-   "posts": [
-    {
-     "source": "x",
-     "page": "@Dexerto",
-     "id": "x-2138712074674909604",
-     "text_head": "Arcades in Japan are now letting players win groceries from claw machines, with some saying it’s cheaper than supermarkets\n\nOne player won enough vegetables to make an entire curry and some machines e",
-     "url": "https://x.com/Dexerto/status/2138712074674909604",
-     "link": "",
-     "eng": 1477,
-     "comments": 41,
      "age_h": 1.6,
-     "gain_4h": 3798,
+     "gain_4h": 3428,
+     "gain_1h": 651,
+     "fast": true,
+     "new_hit": false,
      "page_median": null,
      "vel_x": null,
-     "followers": 1458437,
-     "x_bar": 3.8
-    }
-   ]
-  },
-  {
-   "story": "How Unsanitary...",
-   "sources": [
-    "reddit"
-   ],
-   "outlets": 1,
-   "x_bar": 3.3,
-   "posts": [
-    {
-     "source": "reddit",
-     "page": "r/GTA6",
-     "id": "rd-1yy3p2l",
-     "text_head": "How Unsanitary...",
-     "url": "https://www.reddit.com/r/GTA6/comments/1yy3p2l/how_unsanitary/",
-     "link": "",
-     "eng": 6166,
-     "comments": 327,
-     "age_h": 7.4,
-     "gain_4h": 3332,
-     "page_median": 404,
-     "vel_x": 8.2,
-     "x_bar": 3.3
-    }
-   ]
-  },
-  {
-   "story": "GTA 6 ends 2026 with an estimated 65.4 million copies and almost $6 billion in revenue",
-   "sources": [
-    "reddit"
-   ],
-   "outlets": 1,
-   "x_bar": 2.8,
-   "posts": [
-    {
-     "source": "reddit",
-     "page": "r/technology",
-     "id": "rd-1yxycgv",
-     "text_head": "GTA 6 ends 2026 with an estimated 65.4 million copies and almost $6 billion in revenue",
-     "url": "https://www.reddit.com/r/technology/comments/1yxycgv/gta_6_ends_2026_with_an_estimated_654_million/",
-     "link": "",
-     "eng": 9159,
-     "comments": 1127,
-     "age_h": 12.9,
-     "gain_4h": 2839,
-     "page_median": 496,
-     "vel_x": 5.7,
-     "x_bar": 2.8
-    }
-   ]
-  },
-  {
-   "story": "GTA 6 Chapter 3 has a secret death cutscene most players completely missed\n\nIf you kill Gil Reynolds during the Safe Word mission, Nicole talks to his wife on the phone instead and tells her to “enjoy",
-   "sources": [
-    "x"
-   ],
-   "outlets": 1,
-   "x_bar": 2.6,
-   "posts": [
-    {
-     "source": "x",
-     "page": "@Dexerto",
-     "id": "x-2138727029985906821",
-     "text_head": "GTA 6 Chapter 3 has a secret death cutscene most players completely missed\n\nIf you kill Gil Reynolds during the Safe Word mission, Nicole talks to his wife on the phone instead and tells her to “enjoy",
-     "url": "https://x.com/Dexerto/status/2138727029985906821",
-     "link": "",
-     "eng": 654,
-     "comments": 8,
-     "age_h": 1,
-     "gain_4h": 2616,
-     "page_median": null,
-     "vel_x": null,
-     "followers": 1458437,
-     "x_bar": 2.6
+     "x_bar": 3.4
     }
    ]
   },
@@ -345,7 +44,7 @@
     "public"
    ],
    "outlets": 1,
-   "x_bar": 2.2,
+   "x_bar": 2.8,
    "posts": [
     {
      "source": "public",
@@ -354,325 +53,91 @@
      "url": "https://www.facebook.com/itsfoss/posts/pfbid0eLsvsoKgPaxEa1MpbiixMPSkVtKw7dBH9NR4PUkp8yoPf5um4LoYddGMd8gejfSBl",
      "text_head": "Happy GNU Year 2027 🥳🎉",
      "text": "Happy GNU Year 2027 🥳🎉",
-     "image": "https://scontent-phl2-1.xx.fbcdn.net/v/t51.82787-15/970718362_18506273500110468_4246066027902002091_n.jpg?stp=dst-jpg_s1080x2048_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=lNhWsH9jLeIQ7kNvwGOKBaI&_nc_oc=AdrBjNlekqqMEycfq5LmZTW6dsacGVMq-SQaVdVmz8MycPGiARa6FTZcudcskcqb9xc&_nc_zt=23&_nc_ht=scontent-phl2-1.xx&_nc_gid=Vt3DRvMwNq22TA4wwdGsPQ&_nc_ss=78389&oh=00_AQZvcU7xkSQ_TjBXZhj2S2CXhB_5f7U929THY0tbsZbX9Q&oe=6B3CB07A",
+     "image": "https://scontent.fsac1-1.fna.fbcdn.net/v/t51.82787-15/970718362_18506273500110468_4246066027902002091_n.jpg?stp=dst-jpg_s1080x2048_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=lNhWsH9jLeIQ7kNvwF5FX-q&_nc_oc=AdraVV8PHeEDJtx6nSCxIYqPL7FwEVFysK5FprlzG1xmd6W1IEjWXNsCyPrnMA5eGLI&_nc_zt=23&_nc_ht=scontent.fsac1-1.fna&_nc_gid=JekrWylNyYmho9qC8kS2HA&_nc_ss=78389&oh=00_AQbWhMUJGYhV3NOj1wLkMe6lLpoHpORtb-kqSclOo7zZLg&oe=6B3CB07A",
      "top_comments": [
-      "Just chmod so it's read-only. That's all you can do, 2026 doesn't go anywhere even if you delete history"
+      "More like\nmkdir 2027\nmv 2026/<important stuff> 2027\nrm -rf 2026"
      ],
-     "reactions": 1506,
-     "comments": 42,
-     "shares": 324,
-     "eng": 1872,
+     "reactions": 2474,
+     "comments": 66,
+     "shares": 538,
+     "eng": 3078,
      "posted_at": "2026-12-31T18:11:58.000Z",
-     "age_h": 3.4,
-     "gain_4h": 2202,
-     "gain_1h": 674,
+     "age_h": 4.4,
+     "gain_4h": 2798,
+     "gain_1h": 1193,
      "fast": true,
      "new_hit": false,
      "page_median": null,
      "vel_x": null,
-     "x_bar": 2.2
+     "x_bar": 2.8
     }
    ]
   },
   {
-   "story": "Apparently you don’t need a debit card in GTA 6 😂",
+   "story": "DDR5 memory prices have finally dropped for the first time in months, falling 9.8% in December. NAND prices have also declined by 20.8% over the past two months, offering the first signs of relief aft",
    "sources": [
-    "reddit"
+    "public"
    ],
    "outlets": 1,
-   "x_bar": 1.9,
+   "x_bar": 1.8,
    "posts": [
     {
-     "source": "reddit",
-     "page": "r/GTA6",
-     "id": "rd-1yy35rw",
-     "text_head": "Apparently you don’t need a debit card in GTA 6 😂",
-     "url": "https://www.reddit.com/r/GTA6/comments/1yy35rw/apparently_you_dont_need_a_debit_card_in_gta_6/",
-     "link": "",
-     "eng": 3786,
-     "comments": 336,
-     "age_h": 7.9,
-     "gain_4h": 1922,
-     "page_median": 404,
-     "vel_x": 4.8,
-     "x_bar": 1.9
-    }
-   ]
-  },
-  {
-   "story": "Firefox gained 8 million users from the EU’s browser choice rules",
-   "sources": [
-    "reddit"
-   ],
-   "outlets": 1,
-   "x_bar": 1.9,
-   "posts": [
-    {
-     "source": "reddit",
-     "page": "r/technology",
-     "id": "rd-1yxxv8q",
-     "text_head": "Firefox gained 8 million users from the EU’s browser choice rules",
-     "url": "https://www.reddit.com/r/technology/comments/1yxxv8q/firefox_gained_8_million_users_from_the_eus/",
-     "link": "",
-     "eng": 6427,
-     "comments": 199,
-     "age_h": 13.4,
-     "gain_4h": 1921,
-     "page_median": 496,
-     "vel_x": 3.9,
-     "x_bar": 1.9
-    }
-   ]
-  },
-  {
-   "story": "ChatGPT Desktop is reportedly sending users' private code to OpenAI, even when they have turned off both data collection for AI training and analytics.\n\nAccording to an investigation by Mooth, the app",
-   "sources": [
-    "x"
-   ],
-   "outlets": 1,
-   "x_bar": 1.9,
-   "posts": [
-    {
-     "source": "x",
-     "page": "@Pirat_Nation",
-     "id": "x-2138711798455181795",
-     "text_head": "ChatGPT Desktop is reportedly sending users' private code to OpenAI, even when they have turned off both data collection for AI training and analytics.\n\nAccording to an investigation by Mooth, the app",
-     "url": "https://x.com/Pirat_Nation/status/2138711798455181795",
-     "link": "",
-     "eng": 742,
-     "comments": 34,
-     "age_h": 1.6,
-     "gain_4h": 1886,
+     "source": "public",
+     "page": "Wccftech",
+     "id": "fp-1780234350770149",
+     "url": "https://www.facebook.com/wccftech/posts/pfbid02hf639GkrtbENw6Wv7FkcWVBcX44Y6kJrPaEbbwHRTW74gqCL7KztSobqWDthpiD3l",
+     "text_head": "DDR5 memory prices have finally dropped for the first time in months, falling 9.8% in December. NAND prices have also declined by 20.8% over the past two months, offering the first signs of relief aft",
+     "text": "DDR5 memory prices have finally dropped for the first time in months, falling 9.8% in December. NAND prices have also declined by 20.8% over the past two months, offering the first signs of relief after nearly two years of consecutive price increases.",
+     "image": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.30808-6/990460478_1780234200770164_3682534065991682357_n.jpg?_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=zRjNf4q7GoAQ7kNvwFDZDC8&_nc_oc=Adp7U2O9o3aLVs7GP2zS8_hd4rfxgLhX849-wVVe9PR-WpV-dR07XJsSxbNt-fp2wBU&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&_nc_gid=dBayE4EQ0iqNj__u__FEvA&_nc_ss=70389&oh=00_AQbf7-2dpM_nYYJiKNL2LXAi3ZNpv1WooWcBd60ZS4Hyyw&oe=6B3CB007",
+     "top_comments": [],
+     "reactions": 3687,
+     "comments": 485,
+     "shares": 204,
+     "eng": 4376,
+     "posted_at": "2026-12-31T12:56:28.000Z",
+     "age_h": 9.6,
+     "gain_4h": 1823,
+     "gain_1h": 345,
+     "fast": false,
+     "new_hit": false,
      "page_median": null,
      "vel_x": null,
-     "followers": 387162,
-     "x_bar": 1.9
-    }
-   ]
-  },
-  {
-   "story": "Why has the US banned Chinese cars?",
-   "sources": [
-    "reddit"
-   ],
-   "outlets": 1,
-   "x_bar": 1.8,
-   "posts": [
-    {
-     "source": "reddit",
-     "page": "r/technology",
-     "id": "rd-1yy73qw",
-     "text_head": "Why has the US banned Chinese cars?",
-     "url": "https://www.reddit.com/r/technology/comments/1yy73qw/why_has_the_us_banned_chinese_cars/",
-     "link": "",
-     "eng": 2132,
-     "comments": 1976,
-     "age_h": 4.7,
-     "gain_4h": 1801,
-     "page_median": 496,
-     "vel_x": 3.6,
      "x_bar": 1.8
     }
    ]
   },
   {
-   "story": "BF refuses to replace mouse",
+   "story": "Brandon Sheffield hopes a generation of young men will learn the importance of respecting women by experiencing GTA 6's love story ❤️ The Demonschool director pointed out how one player on Twitch was ",
    "sources": [
-    "reddit"
+    "public"
    ],
    "outlets": 1,
-   "x_bar": 1.8,
+   "x_bar": 1.3,
    "posts": [
     {
-     "source": "reddit",
-     "page": "r/pcmasterrace",
-     "id": "rd-1yy2jjf",
-     "text_head": "BF refuses to replace mouse",
-     "url": "https://www.reddit.com/r/pcmasterrace/comments/1yy2jjf/bf_refuses_to_replace_mouse/",
-     "link": "",
-     "eng": 3751,
-     "comments": 3189,
-     "age_h": 8.5,
-     "gain_4h": 1769,
-     "page_median": 152,
-     "vel_x": 11.6,
-     "x_bar": 1.8
-    }
-   ]
-  },
-  {
-   "story": "SSD prices could drop in early 2027, while RAM price increases are expected to slow down abccording to TrendForce:\n\n> SSD prices could fall by 3% to 8% in Q1 2027.\n> RAM prices could still increase by",
-   "sources": [
-    "x"
-   ],
-   "outlets": 1,
-   "x_bar": 1.8,
-   "posts": [
-    {
-     "source": "x",
-     "page": "@Pirat_Nation",
-     "id": "x-2138727642937369033",
-     "text_head": "SSD prices could drop in early 2027, while RAM price increases are expected to slow down abccording to TrendForce:\n\n> SSD prices could fall by 3% to 8% in Q1 2027.\n> RAM prices could still increase by",
-     "url": "https://x.com/Pirat_Nation/status/2138727642937369033",
-     "link": "",
-     "eng": 456,
-     "comments": 13,
-     "age_h": 1,
-     "gain_4h": 1824,
-     "page_median": null,
-     "vel_x": null,
-     "followers": 387162,
-     "x_bar": 1.8
-    }
-   ]
-  },
-  {
-   "story": "Sony is suing the Trump administration to recover all the money it paid in illegal import tariffs. The company wants a full refund, including interest, after the US Supreme Court struck down Trump's t",
-   "sources": [
-    "x"
-   ],
-   "outlets": 1,
-   "x_bar": 1.8,
-   "posts": [
-    {
-     "source": "x",
-     "page": "@Pirat_Nation",
-     "id": "x-2138674040982159641",
-     "text_head": "Sony is suing the Trump administration to recover all the money it paid in illegal import tariffs. The company wants a full refund, including interest, after the US Supreme Court struck down Trump's t",
-     "url": "https://x.com/Pirat_Nation/status/2138674040982159641",
-     "link": "",
-     "eng": 1791,
-     "comments": 255,
-     "age_h": 4.1,
-     "gain_4h": 1758,
-     "page_median": null,
-     "vel_x": null,
-     "followers": 387162,
-     "x_bar": 1.8
-    }
-   ]
-  },
-  {
-   "story": "Michael Jai White calls video games wasted time for adults.",
-   "sources": [
-    "feed"
-   ],
-   "outlets": 1,
-   "x_bar": 1.5,
-   "posts": [
-    {
-     "source": "feed",
-     "page": "Gamer Things",
-     "url": "https://www.facebook.com/verybestgamers/posts/pfbid0etSWWNSYgxr7R4GVV9JgDE72dBwzpFELoxLFFFBJTVr3SuqbRQ2hn9x9JP8xTxiwl",
-     "text_head": "Michael Jai White, who stars in GTA 6, d",
-     "eng": 50740,
-     "prev_eng": 49254,
-     "new_since_last_read": false,
-     "gain": 1486,
-     "gain_4h": 1485,
-     "page_median": 323,
-     "vel_x": 4.6,
-     "hit": true,
-     "id": "93e6cb3488",
-     "image_local": "file:///desk/fbimg/93e6cb3488.jpg",
-     "qwen_card_worthy": false,
-     "qwen_reason": "Celebrity opinion, not hardware, pricing, or tech news.",
-     "tags": [
-      "celebrity",
-      "gaming"
+     "source": "public",
+     "page": "Crippling Things",
+     "id": "fp-1748714629956242",
+     "url": "https://www.facebook.com/cripplingthings/posts/pfbid028xYXvWPaz2UQvnv4wKTFfjyvXpM771UuSpSEnqPfgPNgAaAfoU7bF6SHKWLNnBsHl",
+     "text_head": "Brandon Sheffield hopes a generation of young men will learn the importance of respecting women by experiencing GTA 6's love story ❤️ The Demonschool director pointed out how one player on Twitch was ",
+     "text": "Brandon Sheffield hopes a generation of young men will learn the importance of respecting women by experiencing GTA 6's love story ❤️ The Demonschool director pointed out how one player on Twitch was worried he'd painted Jason and Lucia's bedroom a colour she wouldn't like. He gave Rockstar credit for its portrayal of relationships, saying “This is a lot to ask of one video game, but it would be cool if it helped a generation of young men learn to respect women.”",
+     "image": "https://scontent-sjc6-1.xx.fbcdn.net/v/t39.30808-6/981415468_1748675656626806_4729890394539691803_n.jpg?stp=dst-jpg_s1080x2048_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=kx8G4tRL3wEQ7kNvwGe3D95&_nc_oc=Ado87nSzjghAyk-0gJ98eGy0pUnQLZM8V6pKu8o1ZHKjBxAym9YTlkhMc-5XGqpv4ms&_nc_zt=23&_nc_ht=scontent-sjc6-1.xx&_nc_gid=Mh88ztndIwOYwO8ovvnJ8Q&_nc_ss=70389&oh=00_AQajpRSAa8mfpdjDcadqkqBSz_EIBVxA7BYqqqQEV1upjQ&oe=6B3C9578",
+     "top_comments": [
+      "When they lose the plot of their own game series"
      ],
-     "story": "Michael Jai White calls video games wasted time for adults.",
-     "sensitive": "none",
-     "x_bar": 1.5
-    }
-   ]
-  },
-  {
-   "story": "Moore Threads MTT S180 scores near RTX 5060 in 3DMark despite RTX 5080 claims.",
-   "sources": [
-    "fb"
-   ],
-   "outlets": 1,
-   "x_bar": 1.4,
-   "posts": [
-    {
-     "source": "fb",
-     "page": "UFD Tech",
-     "url": "https://www.facebook.com/UFDTech/posts/pfbid0rmfZPQaDdWWTLcMaaNnjfUSqte1jeKeXLa9RUSEwZX9KLKFDMZsEsmamcdptQwYVl",
-     "text_head": "Moore Threads says the S180 has RTX 5080",
-     "eng": 745,
-     "prev_eng": 26,
-     "new_since_last_read": false,
-     "gain": 719,
-     "gain_4h": 719,
-     "page_median": 8,
-     "vel_x": 89.8,
-     "hit": true,
-     "id": "8d7d4c740e",
-     "image_local": "file:///desk/fbimg/8d7d4c740e.jpg",
-     "qwen_card_worthy": true,
-     "qwen_reason": "Moore Threads vs Nvidia benchmark war sparks debate.",
-     "tags": [
-      "Moore Threads",
-      "Nvidia",
-      "GPU Benchmark",
-      "MTT S180"
-     ],
-     "story": "Moore Threads MTT S180 scores near RTX 5060 in 3DMark despite RTX 5080 claims.",
-     "sensitive": "none",
-     "x_bar": 1.4
-    }
-   ]
-  },
-  {
-   "story": "Payday 3 is free on Epic Games Store https://t.co/G9XPeomCji \n\nMark of the Deep is free on mobile:\niOS https://t.co/NfNGqhiyQN \nAndroid https://t.co/idrGQ0Q8RP https://t.co/YfW2fxqlWa",
-   "sources": [
-    "x"
-   ],
-   "outlets": 1,
-   "x_bar": 1.4,
-   "posts": [
-    {
-     "source": "x",
-     "page": "@Wario64",
-     "id": "x-2138668467096023168",
-     "text_head": "Payday 3 is free on Epic Games Store https://t.co/G9XPeomCji \n\nMark of the Deep is free on mobile:\niOS https://t.co/NfNGqhiyQN \nAndroid https://t.co/idrGQ0Q8RP https://t.co/YfW2fxqlWa",
-     "url": "https://x.com/Wario64/status/2138668467096023168",
-     "link": "",
-     "eng": 1583,
-     "comments": 36,
-     "age_h": 4.4,
-     "gain_4h": 1425,
+     "reactions": 1103,
+     "comments": 334,
+     "shares": 41,
+     "eng": 1478,
+     "posted_at": "2026-12-31T18:00:26.000Z",
+     "age_h": 4.6,
+     "gain_4h": 1285,
+     "gain_1h": 514,
+     "fast": true,
+     "new_hit": false,
      "page_median": null,
      "vel_x": null,
-     "followers": 1687074,
-     "x_bar": 1.4
-    }
-   ]
-  },
-  {
-   "story": "AI has discovered a glitch in the original Super Mario Bros that beats the game in less than 1 minute\n\nMikola Lysenko triggered the ending in just 56.8 seconds, sparking debate over AI’s role in speed",
-   "sources": [
-    "x"
-   ],
-   "outlets": 1,
-   "x_bar": 1.4,
-   "posts": [
-    {
-     "source": "x",
-     "page": "@Dexerto",
-     "id": "x-2138696985783808150",
-     "text_head": "AI has discovered a glitch in the original Super Mario Bros that beats the game in less than 1 minute\n\nMikola Lysenko triggered the ending in just 56.8 seconds, sparking debate over AI’s role in speed",
-     "url": "https://x.com/Dexerto/status/2138696985783808150",
-     "link": "",
-     "eng": 876,
-     "comments": 88,
-     "age_h": 2.6,
-     "gain_4h": 1371,
-     "page_median": null,
-     "vel_x": null,
-     "followers": 1458437,
-     "x_bar": 1.4
+     "x_bar": 1.3
     }
    ]
   },
@@ -691,153 +156,23 @@
      "url": "https://www.facebook.com/cripplingthings/posts/pfbid07jfhxCU1uKpP9YunGpuxmHgsG1g9BbMfnYqRS231zjnyTjiHKrVty1mxSVG3sRSEl",
      "text_head": "Sony has changed PlayStation's privacy policy to allow the use of players' personal data for AI training 🤖 The new policy has been in place since September 29, but players only started receiving notif",
      "text": "Sony has changed PlayStation's privacy policy to allow the use of players' personal data for AI training 🤖 The new policy has been in place since September 29, but players only started receiving notifications nearly three months later, just after Christmas. Sony hasn't specified exactly which personal details will be used and currently offers no dedicated option to opt out of AI training.",
-     "image": "https://scontent-bos5-1.xx.fbcdn.net/v/t39.30808-6/981324546_1747584753402563_1792132488141638986_n.jpg?stp=dst-jpg_s1080x2048_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=1AKPJAfyj8sQ7kNvwG44cUE&_nc_oc=AdqeLadfzjd3lTGKuwqTFPrFWIwNSpZVjkWZgQnjBRKogvM4u1p7ZDQ7XEM6MhuaGLU&_nc_zt=23&_nc_ht=scontent-bos5-1.xx&_nc_gid=NrDNrpIQnZiHE94FFxzTpQ&_nc_ss=78389&oh=00_AQb9mdQh6Rz4_C6OAgnR8lSpSnNC0wksORchpsrUsheA_Q&oe=6B3CAA57",
+     "image": "https://scontent-sjc3-1.xx.fbcdn.net/v/t39.30808-6/981324546_1747584753402563_1792132488141638986_n.jpg?stp=dst-jpg_s1080x2048_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=1AKPJAfyj8sQ7kNvwG7k5Cv&_nc_oc=AdrrK22MwKSGJXUSCbS_d3Q1I63UqOV2w7qGatIQnWXac_5EPtAWsj6u2DxuYD6F_gA&_nc_zt=23&_nc_ht=scontent-sjc3-1.xx&_nc_gid=Mh88ztndIwOYwO8ovvnJ8Q&_nc_ss=70389&oh=00_AQaY_2hBNb_DJPrjBJ7DDDGvrzX7QBL-rDl_HOWrfcC6gw&oe=6B3CAA57",
      "top_comments": [
       "Time to pull out the N64s and ps2"
      ],
-     "reactions": 4878,
-     "comments": 1286,
-     "shares": 800,
-     "eng": 6964,
+     "reactions": 5293,
+     "comments": 1343,
+     "shares": 843,
+     "eng": 7479,
      "posted_at": "2026-12-31T00:00:06.000Z",
-     "age_h": 21.6,
-     "gain_4h": 1290,
-     "gain_1h": 712,
+     "age_h": 22.6,
+     "gain_4h": 1324,
+     "gain_1h": 509,
      "fast": true,
      "new_hit": false,
      "page_median": null,
      "vel_x": null,
      "x_bar": 1.3
-    }
-   ]
-  },
-  {
-   "story": "GTA 6 fans hoping for something from Rockstar.",
-   "sources": [
-    "feed"
-   ],
-   "outlets": 1,
-   "x_bar": 1.2,
-   "posts": [
-    {
-     "source": "feed",
-     "page": "Gamer Things",
-     "url": "https://www.facebook.com/verybestgamers/posts/pfbid0vj7fDydcJ6Sn1cPg5shtCY4r5kCApXJs7RovvByFxP3HrVqbknZ2B3j4eR9FLAu9l",
-     "text_head": "GTA 6 fans are hoping Rockstar gives pla",
-     "eng": 1207,
-     "prev_eng": 16,
-     "new_since_last_read": false,
-     "gain": 1191,
-     "gain_4h": 1191,
-     "page_median": 323,
-     "vel_x": 3.7,
-     "hit": true,
-     "id": "0c8aa46724",
-     "image_local": null,
-     "qwen_card_worthy": false,
-     "qwen_reason": "Incomplete text and lacks specific news event.",
-     "tags": [
-      "gaming"
-     ],
-     "story": "GTA 6 fans hoping for something from Rockstar.",
-     "sensitive": "none",
-     "x_bar": 1.2
-    }
-   ]
-  },
-  {
-   "story": "Asmongold is offering over $100,000 in prizes to anyone who can make a better game than Concord in 28 days\n\nThe winners will be decided by public vote, with a separate category for content creators to",
-   "sources": [
-    "x"
-   ],
-   "outlets": 1,
-   "x_bar": 1.1,
-   "posts": [
-    {
-     "source": "x",
-     "page": "@Dexerto",
-     "id": "x-2138681803690889608",
-     "text_head": "Asmongold is offering over $100,000 in prizes to anyone who can make a better game than Concord in 28 days\n\nThe winners will be decided by public vote, with a separate category for content creators to",
-     "url": "https://x.com/Dexerto/status/2138681803690889608",
-     "link": "",
-     "eng": 1005,
-     "comments": 75,
-     "age_h": 3.6,
-     "gain_4h": 1129,
-     "page_median": null,
-     "vel_x": null,
-     "followers": 1458437,
-     "x_bar": 1.1
-    }
-   ]
-  },
-  {
-   "story": "Brandon Sheffield hopes a generation of young men will learn the importance of respecting women by experiencing GTA 6's love story ❤️ The Demonschool director pointed out how one player on Twitch was ",
-   "sources": [
-    "public"
-   ],
-   "outlets": 1,
-   "x_bar": 1.1,
-   "posts": [
-    {
-     "source": "public",
-     "page": "Crippling Things",
-     "id": "fp-1748714629956242",
-     "url": "https://www.facebook.com/cripplingthings/posts/pfbid028xYXvWPaz2UQvnv4wKTFfjyvXpM771UuSpSEnqPfgPNgAaAfoU7bF6SHKWLNnBsHl",
-     "text_head": "Brandon Sheffield hopes a generation of young men will learn the importance of respecting women by experiencing GTA 6's love story ❤️ The Demonschool director pointed out how one player on Twitch was ",
-     "text": "Brandon Sheffield hopes a generation of young men will learn the importance of respecting women by experiencing GTA 6's love story ❤️ The Demonschool director pointed out how one player on Twitch was worried he'd painted Jason and Lucia's bedroom a colour she wouldn't like. He gave Rockstar credit for its portrayal of relationships, saying “This is a lot to ask of one video game, but it would be cool if it helped a generation of young men learn to respect women.”",
-     "image": "https://scontent-bos5-1.xx.fbcdn.net/v/t39.30808-6/981415468_1748675656626806_4729890394539691803_n.jpg?stp=dst-jpg_s1080x2048_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=kx8G4tRL3wEQ7kNvwESd16u&_nc_oc=AdqxtUOQjpOxC3L8zGsAIynrO_-L1LGMfyQMDFfa2Ub1k15q28hvw-skDmFDu0zCeoE&_nc_zt=23&_nc_ht=scontent-bos5-1.xx&_nc_gid=NrDNrpIQnZiHE94FFxzTpQ&_nc_ss=78389&oh=00_AQYlTthp789NGiCqBH53LWkmVfrRjbKZjbZueQsZ8WXdNg&oe=6B3C9578",
-     "top_comments": [
-      "When they lose the plot of their own game series"
-     ],
-     "reactions": 717,
-     "comments": 212,
-     "shares": 29,
-     "eng": 958,
-     "posted_at": "2026-12-31T18:00:26.000Z",
-     "age_h": 3.6,
-     "gain_4h": 1064,
-     "gain_1h": 407,
-     "fast": true,
-     "new_hit": true,
-     "page_median": null,
-     "vel_x": null,
-     "x_bar": 1.1
-    }
-   ]
-  },
-  {
-   "story": "*NEW* Did HBO pick the WRONG Snape? 🤔👇 Some Harry Potter fans reckon Adam Driver was born for the role. Paapa Essiedu has the part, and Alan Rickman set the bar sky high in all eight films. Who would ",
-   "sources": [
-    "public"
-   ],
-   "outlets": 1,
-   "x_bar": 1.0,
-   "posts": [
-    {
-     "source": "public",
-     "page": "Ali-A",
-     "id": "fp-1753035112848267",
-     "url": "https://www.facebook.com/AliAarmy/posts/pfbid021oSHtAeEFWKurxRLFquS2pWhUsfWimmwpZRwLrsAva5SWkhrJvhSKpY87QGRDpDul",
-     "text_head": "*NEW* Did HBO pick the WRONG Snape? 🤔👇 Some Harry Potter fans reckon Adam Driver was born for the role. Paapa Essiedu has the part, and Alan Rickman set the bar sky high in all eight films. Who would ",
-     "text": "*NEW* Did HBO pick the WRONG Snape? 🤔👇 Some Harry Potter fans reckon Adam Driver was born for the role. Paapa Essiedu has the part, and Alan Rickman set the bar sky high in all eight films. Who would you rather see as Snape: Adam Driver or Paapa Essiedu? 👇",
-     "image": "https://scontent-sjc6-1.xx.fbcdn.net/v/t39.30808-6/983722081_1753034876181624_3515114545545392406_n.jpg?_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=tXUvmaMBp0cQ7kNvwGjlmyN&_nc_oc=AdoqJh7GkIOqE35AJGfmGhYd1bhilB5D-K1fZs1cFnZGriswkHb-D5qWmIxddOxn6Ao&_nc_zt=23&_nc_ht=scontent-sjc6-1.xx&_nc_gid=GHsyktwqtpPf0mExQBW_Ow&_nc_ss=78389&oh=00_AQbOUGkeFimtENet_xcyJj34nA3eMgivDDltaHQdKYseyA&oe=6B3CB500",
-     "top_comments": [
-      "Adam because for a start papa has never read or seen Harry Potter"
-     ],
-     "reactions": 972,
-     "comments": 149,
-     "shares": 27,
-     "eng": 1148,
-     "posted_at": "2026-12-31T17:01:13.000Z",
-     "age_h": 4.6,
-     "gain_4h": 998,
-     "gain_1h": 418,
-     "fast": true,
-     "new_hit": true,
-     "page_median": null,
-     "vel_x": null,
-     "x_bar": 1.0
     }
    ]
   },
@@ -856,51 +191,18 @@
      "url": "https://www.facebook.com/thebestofgaming1/posts/pfbid02nJcouTSe79arpaHFGUMpbChYJzwr5bXd8zsHCxw8oqx8RNhEyQX8sqTdieyt3vwLl",
      "text_head": "Taking over a role this loved would make most actors sweat. Paapa Essiedu seems more interested in building something that belongs to him. Talking with Isabelle Huppert, he said Alan Rickman's work wa",
      "text": "Taking over a role this loved would make most actors sweat. Paapa Essiedu seems more interested in building something that belongs to him. Talking with Isabelle Huppert, he said Alan Rickman's work was wonderful, still exists and deserves to keep being celebrated. Rather than treating it as a bar to clear, he hopes the late star is holding his hand a little along the way. He is not ignoring that history either. Essiedu revealed that he is currently reading Rickman's published diaries while playing the Potions master for HBO. His casting has also drawn vile racist abuse and threats, which no pe",
-     "image": "https://scontent-iad3-2.xx.fbcdn.net/v/t39.30808-6/984567210_1756622095821267_8847865650465229917_n.jpg?_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=SQIpWETVlxAQ7kNvwHJ54FE&_nc_oc=AdrIN6nwRqsmrNSfb3nRy9eEvB0ch2VZzLyBr2JuV9wMje8o8CaxKosNxVny6Vi16mk&_nc_zt=23&_nc_ht=scontent-iad3-2.xx&_nc_gid=D2pFRUOL1upvW45BgMv3Ug&_nc_ss=70389&oh=00_AQYr1v6U8IUcHSNaLGkw9I-OR5iY35N20mDKG0u9zwfHew&oe=6B3C9D72",
+     "image": "https://scontent-mia3-3.xx.fbcdn.net/v/t39.30808-6/984567210_1756622095821267_8847865650465229917_n.jpg?_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=SQIpWETVlxAQ7kNvwFYWr9F&_nc_oc=AdrJ-e2jQqpFo-smMxwvx6uQxPc6lrtM1Bci57LoDxpIHDcso17N2KPtpjz83LMTL_4&_nc_zt=23&_nc_ht=scontent-mia3-3.xx&_nc_gid=lsMSgUESlzzUJBN6B7C13Q&_nc_ss=70389&oh=00_AQYRjM9ahSL1I3hKkkr--EtaL99wm9WdCBTtkBeD123wRQ&oe=6B3C9D72",
      "top_comments": [
-      "Because he already knows he can't fill the shoes"
+      "Potters Dad hanging Snape from a tree hits a little different now, huh"
      ],
-     "reactions": 357,
-     "comments": 312,
-     "shares": 10,
-     "eng": 679,
+     "reactions": 508,
+     "comments": 406,
+     "shares": 14,
+     "eng": 928,
      "posted_at": "2026-12-31T19:00:14.000Z",
-     "age_h": 2.6,
-     "gain_4h": 1045,
-     "gain_1h": 234,
-     "fast": false,
-     "new_hit": true,
-     "page_median": null,
-     "vel_x": null,
-     "x_bar": 1.0
-    }
-   ]
-  },
-  {
-   "story": "From Avengers: Secret Wars and Man of Tomorrow to The Mummy: Book of the Dead and Shrek 5, here are the 43 biggest upcoming movies to watch in 2027! Link in the comments for more.",
-   "sources": [
-    "public"
-   ],
-   "outlets": 1,
-   "x_bar": 1.0,
-   "posts": [
-    {
-     "source": "public",
-     "page": "IGN",
-     "id": "fp-1772695257845605",
-     "url": "https://www.facebook.com/ign/posts/pfbid0Q8tUBSD217op9cANse4iLLqFtHZJ11JzbZtRuW2m5rnzc7sx6QxWK52Lr58sW2zpl",
-     "text_head": "From Avengers: Secret Wars and Man of Tomorrow to The Mummy: Book of the Dead and Shrek 5, here are the 43 biggest upcoming movies to watch in 2027! Link in the comments for more.",
-     "text": "From Avengers: Secret Wars and Man of Tomorrow to The Mummy: Book of the Dead and Shrek 5, here are the 43 biggest upcoming movies to watch in 2027! Link in the comments for more.",
-     "image": "https://scontent-lga3-3.xx.fbcdn.net/v/t39.30808-6/982584524_1772695007845630_706992529675536109_n.jpg?stp=dst-jpg_p960x960_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=u-aSKrfojwcQ7kNvwHS2C4S&_nc_oc=AdrA1QlpN8cG9KtJ-zMq46m07x4j5o6kRk1xsNlc3dyJm9PqA4NoJ9ZuA_cv-CJlDW4&_nc_zt=23&_nc_ht=scontent-lga3-3.xx&_nc_gid=X4u2iN9--ep6uR7zOkTW9w&_nc_ss=78389&oh=00_AQbZTPv6dhksqyW-ZJKmHSE-C8i9gnHWObcBUIWGh3J1bw&oe=6B3C8D7B",
-     "top_comments": [],
-     "reactions": 1082,
-     "comments": 45,
-     "shares": 274,
-     "eng": 1401,
-     "posted_at": "2026-12-31T16:00:46.000Z",
-     "age_h": 5.6,
-     "gain_4h": 1001,
-     "gain_1h": 132,
+     "age_h": 3.6,
+     "gain_4h": 1031,
+     "gain_1h": 246,
      "fast": false,
      "new_hit": false,
      "page_median": null,
