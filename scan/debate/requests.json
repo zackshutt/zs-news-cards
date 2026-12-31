@@ -3721,7 +3721,7 @@
   },
   {
    "id": "1231-2159-346e",
-   "round": 1,
+   "round": 2,
    "status": "open",
    "created": "2026-12-31T21:59:12+00:00",
    "dials": "# Daily dials for Thu Dec 31, 2026 (from the 3:17am review, written ~3:50am)\n\nVoyager scoreboard on time (pull 10:22Z, perfdesk matched). Card baseline is 90.4K views (FB photo posts 48h-10.5d, n=71), down from 96.8K yesterday, so x values run about 7% higher than in the last file. 28-day card $ median $8.53 (perfdesk, 36h+, n=178). Dec 30 cards are 6-22h old, so those calls are early. All Dec 29 day cards are now graded.\n\n## Yesterday in 3 lines\n- FB Wed Dec 30: 8 photo posts against 10 (+9 videos, 3 of them clips). Cards $53.20 / 502K so far. By earning day the page made $575.64, up from $355.28. Photos were $208.20 of that.\n- Videos carried it. Somebody Rebuilt MTV is at 629K / $141.30 in 12h, Somebody Rebuilt Windows at 349K / $49.32 in 17h. Best card so far is Google's 24-hour Android wait, $17.66 / 144K (1.59x early).\n- Monday's gloom was too early. Tuesday's lab (YouTube shows your channel name) went from 47.5K at 6h to 698K / $91.83 at 30h (7.72x), and Dec 29 cards grew from $58.33 to $178.93. X: 5 posts, 16.5K impressions.\n\n## Lean into (max 5, each with the evidence)\n1. AN OUTSIDER BUILDS OR UNLOCKS WHAT THE BIG COMPANY WON'T. RTX 4080 core unlock closed 2.61x / $30.99, 2004 chip is at 14.68x, WinRust 79.6x, free Photoshop clone closed 1.35x. Yesterday's two best posts of any kind were both videos of this shape. Today's 11:30 GTX 1650 card is the best bet on the board.\n2. A BIG APP DID SOMETHING TO YOU, AND HERE'S THE SETTING. YouTube's own setting text as the recei",
@@ -3758,7 +3758,8 @@
      "lab_score": 5,
      "lab_miss": [
       "L4"
-     ]
+     ],
+     "rebuttal": "The RX 9070 XT is real: AMD's current flagship, on sale since March 2025, so the 'non-existent product' kill is false. And this is new: an owner posted Sapphire support's written reply on r/buildapc on Dec 30 2026 and Wccftech reported it Dec 31. Sapphire's words: 'you did not use the Sapphire cable, you will not receive a warranty.' That is not the June claim. The June VideoCardz count (at least nine reports of this model with the bundled blue-tipped adapter) is the second half of the story and the photo is a real burned adapter. Fresh receipt + company vs customer + a no-win for the buyer. The crowd agrees: top reply, 242 upvotes, says companies are out to avoid giving you warranty service. The take is sarcasm at Sapphire, the card quotes the reply in full size, and the headline says 'told a buyer' so it does not overclaim a policy. Conceded: one GPU model is narrower than Windows or Nvidia, so demand is capped at 6."
     },
     {
      "n": 2,
@@ -3792,130 +3793,8 @@
      "lab_miss": [
       "L4",
       "L1"
-     ]
-    },
-    {
-     "n": 3,
-     "platform": "fb",
-     "slot": "2:30pm",
-     "headline": "A free DLSS rival now runs on Radeon, Arc and old GeForce cards",
-     "story": "Apex Compute released ANR 0.2.0 on Dec 30, adding free upscaling and ray reconstruction to its frame generation. It works on Nvidia, AMD, Intel and Apple GPUs in single-player games that support DLSS. The maker claims up to 30% faster upscaling than DLSS.",
-     "take": "Nvidia said you needed a new card for this.",
-     "crowd": "Excited but asking for independent tests",
-     "top_comments": [
-      "(254 likes on VideoCardz post)"
      ],
-     "sources": [
-      "https://github.com/apex-compute/ANR",
-      "https://windowscentral.com/gaming/pc-gaming/apex-neural-rendering-dlss-competitor"
-     ],
-     "demand": 6,
-     "saga": "outsiders beating Nvidia locks",
-     "claude_case_for": "Free and works on cards most readers own. Outsider beats Nvidia is the page's most reliable card shape.",
-     "age_h": 26,
-     "tags": {
-      "archetype": "gamer-win",
-      "stakes": "own-hardware",
-      "topic": "nvidia",
-      "subject_type": "hardware",
-      "emotion": "awe"
-     },
-     "lab_score": 4,
-     "lab_miss": [
-      "L4",
-      "L3"
-     ]
-    },
-    {
-     "n": 4,
-     "platform": "fb",
-     "slot": "2:30pm",
-     "headline": "Nvidia switched off part of your RTX 2080 Ti. A free tool switches it back on",
-     "story": "The free nv-uefi-unlocker turned on 256 disabled CUDA cores on RTX 2080 Ti cards, going from 4,352 to 4,608 in owners' reports. The gain is about 6% more cores.",
-     "take": "You paid $1,199 for the locked one.",
-     "crowd": "Owners happy, others say the gain is small",
-     "top_comments": [],
-     "sources": [
-      "https://github.com/physicsdolphin/nv-uefi-unlocker",
-      "https://www.tweaktown.com/news/115483/new-update-to-uefi-unlocker-successfully-unlocks-disabled-cores-on-rtx-4090-rtx-4080-and-rtx-2080-ti/index.html"
-     ],
-     "demand": 5,
-     "saga": "outsiders unlocking Nvidia cards",
-     "claude_case_for": "TweakTown's post on it is at 7.3x its normal, and unlock cards are 11 for 11 here.",
-     "age_h": 30,
-     "tags": {
-      "archetype": "gamer-win",
-      "stakes": "own-hardware",
-      "topic": "nvidia",
-      "subject_type": "hardware",
-      "emotion": "awe"
-     },
-     "lab_score": 4,
-     "lab_miss": [
-      "L4",
-      "L3"
-     ]
-    },
-    {
-     "n": 5,
-     "platform": "fb",
-     "slot": "2:30pm",
-     "headline": "Crucial took 57 days to replace a dead SSD, then sent one worth $794",
-     "story": "A customer's eight-year-old 2TB Crucial MX500 died under warranty. After 57 days and complaints to regulators, Micron replaced it with a 4TB PCIe 5.0 Crucial T710 worth $794.",
-     "take": "57 days for that upgrade? I'd wait.",
-     "crowd": "Split between jealous and annoyed at the wait",
-     "top_comments": [],
-     "sources": [
-      "https://www.tomshardware.com/pc-components/storage/micron-swaps-eight-year-old-2tb-sata-ssd-for-a-4tb-pcie-5-0-crucial-t710-worth-usd794-customer-endures-57-day-rma-ordeal-and-contacts-regulators-to-get-warranty-honored"
-     ],
-     "demand": 5,
-     "saga": "brand vs customer",
-     "claude_case_for": "Brand vs customer with a number everybody understands, during an SSD price spike.",
-     "age_h": 10,
-     "tags": {
-      "archetype": "brand-vs-customer",
-      "stakes": "money",
-      "topic": "storage",
-      "subject_type": "hardware",
-      "emotion": "awe"
-     },
-     "lab_score": 4,
-     "lab_miss": [
-      "L4",
-      "L1"
-     ]
-    },
-    {
-     "n": 6,
-     "platform": "fb",
-     "slot": "2:30pm",
-     "headline": "GTA's publisher paid a man $64,000 to tell everyone GTA was evil",
-     "story": "A former developer on the 1997 Grand Theft Auto says the publisher paid a publicist to stir up outrage against its own game. The backlash reached British Parliament and helped sales.",
-     "take": "Best $64,000 anybody ever spent.",
-     "crowd": "Amused, calls it genius marketing",
-     "top_comments": [
-      "(3957 likes on Dexerto's post)"
-     ],
-     "sources": [
-      "https://www.dexerto.com/gaming/ex-gta-dev-says-rockstar-paid-someone-64k-to-campaign-against-the-game-to-boost-sales-3440323/"
-     ],
-     "demand": 4,
-     "saga": "GTA",
-     "claude_case_for": "Funny, true-sounding story about the biggest name in gaming that is not GTA 6 news.",
-     "age_h": 28,
-     "tags": {
-      "archetype": "behind-the-scenes",
-      "stakes": "none",
-      "topic": "gta",
-      "subject_type": "game",
-      "emotion": "humor"
-     },
-     "lab_score": 3,
-     "lab_miss": [
-      "L1",
-      "L4",
-      "L2"
-     ]
+     "rebuttal": "The video is the evidence, not the problem: 629K views and about 31K reactions in 12 hours, the page's best post this week, and our performance notes for Jan 1 ask for this as a card. Photo followers and Reels viewers overlap only partly, and the slot is a day later. The site is live today: its own page says 120,000+ music videos, no ads, no login, and The Music Universe counted about 121,868 on Dec 29. Billboard and Vice both confirm the five closed channels. Free things people can use tonight are a proven lane here, and Jan 1 is a day at home. The Reddit GenX post got 803 upvotes on Dec 28 and an X post 4,399 likes. Videos stream from YouTube embeds, and the comment will say so. Conceded: it is nostalgia, not a PC fight, and repeating the video's topic is a real risk, which is why it goes in 2:30 and not the morning."
     }
    ]
   }
