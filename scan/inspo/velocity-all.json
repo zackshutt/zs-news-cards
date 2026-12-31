@@ -1,41 +1,55 @@
 {
- "at": "2026-12-31T12:35:07+00:00",
- "health": [
-  "social-velocity.json: r/gaming: Reddit API error for subreddit 'gaming': HTTP 429 [x-request-id: cc99836d-625d-4",
-  "social-velocity.json: r/pcgaming: Reddit API error for subreddit 'pcgaming': HTTP 429 [x-request-id: 858c8681-2a83",
-  "social-velocity.json: r/PS5: Reddit API error for subreddit 'PS5': HTTP 429 [x-request-id: 5235944c-0cf5-40dd",
-  "social-velocity.json: r/Games: Reddit API error for subreddit 'Games': HTTP 429 [x-request-id: bfc110bc-46c7-40",
-  "social-velocity.json: r/nvidia: Reddit API error for subreddit 'nvidia': HTTP 429 [x-request-id: 26a860a6-2c66-4",
-  "social-velocity.json: r/Steam: Reddit API error for subreddit 'Steam': HTTP 429 [x-request-id: 337af629-1d21-48",
-  "social-velocity.json: r/xbox: Reddit API error for subreddit 'xbox': HTTP 429 [x-request-id: 1339ce52-51de-49b",
-  "social-velocity.json: r/pcmasterrace: Reddit API error for subreddit 'pcmasterrace': HTTP 429 [x-request-id: c1583b99-",
-  "social-velocity.json: r/intel: Reddit API error for subreddit 'intel': HTTP 429 [x-request-id: 955e428a-3b61-43",
-  "social-velocity.json: r/Amd: Reddit API error for subreddit 'Amd': HTTP 429 [x-request-id: f24eb1dd-f871-4d54"
- ],
+ "at": "2026-12-31T13:35:09+00:00",
+ "health": [],
  "stories": [
   {
-   "story": "Get an exclusive preview of Amethyst. \n\nLanding on @wuthering_waves in Version 4.1 https://t.co/0vkcaTNhWD",
+   "story": "Project Zomboid’s lead developer said he’s never had a problem with Steam taking a 30% cut of game sales because of how much Valve helped the studio early on… When Zomboid started gaining popularity, ",
    "sources": [
-    "x"
+    "public",
+    "reddit"
    ],
-   "outlets": 1,
-   "x_bar": 13.3,
+   "outlets": 2,
+   "x_bar": 1.1,
    "posts": [
     {
-     "source": "x",
-     "page": "@geoffkeighley",
-     "id": "x-2138473825088250100",
-     "text_head": "Get an exclusive preview of Amethyst. \n\nLanding on @wuthering_waves in Version 4.1 https://t.co/0vkcaTNhWD",
-     "url": "https://x.com/geoffkeighley/status/2138473825088250100",
-     "link": "",
-     "eng": 31003,
-     "comments": 668,
-     "age_h": 9.3,
-     "gain_4h": 13278,
+     "source": "public",
+     "page": "Hell Hub",
+     "id": "fp-122209344026873215",
+     "url": "https://www.facebook.com/hellhubofficial/posts/pfbid0dN68PBDmoKnDYaRfKk7QC4KrSmRtnSCUKS3UxR93KWWRczfkttawy6TtiTFNDc8Jl",
+     "text_head": "Project Zomboid’s lead developer said he’s never had a problem with Steam taking a 30% cut of game sales because of how much Valve helped the studio early on… When Zomboid started gaining popularity, ",
+     "text": "Project Zomboid’s lead developer said he’s never had a problem with Steam taking a 30% cut of game sales because of how much Valve helped the studio early on… When Zomboid started gaining popularity, the team’s server costs kept climbing, so Valve stepped in and offered to let them use Steam’s servers. The game’s lead developer, Andy Hodgetts, joked that Valve probably felt bad for them, but he’s remained grateful ever since. Despite being in Early Access since November 2013, Project Zomboid has maintained a monthly peak of at least 20,000 concurrent players since Build 41 launched in 2021. St",
+     "image": "https://scontent-lga3-3.xx.fbcdn.net/v/t39.30808-6/928221572_122209343144873215_8471179853316076826_n.jpg?stp=dst-jpg_s1080x2048_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=KMZEhHMb-dYQ7kNvwGGOHSn&_nc_oc=AdqGv9X7wrzXARtms4UmeCcuiSV8Mdgq8UmY_gseaSIBc9H4CPIeDoMokxFAxJ4q6W4&_nc_zt=23&_nc_ht=scontent-lga3-3.xx&_nc_gid=W93CJF1ShaXKLoTpYpIuNg&_nc_ss=78389&oh=00_AQYJ3_-cb-NU8mk1qn1xHjMNCVYTdL0PYyb8F-eepw9y1w&oe=6B3C2F74",
+     "top_comments": [
+      "What's most insane to me is that seemingly no other company is looking at Steams success and consumer response, and trying to emulate it. Could you imagine if Apple was as consumer friendly as Steam? We might have a colony on Mars by now."
+     ],
+     "reactions": 4058,
+     "comments": 166,
+     "shares": 333,
+     "eng": 4557,
+     "posted_at": "2026-12-30T21:12:50.000Z",
+     "age_h": 16.4,
+     "gain_4h": 1111,
+     "gain_1h": 38,
+     "fast": false,
+     "new_hit": false,
      "page_median": null,
      "vel_x": null,
-     "followers": 4029757,
-     "x_bar": 13.3
+     "x_bar": 1.1
+    },
+    {
+     "source": "reddit",
+     "page": "r/pcgaming",
+     "id": "rd-1yxsab4",
+     "text_head": "\"I think Valve felt sorry for us\": Project Zomboid lead \"never begrudged\" Steam's 30% cut because Valve let it use its servers",
+     "url": "https://www.reddit.com/r/pcgaming/comments/1yxsab4/i_think_valve_felt_sorry_for_us_project_zomboid/",
+     "link": "",
+     "eng": 2664,
+     "comments": 197,
+     "age_h": 10.5,
+     "gain_4h": 1019,
+     "page_median": 30,
+     "vel_x": 33.4,
+     "x_bar": 1.0
     }
    ]
   },
@@ -45,7 +59,7 @@
     "public"
    ],
    "outlets": 1,
-   "x_bar": 9.5,
+   "x_bar": 9.0,
    "posts": [
     {
      "source": "public",
@@ -54,127 +68,198 @@
      "url": "https://www.facebook.com/TopWarzoneMoments/posts/pfbid02UMC1UpHoAyD8W7QbMV8tC2z9dAaJmPiAdV8784s8C8cGfQXJubL5qdjisKwJffFCl",
      "text_head": "These are 10 of the most requested features for GTA 6 that players want Rockstar to add in future updates. 👇 1. Buying houses and mansions to use as permanent safehouses across Leonida. 2. Renting hot",
      "text": "These are 10 of the most requested features for GTA 6 that players want Rockstar to add in future updates. 👇 1. Buying houses and mansions to use as permanent safehouses across Leonida. 2. Renting hotel and motel rooms so we can sleep without having to drive all the way home. 3. Buying larger garages where we can store entire collections of vehicles. 4. Owning and running businesses that generate passive income. 5. Being able to walk into car dealerships and purchase brand-new vehicles. 6. Buying private docks and hangars to permanently store boats, helicopters and planes. 7. Bringing back GTA",
-     "image": "https://scontent-bos5-1.xx.fbcdn.net/v/t39.30808-6/982574189_1886326926394332_2248644896816808967_n.jpg?stp=dst-jpg_s1080x2048_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=zVm0-BGQ7IEQ7kNvwHzyWiM&_nc_oc=AdoX9ZxIJKBKJgAfB6CTs-crDWkUdtKVpdoiiiR5_WJVY60gEmrtGKZW-1ueJZP3aKo&_nc_zt=23&_nc_ht=scontent-bos5-1.xx&_nc_gid=tj_SHZTQXaB_U94W9Kf20Q&_nc_ss=78389&oh=00_AQbobeEMgC1Bllbggj6HZnIPxbTngBoPU3H-tVYn4hNbwg&oe=6B3C1397",
+     "image": "https://scontent-iad3-2.xx.fbcdn.net/v/t39.30808-6/982574189_1886326926394332_2248644896816808967_n.jpg?stp=dst-jpg_s1080x2048_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=zVm0-BGQ7IEQ7kNvwE1J2Y3&_nc_oc=Adrr49zLR2YQSXFWXOGYz7hcTLVpBjpmKnGtV1BkhaHB35y09jq65XjvMFju5hYtxG0&_nc_zt=23&_nc_ht=scontent-iad3-2.xx&_nc_gid=abfUNIjyCvmoOLar32oQKw&_nc_ss=70389&oh=00_AQZdDaCjVNeTsKBak467Io6mSSLdlLl0gG16DTa7wJ0pMA&oe=6B3C1397",
      "top_comments": [
       "11. Being able to explore the map by yourself and do solo robberies for more than 3 seconds without your relationship level dropping"
      ],
-     "reactions": 33003,
-     "comments": 4973,
-     "shares": 1334,
-     "eng": 39310,
+     "reactions": 35253,
+     "comments": 5311,
+     "shares": 1407,
+     "eng": 41971,
      "posted_at": "2026-12-30T19:00:06.000Z",
-     "age_h": 16.6,
-     "gain_4h": 9472,
-     "gain_1h": null,
-     "fast": false,
+     "age_h": 18.6,
+     "gain_4h": 9026,
+     "gain_1h": 1323,
+     "fast": true,
      "new_hit": false,
      "page_median": null,
      "vel_x": null,
-     "x_bar": 9.5
+     "x_bar": 9.0
     }
    ]
   },
   {
-   "story": "Posts with \"New Year\" have a special 2027 Like animation https://t.co/o5tGv1zbd7",
+   "story": "The fact that you can never hangout with Cal outside of scripted story missions is a slap in the face.",
    "sources": [
-    "x"
+    "reddit"
    ],
    "outlets": 1,
-   "x_bar": 3.9,
+   "x_bar": 3.2,
    "posts": [
     {
-     "source": "x",
-     "page": "@Dexerto",
-     "id": "x-2138606113377681878",
-     "text_head": "Posts with \"New Year\" have a special 2027 Like animation https://t.co/o5tGv1zbd7",
-     "url": "https://x.com/Dexerto/status/2138606113377681878",
+     "source": "reddit",
+     "page": "r/GTA6",
+     "id": "rd-1yxu3zv",
+     "text_head": "The fact that you can never hangout with Cal outside of scripted story missions is a slap in the face.",
+     "url": "https://www.reddit.com/r/GTA6/comments/1yxu3zv/the_fact_that_you_can_never_hangout_with_cal/",
      "link": "",
-     "eng": 983,
-     "comments": 7,
-     "age_h": 1,
-     "gain_4h": 3932,
-     "page_median": null,
-     "vel_x": null,
-     "followers": 1458402,
-     "x_bar": 3.9
+     "eng": 7263,
+     "comments": 426,
+     "age_h": 8.9,
+     "gain_4h": 3249,
+     "page_median": 320,
+     "vel_x": 10.1,
+     "x_bar": 3.2
     }
    ]
   },
   {
-   "story": "Gamers are finding ways to unlock disabled CUDA cores on NVIDIA graphics cards, making some older GPUs perform more like expensive models.\n\nSome examples:\n\n> GTX 1660 SUPER: 9.1% more CUDA cores, matc",
+   "story": "GTA 6 ends 2026 with an estimated 65.4 million copies and almost $6 billion in revenue",
    "sources": [
-    "x"
+    "reddit"
    ],
    "outlets": 1,
-   "x_bar": 3.4,
+   "x_bar": 3.0,
    "posts": [
     {
-     "source": "x",
-     "page": "@Pirat_Nation",
-     "id": "x-2138530846449500233",
-     "text_head": "Gamers are finding ways to unlock disabled CUDA cores on NVIDIA graphics cards, making some older GPUs perform more like expensive models.\n\nSome examples:\n\n> GTX 1660 SUPER: 9.1% more CUDA cores, matc",
-     "url": "https://x.com/Pirat_Nation/status/2138530846449500233",
+     "source": "reddit",
+     "page": "r/technology",
+     "id": "rd-1yxycgv",
+     "text_head": "GTA 6 ends 2026 with an estimated 65.4 million copies and almost $6 billion in revenue",
+     "url": "https://www.reddit.com/r/technology/comments/1yxycgv/gta_6_ends_2026_with_an_estimated_654_million/",
      "link": "",
-     "eng": 4683,
-     "comments": 129,
-     "age_h": 5.6,
-     "gain_4h": 3367,
-     "page_median": null,
-     "vel_x": null,
-     "followers": 386989,
-     "x_bar": 3.4
+     "eng": 3726,
+     "comments": 492,
+     "age_h": 5.0,
+     "gain_4h": 2954,
+     "page_median": 363,
+     "vel_x": 8.1,
+     "x_bar": 3.0
     }
    ]
   },
   {
-   "story": "Japanese idol group BIG ANGEL has gone viral because their backstory is fallen angels who must lose weight to return to heaven\n\nEach member represents a different food, including fried chicken, steak ",
+   "story": "Yet another one: Intel's telemetry app caught writing 11.5GB to a laptop's SSD in one day",
    "sources": [
-    "x"
+    "reddit"
    ],
    "outlets": 1,
-   "x_bar": 3.1,
+   "x_bar": 2.6,
    "posts": [
     {
-     "source": "x",
-     "page": "@Dexerto",
-     "id": "x-2138598560987742604",
-     "text_head": "Japanese idol group BIG ANGEL has gone viral because their backstory is fallen angels who must lose weight to return to heaven\n\nEach member represents a different food, including fried chicken, steak ",
-     "url": "https://x.com/Dexerto/status/2138598560987742604",
+     "source": "reddit",
+     "page": "r/pcmasterrace",
+     "id": "rd-1yxwt3b",
+     "text_head": "Yet another one: Intel's telemetry app caught writing 11.5GB to a laptop's SSD in one day",
+     "url": "https://www.reddit.com/r/pcmasterrace/comments/1yxwt3b/yet_another_one_intels_telemetry_app_caught/",
      "link": "",
-     "eng": 832,
-     "comments": 38,
-     "age_h": 1.1,
-     "gain_4h": 3085,
-     "page_median": null,
-     "vel_x": null,
-     "followers": 1458402,
-     "x_bar": 3.1
+     "eng": 4220,
+     "comments": 168,
+     "age_h": 6.6,
+     "gain_4h": 2575,
+     "page_median": 205,
+     "vel_x": 12.6,
+     "x_bar": 2.6
     }
    ]
   },
   {
-   "story": "Went through some old text messages between Jason and Brian during Chapter 1 and my god is he a toxic boss\n\nIt's crazy that some people were under the impression that Jason's life was much better befo",
+   "story": "Deer Jason",
    "sources": [
-    "x"
+    "reddit"
    ],
    "outlets": 1,
    "x_bar": 2.5,
    "posts": [
     {
-     "source": "x",
-     "page": "@NikTek",
-     "id": "x-2138529838923387011",
-     "text_head": "Went through some old text messages between Jason and Brian during Chapter 1 and my god is he a toxic boss\n\nIt's crazy that some people were under the impression that Jason's life was much better befo",
-     "url": "https://x.com/NikTek/status/2138529838923387011",
+     "source": "reddit",
+     "page": "r/GTA6",
+     "id": "rd-1yxro4g",
+     "text_head": "Deer Jason",
+     "url": "https://www.reddit.com/r/GTA6/comments/1yxro4g/deer_jason/",
      "link": "",
-     "eng": 3468,
-     "comments": 92,
-     "age_h": 5.6,
-     "gain_4h": 2464,
-     "page_median": null,
-     "vel_x": null,
-     "followers": 85675,
+     "eng": 6799,
+     "comments": 172,
+     "age_h": 11.0,
+     "gain_4h": 2481,
+     "page_median": 320,
+     "vel_x": 7.7,
      "x_bar": 2.5
+    }
+   ]
+  },
+  {
+   "story": "Firefox gained 8 million users from the EU's browser choice rules",
+   "sources": [
+    "reddit"
+   ],
+   "outlets": 1,
+   "x_bar": 2.3,
+   "posts": [
+    {
+     "source": "reddit",
+     "page": "r/technology",
+     "id": "rd-1yxxv8q",
+     "text_head": "Firefox gained 8 million users from the EU's browser choice rules",
+     "url": "https://www.reddit.com/r/technology/comments/1yxxv8q/firefox_gained_8_million_users_from_the_eus/",
+     "link": "",
+     "eng": 3175,
+     "comments": 115,
+     "age_h": 5.5,
+     "gain_4h": 2299,
+     "page_median": 363,
+     "vel_x": 6.3,
+     "x_bar": 2.3
+    }
+   ]
+  },
+  {
+   "story": "Found Pc",
+   "sources": [
+    "reddit"
+   ],
+   "outlets": 1,
+   "x_bar": 1.6,
+   "posts": [
+    {
+     "source": "reddit",
+     "page": "r/pcmasterrace",
+     "id": "rd-1yxr3et",
+     "text_head": "Found Pc",
+     "url": "https://www.reddit.com/r/pcmasterrace/comments/1yxr3et/found_pc/",
+     "link": "",
+     "eng": 4627,
+     "comments": 503,
+     "age_h": 11.4,
+     "gain_4h": 1619,
+     "page_median": 205,
+     "vel_x": 7.9,
+     "x_bar": 1.6
+    }
+   ]
+  },
+  {
+   "story": "My brother couldn't find a steam gift card at the store for his friend, so I drew him one",
+   "sources": [
+    "reddit"
+   ],
+   "outlets": 1,
+   "x_bar": 1.4,
+   "posts": [
+    {
+     "source": "reddit",
+     "page": "r/Steam",
+     "id": "rd-1yxnv88",
+     "text_head": "My brother couldn't find a steam gift card at the store for his friend, so I drew him one",
+     "url": "https://www.reddit.com/r/Steam/comments/1yxnv88/my_brother_couldnt_find_a_steam_gift_card_at_the/",
+     "link": "",
+     "eng": 4743,
+     "comments": 133,
+     "age_h": 13.8,
+     "gain_4h": 1372,
+     "page_median": 1,
+     "vel_x": 1372.0,
+     "x_bar": 1.4
     }
    ]
   },
@@ -210,41 +295,6 @@
      ],
      "story": "Modders have launched a 512-player multiplayer mode for GTA 6 on PC.",
      "sensitive": "none",
-     "x_bar": 1.2
-    }
-   ]
-  },
-  {
-   "story": "Project Zomboid’s lead developer said he’s never had a problem with Steam taking a 30% cut of game sales because of how much Valve helped the studio early on… When Zomboid started gaining popularity, ",
-   "sources": [
-    "public"
-   ],
-   "outlets": 1,
-   "x_bar": 1.2,
-   "posts": [
-    {
-     "source": "public",
-     "page": "Hell Hub",
-     "id": "fp-122209344026873215",
-     "url": "https://www.facebook.com/hellhubofficial/posts/pfbid0dN68PBDmoKnDYaRfKk7QC4KrSmRtnSCUKS3UxR93KWWRczfkttawy6TtiTFNDc8Jl",
-     "text_head": "Project Zomboid’s lead developer said he’s never had a problem with Steam taking a 30% cut of game sales because of how much Valve helped the studio early on… When Zomboid started gaining popularity, ",
-     "text": "Project Zomboid’s lead developer said he’s never had a problem with Steam taking a 30% cut of game sales because of how much Valve helped the studio early on… When Zomboid started gaining popularity, the team’s server costs kept climbing, so Valve stepped in and offered to let them use Steam’s servers. The game’s lead developer, Andy Hodgetts, joked that Valve probably felt bad for them, but he’s remained grateful ever since. Despite being in Early Access since November 2013, Project Zomboid has maintained a monthly peak of at least 20,000 concurrent players since Build 41 launched in 2021. St",
-     "image": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.30808-6/928221572_122209343144873215_8471179853316076826_n.jpg?stp=dst-jpg_s1080x2048_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=KMZEhHMb-dYQ7kNvwE6yHuV&_nc_oc=AdoHERPGt-UUTs8Kbpf_p1lSHlHrxlwSman_AdxD7Mz_T75kNpzZu6sjMBmU-2hBxfs&_nc_zt=23&_nc_ht=scontent-sea5-1.xx&_nc_gid=eHDlzJNA8IWGJnaPTdBoPQ&_nc_ss=78389&oh=00_AQY0tgi1K8pB-7--Wdri5s7eBz-JRi07vlS3HsjvFdy7XQ&oe=6B3BF734",
-     "top_comments": [
-      "When I say \"eat the rich\" this DOES NOT include Gabe"
-     ],
-     "reactions": 3992,
-     "comments": 160,
-     "shares": 329,
-     "eng": 4481,
-     "posted_at": "2026-12-30T21:12:50.000Z",
-     "age_h": 14.4,
-     "gain_4h": 1245,
-     "gain_1h": null,
-     "fast": false,
-     "new_hit": false,
-     "page_median": null,
-     "vel_x": null,
      "x_bar": 1.2
     }
    ]
@@ -286,6 +336,124 @@
      "story": "Project Zomboid dev credits Valve for saving the game financially, defending the 30% Steam tax.",
      "sensitive": "none",
      "x_bar": 1.1
+    }
+   ]
+  },
+  {
+   "story": "Mum said it was my turn to post it this year",
+   "sources": [
+    "reddit"
+   ],
+   "outlets": 1,
+   "x_bar": 1.1,
+   "posts": [
+    {
+     "source": "reddit",
+     "page": "r/pcmasterrace",
+     "id": "rd-1yxrgj5",
+     "text_head": "Mum said it was my turn to post it this year",
+     "url": "https://www.reddit.com/r/pcmasterrace/comments/1yxrgj5/mum_said_it_was_my_turn_to_post_it_this_year/",
+     "link": "",
+     "eng": 3150,
+     "comments": 45,
+     "age_h": 11.1,
+     "gain_4h": 1132,
+     "page_median": 205,
+     "vel_x": 5.5,
+     "x_bar": 1.1
+    }
+   ]
+  },
+  {
+   "story": "[TechPowerUp] Used DDR4 Memory Prices Plummet in China, Some Modules Down Over 70%",
+   "sources": [
+    "reddit"
+   ],
+   "outlets": 1,
+   "x_bar": 1.1,
+   "posts": [
+    {
+     "source": "reddit",
+     "page": "r/pcmasterrace",
+     "id": "rd-1yy1t2q",
+     "text_head": "[TechPowerUp] Used DDR4 Memory Prices Plummet in China, Some Modules Down Over 70%",
+     "url": "https://www.reddit.com/r/pcmasterrace/comments/1yy1t2q/techpowerup_used_ddr4_memory_prices_plummet_in/",
+     "link": "",
+     "eng": 382,
+     "comments": 34,
+     "age_h": 1.4,
+     "gain_4h": 1124,
+     "page_median": 205,
+     "vel_x": 5.5,
+     "x_bar": 1.1
+    }
+   ]
+  },
+  {
+   "story": "Epic Games CEO Tim Sweeney believes game developers have little time to adapt to AI, warning that the industry is moving much faster than many might expect. \"3 months ago, AI became a viable substitut",
+   "sources": [
+    "public"
+   ],
+   "outlets": 1,
+   "x_bar": 0.8,
+   "posts": [
+    {
+     "source": "public",
+     "page": "Wccftech",
+     "id": "fp-1779633850830199",
+     "url": "https://www.facebook.com/wccftech/posts/pfbid02GmSRrCv4mgGQ2DgbRqeVJsbN8xqSxfLgnAbpFuMF7yffvppGV2h1zgsAivgjZD5Vl",
+     "text_head": "Epic Games CEO Tim Sweeney believes game developers have little time to adapt to AI, warning that the industry is moving much faster than many might expect. \"3 months ago, AI became a viable substitut",
+     "text": "Epic Games CEO Tim Sweeney believes game developers have little time to adapt to AI, warning that the industry is moving much faster than many might expect. \"3 months ago, AI became a viable substitute for traditional game development,\" he said, adding that developers now have \"a few months to adapt. Not years.\" Sweeney warned that companies failing to embrace AI could risk becoming \"roadkill.\"",
+     "image": "https://scontent-lga3-2.xx.fbcdn.net/v/t39.30808-6/984174599_1779633697496881_8512095559454099298_n.jpg?_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=FroAtQU7LGsQ7kNvwHI9EFf&_nc_oc=Adr2YItSRSWpahS1Na5ZEJJYs-nBQMWoswvn7efsNsHhH-GWXk2eQrXSuJkTfXx4cn4&_nc_zt=23&_nc_ht=scontent-lga3-2.xx&_nc_gid=a2QquASbYrpZOwAlquGg-Q&_nc_ss=78389&oh=00_AQa8h9o02xH8ypg2CE1LxyreLsq8LbfFZii4vI1nGljsRQ&oe=6B3C41BD",
+     "top_comments": [
+      "that's why he's the Epic CEO, and not the Steam CEO"
+     ],
+     "reactions": 1953,
+     "comments": 623,
+     "shares": 91,
+     "eng": 2667,
+     "posted_at": "2026-12-31T00:41:30.000Z",
+     "age_h": 12.9,
+     "gain_4h": 827,
+     "gain_1h": 434,
+     "fast": true,
+     "new_hit": true,
+     "page_median": null,
+     "vel_x": null,
+     "x_bar": 0.8
+    }
+   ]
+  },
+  {
+   "story": "Sony has changed PlayStation's privacy policy to allow the use of players' personal data for AI training 🤖 The new policy has been in place since September 29, but players only started receiving notif",
+   "sources": [
+    "public"
+   ],
+   "outlets": 1,
+   "x_bar": 0.5,
+   "posts": [
+    {
+     "source": "public",
+     "page": "Crippling Things",
+     "id": "fp-1747827896711582",
+     "url": "https://www.facebook.com/cripplingthings/posts/pfbid07jfhxCU1uKpP9YunGpuxmHgsG1g9BbMfnYqRS231zjnyTjiHKrVty1mxSVG3sRSEl",
+     "text_head": "Sony has changed PlayStation's privacy policy to allow the use of players' personal data for AI training 🤖 The new policy has been in place since September 29, but players only started receiving notif",
+     "text": "Sony has changed PlayStation's privacy policy to allow the use of players' personal data for AI training 🤖 The new policy has been in place since September 29, but players only started receiving notifications nearly three months later, just after Christmas. Sony hasn't specified exactly which personal details will be used and currently offers no dedicated option to opt out of AI training.",
+     "image": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.30808-6/981324546_1747584753402563_1792132488141638986_n.jpg?stp=dst-jpg_s1080x2048_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=1AKPJAfyj8sQ7kNvwGIh3TV&_nc_oc=AdppcHoEKMFn4TNn68o-_OfBnbnfEBh3YmVnuDTVDCVmQpw6Lj5tzT7p4Qb32ef4exU&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&_nc_gid=FVRoACiiT_-sfwL98MbXfQ&_nc_ss=78389&oh=00_AQYihbwqKOEpihfmJmGbYROn1o-FuO-NfH-NiEPBlPYCOw&oe=6B3C39D7",
+     "top_comments": [],
+     "reactions": 1282,
+     "comments": 360,
+     "shares": 224,
+     "eng": 1866,
+     "posted_at": "2026-12-31T00:00:06.000Z",
+     "age_h": 13.6,
+     "gain_4h": 549,
+     "gain_1h": 400,
+     "fast": true,
+     "new_hit": true,
+     "page_median": null,
+     "vel_x": null,
+     "x_bar": 0.5
     }
    ]
   }
