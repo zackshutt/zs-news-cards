@@ -1,9 +1,47 @@
 {
- "at": "2026-12-31T15:35:17+00:00",
- "health": [
-  "velocity-latest.json: stale, 189 min old"
- ],
+ "at": "2026-12-31T16:35:31+00:00",
+ "health": [],
  "stories": [
+  {
+   "story": "Yet another one: Intel's telemetry app caught writing 11.5GB to a laptop's SSD in one day",
+   "sources": [
+    "reddit"
+   ],
+   "outlets": 2,
+   "x_bar": 2.6,
+   "posts": [
+    {
+     "source": "reddit",
+     "page": "r/pcmasterrace",
+     "id": "rd-1yxwt3b",
+     "text_head": "Yet another one: Intel's telemetry app caught writing 11.5GB to a laptop's SSD in one day",
+     "url": "https://www.reddit.com/r/pcmasterrace/comments/1yxwt3b/yet_another_one_intels_telemetry_app_caught/",
+     "link": "",
+     "eng": 6737,
+     "comments": 305,
+     "age_h": 10.4,
+     "gain_4h": 2585,
+     "page_median": 154,
+     "vel_x": 16.8,
+     "x_bar": 2.6
+    },
+    {
+     "source": "reddit",
+     "page": "r/technology",
+     "id": "rd-1yy585d",
+     "text_head": "Yet another one: Intel's telemetry app caught writing 11.5GB to a laptop's SSD in one day",
+     "url": "https://www.reddit.com/r/technology/comments/1yy585d/yet_another_one_intels_telemetry_app_caught/",
+     "link": "",
+     "eng": 680,
+     "comments": 25,
+     "age_h": 2.2,
+     "gain_4h": 1257,
+     "page_median": 336,
+     "vel_x": 3.7,
+     "x_bar": 1.3
+    }
+   ]
+  },
   {
    "story": "Project Zomboid lead Andy Hodgetts says he has never begrudged Steam taking a 30% cut of sales, thanks to the help Valve gave the team. The survival game's early popularity became a problem for the sm",
    "sources": [
@@ -98,12 +136,89 @@
    ]
   },
   {
+   "story": "Elden Ring movie director Alex Garland made the cast watch him play the game to prepare for filming\n\nHe was on his 7th playthrough and even played it for A24's head of film as part of his pitch https:",
+   "sources": [
+    "x"
+   ],
+   "outlets": 1,
+   "x_bar": 7.3,
+   "posts": [
+    {
+     "source": "x",
+     "page": "@Dexerto",
+     "id": "x-2138651427186655544",
+     "text_head": "Elden Ring movie director Alex Garland made the cast watch him play the game to prepare for filming\n\nHe was on his 7th playthrough and even played it for A24's head of film as part of his pitch https:",
+     "url": "https://x.com/Dexerto/status/2138651427186655544",
+     "link": "",
+     "eng": 2876,
+     "comments": 54,
+     "age_h": 1.6,
+     "gain_4h": 7256,
+     "page_median": null,
+     "vel_x": null,
+     "followers": 1458477,
+     "x_bar": 7.3
+    }
+   ]
+  },
+  {
+   "story": "DDR4 RAM prices are falling sharply in China, with some used modules now costing over 70% less than before.\n\nIn Shenzhen, a used Samsung 16GB DDR4 stick that cost around 800 RMB in October is now sell",
+   "sources": [
+    "x"
+   ],
+   "outlets": 1,
+   "x_bar": 6.9,
+   "posts": [
+    {
+     "source": "x",
+     "page": "@Pirat_Nation",
+     "id": "x-2138651459155787939",
+     "text_head": "DDR4 RAM prices are falling sharply in China, with some used modules now costing over 70% less than before.\n\nIn Shenzhen, a used Samsung 16GB DDR4 stick that cost around 800 RMB in October is now sell",
+     "url": "https://x.com/Pirat_Nation/status/2138651459155787939",
+     "link": "",
+     "eng": 2713,
+     "comments": 57,
+     "age_h": 1.6,
+     "gain_4h": 6854,
+     "page_median": null,
+     "vel_x": null,
+     "followers": 387061,
+     "x_bar": 6.9
+    }
+   ]
+  },
+  {
+   "story": "'This is my last PlayStation': Sony’s new policy lets it train AI with your personal info — and gamers are furious",
+   "sources": [
+    "reddit"
+   ],
+   "outlets": 1,
+   "x_bar": 5.6,
+   "posts": [
+    {
+     "source": "reddit",
+     "page": "r/technology",
+     "id": "rd-1yy42tf",
+     "text_head": "'This is my last PlayStation': Sony’s new policy lets it train AI with your personal info — and gamers are furious",
+     "url": "https://www.reddit.com/r/technology/comments/1yy42tf/this_is_my_last_playstation_sonys_new_policy_lets/",
+     "link": "",
+     "eng": 4285,
+     "comments": 614,
+     "age_h": 3.1,
+     "gain_4h": 5557,
+     "page_median": 336,
+     "vel_x": 16.5,
+     "x_bar": 5.6
+    }
+   ]
+  },
+  {
    "story": "How Unsanitary...",
    "sources": [
     "reddit"
    ],
    "outlets": 1,
-   "x_bar": 3.8,
+   "x_bar": 4.1,
    "posts": [
     {
      "source": "reddit",
@@ -112,12 +227,38 @@
      "text_head": "How Unsanitary...",
      "url": "https://www.reddit.com/r/GTA6/comments/1yy3p2l/how_unsanitary/",
      "link": "",
-     "eng": 1484,
-     "comments": 177,
-     "age_h": 1.6,
-     "gain_4h": 3824,
-     "page_median": 334,
-     "vel_x": 11.4,
+     "eng": 3477,
+     "comments": 256,
+     "age_h": 3.4,
+     "gain_4h": 4074,
+     "page_median": 292,
+     "vel_x": 14.0,
+     "x_bar": 4.1
+    }
+   ]
+  },
+  {
+   "story": "StableRonaldo is on the final 14 hours of his 72 hour isolation in a white room with no sense of time or human interaction\n\nHe said he is “struggling” with sickness, and doesn’t “feel like a human” ht",
+   "sources": [
+    "x"
+   ],
+   "outlets": 1,
+   "x_bar": 3.8,
+   "posts": [
+    {
+     "source": "x",
+     "page": "@Dexerto",
+     "id": "x-2138644739888988525",
+     "text_head": "StableRonaldo is on the final 14 hours of his 72 hour isolation in a white room with no sense of time or human interaction\n\nHe said he is “struggling” with sickness, and doesn’t “feel like a human” ht",
+     "url": "https://x.com/Dexerto/status/2138644739888988525",
+     "link": "",
+     "eng": 1904,
+     "comments": 84,
+     "age_h": 2.0,
+     "gain_4h": 3755,
+     "page_median": null,
+     "vel_x": null,
+     "followers": 1458477,
      "x_bar": 3.8
     }
    ]
@@ -128,7 +269,7 @@
     "reddit"
    ],
    "outlets": 1,
-   "x_bar": 3.5,
+   "x_bar": 3.6,
    "posts": [
     {
      "source": "reddit",
@@ -137,38 +278,13 @@
      "text_head": "The fact that you can never hangout with Cal outside of scripted story missions is a slap in the face.",
      "url": "https://www.reddit.com/r/GTA6/comments/1yxu3zv/the_fact_that_you_can_never_hangout_with_cal/",
      "link": "",
-     "eng": 9598,
-     "comments": 494,
-     "age_h": 11.0,
-     "gain_4h": 3506,
-     "page_median": 334,
-     "vel_x": 10.5,
-     "x_bar": 3.5
-    }
-   ]
-  },
-  {
-   "story": "'This is my last PlayStation': Sony’s new policy lets it train AI with your personal info — and gamers are furious",
-   "sources": [
-    "reddit"
-   ],
-   "outlets": 1,
-   "x_bar": 3.4,
-   "posts": [
-    {
-     "source": "reddit",
-     "page": "r/technology",
-     "id": "rd-1yy42tf",
-     "text_head": "'This is my last PlayStation': Sony’s new policy lets it train AI with your personal info — and gamers are furious",
-     "url": "https://www.reddit.com/r/technology/comments/1yy42tf/this_is_my_last_playstation_sonys_new_policy_lets/",
-     "link": "",
-     "eng": 1054,
-     "comments": 225,
-     "age_h": 1.2,
-     "gain_4h": 3448,
-     "page_median": 362,
-     "vel_x": 9.5,
-     "x_bar": 3.4
+     "eng": 11575,
+     "comments": 548,
+     "age_h": 12.8,
+     "gain_4h": 3614,
+     "page_median": 292,
+     "vel_x": 12.4,
+     "x_bar": 3.6
     }
    ]
   },
@@ -187,38 +303,38 @@
      "text_head": "GTA 6 ends 2026 with an estimated 65.4 million copies and almost $6 billion in revenue",
      "url": "https://www.reddit.com/r/technology/comments/1yxycgv/gta_6_ends_2026_with_an_estimated_654_million/",
      "link": "",
-     "eng": 5932,
-     "comments": 764,
-     "age_h": 7.1,
-     "gain_4h": 3364,
-     "page_median": 362,
-     "vel_x": 9.3,
+     "eng": 7491,
+     "comments": 966,
+     "age_h": 8.9,
+     "gain_4h": 3361,
+     "page_median": 336,
+     "vel_x": 10.0,
      "x_bar": 3.4
     }
    ]
   },
   {
-   "story": "Yet another one: Intel's telemetry app caught writing 11.5GB to a laptop's SSD in one day",
+   "story": "Sony Sues Trump Government To Get Its Full Tariff Refund Back",
    "sources": [
     "reddit"
    ],
    "outlets": 1,
-   "x_bar": 2.7,
+   "x_bar": 2.8,
    "posts": [
     {
      "source": "reddit",
-     "page": "r/pcmasterrace",
-     "id": "rd-1yxwt3b",
-     "text_head": "Yet another one: Intel's telemetry app caught writing 11.5GB to a laptop's SSD in one day",
-     "url": "https://www.reddit.com/r/pcmasterrace/comments/1yxwt3b/yet_another_one_intels_telemetry_app_caught/",
+     "page": "r/PS5",
+     "id": "rd-1yy6h5m",
+     "text_head": "Sony Sues Trump Government To Get Its Full Tariff Refund Back",
+     "url": "https://www.reddit.com/r/PS5/comments/1yy6h5m/sony_sues_trump_government_to_get_its_full_tariff/",
      "link": "",
-     "eng": 5763,
-     "comments": 255,
-     "age_h": 8.6,
-     "gain_4h": 2692,
-     "page_median": 331,
-     "vel_x": 8.1,
-     "x_bar": 2.7
+     "eng": 845,
+     "comments": 51,
+     "age_h": 1.2,
+     "gain_4h": 2785,
+     "page_median": 20,
+     "vel_x": 139.2,
+     "x_bar": 2.8
     }
    ]
   },
@@ -228,7 +344,7 @@
     "reddit"
    ],
    "outlets": 1,
-   "x_bar": 2.5,
+   "x_bar": 2.4,
    "posts": [
     {
      "source": "reddit",
@@ -237,36 +353,11 @@
      "text_head": "Firefox gained 8 million users from the EU’s browser choice rules",
      "url": "https://www.reddit.com/r/technology/comments/1yxxv8q/firefox_gained_8_million_users_from_the_eus/",
      "link": "",
-     "eng": 4616,
-     "comments": 158,
-     "age_h": 7.5,
-     "gain_4h": 2451,
-     "page_median": 362,
-     "vel_x": 6.8,
-     "x_bar": 2.5
-    }
-   ]
-  },
-  {
-   "story": "Deer Jason",
-   "sources": [
-    "reddit"
-   ],
-   "outlets": 1,
-   "x_bar": 2.4,
-   "posts": [
-    {
-     "source": "reddit",
-     "page": "r/GTA6",
-     "id": "rd-1yxro4g",
-     "text_head": "Deer Jason",
-     "url": "https://www.reddit.com/r/GTA6/comments/1yxro4g/deer_jason/",
-     "link": "",
-     "eng": 7713,
-     "comments": 186,
-     "age_h": 13.0,
-     "gain_4h": 2379,
-     "page_median": 334,
+     "eng": 5566,
+     "comments": 180,
+     "age_h": 9.4,
+     "gain_4h": 2370,
+     "page_median": 336,
      "vel_x": 7.1,
      "x_bar": 2.4
     }
@@ -287,63 +378,74 @@
      "text_head": "Apparently you don’t need a debit card in GTA 6 😂",
      "url": "https://www.reddit.com/r/GTA6/comments/1yy35rw/apparently_you_dont_need_a_debit_card_in_gta_6/",
      "link": "",
-     "eng": 1185,
-     "comments": 122,
-     "age_h": 2.0,
-     "gain_4h": 2332,
-     "page_median": 334,
-     "vel_x": 7.0,
+     "eng": 2285,
+     "comments": 230,
+     "age_h": 3.9,
+     "gain_4h": 2347,
+     "page_median": 292,
+     "vel_x": 8.0,
      "x_bar": 2.3
     }
    ]
   },
   {
-   "story": "U.S President \"likely\" violating Constitution by selling early access to his Truth Social posts | The president, Dan Scavino and Natalie Harp are likely infringing on First Amendment by denying equal ",
+   "story": "GTA 6 release on PS5 and Xbox.",
    "sources": [
-    "reddit"
+    "fb"
    ],
    "outlets": 1,
-   "x_bar": 1.9,
+   "x_bar": 2.2,
    "posts": [
     {
-     "source": "reddit",
-     "page": "r/technology",
-     "id": "rd-1yxscmv",
-     "text_head": "U.S President \"likely\" violating Constitution by selling early access to his Truth Social posts | The president, Dan Scavino and Natalie Harp are likely infringing on First Amendment by denying equal ",
-     "url": "https://www.reddit.com/r/technology/comments/1yxscmv/us_president_likely_violating_constitution_by/",
-     "link": "",
-     "eng": 5977,
-     "comments": 117,
-     "age_h": 12.4,
-     "gain_4h": 1926,
-     "page_median": 362,
-     "vel_x": 5.3,
-     "x_bar": 1.9
+     "source": "fb",
+     "page": "Dexerto",
+     "url": "https://www.facebook.com/Dexerto#img-990459804_1733421878192873_7581282751351",
+     "text_head": "Japanese idol group BIG ANGEL has gone v",
+     "eng": 1165,
+     "prev_eng": 79,
+     "new_since_last_read": false,
+     "gain": 1086,
+     "gain_4h": 1086,
+     "page_median": 217.5,
+     "vel_x": 5.0,
+     "hit": true,
+     "id": "8a4eeab35f",
+     "image_local": null,
+     "qwen_card_worthy": false,
+     "qwen_reason": "Gaming news, not hardware/tech industry news.",
+     "tags": [
+      "gaming",
+      "gta6"
+     ],
+     "story": "GTA 6 release on PS5 and Xbox.",
+     "sensitive": "none",
+     "x_bar": 2.2
     }
    ]
   },
   {
-   "story": "Found Pc",
+   "story": "GTA 6's Kordell actor has responded to backlash for calling gaming a waste of time\n\n“I will choose my truth and integrity whether someone agrees with me or not” https://t.co/s6PWPGMPvk",
    "sources": [
-    "reddit"
+    "x"
    ],
    "outlets": 1,
-   "x_bar": 1.5,
+   "x_bar": 2.2,
    "posts": [
     {
-     "source": "reddit",
-     "page": "r/pcmasterrace",
-     "id": "rd-1yxr3et",
-     "text_head": "Found Pc",
-     "url": "https://www.reddit.com/r/pcmasterrace/comments/1yxr3et/found_pc/",
+     "source": "x",
+     "page": "@Dexerto",
+     "id": "x-2138636398127153375",
+     "text_head": "GTA 6's Kordell actor has responded to backlash for calling gaming a waste of time\n\n“I will choose my truth and integrity whether someone agrees with me or not” https://t.co/s6PWPGMPvk",
+     "url": "https://x.com/Dexerto/status/2138636398127153375",
      "link": "",
-     "eng": 5125,
-     "comments": 527,
-     "age_h": 13.4,
-     "gain_4h": 1525,
-     "page_median": 331,
-     "vel_x": 4.6,
-     "x_bar": 1.5
+     "eng": 1442,
+     "comments": 90,
+     "age_h": 2.6,
+     "gain_4h": 2235,
+     "page_median": null,
+     "vel_x": null,
+     "followers": 1458477,
+     "x_bar": 2.2
     }
    ]
   },
@@ -353,7 +455,7 @@
     "reddit"
    ],
    "outlets": 1,
-   "x_bar": 1.4,
+   "x_bar": 1.7,
    "posts": [
     {
      "source": "reddit",
@@ -362,18 +464,106 @@
      "text_head": "BF refuses to replace mouse",
      "url": "https://www.reddit.com/r/pcmasterrace/comments/1yy2jjf/bf_refuses_to_replace_mouse/",
      "link": "",
-     "eng": 905,
-     "comments": 1289,
-     "age_h": 2.6,
-     "gain_4h": 1376,
-     "page_median": 331,
-     "vel_x": 4.2,
-     "x_bar": 1.4
+     "eng": 1856,
+     "comments": 2064,
+     "age_h": 4.5,
+     "gain_4h": 1652,
+     "page_median": 154,
+     "vel_x": 10.7,
+     "x_bar": 1.7
     }
    ]
   },
   {
-   "story": "[TechPowerUp] Used DDR4 Memory Prices Plummet in China, Some Modules Down Over 70%",
+   "story": "Take-Two has applied for a new trademark, sparking speculation about GTA 6 Online and RP\n\nThe SixM filing mentions modding tools, user-generated content and expansion packs https://t.co/gLjdOIkgmh",
+   "sources": [
+    "x"
+   ],
+   "outlets": 1,
+   "x_bar": 1.5,
+   "posts": [
+    {
+     "source": "x",
+     "page": "@Dexerto",
+     "id": "x-2138666688967029136",
+     "text_head": "Take-Two has applied for a new trademark, sparking speculation about GTA 6 Online and RP\n\nThe SixM filing mentions modding tools, user-generated content and expansion packs https://t.co/gLjdOIkgmh",
+     "url": "https://x.com/Dexerto/status/2138666688967029136",
+     "link": "",
+     "eng": 376,
+     "comments": 20,
+     "age_h": 1,
+     "gain_4h": 1504,
+     "page_median": null,
+     "vel_x": null,
+     "followers": 1458477,
+     "x_bar": 1.5
+    }
+   ]
+  },
+  {
+   "story": "Modders have successfully created a 512-player multiplayer mode for GTA 6.",
+   "sources": [
+    "fb"
+   ],
+   "outlets": 1,
+   "x_bar": 1.3,
+   "posts": [
+    {
+     "source": "fb",
+     "page": "Meme Extreme",
+     "url": "https://www.facebook.com/memeextremeofficial/posts/pfbid0pXhrQzoK2q7jxBUNdFFxBtwg5nAFdkBnfh29Z8gCuVysNYedBwHzWhpN5xY9MfpUl",
+     "text_head": "Servers capable of supporting up to 512",
+     "eng": 12785,
+     "prev_eng": 12151,
+     "new_since_last_read": false,
+     "gain": 634,
+     "gain_4h": 634,
+     "page_median": 121,
+     "vel_x": 5.2,
+     "hit": true,
+     "id": "c01052ea6f",
+     "image_local": "file:///desk/fbimg/c01052ea6f.jpg",
+     "qwen_card_worthy": true,
+     "qwen_reason": "GTA 6 modding community achievement sparks debate.",
+     "tags": [
+      "GTA 6",
+      "Modding",
+      "PC Gaming"
+     ],
+     "story": "Modders have successfully created a 512-player multiplayer mode for GTA 6.",
+     "sensitive": "none",
+     "x_bar": 1.3
+    }
+   ]
+  },
+  {
+   "story": "Payday 3 is free on Epic Games Store https://t.co/G9XPeomCji \n\nMark of the Deep is free on mobile:\niOS https://t.co/NfNGqhiyQN \nAndroid https://t.co/idrGQ0Q8RP https://t.co/YfW2fxqlWa",
+   "sources": [
+    "x"
+   ],
+   "outlets": 1,
+   "x_bar": 1.3,
+   "posts": [
+    {
+     "source": "x",
+     "page": "@Wario64",
+     "id": "x-2138668467096023168",
+     "text_head": "Payday 3 is free on Epic Games Store https://t.co/G9XPeomCji \n\nMark of the Deep is free on mobile:\niOS https://t.co/NfNGqhiyQN \nAndroid https://t.co/idrGQ0Q8RP https://t.co/YfW2fxqlWa",
+     "url": "https://x.com/Wario64/status/2138668467096023168",
+     "link": "",
+     "eng": 329,
+     "comments": 17,
+     "age_h": 1,
+     "gain_4h": 1316,
+     "page_median": null,
+     "vel_x": null,
+     "followers": 1687058,
+     "x_bar": 1.3
+    }
+   ]
+  },
+  {
+   "story": "I haven’t owned an XBOX in many years. Today I return with excitement!",
    "sources": [
     "reddit"
    ],
@@ -382,18 +572,95 @@
    "posts": [
     {
      "source": "reddit",
-     "page": "r/pcmasterrace",
-     "id": "rd-1yy1t2q",
-     "text_head": "[TechPowerUp] Used DDR4 Memory Prices Plummet in China, Some Modules Down Over 70%",
-     "url": "https://www.reddit.com/r/pcmasterrace/comments/1yy1t2q/techpowerup_used_ddr4_memory_prices_plummet_in/",
+     "page": "r/xbox",
+     "id": "rd-1yy6gec",
+     "text_head": "I haven’t owned an XBOX in many years. Today I return with excitement!",
+     "url": "https://www.reddit.com/r/xbox/comments/1yy6gec/i_havent_owned_an_xbox_in_many_years_today_i/",
      "link": "",
-     "eng": 1041,
-     "comments": 66,
-     "age_h": 3.4,
-     "gain_4h": 1236,
-     "page_median": 331,
-     "vel_x": 3.7,
+     "eng": 377,
+     "comments": 15,
+     "age_h": 1.2,
+     "gain_4h": 1228,
+     "page_median": 11,
+     "vel_x": 111.6,
      "x_bar": 1.2
+    }
+   ]
+  },
+  {
+   "story": "Smuggling operation sets fire to data center as part of ploy to move Nvidia AI chips into China — chips allegedly sold at a 50% markup, fire erases paper trail",
+   "sources": [
+    "reddit"
+   ],
+   "outlets": 1,
+   "x_bar": 1.2,
+   "posts": [
+    {
+     "source": "reddit",
+     "page": "r/technology",
+     "id": "rd-1yy4z7p",
+     "text_head": "Smuggling operation sets fire to data center as part of ploy to move Nvidia AI chips into China — chips allegedly sold at a 50% markup, fire erases paper trail",
+     "url": "https://www.reddit.com/r/technology/comments/1yy4z7p/smuggling_operation_sets_fire_to_data_center_as/",
+     "link": "",
+     "eng": 692,
+     "comments": 24,
+     "age_h": 2.4,
+     "gain_4h": 1173,
+     "page_median": 336,
+     "vel_x": 3.5,
+     "x_bar": 1.2
+    }
+   ]
+  },
+  {
+   "story": "Anthropic is being sued over a privacy issue with its Claude Desktop app.\n\nThe lawsuit claims Anthropic secretly installed a program called “Umber Finch” that checked users’ computers without asking f",
+   "sources": [
+    "x"
+   ],
+   "outlets": 1,
+   "x_bar": 1.2,
+   "posts": [
+    {
+     "source": "x",
+     "page": "@Pirat_Nation",
+     "id": "x-2138616409622192530",
+     "text_head": "Anthropic is being sued over a privacy issue with its Claude Desktop app.\n\nThe lawsuit claims Anthropic secretly installed a program called “Umber Finch” that checked users’ computers without asking f",
+     "url": "https://x.com/Pirat_Nation/status/2138616409622192530",
+     "link": "",
+     "eng": 1146,
+     "comments": 46,
+     "age_h": 3.9,
+     "gain_4h": 1174,
+     "page_median": null,
+     "vel_x": null,
+     "followers": 387061,
+     "x_bar": 1.2
+    }
+   ]
+  },
+  {
+   "story": "Qonzer, a game server hosting company, is shutting down immediately, putting Hell Let Loose and WARDOGS communities at risk.\n\nThe company says rising hardware costs, security expenses and falling play",
+   "sources": [
+    "x"
+   ],
+   "outlets": 1,
+   "x_bar": 1.0,
+   "posts": [
+    {
+     "source": "x",
+     "page": "@Pirat_Nation",
+     "id": "x-2138660676042149931",
+     "text_head": "Qonzer, a game server hosting company, is shutting down immediately, putting Hell Let Loose and WARDOGS communities at risk.\n\nThe company says rising hardware costs, security expenses and falling play",
+     "url": "https://x.com/Pirat_Nation/status/2138660676042149931",
+     "link": "",
+     "eng": 262,
+     "comments": 11,
+     "age_h": 1,
+     "gain_4h": 1048,
+     "page_median": null,
+     "vel_x": null,
+     "followers": 387061,
+     "x_bar": 1.0
     }
    ]
   },
