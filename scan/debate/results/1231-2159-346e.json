@@ -1,0 +1,128 @@
+{
+ "id": "1231-2159-346e",
+ "rounds": {
+  "1": {
+   "1": {
+    "brain": {
+     "against": "The load-bearing warranty denial is a June incident and the \"nine melting reports\" are months-old recirculation, so Claude's \"broke today\" is false; a stale single-SKU cable story also hits the niche cap (max 4, barred from the 11:30am morning slot), so it will scroll past as old, narrow news.",
+     "other_risks": [
+      "The take \"Use the one that melts\" reads like telling people to plug in a known-melting cable, inviting safety/misleading blowback if taken literally.",
+      "Naming one owner's claim rejection without a current, dated receipt risks looking like a rehashed VideoCardz/Wccftech roundup rather than original Zack Shutt reporting."
+     ],
+     "kill": 7,
+     "better_angle": "Widen it to the 12V-2x6 melting saga across brands with a fresh this-month receipt, or reframe as a PSA: \"Check your bundled adapter before you file a GPU warranty claim\" — and keep it off the morning slot unless demand is re-scored above 4."
+    },
+    "qwen": {
+     "against": "The RX 9070 XT is a non-existent product (current gen is RX 7000 series, next is 8000), making the entire story a hallucination that will destroy the page's credibility and invite immediate mockery in the comments.",
+     "other_risks": [
+      "The 'melting cable' saga is stale news from 2023/2024; recycling it with a fake GPU model adds no new value.",
+      "Legal risk: Accusing Sapphire of a specific warranty denial based on a hallucinated product line could be construed as defamation if published as fact."
+     ],
+     "kill": 10,
+     "better_angle": "Drop the fake GPU. Use the real RX 7900 XTX or 7800 XT with the same 'melting adapter' angle, or pivot to the RTX 4080 core unlock story which is trending and has high tribal demand."
+    }
+   },
+   "2": {
+    "brain": {
+     "against": "It’s a stale recirc of a story the page already won with as a video, aimed at nostalgia/music viewers rather than gamers or PC builders, so it will likely burn a paid FB slot for low engagement.",
+     "other_risks": [
+      "The 120,000-video/Jan. 3 launch claim rests heavily on entertainment press and the fan site itself, not a fresh verifiable receipt; headline starts with MTV, not a name or quote, and the take is nostalgia, both demand penalties."
+     ],
+     "kill": 5,
+     "better_angle": "Lead with the builder’s quote and show a readable screenshot of the site/120,000 counter, framed as a new chapter or PC/TV how-to, not “I want my MTV” nostalgia."
+    },
+    "qwen": {
+     "against": "The story is a direct duplicate of the top-performing video posted yesterday ('Somebody Rebuilt MTV'), meaning a text card today will suffer severe audience fatigue and cannibalize the asset that already drove 629K views.",
+     "other_risks": [
+      "Low tribal stakes: This is nostalgia for a 90s/00s media brand, not a current grievance against a hardware or software company that impacts the core gamer/PC builder demographic.",
+      "Legal ambiguity: While the site is popular, it operates in a gray area of copyright infringement; promoting it as a 'free' solution without a disclaimer risks a takedown or backlash from industry defenders."
+     ],
+     "kill": 8,
+     "better_angle": "None. The video format was the correct vehicle for this story; a text card adds no new value and repeats the same emotional hook that has already peaked."
+    }
+   },
+   "3": {
+    "brain": {
+     "against": "The load-bearing take is shaky: DLSS doesn't require a new card across the board (only frame gen does), ANR's 30% claim is the maker's own unverified number, and the crowd is already asking for independent tests—so Zack would be asserting a Nvidia \"lock\" that commenters can correct, embarrassing the page on a demand-6 software story with no readable receipt.",
+     "other_risks": [
+      "Single-source/Windows Central recirc of a GitHub release with no independent benchmark yet",
+      "Software/utility story, not the proven outsider-builds-hardware shape; the 2:30pm slot won't rescue a weak take"
+     ],
+     "kill": 4,
+     "better_angle": "Drop for the 11:30 GTX 1650 outsider-build card; if run, reframe as \"ANR claims to beat DLSS on old cards—unverified, no independent test yet\" with a GitHub screenshot receipt and no Nvidia-lock claim."
+    },
+    "qwen": {
+     "against": "The story is a niche technical announcement for a pre-alpha open-source tool with zero verified benchmarks, making it a 'business/industry' flop that lacks the tribal villainy or immediate hardware stakes required to stop the scroll.",
+     "other_risks": [
+      "High risk of misleading engagement: claiming '30% faster' without independent testing invites immediate correction and loss of trust.",
+      "The 'outsider beats Nvidia' angle is stale; the audience is fatigued by DLSS alternatives that never reach production stability."
+     ],
+     "kill": 7,
+     "better_angle": ""
+    }
+   },
+   "4": {
+    "brain": {
+     "against": "It’s a niche, old/discontinued-GPU story with only a ~6% core gain and no current stake or readable receipt, so most PC-builder scrollers will ignore it as stale recirc despite the unlock saga.",
+     "other_risks": [
+      "\"Switched off\" implies a deliberate Nvidia lock rather than binning/disabled silicon, which can mislead; the $1,199 take assumes a purchase price many viewers didn’t pay."
+     ],
+     "kill": 5,
+     "better_angle": "Pivot to a current RTX 4080/4090 unlock with a real owner’s before/after screenshot or benchmark clip as the receipt, headline starting with the name or a quote, and Zack Shutt watermark per spec."
+    },
+    "qwen": {
+     "against": "The story is stale hardware nostalgia (RTX 2080 Ti) with negligible performance gains (6%), failing the 'direct stakes' test for modern gamers and violating the niche-audience cap which limits it to a max demand score of 4.",
+     "other_risks": [
+      "The 'outsider unlocking' angle is overused; recent similar cards have underperformed compared to active software fixes or new hardware reveals.",
+      "The tool's GitHub source carries inherent risk of malware accusations if not vetted, which could trigger negative engagement rather than tribal support."
+     ],
+     "kill": 8,
+     "better_angle": ""
+    }
+   },
+   "5": {
+    "brain": {
+     "against": "It’s a single-source, receipt-free warranty anecdote about an eight-year-old SATA SSD with a split crowd and a question-style take, so scrollers likely won’t react and the $794 “upgrade” can mislead by implying a typical replacement rather than a rare regulator-forced outlier.",
+     "other_risks": [
+      "No readable RMA/regulator receipt or screenshot is specified, violating the receipt-clip rule and weakening proof.",
+      "Headline opens with the brand Crucial rather than a known person or quote, and the take asks a question, costing demand checklist points."
+     ],
+     "kill": 6,
+     "better_angle": "Only if you add a readable RMA/regulator receipt and reframe as an actionable warranty-claim PSA: how to force a dead SSD replacement, not the $794 happy ending."
+    },
+    "qwen": {
+     "against": "The story is a 'nice guy' win that lacks a villain, failing the tribal demand check because gamers generally view generous RMA policies as good business rather than a fight they can join, and the 57-day wait makes the 'win' feel like a loss of time.",
+     "other_risks": [
+      "The headline focuses on the dollar amount ($794) which triggers 'industry/business' penalties without a clear enemy to hate, likely capping the score at 4 due to niche appeal (only SSD owners care about PCIe 5.0 vs SATA).",
+      "The 'take' ('I'd wait') contradicts the 'win' narrative, creating cognitive dissonance that reduces engagement rather than sparking the 'jealous/annoyed' split needed for high comments."
+     ],
+     "kill": 7,
+     "better_angle": "Headline: 'Crucial’s 57-day RMA nightmare proves why you need a backup.' Take: 'They gave you a free upgrade, but you lost two months of gaming. Is that worth it?'"
+    }
+   },
+   "6": {
+    "brain": {
+     "against": "It rests on a single Dexerto source recycling a 1997 marketing anecdote with no receipt, no direct stake to the viewer's PC/games/money, and GTA-history demand of 4 sits at the niche cap—an old story that won't stop a scroll or earn its slot.",
+     "other_risks": [
+      "Single-source claim about a private publicist could embarrass Zack if Dexerto is wrong.",
+      "GTA commenters want GTA 6, not 1997 lore, so engagement will be weak and the card loses money."
+     ],
+     "kill": 6,
+     "better_angle": ""
+    },
+    "qwen": {
+     "against": "The story is a stale, single-source anecdote about 1997 marketing tactics that lacks direct stakes for modern PC builders or gamers, making it a low-demand niche history piece rather than a tribal engagement driver.",
+     "other_risks": [
+      "The 'take' is subjective and risks alienating the audience if they view Rockstar's current reputation as earned rather than manufactured, turning 'genius' into 'dishonest' without a clear villain to unite against.",
+      "The source is a single Dexerto article with no corroborating evidence or primary documents, making it vulnerable to being dismissed as clickbait or misinformation if the claim is contested."
+     ],
+     "kill": 7,
+     "better_angle": ""
+    }
+   }
+  }
+ },
+ "round": 1,
+ "at": "2026-12-31T22:03:11+00:00",
+ "secs": 221.5
+}
