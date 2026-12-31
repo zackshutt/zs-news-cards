@@ -22,9 +22,27 @@
      "better_angle": ""
     }
    }
+  },
+  "2": {
+   "1": {
+    "brain": {
+     "verdict": "kill",
+     "survive": 4,
+     "why": "Claude concedes the core verification gap and a reported GTX 1650 failure, then mitigates with comment caveats rather than actually answering the embarrassment risk or the staleness objection.",
+     "case_against_one_line": "No independent benchmarks; beta may be broken or slow."
+    },
+    "qwen": {
+     "verdict": "kill",
+     "survive": 3,
+     "why": "The rebuttal admits the core performance claims are unverified and potentially broken, failing to mitigate the risk of publishing untested beta software.",
+     "case_against_one_line": "Unverified beta with known bugs risks embarrassment and credibility."
+    },
+    "survive_avg": 3.5,
+    "kills": 2
+   }
   }
  },
- "round": 1,
- "at": "2026-12-31T22:24:28+00:00",
- "secs": 178.0
+ "round": 2,
+ "at": "2026-12-31T22:28:53+00:00",
+ "secs": 188.4
 }
