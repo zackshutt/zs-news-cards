@@ -120,9 +120,43 @@
      "better_angle": ""
     }
    }
+  },
+  "2": {
+   "1": {
+    "brain": {
+     "verdict": "kill",
+     "survive": 2,
+     "why": "Claude dodged the credibility-killing objection by inventing an RX 9070 XT launch date and future Reddit/Wccftech dates instead of acknowledging the product does not exist.",
+     "case_against_one_line": "RX 9070 XT is nonexistent; Claude fabricated dates to cover it."
+    },
+    "qwen": {
+     "verdict": "kill",
+     "survive": 2,
+     "why": "Claude's rebuttal relies on a hallucinated future date (2026) to validate a non-existent product (RX 9070 XT), failing to address the core factual impossibility.",
+     "case_against_one_line": "The GPU model does not exist, making the story a complete hallucination. "
+    },
+    "survive_avg": 2.0,
+    "kills": 2
+   },
+   "2": {
+    "brain": {
+     "verdict": "kill",
+     "survive": 3,
+     "why": "Claude concedes the duplication risk but answers it with daypart/format hand-waving rather than proving the card adds new value or avoids cannibalizing yesterday's 629K video.",
+     "case_against_one_line": "Same topic as yesterday's top video risks audience fatigue and cannibalization."
+    },
+    "qwen": {
+     "verdict": "kill",
+     "survive": 4,
+     "why": "Claude admits the audience mismatch and fatigue risk but fails to prove why a text card outperforms the already viral video asset.",
+     "case_against_one_line": "High fatigue risk and low engagement for non-nostalgia audience."
+    },
+    "survive_avg": 3.5,
+    "kills": 2
+   }
   }
  },
- "round": 1,
- "at": "2026-12-31T22:03:11+00:00",
- "secs": 221.5
+ "round": 2,
+ "at": "2026-12-31T22:12:36+00:00",
+ "secs": 212.7
 }
