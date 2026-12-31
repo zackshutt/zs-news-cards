@@ -3850,5 +3850,203 @@
   "had_image": true,
   "judged": "2026-12-29",
   "ratio_at_judge": 1.57
+ },
+ "fb:656551117547269_122213876162913141": {
+  "subject": "face",
+  "face_person": "Sundar Pichai",
+  "subject_fill": "50%",
+  "what_it_shows": "Sundar Pichai's smiling face on the right next to a YouTube privacy-setting receipt revealing channel name, handle, and profile picture are shown by default",
+  "verdict": "hit",
+  "why": "It follows the banger pattern of a known face filling about half the frame paired with a readable receipt and a direct-stakes villain take, which drove 709 engagement at 1.76x the 14-day median. The 127 shares clear the hit threshold even though reactions are only 514, and the logged hit=True confirms it.",
+  "design_points": [
+   "Sundar Pichai's face occupies roughly the right half of the frame, matching the known-face-at-about-half-area rule",
+   "The privacy toggle receipt is large and legible with 'ON BY DEFAULT' in red, creating a concrete caught-in-the-act moment",
+   "The Zack Shutt quote bubble at the bottom uses his full name and photo, adding author voice and a personal privacy hook",
+   "The yellow NEWS badge and bold two-tone headline make the take scannable in one second"
+  ],
+  "one_change": null,
+  "had_image": true,
+  "judged": "2026-12-30",
+  "ratio_at_judge": 1.76
+ },
+ "x:2138101201963307497": {
+  "subject": "meme",
+  "face_person": null,
+  "subject_fill": "45%",
+  "what_it_shows": "a shaggy dog in a cowboy hat and green fringed outfit riding a horse on a phone screen against a desert sunset",
+  "verdict": "below",
+  "why": "The X card is a personal groomer photo with no tech or gaming story, no receipt, and no stakes, so it earned 35 likes against a 72-like median (0.49x), landing in the below band. The cute dog fills the frame but lacks the known face, villain take, receipt, or number hook that drives the bangers, so it did not stop the scroll.",
+  "design_points": [
+   "The dog is the clear focal point and fills roughly half the frame with strong contrast against the sunset background.",
+   "The caption is a personal anecdote with no question, no take, no receipt, and no tech hook.",
+   "The phone-bezel framing and background dogs add clutter that dilutes the main subject at phone size.",
+   "There is no recognizable famous face, hardware, logo, or data receipt to give a scroller a reason to engage."
+  ],
+  "one_change": "Swap the personal dog photo for a tech or gaming subject tied to a receipt or a one-line opinion, or add a clear number receipt and take to match X engagement patterns.",
+  "had_image": true,
+  "judged": "2026-12-30",
+  "ratio_at_judge": 0.49
+ },
+ "fb:656551117547269_122213688596913141": {
+  "subject": "scene",
+  "face_person": null,
+  "subject_fill": "45%",
+  "what_it_shows": "Girl with a Pearl Earring inside a Photoshop-style editor next to a red Photoshop $22.99/mo versus green PhotoCraft FREE price box, with a highlighted Reddit cancellation-fee quote and a bold Adobe fee headline.",
+  "verdict": "above",
+  "why": "It earned 817 engagement (720 reactions, 33 comments, 64 shares), 2.02x the 14-day FB median of 403.5, so it clears the above threshold but not the 1K-reaction/100-share hit bar. The anti-Adobe villain story with direct stakes and a price receipt matches banger DNA, yet the visual is a classical painting and software UI rather than a large known face filling half the frame, and the caption opens mid-sentence, limiting scroll-stop power.",
+  "design_points": [
+   "The red Photoshop price box versus the green PhotoCraft FREE box gives an instant villain/hero contrast that reads in one second.",
+   "The yellow-highlighted Reddit quote and bold headline make the cancellation-fee take scannable without clicking.",
+   "The Girl with a Pearl Earring is a recognizable hook but a painting, not a big famous face, so it misses the face-driven engagement bump seen in the top bangers.",
+   "Zack Shutt appears only as a small circle avatar with the full-name script; his face is too small to carry the card."
+  ],
+  "one_change": "Swap the painting/editor main image for a large recognizable face filling about half the frame and add a clearer cancellation-fee receipt clip, while keeping the price comparison, to push it toward hit territory.",
+  "had_image": true,
+  "judged": "2026-12-30",
+  "ratio_at_judge": 2.02
+ },
+ "fb:656551117547269_122213773532913141": {
+  "subject": "face",
+  "face_person": "Tony Hawk",
+  "subject_fill": "45%",
+  "what_it_shows": "A split photo of young and older Tony Hawk above a highlighted quote about campaigning for an Underground remake, with a Zack Shutt receipt at the bottom saying Activision should have made it by now.",
+  "verdict": "hit",
+  "why": "It cleared the hit bar with 1018 reactions and 2.99x median engagement because it uses a recognizable famous face filling much of the frame, a clear villain (Activision hasn't said yes), and a receipt clip, matching the banger pattern of face plus stakes plus receipt. The story hits tribal fandom and direct remake stakes with no caption question, which the rules say drives Facebook engagement.",
+  "design_points": [
+   "The young/old Tony Hawk split face reads in one second and occupies the top half of the card.",
+   "Yellow highlighting inside the quote bubble pulls the eye to the key line about a bigger, smarter company.",
+   "The Zack Shutt receipt at the bottom adds a judge voice and contrast to the headline.",
+   "High-contrast black background with yellow NEWS tag and bold white/yellow headline keeps it scannable at phone size."
+  ],
+  "one_change": null,
+  "had_image": true,
+  "judged": "2026-12-30",
+  "ratio_at_judge": 2.99
+ },
+ "fb:656551117547269_122213688620913141": {
+  "subject": "hardware",
+  "face_person": null,
+  "subject_fill": "60%",
+  "what_it_shows": "an ASUS triple-fan graphics card above a press-release edit with \"next-generation\" crossed out and \"innovative\" circled, plus a small Zack Shutt circle and quote",
+  "verdict": "miss",
+  "why": "It scored 83 engagement, 0.21x the FB median, because it leads with hardware instead of a known face at about half the frame and the story is a low-stakes PR word swap with no strong receipt, so it did not trigger the tribal or direct-stakes hooks seen in the bangers.",
+  "design_points": [
+   "The GPU fills the top ~60% of the photo area but is generic key-art-style hardware, not a face.",
+   "The crossed-out and circled press-release text is the main visual hook but reads as a minor edit, not a scandal.",
+   "Zack Shutt appears only as a small bottom-left circle, violating the known-face-at-half-frame pattern.",
+   "There is no clear receipt clip or circled metric to give scrollers a one-second reason to react."
+  ],
+  "one_change": "Replace the hardware lead with a recognizable face at about half the photo area and pair it with a clearer receipt or higher-stakes villain take.",
+  "had_image": true,
+  "judged": "2026-12-30",
+  "ratio_at_judge": 0.21
+ },
+ "fb:656551117547269_122212901516913141": {
+  "subject": "hardware",
+  "face_person": null,
+  "subject_fill": "65%",
+  "what_it_shows": "A hand holds a PlayStation Portal displaying Steam's store, with a modder tweet receipt at top and a Zack Shutt quote bubble at bottom.",
+  "verdict": "above",
+  "why": "It earned 752 engagement, 1.86x the 14-day Facebook median, because the Steam-on-PlayStation irony plus the receipt gives scrollers a quick, provable story. It did not reach banger status because the recognizable face is a small bottom-left circle rather than half the frame, the handheld is niche so views were only 0.98x median, and there is no strong villain or tribal stakes to drive reactions and shares.",
+  "design_points": [
+   "The top tweet receipt gives immediate proof and stops the scroll with a specific quote.",
+   "Zack Shutt appears only as a small bottom-left circle, under the binding rule that a known face should fill about half the photo area.",
+   "The large yellow and white headline reads fast at phone size.",
+   "The PlayStation Portal is the hero image but is a niche device, limiting broad tribal reach."
+  ],
+  "one_change": "Replace the small Zack circle with a known face filling about half the photo area and sharpen the villain take, since the current design is above median but not banger-level.",
+  "had_image": true,
+  "judged": "2026-12-30",
+  "ratio_at_judge": 1.86
+ },
+ "fb:656551117547269_122213437154913141": {
+  "subject": "hardware",
+  "face_person": null,
+  "subject_fill": "55%",
+  "what_it_shows": "A tweet screenshot about a password error above a close-up of hands typing on a laptop keyboard.",
+  "verdict": "below",
+  "why": "It scored 231 engagement, 0.57x the 14-day FB median of 403.5, landing in the below band (0.4x to 0.7x) and not a hit. The relatable password joke is readable, but the photo is generic hands on a keyboard with no famous face, no receipt clip, and no villain or stakes like the top bangers.",
+  "design_points": [
+   "White text on black is high contrast and scannable in the top half.",
+   "The keyboard and hands fill only the bottom half and feel like generic stock imagery.",
+   "No recognizable face, receipt, or highlighted proof to give scrollers a reason to react.",
+   "The skull emoji adds tone but does not carry the story the way a face or receipt would."
+  ],
+  "one_change": "Replace the generic keyboard shot with a known face filling about half the frame or add a circled receipt that proves the password frustration, matching the banger pattern.",
+  "had_image": true,
+  "judged": "2026-12-30",
+  "ratio_at_judge": 0.57
+ },
+ "fb:656551117547269_122213767166913141": {
+  "subject": "face",
+  "face_person": "TimTheTatman",
+  "subject_fill": "65%",
+  "what_it_shows": "TimTheTatman's face fills most of the frame with a quote bubble on the left saying streamers killed games and a bold headline admitting there is some truth to it.",
+  "verdict": "miss",
+  "why": "Engagement is 142 versus the 14-day FB median of 403.5, a 0.35x ratio, which is below the miss threshold of 0.4x, and it has only 96 reactions and 5 shares, short of the 1K reactions or 100 shares hit bar. The famous face matches the banger pattern, but the story is an abstract self-admission with no receipt, no clear villain, and no direct tribal stakes, so it did not convert the face into scroll-stopping engagement.",
+  "design_points": [
+   "The recognizable face fills about two-thirds of the photo area, consistent with the face-heavy banger template.",
+   "The quote bubble is readable but the long headline with quote marks is harder to scan at phone size than the one-line takes on bangers.",
+   "There is no receipt clip or screenshot evidence, while the top FB cards all use one or two readable receipts.",
+   "The Zack Shutt signature is present with the full name and does not cover the bubble text, meeting the watermark spec."
+  ],
+  "one_change": "Add a stream or chat receipt showing the moment and reframe the take around a concrete stake or villain instead of the abstract inside-the-stream quote.",
+  "had_image": true,
+  "judged": "2026-12-30",
+  "ratio_at_judge": 0.35
+ },
+ "x:2137927675175969100": {
+  "subject": "logo",
+  "face_person": null,
+  "subject_fill": "20%",
+  "what_it_shows": "Intel logo at top over a white forum receipt with yellow highlights on esrv_svc.exe rewriting databases 80 times daily and 11.5 GB written",
+  "verdict": "below",
+  "why": "The card got 39 likes, which is 0.54x the X 7-day median of 72 likes, placing it in the below band. It relies on a logo and a text-heavy receipt with no face, no tribal stakes, and no strong visual hook, so it underperforms against the face- or scene-led bangers.",
+  "design_points": [
+   "High-contrast Intel logo and clean blue background read instantly at phone size.",
+   "Yellow highlights on 80 times and 11.5 GB draw the eye to the key numbers.",
+   "The forum receipt is small and text-dense, so the story does not land in one second.",
+   "No recognizable face or human element to drive X likes, unlike the top face bangers."
+  ],
+  "one_change": "Swap the logo-only top for a known face filling about half the frame with a direct-stakes caption, matching the banger pattern that drives X likes.",
+  "had_image": true,
+  "judged": "2026-12-30",
+  "ratio_at_judge": 0.54
+ },
+ "fb:656551117547269_122213651756913141": {
+  "subject": "hardware",
+  "face_person": null,
+  "subject_fill": "unknown",
+  "what_it_shows": "RTX 4080 with disabled cores and a mod unlocking them, framed by the take that Nvidia will rent you the rest next year",
+  "verdict": "above",
+  "why": "Engagement of 621 is 1.54x the 14-day FB median of 403.5, so it clears the above threshold but misses hit status with only 541 reactions and 27 shares. The cynical rental take gives it story bite, but with no logged face or receipt and a hardware subject it lacks the face-at-half-frame plus receipt pattern that the bangers use to convert views into reactions.",
+  "design_points": [
+   "Caption starts mid-sentence with \"and a mod,\" which weakens the one-second hook for a scroller.",
+   "No famous face is logged, so it misses the banger pattern of a known face filling about half the photo area.",
+   "No receipt is logged, so there is no circled proof point to stop the scroll and drive comments.",
+   "The rental take is a strong direct-stakes angle for GPU owners, which helps explain the 1.54x engagement despite the weak packaging."
+  ],
+  "one_change": "Lead with a clear face or modder receipt and rewrite the caption to open with the take instead of a fragment.",
+  "had_image": false,
+  "judged": "2026-12-30",
+  "ratio_at_judge": 1.54
+ },
+ "fb:656551117547269_122213554088913141": {
+  "subject": "face",
+  "face_person": null,
+  "subject_fill": "50%",
+  "what_it_shows": "A GTA 6 character leans on a car beside a trophy-data box stating 82% of PS5 players haven't finished the story, with a big headline below.",
+  "verdict": "miss",
+  "why": "The card pairs a large face with a concrete receipt stat, two elements seen in bangers, but the take is a passive completion stat about a month-old game with no villain, tribal angle, or direct stakes, and the caption is cut off mid-sentence, so it scored only 0.25x median engagement (102 vs 403.5) with zero shares.",
+  "design_points": [
+   "Large character face fills about half the frame, matching the known-face guidance",
+   "Trophy receipt with 82% highlighted gives a scannable stat",
+   "Zack Shutt full-name script and logo are present at the bottom",
+   "Headline is long and the caption is truncated, weakening the scroll-stopping take"
+  ],
+  "one_change": "Reframe the stat as a direct-stakes story with a villain (Rockstar releasing an unfinished game) and a circled receipt, plus a shorter punchier caption.",
+  "had_image": true,
+  "judged": "2026-12-30",
+  "ratio_at_judge": 0.25
  }
 }
