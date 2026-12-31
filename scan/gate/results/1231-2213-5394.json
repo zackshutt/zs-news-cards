@@ -1,0 +1,40 @@
+{
+ "id": "1231-2213-5394",
+ "card": "2027-01-01-mtv-rewind-v2-fb.png",
+ "round": 1,
+ "mode": "enforce",
+ "at": "2026-12-31T22:14:02+00:00",
+ "checks": {
+  "story": [
+   1,
+   "Music-channel shutdown is nostalgia + industry business news, both loser types; low tribal/direct stakes for a PC-gaming audience and not a real gamer win"
+  ],
+  "subject": [
+   1,
+   "Real screenshot of the fan site (MTV Time Machine UI) is present and recognizable, but it is a UI/recreation filling much of the frame rather than a known face or clean hero hardware"
+  ],
+  "receipt": [
+   1,
+   "One readable receipt clip (120,000+ hand-curated videos, no ads, no login) proves the scale, but there is no second clip and no in-scene proof like a visible counter"
+  ],
+  "headline": [
+   2,
+   "MTV is a famous name in the first words, shutdown implies the villain/stakes, and it is readable at phone size"
+  ],
+  "punch": [
+   1,
+   "High-contrast yellow/black helps, but the TV-plus-overlay composition is busier and more homemade-looking than the clean full-bleed bangers"
+  ]
+ },
+ "score": 5.0,
+ "verdict": "maybe",
+ "one_line": "The headline and MTV branding scroll-stop, but the story is nostalgia/industry news with no real stakes for Zack's gaming/PC audience, so it will under-earn versus the bangers.",
+ "fixes": [
+  "pick a stronger story",
+  "make the villain explicit (Paramount) in the first words and tie the stakes to the viewer",
+  "add a second readable receipt clip showing the live site/counter instead of only the claim text"
+ ],
+ "closest_reference": "our GTA-6 modders banger (image 3) — same 'fan/modder built the replacement' shape, but weaker because MTV music is not the audience's own platform/stakes",
+ "refs": 7,
+ "secs": 218.7
+}
