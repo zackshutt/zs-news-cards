@@ -1,230 +1,17 @@
 {
- "at": "2027-01-01T01:35:00+00:00",
- "health": [],
+ "at": "2027-01-01T02:35:01+00:00",
+ "health": [
+  "velocity-latest.json: stale, 129 min old",
+  "social-velocity.json: stale, 120 min old"
+ ],
  "stories": [
-  {
-   "story": "A female hacker dressed as the Pink Power Ranger took down a website selling videos of women filmed by hidden cameras\n\nMartha Root replaced all 75,000 videos with footage of herself sitting on the toi",
-   "sources": [
-    "fb",
-    "x"
-   ],
-   "outlets": 1,
-   "x_bar": 39.5,
-   "posts": [
-    {
-     "source": "x",
-     "page": "@Dexerto",
-     "id": "x-2138742023255445677",
-     "text_head": "A female hacker dressed as the Pink Power Ranger took down a website selling videos of women filmed by hidden cameras\n\nMartha Root replaced all 75,000 videos with footage of herself sitting on the toi",
-     "url": "https://x.com/Dexerto/status/2138742023255445677",
-     "link": "",
-     "eng": 35386,
-     "comments": 163,
-     "age_h": 3.6,
-     "gain_4h": 39512,
-     "page_median": null,
-     "vel_x": null,
-     "followers": 1458428,
-     "x_bar": 39.5
-    },
-    {
-     "source": "fb",
-     "page": "Dexerto",
-     "url": "https://www.facebook.com/Dexerto#img-980980311_1564603102383032_7456462629816",
-     "text_head": "A female hacker dressed as the Pink Powe",
-     "eng": 3138,
-     "prev_eng": null,
-     "new_since_last_read": true,
-     "gain": 3138,
-     "gain_4h": 3140,
-     "page_median": 246,
-     "vel_x": 12.8,
-     "hit": true,
-     "id": "e2e99ef428",
-     "image_local": "file:///desk/fbimg/e2e99ef428.jpg",
-     "qwen_card_worthy": false,
-     "qwen_reason": "Not PC hardware, gaming, or big tech news.",
-     "tags": [
-      "hacker",
-      "cosplay"
-     ],
-     "story": "A hacker in a Pink Power Ranger costume took down a hidden camera video site.",
-     "sensitive": "crime",
-     "x_bar": 6.3
-    }
-   ]
-  },
-  {
-   "story": "4chan has now banned real pornography site-wide",
-   "sources": [
-    "reddit"
-   ],
-   "outlets": 1,
-   "x_bar": 11.8,
-   "posts": [
-    {
-     "source": "reddit",
-     "page": "r/technology",
-     "id": "rd-1yy7wfa",
-     "text_head": "4chan has now banned real pornography site-wide",
-     "url": "https://www.reddit.com/r/technology/comments/1yy7wfa/4chan_has_now_banned_real_pornography_sitewide/",
-     "link": "",
-     "eng": 24182,
-     "comments": 4569,
-     "age_h": 8.2,
-     "gain_4h": 11820,
-     "page_median": 580,
-     "vel_x": 20.4,
-     "x_bar": 11.8
-    }
-   ]
-  },
-  {
-   "story": "In 2016 Ubisoft devs were faced with the challenge of adding grenades to their prehistoric Far Cry (Primal) and chose to give the player a throwable bag of bees.",
-   "sources": [
-    "reddit"
-   ],
-   "outlets": 1,
-   "x_bar": 11.0,
-   "posts": [
-    {
-     "source": "reddit",
-     "page": "r/gaming",
-     "id": "rd-1yy8ojf",
-     "text_head": "In 2016 Ubisoft devs were faced with the challenge of adding grenades to their prehistoric Far Cry (Primal) and chose to give the player a throwable bag of bees.",
-     "url": "https://www.reddit.com/r/gaming/comments/1yy8ojf/in_2016_ubisoft_devs_were_faced_with_the/",
-     "link": "",
-     "eng": 20909,
-     "comments": 730,
-     "age_h": 7.6,
-     "gain_4h": 10994,
-     "page_median": 37,
-     "vel_x": 297.1,
-     "x_bar": 11.0
-    }
-   ]
-  },
-  {
-   "story": "GTA 6 Chapter 3 has a secret death cutscene most players completely missed\n\nIf you kill Gil Reynolds during the Safe Word mission, Nicole talks to his wife on the phone instead and tells her to “enjoy",
-   "sources": [
-    "x"
-   ],
-   "outlets": 1,
-   "x_bar": 10.2,
-   "posts": [
-    {
-     "source": "x",
-     "page": "@Dexerto",
-     "id": "x-2138727029985906821",
-     "text_head": "GTA 6 Chapter 3 has a secret death cutscene most players completely missed\n\nIf you kill Gil Reynolds during the Safe Word mission, Nicole talks to his wife on the phone instead and tells her to “enjoy",
-     "url": "https://x.com/Dexerto/status/2138727029985906821",
-     "link": "",
-     "eng": 11680,
-     "comments": 41,
-     "age_h": 4.6,
-     "gain_4h": 10212,
-     "page_median": null,
-     "vel_x": null,
-     "followers": 1458428,
-     "x_bar": 10.2
-    }
-   ]
-  },
-  {
-   "story": "It's FOSS posts a Linux terminal joke wishing a Happy GNU Year 2027.",
-   "sources": [
-    "fb",
-    "public"
-   ],
-   "outlets": 1,
-   "x_bar": 9.5,
-   "posts": [
-    {
-     "source": "fb",
-     "page": "It's FOSS",
-     "url": "https://www.facebook.com/itsfoss/posts/pfbid0eLsvsoKgPaxEa1MpbiixMPSkVtKw7dBH9NR4PUkp8yoPf5um4LoYddGMd8gejfSBl",
-     "text_head": "Happy GNU Year 2027",
-     "eng": 5684,
-     "prev_eng": 950,
-     "new_since_last_read": false,
-     "gain": 4734,
-     "gain_4h": 4738,
-     "page_median": 1144,
-     "vel_x": 4.1,
-     "hit": true,
-     "id": "bc9632f0ea",
-     "image_local": "file:///desk/fbimg/bc9632f0ea.jpg",
-     "qwen_card_worthy": false,
-     "qwen_reason": "Generic holiday meme, not real news or hardware discussion.",
-     "tags": [
-      "meme",
-      "linux",
-      "holiday"
-     ],
-     "story": "It's FOSS posts a Linux terminal joke wishing a Happy GNU Year 2027.",
-     "sensitive": "none",
-     "x_bar": 9.5
-    },
-    {
-     "source": "public",
-     "page": "It's FOSS",
-     "id": "fp-1480178970889818",
-     "url": "https://www.facebook.com/itsfoss/posts/pfbid0eLsvsoKgPaxEa1MpbiixMPSkVtKw7dBH9NR4PUkp8yoPf5um4LoYddGMd8gejfSBl",
-     "text_head": "Happy GNU Year 2027 🥳🎉",
-     "text": "Happy GNU Year 2027 🥳🎉",
-     "image": "https://scontent-iad6-1.xx.fbcdn.net/v/t51.82787-15/970718362_18506273500110468_4246066027902002091_n.jpg?stp=dst-jpg_s1080x2048_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=lNhWsH9jLeIQ7kNvwHSRhO1&_nc_oc=Adr45Dvip9ygTlaNu-pPOC6jd2RVXJm1ekIi4DdSCpA2ycJ1SmArinVezYNX_3eLQXc&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&_nc_gid=FGLkvPcweQ-sDG6JZ6BhkA&_nc_ss=78389&oh=00_AQY18NeWvyFXZI2vf6HxcjIOVyHUr1QgHAVni0kUT-u33Q&oe=6B3CE8BA",
-     "top_comments": [
-      "More like\nmkdir 2027\nmv 2026/<important stuff> 2027\nrm -rf 2026"
-     ],
-     "reactions": 5620,
-     "comments": 117,
-     "shares": 1189,
-     "eng": 6926,
-     "posted_at": "2026-12-31T18:11:58.000Z",
-     "age_h": 7.4,
-     "gain_4h": 3744,
-     "gain_1h": 1189,
-     "fast": true,
-     "new_hit": false,
-     "page_median": null,
-     "vel_x": null,
-     "x_bar": 3.7
-    }
-   ]
-  },
-  {
-   "story": "If you start Avengers: Infinity War around 9:49 PM, Thanos will snap his fingers exactly at midnight, ending 2026 https://t.co/9yYT6Xb0bZ",
-   "sources": [
-    "x"
-   ],
-   "outlets": 1,
-   "x_bar": 9.1,
-   "posts": [
-    {
-     "source": "x",
-     "page": "@Dexerto",
-     "id": "x-2138753390305829054",
-     "text_head": "If you start Avengers: Infinity War around 9:49 PM, Thanos will snap his fingers exactly at midnight, ending 2026 https://t.co/9yYT6Xb0bZ",
-     "url": "https://x.com/Dexerto/status/2138753390305829054",
-     "link": "",
-     "eng": 6418,
-     "comments": 58,
-     "age_h": 2.8,
-     "gain_4h": 9074,
-     "page_median": null,
-     "vel_x": null,
-     "followers": 1458428,
-     "x_bar": 9.1
-    }
-   ]
-  },
   {
    "story": "GTA 6 players are only just realising that Bobby Moynihan, the actor behind Cal Hampton, is the same guy who punched through his monitor in one of the internet’s most famous Scary Maze Game videos. 😂 ",
    "sources": [
     "public"
    ],
    "outlets": 1,
-   "x_bar": 7.2,
+   "x_bar": 9.5,
    "posts": [
     {
      "source": "public",
@@ -233,431 +20,56 @@
      "url": "https://www.facebook.com/TopWarzoneMoments/posts/pfbid0g5F3g3vZZY9ULDDMRJeyJvq2ZpXLXWVyCzowym3j6QmMFdd8da28n9Nwkrk68hail",
      "text_head": "GTA 6 players are only just realising that Bobby Moynihan, the actor behind Cal Hampton, is the same guy who punched through his monitor in one of the internet’s most famous Scary Maze Game videos. 😂 ",
      "text": "GTA 6 players are only just realising that Bobby Moynihan, the actor behind Cal Hampton, is the same guy who punched through his monitor in one of the internet’s most famous Scary Maze Game videos. 😂 The clip shows a much younger Moynihan carefully navigating his way through the maze before a jump scare causes him to scream, punch a hole through his monitor and eventually wet himself. What a lot of people still don’t realise is that the entire thing was staged. The footage originally aired on Saturday Night Live back in October 2010 as part of a comedy sketch called “I Didn't Ask for This”. Mo",
-     "image": "https://scontent-sea5-2.xx.fbcdn.net/v/t39.30808-6/981719754_1887573489603009_3190143632333751846_n.jpg?stp=dst-jpg_s1080x2048_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=xFURcMWQCIUQ7kNvwERKmAa&_nc_oc=AdruJuQFhs0_Ndy_Dpl2XZT8ufGIO4vhfPVa50iUUG0qzZwQR3JAyl5Vig38nekqTqw&_nc_zt=23&_nc_ht=scontent-sea5-2.xx&_nc_gid=94NabZa1Vvkr9e9zCg9xAw&_nc_ss=78389&oh=00_AQaSIlR3MBwFMrwdXXcfRo7P9CAdTG36sieY6qszX0_6Dw&oe=6B3CB91E",
+     "image": "https://scontent-sjc6-1.xx.fbcdn.net/v/t39.30808-6/981719754_1887573489603009_3190143632333751846_n.jpg?stp=dst-jpg_s1080x2048_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=xFURcMWQCIUQ7kNvwEwG_GI&_nc_oc=AdoYLedpTDcyNEjhhTQbnsR6bgKze1wpFSO11xvUliJQmBNJ5S3CDWz03VUafXJX0l4&_nc_zt=23&_nc_ht=scontent-sjc6-1.xx&_nc_gid=V5jkmDsWT0vVbMHe4PzDww&_nc_ss=78389&oh=00_AQaHy70fKs-Fs1demHNr8rNxVzgPk8Yrw6iYdH1Jiyu7aQ&oe=6B3CF15E",
      "top_comments": [],
-     "reactions": 7690,
-     "comments": 193,
-     "shares": 454,
-     "eng": 8337,
+     "reactions": 12295,
+     "comments": 276,
+     "shares": 681,
+     "eng": 13252,
      "posted_at": "2026-12-31T21:00:25.000Z",
-     "age_h": 4.6,
-     "gain_4h": 7250,
-     "gain_1h": 3607,
+     "age_h": 5.6,
+     "gain_4h": 9466,
+     "gain_1h": 4899,
      "fast": true,
      "new_hit": false,
      "page_median": null,
      "vel_x": null,
-     "x_bar": 7.2
+     "x_bar": 9.5
     }
    ]
   },
   {
-   "story": "Found Leftover Developer Asset in Rockridge",
+   "story": "Happy GNU Year 2027 🥳🎉",
    "sources": [
-    "reddit"
-   ],
-   "outlets": 1,
-   "x_bar": 6.3,
-   "posts": [
-    {
-     "source": "reddit",
-     "page": "r/GTA6",
-     "id": "rd-1yyevwn",
-     "text_head": "Found Leftover Developer Asset in Rockridge",
-     "url": "https://www.reddit.com/r/GTA6/comments/1yyevwn/found_leftover_developer_asset_in_rockridge/",
-     "link": "",
-     "eng": 4508,
-     "comments": 177,
-     "age_h": 2.9,
-     "gain_4h": 6315,
-     "page_median": 428,
-     "vel_x": 14.8,
-     "x_bar": 6.3
-    }
-   ]
-  },
-  {
-   "story": "We're really all playing a different game",
-   "sources": [
-    "reddit"
-   ],
-   "outlets": 1,
-   "x_bar": 5.0,
-   "posts": [
-    {
-     "source": "reddit",
-     "page": "r/GTA6",
-     "id": "rd-1yygc0v",
-     "text_head": "We're really all playing a different game",
-     "url": "https://www.reddit.com/r/GTA6/comments/1yygc0v/were_really_all_playing_a_different_game/",
-     "link": "",
-     "eng": 1973,
-     "comments": 114,
-     "age_h": 1.6,
-     "gain_4h": 5008,
-     "page_median": 428,
-     "vel_x": 11.7,
-     "x_bar": 5.0
-    }
-   ]
-  },
-  {
-   "story": "Sony sues Trump administration for tariff refunds without passing savings to customers.",
-   "sources": [
-    "fb"
-   ],
-   "outlets": 1,
-   "x_bar": 4.2,
-   "posts": [
-    {
-     "source": "fb",
-     "page": "IGN",
-     "url": "https://www.facebook.com/ign#img-981276209_4702967693255593_8129736724960",
-     "text_head": "Sony is suing the Trump Administration f",
-     "eng": 2119,
-     "prev_eng": null,
-     "new_since_last_read": true,
-     "gain": 2119,
-     "gain_4h": 2121,
-     "page_median": 376,
-     "vel_x": 5.6,
-     "hit": true,
-     "id": "89bc49d803",
-     "image_local": "file:///desk/fbimg/89bc49d803.jpg",
-     "qwen_card_worthy": true,
-     "qwen_reason": "Sony suing government over tariffs sparks consumer refund debate.",
-     "tags": [
-      "Sony",
-      "Tariffs",
-      "Gaming News"
-     ],
-     "story": "Sony sues Trump administration for tariff refunds without passing savings to customers.",
-     "sensitive": "politics",
-     "x_bar": 4.2
-    }
-   ]
-  },
-  {
-   "story": "'This is my last PlayStation': Sony’s new policy lets it train AI with your personal info — and gamers are furious",
-   "sources": [
-    "reddit"
-   ],
-   "outlets": 1,
-   "x_bar": 4.1,
-   "posts": [
-    {
-     "source": "reddit",
-     "page": "r/technology",
-     "id": "rd-1yy42tf",
-     "text_head": "'This is my last PlayStation': Sony’s new policy lets it train AI with your personal info — and gamers are furious",
-     "url": "https://www.reddit.com/r/technology/comments/1yy42tf/this_is_my_last_playstation_sonys_new_policy_lets/",
-     "link": "",
-     "eng": 11443,
-     "comments": 1085,
-     "age_h": 11.1,
-     "gain_4h": 4130,
-     "page_median": 580,
-     "vel_x": 7.1,
-     "x_bar": 4.1
-    }
-   ]
-  },
-  {
-   "story": "Seattle judge holds Kalshi in contempt over betting ban, imposes $120,000-a-day fine",
-   "sources": [
-    "reddit"
-   ],
-   "outlets": 1,
-   "x_bar": 4.0,
-   "posts": [
-    {
-     "source": "reddit",
-     "page": "r/technology",
-     "id": "rd-1yydq1n",
-     "text_head": "Seattle judge holds Kalshi in contempt over betting ban, imposes $120,000-a-day fine",
-     "url": "https://www.reddit.com/r/technology/comments/1yydq1n/seattle_judge_holds_kalshi_in_contempt_over/",
-     "link": "",
-     "eng": 3824,
-     "comments": 101,
-     "age_h": 3.8,
-     "gain_4h": 4027,
-     "page_median": 580,
-     "vel_x": 6.9,
-     "x_bar": 4.0
-    }
-   ]
-  },
-  {
-   "story": "Is there anything the Duke 1922 can't do?",
-   "sources": [
-    "reddit"
+    "public"
    ],
    "outlets": 1,
    "x_bar": 3.4,
    "posts": [
     {
-     "source": "reddit",
-     "page": "r/GTA6",
-     "id": "rd-1yy9zgu",
-     "text_head": "Is there anything the Duke 1922 can't do?",
-     "url": "https://www.reddit.com/r/GTA6/comments/1yy9zgu/is_there_anything_the_duke_1922_cant_do/",
-     "link": "",
-     "eng": 5740,
-     "comments": 1070,
-     "age_h": 6.7,
-     "gain_4h": 3446,
-     "page_median": 428,
-     "vel_x": 8.1,
+     "source": "public",
+     "page": "It's FOSS",
+     "id": "fp-1480178970889818",
+     "url": "https://www.facebook.com/itsfoss/posts/pfbid0eLsvsoKgPaxEa1MpbiixMPSkVtKw7dBH9NR4PUkp8yoPf5um4LoYddGMd8gejfSBl",
+     "text_head": "Happy GNU Year 2027 🥳🎉",
+     "text": "Happy GNU Year 2027 🥳🎉",
+     "image": "https://scontent-sea5-1.xx.fbcdn.net/v/t51.82787-15/970718362_18506273500110468_4246066027902002091_n.jpg?stp=dst-jpg_s1080x2048_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=lNhWsH9jLeIQ7kNvwHfG_vA&_nc_oc=AdpfKukEApaq9ICNn68DNJk1jWYrkfEXXlXer8Z5Um7y7zmFth1UyBGkkkSXxtjh7Vc&_nc_zt=23&_nc_ht=scontent-sea5-1.xx&_nc_gid=Tff2sqDveuqQRKhF29Pqqg&_nc_ss=70389&oh=00_AQaUq03RHi_CYUGRicBXm7_op6dAPhJpyfTtnuEvxK1w5g&oe=6B3CE8BA",
+     "top_comments": [
+      "More like\nmkdir 2027\nmv 2026/<important stuff> 2027\nrm -rf 2026"
+     ],
+     "reactions": 5759,
+     "comments": 122,
+     "shares": 1240,
+     "eng": 7121,
+     "posted_at": "2026-12-31T18:11:58.000Z",
+     "age_h": 8.4,
+     "gain_4h": 3391,
+     "gain_1h": 194,
+     "fast": false,
+     "new_hit": false,
+     "page_median": null,
+     "vel_x": null,
      "x_bar": 3.4
-    }
-   ]
-  },
-  {
-   "story": "Fan-made Oblivion Remake in Skyrim Engine: Skyblivion Is Coming March 20th, 2027",
-   "sources": [
-    "reddit"
-   ],
-   "outlets": 1,
-   "x_bar": 2.7,
-   "posts": [
-    {
-     "source": "reddit",
-     "page": "r/gaming",
-     "id": "rd-1yyfz84",
-     "text_head": "Fan-made Oblivion Remake in Skyrim Engine: Skyblivion Is Coming March 20th, 2027",
-     "url": "https://www.reddit.com/r/gaming/comments/1yyfz84/fanmade_oblivion_remake_in_skyrim_engine/",
-     "link": "",
-     "eng": 1264,
-     "comments": 190,
-     "age_h": 1.9,
-     "gain_4h": 2652,
-     "page_median": 37,
-     "vel_x": 71.7,
-     "x_bar": 2.7
-    }
-   ]
-  },
-  {
-   "story": "How Unsanitary...",
-   "sources": [
-    "reddit"
-   ],
-   "outlets": 1,
-   "x_bar": 2.6,
-   "posts": [
-    {
-     "source": "reddit",
-     "page": "r/GTA6",
-     "id": "rd-1yy3p2l",
-     "text_head": "How Unsanitary...",
-     "url": "https://www.reddit.com/r/GTA6/comments/1yy3p2l/how_unsanitary/",
-     "link": "",
-     "eng": 7530,
-     "comments": 354,
-     "age_h": 11.4,
-     "gain_4h": 2640,
-     "page_median": 428,
-     "vel_x": 6.2,
-     "x_bar": 2.6
-    }
-   ]
-  },
-  {
-   "story": "Japanese idol group BIG ANGEL goes viral for weight-loss backstory.",
-   "sources": [
-    "fb"
-   ],
-   "outlets": 1,
-   "x_bar": 2.2,
-   "posts": [
-    {
-     "source": "fb",
-     "page": "Dexerto",
-     "url": "https://www.facebook.com/Dexerto#img-990459804_1733421878192873_7581282751351",
-     "text_head": "Japanese idol group BIG ANGEL has gone v",
-     "eng": 4697,
-     "prev_eng": 3597,
-     "new_since_last_read": false,
-     "gain": 1100,
-     "gain_4h": 1101,
-     "page_median": 246,
-     "vel_x": 4.5,
-     "hit": true,
-     "id": "8a4eeab35f",
-     "image_local": "file:///desk/fbimg/8a4eeab35f.jpg",
-     "qwen_card_worthy": false,
-     "qwen_reason": "Celebrity news, not PC hardware or gaming.",
-     "tags": [
-      "idols",
-      "viral",
-      "music"
-     ],
-     "story": "Japanese idol group BIG ANGEL goes viral for weight-loss backstory.",
-     "sensitive": "gossip",
-     "x_bar": 2.2
-    }
-   ]
-  },
-  {
-   "story": "The pink Power Ranger hacktivist taking down voyeurs | One year after taking down the \"Tinder for Nazis,\" Martha Root infiltrated a voyeurism network—wiping 75,000 videos secretly filmed in restrooms ",
-   "sources": [
-    "reddit"
-   ],
-   "outlets": 1,
-   "x_bar": 2.0,
-   "posts": [
-    {
-     "source": "reddit",
-     "page": "r/technology",
-     "id": "rd-1yycgpd",
-     "text_head": "The pink Power Ranger hacktivist taking down voyeurs | One year after taking down the \"Tinder for Nazis,\" Martha Root infiltrated a voyeurism network—wiping 75,000 videos secretly filmed in restrooms ",
-     "url": "https://www.reddit.com/r/technology/comments/1yycgpd/the_pink_power_ranger_hacktivist_taking_down/",
-     "link": "",
-     "eng": 2349,
-     "comments": 43,
-     "age_h": 4.8,
-     "gain_4h": 1959,
-     "page_median": 580,
-     "vel_x": 3.4,
-     "x_bar": 2.0
-    }
-   ]
-  },
-  {
-   "story": "Arcades in Japan are now letting players win groceries from claw machines, with some saying it’s cheaper than supermarkets\n\nOne player won enough vegetables to make an entire curry and some machines e",
-   "sources": [
-    "x"
-   ],
-   "outlets": 1,
-   "x_bar": 2.0,
-   "posts": [
-    {
-     "source": "x",
-     "page": "@Dexerto",
-     "id": "x-2138712074674909604",
-     "text_head": "Arcades in Japan are now letting players win groceries from claw machines, with some saying it’s cheaper than supermarkets\n\nOne player won enough vegetables to make an entire curry and some machines e",
-     "url": "https://x.com/Dexerto/status/2138712074674909604",
-     "link": "",
-     "eng": 2790,
-     "comments": 59,
-     "age_h": 5.6,
-     "gain_4h": 2005,
-     "page_median": null,
-     "vel_x": null,
-     "followers": 1458428,
-     "x_bar": 2.0
-    }
-   ]
-  },
-  {
-   "story": "SSD prices could drop in early 2027, while RAM price increases are expected to slow down abccording to TrendForce:\n\n> SSD prices could fall by 3% to 8% in Q1 2027.\n> RAM prices could still increase by",
-   "sources": [
-    "x"
-   ],
-   "outlets": 1,
-   "x_bar": 1.9,
-   "posts": [
-    {
-     "source": "x",
-     "page": "@Pirat_Nation",
-     "id": "x-2138727642937369033",
-     "text_head": "SSD prices could drop in early 2027, while RAM price increases are expected to slow down abccording to TrendForce:\n\n> SSD prices could fall by 3% to 8% in Q1 2027.\n> RAM prices could still increase by",
-     "url": "https://x.com/Pirat_Nation/status/2138727642937369033",
-     "link": "",
-     "eng": 2157,
-     "comments": 38,
-     "age_h": 4.5,
-     "gain_4h": 1903,
-     "page_median": null,
-     "vel_x": null,
-     "followers": 387205,
-     "x_bar": 1.9
-    }
-   ]
-  },
-  {
-   "story": "GTX 1650 reportedly matches RTX 2070 after unlocking 1,408 dormant CUDA cores.",
-   "sources": [
-    "fb"
-   ],
-   "outlets": 1,
-   "x_bar": 1.8,
-   "posts": [
-    {
-     "source": "fb",
-     "page": "TweakTown",
-     "url": "https://www.facebook.com/TweakTown#img-994140301_1779994820838679_8562546665468",
-     "text_head": "A GTX 1650 owner's unlock lifted Cyberpu",
-     "eng": 915,
-     "prev_eng": 39,
-     "new_since_last_read": false,
-     "gain": 876,
-     "gain_4h": 877,
-     "page_median": 24,
-     "vel_x": 36.5,
-     "hit": true,
-     "id": "8c199cc250",
-     "image_local": "file:///desk/fbimg/8c199cc250.jpg",
-     "qwen_card_worthy": true,
-     "qwen_reason": "GTX 1650 unlocking dormant cores is a massive hardware hack.",
-     "tags": [
-      "Nvidia",
-      "PC Hardware",
-      "Modding"
-     ],
-     "story": "GTX 1650 reportedly matches RTX 2070 after unlocking 1,408 dormant CUDA cores.",
-     "sensitive": "none",
-     "x_bar": 1.8
-    }
-   ]
-  },
-  {
-   "story": "Sony Sues Trump Government To Get Its Full Tariff Refund Back",
-   "sources": [
-    "reddit"
-   ],
-   "outlets": 1,
-   "x_bar": 1.8,
-   "posts": [
-    {
-     "source": "reddit",
-     "page": "r/PS5",
-     "id": "rd-1yy6h5m",
-     "text_head": "Sony Sues Trump Government To Get Its Full Tariff Refund Back",
-     "url": "https://www.reddit.com/r/PS5/comments/1yy6h5m/sony_sues_trump_government_to_get_its_full_tariff/",
-     "link": "",
-     "eng": 4095,
-     "comments": 51,
-     "age_h": 9.2,
-     "gain_4h": 1778,
-     "page_median": 58,
-     "vel_x": 30.7,
-     "x_bar": 1.8
-    }
-   ]
-  },
-  {
-   "story": "BF refuses to replace mouse",
-   "sources": [
-    "reddit"
-   ],
-   "outlets": 1,
-   "x_bar": 1.7,
-   "posts": [
-    {
-     "source": "reddit",
-     "page": "r/pcmasterrace",
-     "id": "rd-1yy2jjf",
-     "text_head": "BF refuses to replace mouse",
-     "url": "https://www.reddit.com/r/pcmasterrace/comments/1yy2jjf/bf_refuses_to_replace_mouse/",
-     "link": "",
-     "eng": 5228,
-     "comments": 4039,
-     "age_h": 12.5,
-     "gain_4h": 1674,
-     "page_median": 276,
-     "vel_x": 6.1,
-     "x_bar": 1.7
     }
    ]
   },
@@ -667,7 +79,7 @@
     "public"
    ],
    "outlets": 1,
-   "x_bar": 1.7,
+   "x_bar": 1.6,
    "posts": [
     {
      "source": "public",
@@ -676,134 +88,54 @@
      "url": "https://www.facebook.com/wccftech/posts/pfbid02hf639GkrtbENw6Wv7FkcWVBcX44Y6kJrPaEbbwHRTW74gqCL7KztSobqWDthpiD3l",
      "text_head": "DDR5 memory prices have finally dropped for the first time in months, falling 9.8% in December. NAND prices have also declined by 20.8% over the past two months, offering the first signs of relief aft",
      "text": "DDR5 memory prices have finally dropped for the first time in months, falling 9.8% in December. NAND prices have also declined by 20.8% over the past two months, offering the first signs of relief after nearly two years of consecutive price increases.",
-     "image": "https://scontent-bos5-1.xx.fbcdn.net/v/t39.30808-6/990460478_1780234200770164_3682534065991682357_n.jpg?_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=zRjNf4q7GoAQ7kNvwEoqz37&_nc_oc=AdpUjzpYvwfPwE6impnwzB-ah-iJL5KB_4jMWkkZm8WM1H1AiJWmPVs034pDCC-Z-bw&_nc_zt=23&_nc_ht=scontent-bos5-1.xx&_nc_gid=48CtOVotg07h_rI0nzudgg&_nc_ss=78389&oh=00_AQbQp9-hwJzY5f5pzz92ynSFmS6lDKdna2oJ4VANnFLHTA&oe=6B3CE847",
+     "image": "https://scontent-lga3-3.xx.fbcdn.net/v/t39.30808-6/990460478_1780234200770164_3682534065991682357_n.jpg?_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=zRjNf4q7GoAQ7kNvwH3fasr&_nc_oc=AdqXvjRmLMhLykqItz4UbkVnS8FWdCYzquRmsZFbKA5FvT1pnI88xcYtf37tRqXWPPI&_nc_zt=23&_nc_ht=scontent-lga3-3.xx&_nc_gid=wo8n9Gc5ltEYqUJ7pMt73Q&_nc_ss=78389&oh=00_AQY_K5MKGLuOIoQujueVu5nmL1gqZIMbzjWqmAwTvz6EgA&oe=6B3CE847",
      "top_comments": [],
-     "reactions": 4536,
-     "comments": 514,
-     "shares": 252,
-     "eng": 5302,
+     "reactions": 4809,
+     "comments": 528,
+     "shares": 271,
+     "eng": 5608,
      "posted_at": "2026-12-31T12:56:28.000Z",
-     "age_h": 12.6,
-     "gain_4h": 1683,
-     "gain_1h": 292,
+     "age_h": 13.6,
+     "gain_4h": 1649,
+     "gain_1h": 305,
      "fast": false,
      "new_hit": false,
      "page_median": null,
      "vel_x": null,
-     "x_bar": 1.7
+     "x_bar": 1.6
     }
    ]
   },
   {
-   "story": "Zack Shutt's personal post about spending time with Cal.",
+   "story": "Marvel Studios' X-Men film will reportedly feature Beast and Gambit, but they will be played by all-new actors, so you shouldn't expect Kelsey Grammer or Channing Tatum to reprise their mutant roles p",
    "sources": [
-    "fb"
+    "public"
    ],
    "outlets": 1,
-   "x_bar": 1.3,
+   "x_bar": 1.6,
    "posts": [
     {
-     "source": "fb",
-     "page": "Meme Extreme",
-     "url": "https://www.facebook.com/memeextremeofficial/posts/pfbid02e113jh4XznXYC8LwbAHwUSNhxfcVeXhn4Yz2uDShsjMjbepTGqqbYx5B3WU3A9yzl",
-     "text_head": "Spending more time with Cal away from st",
-     "eng": 820,
-     "prev_eng": 188,
-     "new_since_last_read": false,
-     "gain": 632,
-     "gain_4h": 632,
-     "page_median": 123,
-     "vel_x": 5.1,
-     "hit": true,
-     "id": "c622ced756",
-     "image_local": null,
-     "qwen_card_worthy": false,
-     "qwen_reason": "Personal social media post, not PC hardware or tech news.",
-     "tags": [
-      "social",
-      "personal"
-     ],
-     "story": "Zack Shutt's personal post about spending time with Cal.",
-     "sensitive": "none",
-     "x_bar": 1.3
-    }
-   ]
-  },
-  {
-   "story": "Mega Man X Champion Class CC03 X Model Kit preorder is $27.99 at BBTS https://t.co/oeOWW5RjUZ https://t.co/Qv26VA2vtv",
-   "sources": [
-    "x"
-   ],
-   "outlets": 1,
-   "x_bar": 1.3,
-   "posts": [
-    {
-     "source": "x",
-     "page": "@Wario64",
-     "id": "x-2138741711371149471",
-     "text_head": "Mega Man X Champion Class CC03 X Model Kit preorder is $27.99 at BBTS https://t.co/oeOWW5RjUZ https://t.co/Qv26VA2vtv",
-     "url": "https://x.com/Wario64/status/2138741711371149471",
-     "link": "",
-     "eng": 1195,
-     "comments": 6,
-     "age_h": 3.6,
-     "gain_4h": 1327,
-     "page_median": null,
-     "vel_x": null,
-     "followers": 1687060,
-     "x_bar": 1.3
-    }
-   ]
-  },
-  {
-   "story": "Hackers are actively targeting iPhones through a security flaw in Apple’s Safari browser.\n\nThe attack uses a tool called d0wnp0ur, which was tested on real website visitors. Researchers found that the",
-   "sources": [
-    "x"
-   ],
-   "outlets": 1,
-   "x_bar": 1.2,
-   "posts": [
-    {
-     "source": "x",
-     "page": "@Pirat_Nation",
-     "id": "x-2138771431081066765",
-     "text_head": "Hackers are actively targeting iPhones through a security flaw in Apple’s Safari browser.\n\nThe attack uses a tool called d0wnp0ur, which was tested on real website visitors. Researchers found that the",
-     "url": "https://x.com/Pirat_Nation/status/2138771431081066765",
-     "link": "",
-     "eng": 501,
-     "comments": 9,
+     "source": "public",
+     "page": "IGN",
+     "id": "fp-1773234161125048",
+     "url": "https://www.facebook.com/ign/posts/pfbid02bE2TUxajaRpmNFrcEj12Ek94uN1rUfwZjBBehogb2prn7RU6sZGAShcyuN2WzafWl",
+     "text_head": "Marvel Studios' X-Men film will reportedly feature Beast and Gambit, but they will be played by all-new actors, so you shouldn't expect Kelsey Grammer or Channing Tatum to reprise their mutant roles p",
+     "text": "Marvel Studios' X-Men film will reportedly feature Beast and Gambit, but they will be played by all-new actors, so you shouldn't expect Kelsey Grammer or Channing Tatum to reprise their mutant roles post-Avengers: Secret Wars. Link in the comments for more.",
+     "image": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.30808-6/980923195_1773234101125054_6426183717835125586_n.jpg?stp=dst-jpg_s1080x2048_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=TWWOx2akaMkQ7kNvwGKsNfR&_nc_oc=Adp3wiUKZ8EZHox9ERQnu9x-tpqVS89c_Q_W-KXy-I8FKI69TWlKGHDZWM5nvGJg1Ow&_nc_zt=23&_nc_ht=scontent-ord5-1.xx&_nc_gid=tGvh_fJiNZWNRgWFl-PhuA&_nc_ss=70389&oh=00_AQbPzdWgnXYtmpMen8jznrfwndbwvM4f0LAEalSqJr4pJA&oe=6B3CFF52",
+     "top_comments": [],
+     "reactions": 528,
+     "comments": 87,
+     "shares": 32,
+     "eng": 647,
+     "posted_at": "2027-01-01T01:00:06.000Z",
      "age_h": 1.6,
-     "gain_4h": 1226,
+     "gain_4h": 1618,
+     "gain_1h": 340,
+     "fast": false,
+     "new_hit": true,
      "page_median": null,
      "vel_x": null,
-     "followers": 387205,
-     "x_bar": 1.2
-    }
-   ]
-  },
-  {
-   "story": "GTA 6's Big Mike Forbs thought he was in a mobile game: https://t.co/DJTgd6HpIg",
-   "sources": [
-    "x"
-   ],
-   "outlets": 1,
-   "x_bar": 1.1,
-   "posts": [
-    {
-     "source": "x",
-     "page": "@IGN",
-     "id": "x-2138768695757324385",
-     "text_head": "GTA 6's Big Mike Forbs thought he was in a mobile game: https://t.co/DJTgd6HpIg",
-     "url": "https://x.com/IGN/status/2138768695757324385",
-     "link": "",
-     "eng": 520,
-     "comments": 11,
-     "age_h": 1.8,
-     "gain_4h": 1146,
-     "page_median": null,
-     "vel_x": null,
-     "followers": 10364482,
-     "x_bar": 1.1
+     "x_bar": 1.6
     }
    ]
   }
