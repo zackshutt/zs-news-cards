@@ -1,307 +1,75 @@
 {
- "at": "2027-01-01T21:34:59+00:00",
+ "at": "2027-01-01T22:36:41+00:00",
  "health": [
-  "social-velocity.json: r/GamingLeaksAndRumours: Reddit API error for subreddit 'GamingLeaksAndRumours': HTTP 429 [x-request-id: ",
-  "social-velocity.json: r/retrogaming: Reddit API error for subreddit 'retrogaming': HTTP 429 [x-request-id: b3f5e9e5-e",
-  "social-velocity.json: r/linux_gaming: Reddit API error for subreddit 'linux_gaming': HTTP 429 [x-request-id: 27dfa62a-",
-  "social-velocity.json: r/gadgets: Reddit API error for subreddit 'gadgets': HTTP 429 [x-request-id: 374ec78a-89a5-",
-  "social-velocity.json: r/LinusTechTips: Reddit API error for subreddit 'LinusTechTips': HTTP 429 [x-request-id: c2799751",
-  "social-velocity.json: r/GTA6: Reddit API error for subreddit 'GTA6': HTTP 429 [x-request-id: b2b90133-15b0-413"
+  "velocity-latest.json: stale, 130 min old",
+  "social-velocity.json: stale, 121 min old"
  ],
  "stories": [
-  {
-   "story": "Good news for PC gamers: RAM prices are finally starting to come down, over the past month, the price of DDR5 memory chips has dropped 17.4%, while DDR4 chips are down 16.2%.\n\n- DDR5 chips: down 17.4%",
-   "sources": [
-    "x"
-   ],
-   "outlets": 1,
-   "x_bar": 15.3,
-   "posts": [
-    {
-     "source": "x",
-     "page": "@Pirat_Nation",
-     "id": "x-2139059580122370477",
-     "text_head": "Good news for PC gamers: RAM prices are finally starting to come down, over the past month, the price of DDR5 memory chips has dropped 17.4%, while DDR4 chips are down 16.2%.\n\n- DDR5 chips: down 17.4%",
-     "url": "https://x.com/Pirat_Nation/status/2139059580122370477",
-     "link": "",
-     "eng": 9800,
-     "comments": 147,
-     "age_h": 2.6,
-     "gain_4h": 15336,
-     "page_median": null,
-     "vel_x": null,
-     "followers": 387469,
-     "x_bar": 15.3
-    }
-   ]
-  },
-  {
-   "story": "GTA 6 actor Bobby Moynihan is the same person who famously punched his monitor in a viral video.",
-   "sources": [
-    "feed"
-   ],
-   "outlets": 1,
-   "x_bar": 10.4,
-   "posts": [
-    {
-     "source": "feed",
-     "page": "GameHero",
-     "url": "https://www.facebook.com/photo/?fbid=1887809182912773&set=a.343766800650360",
-     "text_head": "GTA 6 players are only just realising th",
-     "eng": 59965,
-     "prev_eng": null,
-     "new_since_last_read": false,
-     "gain": 59965,
-     "gain_4h": 10366,
-     "page_median": null,
-     "vel_x": null,
-     "age_h": 23.14,
-     "author_url": "https://www.facebook.com/TopWarzoneMoments",
-     "in_lane": true,
-     "id": "feed-c44d3b14c2",
-     "hit": true,
-     "image_local": "file:///desk/fbimg/feed-c44d3b14c2.jpg",
-     "qwen_card_worthy": false,
-     "qwen_reason": "Celebrity trivia and meme culture, not hardware or industry news.",
-     "tags": [
-      "GTA 6",
-      "Bobby Moynihan",
-      "Actor"
-     ],
-     "story": "GTA 6 actor Bobby Moynihan is the same person who famously punched his monitor in a viral video.",
-     "sensitive": "none",
-     "x_bar": 10.4
-    }
-   ]
-  },
-  {
-   "story": "Skyblivion finally has a release date after 14 years of development, launching March 20, 2027\n\nThe mod remakes Oblivion in Skyrim’s engine with upgraded graphics and new content https://t.co/VHCpf6AEH",
-   "sources": [
-    "x"
-   ],
-   "outlets": 1,
-   "x_bar": 5.0,
-   "posts": [
-    {
-     "source": "x",
-     "page": "@Dexerto",
-     "id": "x-2139044133339631761",
-     "text_head": "Skyblivion finally has a release date after 14 years of development, launching March 20, 2027\n\nThe mod remakes Oblivion in Skyrim’s engine with upgraded graphics and new content https://t.co/VHCpf6AEH",
-     "url": "https://x.com/Dexerto/status/2139044133339631761",
-     "link": "",
-     "eng": 4502,
-     "comments": 90,
-     "age_h": 3.6,
-     "gain_4h": 5031,
-     "page_median": null,
-     "vel_x": null,
-     "followers": 1458490,
-     "x_bar": 5.0
-    }
-   ]
-  },
-  {
-   "story": "A 17-year-old iPhone 3G has been turned into a working web server instead of being thrown away. The DIY project uses the phone's old 30-pin connector to host a website, apps, games, books, music, and ",
-   "sources": [
-    "public"
-   ],
-   "outlets": 1,
-   "x_bar": 3.5,
-   "posts": [
-    {
-     "source": "public",
-     "page": "Wccftech",
-     "id": "fp-1780812537378997",
-     "url": "https://www.facebook.com/wccftech/posts/pfbid0J677UwH7kv1MX3mooRee1Qcj5Txqgcshhe5VdTdpi8nZr2oGc5gFqhP4iASYhyPgl",
-     "text_head": "A 17-year-old iPhone 3G has been turned into a working web server instead of being thrown away. The DIY project uses the phone's old 30-pin connector to host a website, apps, games, books, music, and ",
-     "text": "A 17-year-old iPhone 3G has been turned into a working web server instead of being thrown away. The DIY project uses the phone's old 30-pin connector to host a website, apps, games, books, music, and emulators, with plans to add more features.",
-     "image": "https://scontent-lga3-2.xx.fbcdn.net/v/t39.30808-6/991290135_1780812024045715_8474502932117240158_n.jpg?_nc_cat=1&ccb=1-7&_nc_sid=127cfc&_nc_ohc=OL_yf9kbWGMQ7kNvwHHgs6I&_nc_oc=AdolNze0abdmIfyCwdh5nB7LMKsdES6n1ba9gFuKAgiV6NmG7nSt1u_kRuKtVKp26s8&_nc_zt=23&_nc_ht=scontent-lga3-2.xx&_nc_gid=pCvwlHMaGYJibWQU05-VmA&_nc_ss=78389&oh=00_AQa4nJrzowaGtN_26fWSDuxhph5W09VVWE-BrYMmqBipWw&oe=6B3DD831",
-     "top_comments": [],
-     "reactions": 18562,
-     "comments": 533,
-     "shares": 1310,
-     "eng": 20405,
-     "posted_at": "2026-12-31T22:20:44.000Z",
-     "age_h": 23.2,
-     "gain_4h": 3518,
-     "gain_1h": 1183,
-     "fast": true,
-     "new_hit": false,
-     "page_median": null,
-     "vel_x": null,
-     "x_bar": 3.5
-    }
-   ]
-  },
-  {
-   "story": "Shattered tempered glass of two of my cases while opening",
-   "sources": [
-    "reddit"
-   ],
-   "outlets": 1,
-   "x_bar": 3.3,
-   "posts": [
-    {
-     "source": "reddit",
-     "page": "r/pcmasterrace",
-     "id": "rd-1yyxl22",
-     "text_head": "Shattered tempered glass of two of my cases while opening",
-     "url": "https://www.reddit.com/r/pcmasterrace/comments/1yyxl22/shattered_tempered_glass_of_two_of_my_cases_while/",
-     "link": "",
-     "eng": 3742,
-     "comments": 884,
-     "age_h": 4.6,
-     "gain_4h": 3277,
-     "page_median": 263,
-     "vel_x": 12.5,
-     "x_bar": 3.3
-    }
-   ]
-  },
-  {
-   "story": "The UK has officially banned the sale of",
-   "sources": [
-    "fb"
-   ],
-   "outlets": 1,
-   "x_bar": 2.5,
-   "posts": [
-    {
-     "source": "fb",
-     "page": "Dexerto",
-     "url": "https://www.facebook.com/Dexerto#img-988657297_1196946022874602_5508508942428",
-     "text_head": "The UK has officially banned the sale of",
-     "eng": 1340,
-     "prev_eng": 81,
-     "new_since_last_read": false,
-     "gain": 1259,
-     "gain_4h": 1260,
-     "page_median": 376,
-     "vel_x": 3.4,
-     "hit": true,
-     "id": "4957928141",
-     "image_local": null,
-     "qwen_card_worthy": false,
-     "qwen_reason": "Incomplete sentence prevents evaluation of the story.",
-     "tags": [
-      "gta6",
-      "uk",
-      "policy"
-     ],
-     "story": "The UK has officially banned the sale of",
-     "sensitive": "none",
-     "x_bar": 2.5
-    }
-   ]
-  },
   {
    "story": "Tony Hawk is hoping to see his Underground games remastered for modern consoles and says he'll do everything possible to make it happen 🛹 With the first four Pro Skater games already remastered, Hawk ",
    "sources": [
     "public"
    ],
    "outlets": 1,
-   "x_bar": 2.0,
+   "x_bar": 2.3,
    "posts": [
     {
      "source": "public",
      "page": "Crippling Things",
      "id": "fp-1749814243179614",
-     "url": "https://www.facebook.com/cripplingthings/posts/pfbid0CVeDjaKbjQnJMrjb8HC4J2YvMjZsLG4GocQbyzffi5NzWDsfy7nd42v1MqcwzWvdl",
+     "url": "https://www.facebook.com/cripplingthings/posts/pfbid02Fs8QMbgDm9FLXZ9M9orrUt4eKaJ4HZinH5WFFhTBxpwqHEtr1pNeVqcT2PCQCkwFl",
      "text_head": "Tony Hawk is hoping to see his Underground games remastered for modern consoles and says he'll do everything possible to make it happen 🛹 With the first four Pro Skater games already remastered, Hawk ",
      "text": "Tony Hawk is hoping to see his Underground games remastered for modern consoles and says he'll do everything possible to make it happen 🛹 With the first four Pro Skater games already remastered, Hawk confirmed that Underground 1 and 2 are next in the series, although it's up to Activision to approve them. Pro Skater 3 + 4 attracted an estimated 1.2 million downloads in its opening week, but another remaster is yet to be announced.",
-     "image": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.30808-6/983143945_1749792103181828_781455322749101909_n.jpg?stp=dst-jpg_s1080x2048_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=4pp4EjCSVs0Q7kNvwEaWYxE&_nc_oc=AdrKu_1gccSyM7y1zQ3VUt2h_0SAJ8JiXRUp7A67PX1DuClbl_VlBrXNZoA32n67EZA&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&_nc_gid=6jBvOIP5Lx3JZlh-z0LEmw&_nc_ss=78389&oh=00_AQYe6S548_4McpfaC2IeQN2QWOnot41LJ5VangWMzV6crw&oe=6B3DD388",
+     "image": "https://scontent-phx1-1.xx.fbcdn.net/v/t39.30808-6/983143945_1749792103181828_781455322749101909_n.jpg?stp=dst-jpg_s1080x2048_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=4pp4EjCSVs0Q7kNvwHJaBmZ&_nc_oc=Adp0iSyKzypfiRnatZ84XIKV1vnUwdEhZyqB5V6ca_5ZUnr78Q_wwPxwM_LgfEW9Vuo&_nc_zt=23&_nc_ht=scontent-phx1-1.xx&_nc_gid=ufcZojkfABze0VqiX0MEHg&_nc_ss=70389&oh=00_AQYvYyKbJAe_8txohLg0R0Ak0fLhpdvsda02XxuopOlHdg&oe=6B3E0BC8",
      "top_comments": [
       "Give me American wasteland and ill actually get excited"
      ],
-     "reactions": 2343,
-     "comments": 263,
-     "shares": 255,
-     "eng": 2861,
+     "reactions": 3165,
+     "comments": 320,
+     "shares": 345,
+     "eng": 3830,
      "posted_at": "2027-01-01T16:00:18.000Z",
-     "age_h": 5.6,
-     "gain_4h": 2044,
-     "gain_1h": 1020,
+     "age_h": 6.6,
+     "gain_4h": 2321,
+     "gain_1h": 969,
      "fast": true,
      "new_hit": false,
      "page_median": null,
      "vel_x": null,
-     "x_bar": 2.0
+     "x_bar": 2.3
     }
    ]
   },
   {
-   "story": "Something Gen Z will probably not understand..",
+   "story": "ICYMI: The extended version of Spider-Man: Brand New Day, which includes a number of extra scenes including an Avengers: Doomsday promo, is now on Netflix! Link in the comments for more.",
    "sources": [
-    "reddit"
+    "public"
    ],
    "outlets": 1,
-   "x_bar": 1.9,
+   "x_bar": 2.1,
    "posts": [
     {
-     "source": "reddit",
-     "page": "r/pcmasterrace",
-     "id": "rd-1yyqrtd",
-     "text_head": "Something Gen Z will probably not understand..",
-     "url": "https://www.reddit.com/r/pcmasterrace/comments/1yyqrtd/something_gen_z_will_probably_not_understand/",
-     "link": "",
-     "eng": 5251,
-     "comments": 401,
-     "age_h": 10.9,
-     "gain_4h": 1927,
-     "page_median": 263,
-     "vel_x": 7.3,
-     "x_bar": 1.9
-    }
-   ]
-  },
-  {
-   "story": "France shuts its passport and ID website after a data breach",
-   "sources": [
-    "reddit"
-   ],
-   "outlets": 1,
-   "x_bar": 1.8,
-   "posts": [
-    {
-     "source": "reddit",
-     "page": "r/technology",
-     "id": "rd-1yyydke",
-     "text_head": "France shuts its passport and ID website after a data breach",
-     "url": "https://www.reddit.com/r/technology/comments/1yyydke/france_shuts_its_passport_and_id_website_after_a/",
-     "link": "",
-     "eng": 1807,
-     "comments": 85,
-     "age_h": 4.0,
-     "gain_4h": 1805,
-     "page_median": 125,
-     "vel_x": 14.4,
-     "x_bar": 1.8
-    }
-   ]
-  },
-  {
-   "story": "If you've finished GTA VI, start your second playthrough. Trust me\n\nGoing back to Chapter 1 feels too GOOD https://t.co/3E6k8aLed9",
-   "sources": [
-    "x"
-   ],
-   "outlets": 1,
-   "x_bar": 1.8,
-   "posts": [
-    {
-     "source": "x",
-     "page": "@NikTek",
-     "id": "x-2139076379689820391",
-     "text_head": "If you've finished GTA VI, start your second playthrough. Trust me\n\nGoing back to Chapter 1 feels too GOOD https://t.co/3E6k8aLed9",
-     "url": "https://x.com/NikTek/status/2139076379689820391",
-     "link": "",
-     "eng": 632,
-     "comments": 19,
-     "age_h": 1.4,
-     "gain_4h": 1751,
+     "source": "public",
+     "page": "IGN",
+     "id": "fp-1774371071011357",
+     "url": "https://www.facebook.com/ign/posts/pfbid028NuetZDCix2aTVmsca1fY1vokRrexqREPCi7mHfjQUX7F72ZAuachcsdn3fua65Sl",
+     "text_head": "ICYMI: The extended version of Spider-Man: Brand New Day, which includes a number of extra scenes including an Avengers: Doomsday promo, is now on Netflix! Link in the comments for more.",
+     "text": "ICYMI: The extended version of Spider-Man: Brand New Day, which includes a number of extra scenes including an Avengers: Doomsday promo, is now on Netflix! Link in the comments for more.",
+     "image": "https://scontent-phl2-1.xx.fbcdn.net/v/t39.30808-6/989410279_1774371037678027_5519365979681578739_n.jpg?stp=dst-jpg_s1080x2048_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=sYyq2m9Hb5MQ7kNvwGuMjyA&_nc_oc=AdrARtcy4b1F0Mwl-mWyEruSDRkUhQttMWkqC7EnsKcXneybie3tXW90oXadeWwAswY&_nc_zt=23&_nc_ht=scontent-phl2-1.xx&_nc_gid=W86dU2zaw9UgUm5OTNdZJQ&_nc_ss=70389&oh=00_AQatJ7hS5NgsWg-bYihcim55Wxc1Nk3Is6PjE4_8moqeUw&oe=6B3DF497",
+     "top_comments": [],
+     "reactions": 725,
+     "comments": 81,
+     "shares": 22,
+     "eng": 828,
+     "posted_at": "2027-01-01T21:00:06.000Z",
+     "age_h": 1.6,
+     "gain_4h": 2070,
+     "gain_1h": 429,
+     "fast": true,
+     "new_hit": true,
      "page_median": null,
      "vel_x": null,
-     "followers": 85691,
-     "x_bar": 1.8
+     "x_bar": 2.1
     }
    ]
   },
@@ -311,7 +79,7 @@
     "public"
    ],
    "outlets": 1,
-   "x_bar": 1.8,
+   "x_bar": 1.9,
    "posts": [
     {
      "source": "public",
@@ -320,302 +88,23 @@
      "url": "https://www.facebook.com/TopWarzoneMoments/posts/pfbid0PZoG4VoWPJJCmKXeFxema5w1vzrqwP7VVWNRCE7XvevMrYRQojcTNVRXj61FjxNQl",
      "text_head": "Tony Hawk says fans have spent years asking him to bring back the Underground games and he'd love to see them remastered for modern consoles. 🛹 Speaking to Screen Rant in May 2025, Hawk was asked abou",
      "text": "Tony Hawk says fans have spent years asking him to bring back the Underground games and he'd love to see them remastered for modern consoles. 🛹 Speaking to Screen Rant in May 2025, Hawk was asked about the possibility of bringing back Underground following the remakes of the first four Pro Skater games. “It's not up to me generally. I'll campaign all I can, but I'm working with a much bigger company that's a lot smarter than me.” Hawk brought it up again during a gaming conference in April 2026, revealing that Underground is the game he receives the most requests to remaster. “I don't know who",
-     "image": "https://scontent-lga3-1.xx.fbcdn.net/v/t39.30808-6/983167735_1888714406155584_4084678858469400045_n.jpg?stp=dst-jpg_s1080x2048_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=gFu7jKiFoc4Q7kNvwEyBU75&_nc_oc=AdqJXaS192zLX-BmfbKo-RcsB-rayK7E_jrqewcTtExpDivPu9yVQY9dXvUgCbk7Su4&_nc_zt=23&_nc_ht=scontent-lga3-1.xx&_nc_gid=MZ4NvnOj_HsbHvMUtrAPQA&_nc_ss=78389&oh=00_AQanKroHQ2wzX51tSjGmu--gyHA2hHsSU0Gg_4du-dGctQ&oe=6B3DEC05",
+     "image": "https://scontent-lga3-1.xx.fbcdn.net/v/t39.30808-6/983167735_1888714406155584_4084678858469400045_n.jpg?stp=dst-jpg_s1080x2048_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=gFu7jKiFoc4Q7kNvwGTCsgD&_nc_oc=AdrOUmTRr5WTr38jtr3F1ruvi48vvXnATRaC7_GQcEUzObDERnPPEQfsuwsUXy_u2mg&_nc_zt=23&_nc_ht=scontent-lga3-1.xx&_nc_gid=_FwuVN965PCrTEXGue96BQ&_nc_ss=78389&oh=00_AQYwFrIvVlvH_Eiz2sVyiS50NIyMLgwZeJrjPQsXpOW9Yg&oe=6B3DEC05",
      "top_comments": [
       "Underground 1 & 2 and then American Wasteland!"
      ],
-     "reactions": 2585,
-     "comments": 215,
-     "shares": 160,
-     "eng": 2960,
+     "reactions": 3261,
+     "comments": 237,
+     "shares": 195,
+     "eng": 3693,
      "posted_at": "2027-01-01T15:00:25.000Z",
-     "age_h": 6.6,
-     "gain_4h": 1794,
-     "gain_1h": 864,
+     "age_h": 7.6,
+     "gain_4h": 1944,
+     "gain_1h": 733,
      "fast": true,
      "new_hit": false,
      "page_median": null,
      "vel_x": null,
-     "x_bar": 1.8
-    }
-   ]
-  },
-  {
-   "story": "Steam is imprinted on screen even after restarting",
-   "sources": [
-    "reddit"
-   ],
-   "outlets": 1,
-   "x_bar": 1.6,
-   "posts": [
-    {
-     "source": "reddit",
-     "page": "r/pcmasterrace",
-     "id": "rd-1yz2k6h",
-     "text_head": "Steam is imprinted on screen even after restarting",
-     "url": "https://www.reddit.com/r/pcmasterrace/comments/1yz2k6h/steam_is_imprinted_on_screen_even_after_restarting/",
-     "link": "",
-     "eng": 458,
-     "comments": 158,
-     "age_h": 1.1,
-     "gain_4h": 1648,
-     "page_median": 263,
-     "vel_x": 6.3,
-     "x_bar": 1.6
-    }
-   ]
-  },
-  {
-   "story": "We really need a new Deus Ex game",
-   "sources": [
-    "reddit"
-   ],
-   "outlets": 1,
-   "x_bar": 1.5,
-   "posts": [
-    {
-     "source": "reddit",
-     "page": "r/gaming",
-     "id": "rd-1yyr4d9",
-     "text_head": "We really need a new Deus Ex game",
-     "url": "https://www.reddit.com/r/gaming/comments/1yyr4d9/we_really_need_a_new_deus_ex_game/",
-     "link": "",
-     "eng": 4027,
-     "comments": 109,
-     "age_h": 10.5,
-     "gain_4h": 1533,
-     "page_median": 24,
-     "vel_x": 62.6,
-     "x_bar": 1.5
-    }
-   ]
-  },
-  {
-   "story": "Holy shiet guys, I think this is the endgame. CNF v2 runs at 40-50 native fps on a 8GB RTX 3070 with Series X preset. Let's see if this forces R* to release the pc port as soon as possible.",
-   "sources": [
-    "reddit"
-   ],
-   "outlets": 1,
-   "x_bar": 1.5,
-   "posts": [
-    {
-     "source": "reddit",
-     "page": "r/pcmasterrace",
-     "id": "rd-1yyt7vd",
-     "text_head": "Holy shiet guys, I think this is the endgame. CNF v2 runs at 40-50 native fps on a 8GB RTX 3070 with Series X preset. Let's see if this forces R* to release the pc port as soon as possible.",
-     "url": "https://www.reddit.com/r/pcmasterrace/comments/1yyt7vd/holy_shiet_guys_i_think_this_is_the_endgame_cnf/",
-     "link": "",
-     "eng": 3151,
-     "comments": 821,
-     "age_h": 8.3,
-     "gain_4h": 1527,
-     "page_median": 263,
-     "vel_x": 5.8,
-     "x_bar": 1.5
-    }
-   ]
-  },
-  {
-   "story": "Andy Cohen Slams AI During CNN’s ‘New Year’s Eve Live’: “That B*tch Is Not Our Friend”",
-   "sources": [
-    "reddit"
-   ],
-   "outlets": 1,
-   "x_bar": 1.5,
-   "posts": [
-    {
-     "source": "reddit",
-     "page": "r/technology",
-     "id": "rd-1yyouk2",
-     "text_head": "Andy Cohen Slams AI During CNN’s ‘New Year’s Eve Live’: “That B*tch Is Not Our Friend”",
-     "url": "https://www.reddit.com/r/technology/comments/1yyouk2/andy_cohen_slams_ai_during_cnns_new_years_eve/",
-     "link": "",
-     "eng": 4764,
-     "comments": 151,
-     "age_h": 13.0,
-     "gain_4h": 1460,
-     "page_median": 125,
-     "vel_x": 11.7,
-     "x_bar": 1.5
-    }
-   ]
-  },
-  {
-   "story": "A World of Warcraft Uber mod that let players pay warlocks to teleport them across the map has been shut down\n\nPlayers discovered some drivers had secret perks that gave them priority over others, eve",
-   "sources": [
-    "x"
-   ],
-   "outlets": 1,
-   "x_bar": 1.5,
-   "posts": [
-    {
-     "source": "x",
-     "page": "@Dexerto",
-     "id": "x-2139059344889061474",
-     "text_head": "A World of Warcraft Uber mod that let players pay warlocks to teleport them across the map has been shut down\n\nPlayers discovered some drivers had secret perks that gave them priority over others, eve",
-     "url": "https://x.com/Dexerto/status/2139059344889061474",
-     "link": "",
-     "eng": 959,
-     "comments": 62,
-     "age_h": 2.6,
-     "gain_4h": 1492,
-     "page_median": null,
-     "vel_x": null,
-     "followers": 1458490,
-     "x_bar": 1.5
-    }
-   ]
-  },
-  {
-   "story": "Deus Ex: Human Revolution - Director's Cut (Steam) is $1.69 on Fanatical https://t.co/ByA5jOi2tS \n$2.99 GOG https://t.co/F9oDa6P8ib #ad https://t.co/jRRsH5wHWq",
-   "sources": [
-    "x"
-   ],
-   "outlets": 1,
-   "x_bar": 1.4,
-   "posts": [
-    {
-     "source": "x",
-     "page": "@Wario64",
-     "id": "x-2139079972794859953",
-     "text_head": "Deus Ex: Human Revolution - Director's Cut (Steam) is $1.69 on Fanatical https://t.co/ByA5jOi2tS \n$2.99 GOG https://t.co/F9oDa6P8ib #ad https://t.co/jRRsH5wHWq",
-     "url": "https://x.com/Wario64/status/2139079972794859953",
-     "link": "",
-     "eng": 429,
-     "comments": 9,
-     "age_h": 1.2,
-     "gain_4h": 1423,
-     "page_median": null,
-     "vel_x": null,
-     "followers": 1686859,
-     "x_bar": 1.4
-    }
-   ]
-  },
-  {
-   "story": "Consumer SSDs set to get cheaper in early 2027 as NAND flash faces oversupply — independent SSD makers slash prices to clear inventory as PC shipments lag",
-   "sources": [
-    "reddit"
-   ],
-   "outlets": 1,
-   "x_bar": 1.3,
-   "posts": [
-    {
-     "source": "reddit",
-     "page": "r/pcmasterrace",
-     "id": "rd-1yyxdm8",
-     "text_head": "Consumer SSDs set to get cheaper in early 2027 as NAND flash faces oversupply — independent SSD makers slash prices to clear inventory as PC shipments lag",
-     "url": "https://www.reddit.com/r/pcmasterrace/comments/1yyxdm8/consumer_ssds_set_to_get_cheaper_in_early_2027_as/",
-     "link": "",
-     "eng": 1511,
-     "comments": 132,
-     "age_h": 4.7,
-     "gain_4h": 1281,
-     "page_median": 263,
-     "vel_x": 4.9,
-     "x_bar": 1.3
-    }
-   ]
-  },
-  {
-   "story": "Would anyone want to see a modern remaster of Adventure Quest?",
-   "sources": [
-    "reddit"
-   ],
-   "outlets": 1,
-   "x_bar": 1.3,
-   "posts": [
-    {
-     "source": "reddit",
-     "page": "r/gaming",
-     "id": "rd-1yz3cd9",
-     "text_head": "Would anyone want to see a modern remaster of Adventure Quest?",
-     "url": "https://www.reddit.com/r/gaming/comments/1yz3cd9/would_anyone_want_to_see_a_modern_remaster_of/",
-     "link": "",
-     "eng": 320,
-     "comments": 71,
-     "age_h": 1,
-     "gain_4h": 1280,
-     "page_median": 24,
-     "vel_x": 52.2,
-     "x_bar": 1.3
-    }
-   ]
-  },
-  {
-   "story": "A modder has upgraded an old RTX 2080 Ti graphics card for just $310.\n\nThe card now has 22GB of VRAM instead of 11GB and 4,608 CUDA cores, matching the RTX 5060 Ti in core count.\n\nThat gives it more m",
-   "sources": [
-    "x"
-   ],
-   "outlets": 1,
-   "x_bar": 1.3,
-   "posts": [
-    {
-     "source": "x",
-     "page": "@Pirat_Nation",
-     "id": "x-2139045486958911765",
-     "text_head": "A modder has upgraded an old RTX 2080 Ti graphics card for just $310.\n\nThe card now has 22GB of VRAM instead of 11GB and 4,608 CUDA cores, matching the RTX 5060 Ti in core count.\n\nThat gives it more m",
-     "url": "https://x.com/Pirat_Nation/status/2139045486958911765",
-     "link": "",
-     "eng": 1140,
-     "comments": 41,
-     "age_h": 3.5,
-     "gain_4h": 1307,
-     "page_median": null,
-     "vel_x": null,
-     "followers": 387469,
-     "x_bar": 1.3
-    }
-   ]
-  },
-  {
-   "story": "Bots Buying From Bots: A Glimpse Into the Next Internet, Where Agents Run the Show",
-   "sources": [
-    "reddit"
-   ],
-   "outlets": 1,
-   "x_bar": 1.1,
-   "posts": [
-    {
-     "source": "reddit",
-     "page": "r/technology",
-     "id": "rd-1yyzj5b",
-     "text_head": "Bots Buying From Bots: A Glimpse Into the Next Internet, Where Agents Run the Show",
-     "url": "https://www.reddit.com/r/technology/comments/1yyzj5b/bots_buying_from_bots_a_glimpse_into_the_next/",
-     "link": "",
-     "eng": 906,
-     "comments": 145,
-     "age_h": 3.2,
-     "gain_4h": 1133,
-     "page_median": 125,
-     "vel_x": 9.1,
-     "x_bar": 1.1
-    }
-   ]
-  },
-  {
-   "story": "Riot Games has vowed to crack down on AI cheating in Teamfight Tactics\n\nThey’ve warned they have “zero tolerance” for players using AI in live matches and may even change core mechanics to combat it h",
-   "sources": [
-    "x"
-   ],
-   "outlets": 1,
-   "x_bar": 1.1,
-   "posts": [
-    {
-     "source": "x",
-     "page": "@Dexerto",
-     "id": "x-2139074383419158649",
-     "text_head": "Riot Games has vowed to crack down on AI cheating in Teamfight Tactics\n\nThey’ve warned they have “zero tolerance” for players using AI in live matches and may even change core mechanics to combat it h",
-     "url": "https://x.com/Dexerto/status/2139074383419158649",
-     "link": "",
-     "eng": 416,
-     "comments": 40,
-     "age_h": 1.6,
-     "gain_4h": 1056,
-     "page_median": null,
-     "vel_x": null,
-     "followers": 1458490,
-     "x_bar": 1.1
+     "x_bar": 1.9
     }
    ]
   }
