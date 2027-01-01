@@ -1,0 +1,64 @@
+{
+ "id": "0101-1317-38cd",
+ "subject": "Gigabyte GeForce GTX 1650 D6 WINDFORCE OC 4G graphics card",
+ "rounds": [
+  {
+   "round": 1,
+   "searched": 60,
+   "sources": {
+    "browser": 1,
+    "brave": 48,
+    "commons": 14
+   },
+   "passed_gate": 6,
+   "scored": 6,
+   "best_score": 7.4,
+   "secs": 44.7,
+   "direction": "the card alone, front or 3/4 view with both fans visible, plain white or transparent background, high resolution, no box",
+   "candidates": [
+    {
+     "file": "assets/req/0101-1317-38cd/r1a.jpg",
+     "score": 7.4,
+     "match": 9,
+     "scroll_stop": 7,
+     "clean": 4,
+     "has_people": false,
+     "note": "Shows the correct Gigabyte GTX 1650 in a clear 3/4 view, but the image is ruined by a large watermark in the corner and a distracting background.",
+     "source": "https://www.hardwarecooking.fr/test-gigabyte-gtx-1650-d6-windforce-oc-4g/",
+     "url": "https://h3v2h5f6.delivery.rocketcdn.me/wp-content/uploads/2020/04/test-gigabyte-gtx-1650-d6-windforce-oc-4g-06.jpg",
+     "via": "brave",
+     "size": "1700x1133"
+    },
+    {
+     "file": "assets/req/0101-1317-38cd/r1b.jpg",
+     "score": 5.4,
+     "match": 4,
+     "scroll_stop": 6,
+     "clean": 8,
+     "has_people": false,
+     "note": "Shows the correct card with both fans visible, but includes the retail box which violates the 'no box' direction.",
+     "source": "https://thetechrevolutionist.com/2020/05/gigabyte-geforce-gtx-1650-d6-windforce-oc-4g-review.html",
+     "url": "https://thetechrevolutionist.com/wp-content/uploads/2020/05/IMG_20200506_203305.jpg",
+     "via": "brave",
+     "size": "1920x1440"
+    },
+    {
+     "file": "assets/req/0101-1317-38cd/r1c.jpg",
+     "score": 5.4,
+     "match": 4,
+     "scroll_stop": 6,
+     "clean": 8,
+     "has_people": false,
+     "note": "Shows the correct card and box together, but fails the 'card alone' direction by including the retail packaging.",
+     "source": "https://amazon.com/clp/B08KHPQQXM",
+     "url": "https://m.media-amazon.com/images/I/71qK2pMmqnL.jpg",
+     "via": "brave",
+     "size": "1500x1500"
+    }
+   ]
+  }
+ ],
+ "round": 1,
+ "status": "answered",
+ "at": "2027-01-01T13:18:39+00:00"
+}
