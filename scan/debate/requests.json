@@ -3826,6 +3826,238 @@
      "rebuttal": "The card promises no speed at all. It says a free rival runs on GTX 16, Radeon and Intel, and quotes the project's own supported-cards list; the caption says beta and single-player. Runs on GTX 16 is checked against users: GTX 1660 Ti and GTX 1650 owners posted passing runs on the project's GitHub. New this week is the AI upscaler (0.2.0 on Dec 30, 0.2.1 today). The take changed to 'Turns out RTX was optional.' and the headline now says GTX 16, not GTX. It is not RTX owners' story, it is for everyone Nvidia left out: Windows Central points out the GTX 1650 is still in Steam's top ten and never got DLSS, plus every Radeon and Arc owner. Free tools that beat an Nvidia limit are this page's most reliable shape: every graded one ran over 2x the median, usually posted a day or two after the outlets. Conceded: no independent quality tests yet, and one GTX 1650 owner reports the upscaler not working, so it goes at 2:30pm and the first comment will carry the caveats."
     }
    ]
+  },
+  {
+   "id": "0101-2156-fc86",
+   "round": 1,
+   "status": "open",
+   "created": "2027-01-01T21:56:49+00:00",
+   "dials": "# Daily dials for Fri Jan 1, 2027 (from the 3:17am review, written ~3:50am)\n\nVoyager scoreboard on time (pull 10:22Z, perfdesk matched). Card baseline is 88.2K views (FB photo posts 48h-10.5d, n=76), down a little from 90.4K. 28-day card $ median $8.39 (perfdesk, 36h+, n=175). Dec 31 cards are 6-22h old, so those calls are early. Dec 30 day cards are now graded.\n\n## Yesterday in 3 lines\n- FB Thu Dec 31: 10 photo posts against 10 (+7 videos, 3 of them clips). Cards $155.60 / 1.10M so far, the best start since Monday. By earning day the page made $664.57, up from $575.66. Photos were $225.27 of that.\n- Starlink students is the first hit hunt card past 5K reactions since WinRust on Dec 27: 4.49x / $65.99 / 396K at 22h. GTX 1650 unlock is at 2.45x / $20.14 in 16h.\n- MTV (Wednesday's video) is now at 1.42M / $327.49 and is still carrying the page. X: 4 posts, 8.9K impressions.\n\n## Lean into (max 5, each with the evidence)\n1. AN OUTSIDER BUILDS OR UNLOCKS WHAT THE BIG COMPANY WON'T. GTX 1650 2.45x early, RTX 20 USB stick closed 1.91x / $18.73, RTX 4080 2.82x, 2004 chip 15.21x. The size is shrinking on plain Nvidia unlocks, so a new one needs a card lots of people own. Today's 2:30 DLSS rival fits.\n2. REGULAR PEOPLE GET ONE OVER ON A GIANT, AND IT ENDS WITH A NUMBER. Two students took over a Starlink dish, told SpaceX, got $100,000. No villain, gate 8.3, and it beat every 9 and 10 yesterday (n=1, early). Look for another one: a name everybody knows, a person, a dollar figure.\n3. A B",
+   "candidates": [
+    {
+     "n": 1,
+     "slot": "11:30am",
+     "headline": "A dead RTX 2080 Ti just got [more memory than an RTX 5080] for $310 all in",
+     "story": "A hardware modder in Japan bought a junk RTX 2080 Ti for about $125, repaired it, swapped the memory chips to go from 11GB to 22GB and unlocked the 256 cores Nvidia switched off (4,352 to 4,608). Total 50,000 yen, about $310. An RTX 5080 has 16GB. Games about like an RTX 5060.",
+     "take": "One guy with a soldering iron did what Nvidia won't.",
+     "crowd": "Modders are doing more for mid-range GPU value than Nvidia has in years",
+     "top_comments": [
+      "hardware modders are doing more for mid-range GPU value than Nvidia has in years",
+      "The 22gb mod has been around for a while",
+      "Love it"
+     ],
+     "sources": [
+      "https://www.tomshardware.com/pc-components/gpus/modded-rtx-2080-ti-gets-more-vram-than-an-rtx-5080-and-as-many-cuda-cores-as-an-rtx-5060-ti-22gb-gpu-still-games-like-an-rtx-5060-owner-says",
+      "https://x.com/cantworkitout/status/2138561480610152521",
+      "https://www.eteknix.com/modder-upgrades-nvidia-rtx-2080-ti-to-22gb-of-vram/"
+     ],
+     "demand": 6,
+     "saga": "outsiders unlocking Nvidia cards",
+     "claude_case_for": "Community unlock is the page's best card type (11 of 12 graded past 2x). RTX 20 owners are a huge group and the GTX 1650 unlock did 216K in 16 hours two days ago. This one is a different trick (memory doubled plus cores).",
+     "age_h": 29,
+     "lab_score": 5,
+     "lab_miss": [
+      "L4"
+     ],
+     "tags": {
+      "archetype": "gamer-win",
+      "stakes": "own-hardware",
+      "topic": "gpu",
+      "subject_type": "hardware",
+      "emotion": "triumph"
+     },
+     "platform": "fb"
+    },
+    {
+     "n": 2,
+     "slot": "2:30pm",
+     "headline": "Amazon sold him a new RTX 5070. The box had [an empty RTX 5090 shell] in it",
+     "story": "A Reddit user paid Amazon.ca $1,369.99 CAD for an MSI RTX 5070, sold by Amazon itself. Inside the anti-static bag was a hollow dummy cooler labeled GeForce RTX 5090. The box carried an Amazon returns sticker. Support offered only a return and refund.",
+     "take": "Amazon really needs to start opening the boxes people send back.",
+     "crowd": "Amazon needs to check returns and stop selling open box as new (858 upvotes)",
+     "top_comments": [
+      "(858) Amazon really needs to pay someone to validate returns and to stop selling open box as new",
+      "(302) paying 1,369 for a 5070 is crazy",
+      "(153) Like a 90% chance you send it back and they deny the refund"
+     ],
+     "sources": [
+      "https://wccftech.com/amazon-ca-rtx-5070-dummy-card-rtx-5090/",
+      "https://www.reddit.com/r/pcmasterrace/comments/1yywtvl/"
+     ],
+     "demand": 6,
+     "saga": "",
+     "claude_case_for": "Brand versus one customer over his own hardware, with a photo that explains itself and a fear everybody who buys parts online has. Broke today and r/pcmasterrace is piling on.",
+     "age_h": 3,
+     "lab_score": 6,
+     "lab_miss": [],
+     "tags": {
+      "archetype": "brand-vs-customer",
+      "stakes": "money",
+      "topic": "gpu",
+      "subject_type": "hardware",
+      "emotion": "outrage"
+     },
+     "platform": "fb"
+    },
+    {
+     "n": 3,
+     "slot": "2:30pm",
+     "headline": "Tarkov's maker sent a legal threat to the [free single-player mod]. It closes January 14",
+     "story": "Battlestate Games served a cease-and-desist on the SPT team, which makes a free offline version of Escape from Tarkov for people who own it. The team says it can't afford to fight and is closing the mod sites January 14.",
+     "take": "They already bought your game. Let them play it alone.",
+     "crowd": "SPT is the only way a lot of owners play; the studio is being hostile to its community",
+     "top_comments": [
+      "(1987 likes) Battlestate filing a cease and desist against SPT is extreme community hostility",
+      "i have more hours in SPT than i do in live Tarkov by over double"
+     ],
+     "sources": [
+      "https://insider-gaming.com/spt-shut-down-battlestate-cease-and-desist/",
+      "https://www.gamesradar.com/games/fps/this-is-the-end-single-player-tarkov-is-shutting-down-amid-a-messy-trademark-situation-with-escape-from-tarkov-maker-battlestate-games/"
+     ],
+     "demand": 4,
+     "saga": "company vs ownership",
+     "claude_case_for": "Company kills something free that paying players love, it broke this afternoon, and the deadline is two weeks out.",
+     "age_h": 3,
+     "lab_score": 4,
+     "lab_miss": [
+      "L2",
+      "L6"
+     ],
+     "tags": {
+      "archetype": "company-vs-gamers",
+      "stakes": "game-access",
+      "topic": "game-mod",
+      "subject_type": "game-art",
+      "emotion": "outrage"
+     },
+     "platform": "fb"
+    },
+    {
+     "n": 4,
+     "slot": "2:30pm",
+     "headline": "One modder flew from space to the ground in Starfield with [zero loading screens]",
+     "story": "Frederik Wessberg showed Seamless Flight and 3D Planets, a free Starfield mod in development that flies from orbit to the surface and back with no loading screen. No release date.",
+     "take": "Bethesda had three years.",
+     "crowd": "This is how the game should have been from the start",
+     "top_comments": [
+      "no loading screens, just like it should have been from the start"
+     ],
+     "sources": [
+      "https://wccftech.com/starfield-seamless-flight-3d-planets-mod-no-loading-screens/"
+     ],
+     "demand": 4,
+     "saga": "outsider does what the big company won't",
+     "claude_case_for": "Outsider fixes the thing everybody mocked about a huge game.",
+     "age_h": 27,
+     "lab_score": 3,
+     "lab_miss": [
+      "L2",
+      "L3",
+      "L4"
+     ],
+     "tags": {
+      "archetype": "gamer-win",
+      "stakes": "game-quality",
+      "topic": "game-mod",
+      "subject_type": "game-art",
+      "emotion": "triumph"
+     },
+     "platform": "fb"
+    },
+    {
+     "n": 5,
+     "slot": "2:30pm",
+     "headline": "A fake Windows service mined crypto on his laptop for [817 days]",
+     "story": "A Windows 11 user found a miner hiding as WindowsService.exe in AppData Updates. It hid from Task Manager and survived a Windows reinstall that kept his profile.",
+     "take": "If your fans scream while you're doing nothing, go look.",
+     "crowd": "People are checking their own folder",
+     "top_comments": [],
+     "sources": [
+      "https://wccftech.com/windows-11-cryptominer-windowless-cmd-fake-service/",
+      "https://www.dexerto.com/gaming/hidden-crypto-miner-runs-on-laptop-for-817-days-and-survives-a-windows-reinstall-3441329/"
+     ],
+     "demand": 5,
+     "saga": "",
+     "claude_case_for": "A number that shocks plus something every reader can check on their own PC.",
+     "age_h": 8,
+     "lab_score": 3,
+     "lab_miss": [
+      "L1",
+      "L2",
+      "L4"
+     ],
+     "tags": {
+      "archetype": "psa-fix",
+      "stakes": "security",
+      "topic": "windows",
+      "subject_type": "screenshot",
+      "emotion": "alarm"
+     },
+     "platform": "fb"
+    },
+    {
+     "n": 6,
+     "slot": "2:30pm",
+     "headline": "AMD says your [2016 motherboard socket] is still getting support in 2027",
+     "story": "AMD told Akiba PC Hotline it will keep supporting AM4 in 2027. New boards need pricey DDR5; AM4 uses DDR4.",
+     "take": "Buy the board once. Use it for ten years.",
+     "crowd": "AM4 is the best PC purchase people ever made",
+     "top_comments": [],
+     "sources": [
+      "https://wccftech.com/amd-pledges-to-continue-its-support-for-am4-in-2027-as-it-aims-to-launch-more/"
+     ],
+     "demand": 4,
+     "saga": "RAM prices",
+     "claude_case_for": "Millions of readers own AM4 boards.",
+     "age_h": 8,
+     "lab_score": 2,
+     "lab_miss": [
+      "L1",
+      "L3",
+      "L4",
+      "L5"
+     ],
+     "tags": {
+      "archetype": "gamer-win",
+      "stakes": "own-hardware",
+      "topic": "cpu",
+      "subject_type": "hardware",
+      "emotion": "pride"
+     },
+     "platform": "fb"
+    },
+    {
+     "n": 7,
+     "slot": "2:30pm",
+     "headline": "Intel's B580 graphics card got [55% faster] in a year and nobody paid a dime",
+     "story": "Phoronix retested the Arc B580 on Linux with new open-source drivers: 55% faster overall than a year earlier, 44% in Hitman 3. Linux only.",
+     "take": "Imagine your old card getting faster instead of slower.",
+     "crowd": "",
+     "top_comments": [],
+     "sources": [
+      "https://wccftech.com/intel-arc-b580-gained-55-performance-in-one-year/",
+      "https://www.phoronix.com/review/intel-arc-battlemage-linux-2026"
+     ],
+     "demand": 3,
+     "saga": "",
+     "claude_case_for": "Free performance with a clean number.",
+     "age_h": 11,
+     "lab_score": 3,
+     "lab_miss": [
+      "L1",
+      "L4",
+      "L5"
+     ],
+     "tags": {
+      "archetype": "gamer-win",
+      "stakes": "own-hardware",
+      "topic": "gpu",
+      "subject_type": "hardware",
+      "emotion": "triumph"
+     },
+     "platform": "fb"
+    }
+   ]
   }
  ]
 }
