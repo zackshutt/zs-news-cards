@@ -3829,7 +3829,7 @@
   },
   {
    "id": "0101-2156-fc86",
-   "round": 1,
+   "round": 2,
    "status": "open",
    "created": "2027-01-01T21:56:49+00:00",
    "dials": "# Daily dials for Fri Jan 1, 2027 (from the 3:17am review, written ~3:50am)\n\nVoyager scoreboard on time (pull 10:22Z, perfdesk matched). Card baseline is 88.2K views (FB photo posts 48h-10.5d, n=76), down a little from 90.4K. 28-day card $ median $8.39 (perfdesk, 36h+, n=175). Dec 31 cards are 6-22h old, so those calls are early. Dec 30 day cards are now graded.\n\n## Yesterday in 3 lines\n- FB Thu Dec 31: 10 photo posts against 10 (+7 videos, 3 of them clips). Cards $155.60 / 1.10M so far, the best start since Monday. By earning day the page made $664.57, up from $575.66. Photos were $225.27 of that.\n- Starlink students is the first hit hunt card past 5K reactions since WinRust on Dec 27: 4.49x / $65.99 / 396K at 22h. GTX 1650 unlock is at 2.45x / $20.14 in 16h.\n- MTV (Wednesday's video) is now at 1.42M / $327.49 and is still carrying the page. X: 4 posts, 8.9K impressions.\n\n## Lean into (max 5, each with the evidence)\n1. AN OUTSIDER BUILDS OR UNLOCKS WHAT THE BIG COMPANY WON'T. GTX 1650 2.45x early, RTX 20 USB stick closed 1.91x / $18.73, RTX 4080 2.82x, 2004 chip 15.21x. The size is shrinking on plain Nvidia unlocks, so a new one needs a card lots of people own. Today's 2:30 DLSS rival fits.\n2. REGULAR PEOPLE GET ONE OVER ON A GIANT, AND IT ENDS WITH A NUMBER. Two students took over a Starlink dish, told SpaceX, got $100,000. No villain, gate 8.3, and it beat every 9 and 10 yesterday (n=1, early). Look for another one: a name everybody knows, a person, a dollar figure.\n3. A B",
@@ -3866,7 +3866,8 @@
       "subject_type": "hardware",
       "emotion": "triumph"
      },
-     "platform": "fb"
+     "platform": "fb",
+     "rebuttal": "Age: the modder's GPU-Z post is Dec 31 and Tom's Hardware ran it Jan 1 2027, so it is about a day old, not an old recirc. 22GB memory swaps existed before; the new part is the same junk card also getting all 4,608 cores back, with GPU-Z showing both numbers (22528 MB, 4608 shaders). That GPU-Z window is the receipt, big on the card. The headline claims memory only: 22GB against 16GB on an RTX 5080 is a fact, and the caption says it plays games about like an RTX 5060. Niche old hardware is exactly what was said about the RTX 20 USB stick (1.91x), RTX 4080 cores (2.82x) and GTX 1650 (2.45x early). Conceded: I am dropping 'dead' because the source says sold as junk and repaired."
     },
     {
      "n": 2,
@@ -3897,7 +3898,8 @@
       "subject_type": "hardware",
       "emotion": "outrage"
      },
-     "platform": "fb"
+     "platform": "fb",
+     "rebuttal": "Sold by Amazon.ca itself, not a marketplace seller, per the buyer's order page, and the buyer posted his own photos of the RTX 5070 box and the shell labeled GeForce RTX 5090. Wccftech ran it today and the thread went up this morning. The top comment (858 upvotes) blames Amazon for not checking returns; the price comment is second at 302. Our own closest card, Amazon selling an empty Samsung SSD box on Dec 13, closed at 291K views, over 3x the page median. Conceded: the headline now says a Reddit buyer and the caption says it is his account."
     },
     {
      "n": 3,
@@ -3930,39 +3932,8 @@
       "subject_type": "game-art",
       "emotion": "outrage"
      },
-     "platform": "fb"
-    },
-    {
-     "n": 4,
-     "slot": "2:30pm",
-     "headline": "One modder flew from space to the ground in Starfield with [zero loading screens]",
-     "story": "Frederik Wessberg showed Seamless Flight and 3D Planets, a free Starfield mod in development that flies from orbit to the surface and back with no loading screen. No release date.",
-     "take": "Bethesda had three years.",
-     "crowd": "This is how the game should have been from the start",
-     "top_comments": [
-      "no loading screens, just like it should have been from the start"
-     ],
-     "sources": [
-      "https://wccftech.com/starfield-seamless-flight-3d-planets-mod-no-loading-screens/"
-     ],
-     "demand": 4,
-     "saga": "outsider does what the big company won't",
-     "claude_case_for": "Outsider fixes the thing everybody mocked about a huge game.",
-     "age_h": 27,
-     "lab_score": 3,
-     "lab_miss": [
-      "L2",
-      "L3",
-      "L4"
-     ],
-     "tags": {
-      "archetype": "gamer-win",
-      "stakes": "game-quality",
-      "topic": "game-mod",
-      "subject_type": "game-art",
-      "emotion": "triumph"
-     },
-     "platform": "fb"
+     "platform": "fb",
+     "rebuttal": "The team's own statement (We've received a C&D notice from BSG) is quoted by Insider Gaming today and the closing date is January 14. It is a one-game story, so I rank it third, as the reserve."
     },
     {
      "n": 5,
@@ -3993,69 +3964,8 @@
       "subject_type": "screenshot",
       "emotion": "alarm"
      },
-     "platform": "fb"
-    },
-    {
-     "n": 6,
-     "slot": "2:30pm",
-     "headline": "AMD says your [2016 motherboard socket] is still getting support in 2027",
-     "story": "AMD told Akiba PC Hotline it will keep supporting AM4 in 2027. New boards need pricey DDR5; AM4 uses DDR4.",
-     "take": "Buy the board once. Use it for ten years.",
-     "crowd": "AM4 is the best PC purchase people ever made",
-     "top_comments": [],
-     "sources": [
-      "https://wccftech.com/amd-pledges-to-continue-its-support-for-am4-in-2027-as-it-aims-to-launch-more/"
-     ],
-     "demand": 4,
-     "saga": "RAM prices",
-     "claude_case_for": "Millions of readers own AM4 boards.",
-     "age_h": 8,
-     "lab_score": 2,
-     "lab_miss": [
-      "L1",
-      "L3",
-      "L4",
-      "L5"
-     ],
-     "tags": {
-      "archetype": "gamer-win",
-      "stakes": "own-hardware",
-      "topic": "cpu",
-      "subject_type": "hardware",
-      "emotion": "pride"
-     },
-     "platform": "fb"
-    },
-    {
-     "n": 7,
-     "slot": "2:30pm",
-     "headline": "Intel's B580 graphics card got [55% faster] in a year and nobody paid a dime",
-     "story": "Phoronix retested the Arc B580 on Linux with new open-source drivers: 55% faster overall than a year earlier, 44% in Hitman 3. Linux only.",
-     "take": "Imagine your old card getting faster instead of slower.",
-     "crowd": "",
-     "top_comments": [],
-     "sources": [
-      "https://wccftech.com/intel-arc-b580-gained-55-performance-in-one-year/",
-      "https://www.phoronix.com/review/intel-arc-battlemage-linux-2026"
-     ],
-     "demand": 3,
-     "saga": "",
-     "claude_case_for": "Free performance with a clean number.",
-     "age_h": 11,
-     "lab_score": 3,
-     "lab_miss": [
-      "L1",
-      "L4",
-      "L5"
-     ],
-     "tags": {
-      "archetype": "gamer-win",
-      "stakes": "own-hardware",
-      "topic": "gpu",
-      "subject_type": "hardware",
-      "emotion": "triumph"
-     },
-     "platform": "fb"
+     "platform": "fb",
+     "rebuttal": "Dexerto and Wccftech both ran it January 1 2027, and it survived the reinstall because he kept his user profile, which the article says. It works better as a video fix, so it is the last reserve."
     }
    ]
   }
