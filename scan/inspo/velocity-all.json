@@ -1,18 +1,170 @@
 {
- "at": "2026-12-31T23:34:55+00:00",
- "health": [
-  "velocity-latest.json: stale, 188 min old",
-  "social-velocity.json: stale, 180 min old"
- ],
+ "at": "2027-01-01T00:37:10+00:00",
+ "health": [],
  "stories": [
   {
-   "story": "Happy GNU Year 2027 🥳🎉",
+   "story": "A female hacker dressed as the Pink Power Ranger took down a website selling videos of women filmed by hidden cameras\n\nMartha Root replaced all 75,000 videos with footage of herself sitting on the toi",
    "sources": [
+    "fb",
+    "x"
+   ],
+   "outlets": 1,
+   "x_bar": 39.5,
+   "posts": [
+    {
+     "source": "x",
+     "page": "@Dexerto",
+     "id": "x-2138742023255445677",
+     "text_head": "A female hacker dressed as the Pink Power Ranger took down a website selling videos of women filmed by hidden cameras\n\nMartha Root replaced all 75,000 videos with footage of herself sitting on the toi",
+     "url": "https://x.com/Dexerto/status/2138742023255445677",
+     "link": "",
+     "eng": 35386,
+     "comments": 163,
+     "age_h": 3.6,
+     "gain_4h": 39512,
+     "page_median": null,
+     "vel_x": null,
+     "followers": 1458428,
+     "x_bar": 39.5
+    },
+    {
+     "source": "fb",
+     "page": "Dexerto",
+     "url": "https://www.facebook.com/Dexerto#img-980980311_1564603102383032_7456462629816",
+     "text_head": "A female hacker dressed as the Pink Powe",
+     "eng": 3138,
+     "prev_eng": null,
+     "new_since_last_read": true,
+     "gain": 3138,
+     "gain_4h": 3140,
+     "page_median": 246,
+     "vel_x": 12.8,
+     "hit": true,
+     "id": "e2e99ef428",
+     "image_local": "file:///desk/fbimg/e2e99ef428.jpg",
+     "qwen_card_worthy": false,
+     "qwen_reason": "Not PC hardware, gaming, or big tech news.",
+     "tags": [
+      "hacker",
+      "cosplay"
+     ],
+     "story": "A hacker in a Pink Power Ranger costume took down a hidden camera video site.",
+     "sensitive": "crime",
+     "x_bar": 6.3
+    }
+   ]
+  },
+  {
+   "story": "4chan has now banned real pornography site-wide",
+   "sources": [
+    "reddit"
+   ],
+   "outlets": 1,
+   "x_bar": 11.8,
+   "posts": [
+    {
+     "source": "reddit",
+     "page": "r/technology",
+     "id": "rd-1yy7wfa",
+     "text_head": "4chan has now banned real pornography site-wide",
+     "url": "https://www.reddit.com/r/technology/comments/1yy7wfa/4chan_has_now_banned_real_pornography_sitewide/",
+     "link": "",
+     "eng": 24182,
+     "comments": 4569,
+     "age_h": 8.2,
+     "gain_4h": 11820,
+     "page_median": 580,
+     "vel_x": 20.4,
+     "x_bar": 11.8
+    }
+   ]
+  },
+  {
+   "story": "In 2016 Ubisoft devs were faced with the challenge of adding grenades to their prehistoric Far Cry (Primal) and chose to give the player a throwable bag of bees.",
+   "sources": [
+    "reddit"
+   ],
+   "outlets": 1,
+   "x_bar": 11.0,
+   "posts": [
+    {
+     "source": "reddit",
+     "page": "r/gaming",
+     "id": "rd-1yy8ojf",
+     "text_head": "In 2016 Ubisoft devs were faced with the challenge of adding grenades to their prehistoric Far Cry (Primal) and chose to give the player a throwable bag of bees.",
+     "url": "https://www.reddit.com/r/gaming/comments/1yy8ojf/in_2016_ubisoft_devs_were_faced_with_the/",
+     "link": "",
+     "eng": 20909,
+     "comments": 730,
+     "age_h": 7.6,
+     "gain_4h": 10994,
+     "page_median": 37,
+     "vel_x": 297.1,
+     "x_bar": 11.0
+    }
+   ]
+  },
+  {
+   "story": "GTA 6 Chapter 3 has a secret death cutscene most players completely missed\n\nIf you kill Gil Reynolds during the Safe Word mission, Nicole talks to his wife on the phone instead and tells her to “enjoy",
+   "sources": [
+    "x"
+   ],
+   "outlets": 1,
+   "x_bar": 10.2,
+   "posts": [
+    {
+     "source": "x",
+     "page": "@Dexerto",
+     "id": "x-2138727029985906821",
+     "text_head": "GTA 6 Chapter 3 has a secret death cutscene most players completely missed\n\nIf you kill Gil Reynolds during the Safe Word mission, Nicole talks to his wife on the phone instead and tells her to “enjoy",
+     "url": "https://x.com/Dexerto/status/2138727029985906821",
+     "link": "",
+     "eng": 11680,
+     "comments": 41,
+     "age_h": 4.6,
+     "gain_4h": 10212,
+     "page_median": null,
+     "vel_x": null,
+     "followers": 1458428,
+     "x_bar": 10.2
+    }
+   ]
+  },
+  {
+   "story": "It's FOSS posts a Linux terminal joke wishing a Happy GNU Year 2027.",
+   "sources": [
+    "fb",
     "public"
    ],
    "outlets": 1,
-   "x_bar": 3.4,
+   "x_bar": 9.5,
    "posts": [
+    {
+     "source": "fb",
+     "page": "It's FOSS",
+     "url": "https://www.facebook.com/itsfoss/posts/pfbid0eLsvsoKgPaxEa1MpbiixMPSkVtKw7dBH9NR4PUkp8yoPf5um4LoYddGMd8gejfSBl",
+     "text_head": "Happy GNU Year 2027",
+     "eng": 5684,
+     "prev_eng": 950,
+     "new_since_last_read": false,
+     "gain": 4734,
+     "gain_4h": 4738,
+     "page_median": 1144,
+     "vel_x": 4.1,
+     "hit": true,
+     "id": "bc9632f0ea",
+     "image_local": "file:///desk/fbimg/bc9632f0ea.jpg",
+     "qwen_card_worthy": false,
+     "qwen_reason": "Generic holiday meme, not real news or hardware discussion.",
+     "tags": [
+      "meme",
+      "linux",
+      "holiday"
+     ],
+     "story": "It's FOSS posts a Linux terminal joke wishing a Happy GNU Year 2027.",
+     "sensitive": "none",
+     "x_bar": 9.5
+    },
     {
      "source": "public",
      "page": "It's FOSS",
@@ -41,35 +193,413 @@
    ]
   },
   {
-   "story": "Sony is suing the Trump Administration for its full tariff refund, but there's still no sign that PlayStation will pass the money back to customers. Link in the comments for more.",
+   "story": "If you start Avengers: Infinity War around 9:49 PM, Thanos will snap his fingers exactly at midnight, ending 2026 https://t.co/9yYT6Xb0bZ",
    "sources": [
-    "public"
+    "x"
    ],
    "outlets": 1,
-   "x_bar": 2.9,
+   "x_bar": 9.1,
    "posts": [
     {
-     "source": "public",
-     "page": "IGN",
-     "id": "fp-1773024104479387",
-     "url": "https://www.facebook.com/ign/posts/pfbid0SiBKuia2vWbh2UdsD6xCac6dwJVYTiZwGpQ5EAjkYNC3Xdvbn6qgWy3jhCZaV6pEl",
-     "text_head": "Sony is suing the Trump Administration for its full tariff refund, but there's still no sign that PlayStation will pass the money back to customers. Link in the comments for more.",
-     "text": "Sony is suing the Trump Administration for its full tariff refund, but there's still no sign that PlayStation will pass the money back to customers. Link in the comments for more.",
-     "image": "https://scontent-phl2-1.xx.fbcdn.net/v/t39.30808-6/990499311_1773024077812723_2148430350880899564_n.jpg?stp=dst-jpg_s1080x2048_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=1klUwG6q-tQQ7kNvwHVx8Q6&_nc_oc=AdqzJFjoIwVssBzIF5fe-xmJ2A7qRue972U0-D-Ek-JDeJ5lYXjzIuqOKSnjvFmKIqA&_nc_zt=23&_nc_ht=scontent-phl2-1.xx&_nc_gid=HsiU4DEtfPxSDKYFD3ALMg&_nc_ss=78389&oh=00_AQZbL5RnWq-WeIUxwvCK79dfIT2dHrKjzvVdg0ZnRiANNQ&oe=6B3CA885",
-     "top_comments": [],
-     "reactions": 1234,
-     "comments": 505,
-     "shares": 142,
-     "eng": 1881,
-     "posted_at": "2026-12-31T21:00:24.000Z",
-     "age_h": 2.6,
-     "gain_4h": 2894,
-     "gain_1h": 510,
-     "fast": true,
-     "new_hit": false,
+     "source": "x",
+     "page": "@Dexerto",
+     "id": "x-2138753390305829054",
+     "text_head": "If you start Avengers: Infinity War around 9:49 PM, Thanos will snap his fingers exactly at midnight, ending 2026 https://t.co/9yYT6Xb0bZ",
+     "url": "https://x.com/Dexerto/status/2138753390305829054",
+     "link": "",
+     "eng": 6418,
+     "comments": 58,
+     "age_h": 2.8,
+     "gain_4h": 9074,
      "page_median": null,
      "vel_x": null,
-     "x_bar": 2.9
+     "followers": 1458428,
+     "x_bar": 9.1
+    }
+   ]
+  },
+  {
+   "story": "Found Leftover Developer Asset in Rockridge",
+   "sources": [
+    "reddit"
+   ],
+   "outlets": 1,
+   "x_bar": 6.3,
+   "posts": [
+    {
+     "source": "reddit",
+     "page": "r/GTA6",
+     "id": "rd-1yyevwn",
+     "text_head": "Found Leftover Developer Asset in Rockridge",
+     "url": "https://www.reddit.com/r/GTA6/comments/1yyevwn/found_leftover_developer_asset_in_rockridge/",
+     "link": "",
+     "eng": 4508,
+     "comments": 177,
+     "age_h": 2.9,
+     "gain_4h": 6315,
+     "page_median": 428,
+     "vel_x": 14.8,
+     "x_bar": 6.3
+    }
+   ]
+  },
+  {
+   "story": "We're really all playing a different game",
+   "sources": [
+    "reddit"
+   ],
+   "outlets": 1,
+   "x_bar": 5.0,
+   "posts": [
+    {
+     "source": "reddit",
+     "page": "r/GTA6",
+     "id": "rd-1yygc0v",
+     "text_head": "We're really all playing a different game",
+     "url": "https://www.reddit.com/r/GTA6/comments/1yygc0v/were_really_all_playing_a_different_game/",
+     "link": "",
+     "eng": 1973,
+     "comments": 114,
+     "age_h": 1.6,
+     "gain_4h": 5008,
+     "page_median": 428,
+     "vel_x": 11.7,
+     "x_bar": 5.0
+    }
+   ]
+  },
+  {
+   "story": "Sony sues Trump administration for tariff refunds without passing savings to customers.",
+   "sources": [
+    "fb"
+   ],
+   "outlets": 1,
+   "x_bar": 4.2,
+   "posts": [
+    {
+     "source": "fb",
+     "page": "IGN",
+     "url": "https://www.facebook.com/ign#img-981276209_4702967693255593_8129736724960",
+     "text_head": "Sony is suing the Trump Administration f",
+     "eng": 2119,
+     "prev_eng": null,
+     "new_since_last_read": true,
+     "gain": 2119,
+     "gain_4h": 2121,
+     "page_median": 376,
+     "vel_x": 5.6,
+     "hit": true,
+     "id": "89bc49d803",
+     "image_local": "file:///desk/fbimg/89bc49d803.jpg",
+     "qwen_card_worthy": true,
+     "qwen_reason": "Sony suing government over tariffs sparks consumer refund debate.",
+     "tags": [
+      "Sony",
+      "Tariffs",
+      "Gaming News"
+     ],
+     "story": "Sony sues Trump administration for tariff refunds without passing savings to customers.",
+     "sensitive": "politics",
+     "x_bar": 4.2
+    }
+   ]
+  },
+  {
+   "story": "'This is my last PlayStation': Sony’s new policy lets it train AI with your personal info — and gamers are furious",
+   "sources": [
+    "reddit"
+   ],
+   "outlets": 1,
+   "x_bar": 4.1,
+   "posts": [
+    {
+     "source": "reddit",
+     "page": "r/technology",
+     "id": "rd-1yy42tf",
+     "text_head": "'This is my last PlayStation': Sony’s new policy lets it train AI with your personal info — and gamers are furious",
+     "url": "https://www.reddit.com/r/technology/comments/1yy42tf/this_is_my_last_playstation_sonys_new_policy_lets/",
+     "link": "",
+     "eng": 11443,
+     "comments": 1085,
+     "age_h": 11.1,
+     "gain_4h": 4130,
+     "page_median": 580,
+     "vel_x": 7.1,
+     "x_bar": 4.1
+    }
+   ]
+  },
+  {
+   "story": "Seattle judge holds Kalshi in contempt over betting ban, imposes $120,000-a-day fine",
+   "sources": [
+    "reddit"
+   ],
+   "outlets": 1,
+   "x_bar": 4.0,
+   "posts": [
+    {
+     "source": "reddit",
+     "page": "r/technology",
+     "id": "rd-1yydq1n",
+     "text_head": "Seattle judge holds Kalshi in contempt over betting ban, imposes $120,000-a-day fine",
+     "url": "https://www.reddit.com/r/technology/comments/1yydq1n/seattle_judge_holds_kalshi_in_contempt_over/",
+     "link": "",
+     "eng": 3824,
+     "comments": 101,
+     "age_h": 3.8,
+     "gain_4h": 4027,
+     "page_median": 580,
+     "vel_x": 6.9,
+     "x_bar": 4.0
+    }
+   ]
+  },
+  {
+   "story": "Is there anything the Duke 1922 can't do?",
+   "sources": [
+    "reddit"
+   ],
+   "outlets": 1,
+   "x_bar": 3.4,
+   "posts": [
+    {
+     "source": "reddit",
+     "page": "r/GTA6",
+     "id": "rd-1yy9zgu",
+     "text_head": "Is there anything the Duke 1922 can't do?",
+     "url": "https://www.reddit.com/r/GTA6/comments/1yy9zgu/is_there_anything_the_duke_1922_cant_do/",
+     "link": "",
+     "eng": 5740,
+     "comments": 1070,
+     "age_h": 6.7,
+     "gain_4h": 3446,
+     "page_median": 428,
+     "vel_x": 8.1,
+     "x_bar": 3.4
+    }
+   ]
+  },
+  {
+   "story": "Fan-made Oblivion Remake in Skyrim Engine: Skyblivion Is Coming March 20th, 2027",
+   "sources": [
+    "reddit"
+   ],
+   "outlets": 1,
+   "x_bar": 2.7,
+   "posts": [
+    {
+     "source": "reddit",
+     "page": "r/gaming",
+     "id": "rd-1yyfz84",
+     "text_head": "Fan-made Oblivion Remake in Skyrim Engine: Skyblivion Is Coming March 20th, 2027",
+     "url": "https://www.reddit.com/r/gaming/comments/1yyfz84/fanmade_oblivion_remake_in_skyrim_engine/",
+     "link": "",
+     "eng": 1264,
+     "comments": 190,
+     "age_h": 1.9,
+     "gain_4h": 2652,
+     "page_median": 37,
+     "vel_x": 71.7,
+     "x_bar": 2.7
+    }
+   ]
+  },
+  {
+   "story": "How Unsanitary...",
+   "sources": [
+    "reddit"
+   ],
+   "outlets": 1,
+   "x_bar": 2.6,
+   "posts": [
+    {
+     "source": "reddit",
+     "page": "r/GTA6",
+     "id": "rd-1yy3p2l",
+     "text_head": "How Unsanitary...",
+     "url": "https://www.reddit.com/r/GTA6/comments/1yy3p2l/how_unsanitary/",
+     "link": "",
+     "eng": 7530,
+     "comments": 354,
+     "age_h": 11.4,
+     "gain_4h": 2640,
+     "page_median": 428,
+     "vel_x": 6.2,
+     "x_bar": 2.6
+    }
+   ]
+  },
+  {
+   "story": "Japanese idol group BIG ANGEL goes viral for weight-loss backstory.",
+   "sources": [
+    "fb"
+   ],
+   "outlets": 1,
+   "x_bar": 2.2,
+   "posts": [
+    {
+     "source": "fb",
+     "page": "Dexerto",
+     "url": "https://www.facebook.com/Dexerto#img-990459804_1733421878192873_7581282751351",
+     "text_head": "Japanese idol group BIG ANGEL has gone v",
+     "eng": 4697,
+     "prev_eng": 3597,
+     "new_since_last_read": false,
+     "gain": 1100,
+     "gain_4h": 1101,
+     "page_median": 246,
+     "vel_x": 4.5,
+     "hit": true,
+     "id": "8a4eeab35f",
+     "image_local": "file:///desk/fbimg/8a4eeab35f.jpg",
+     "qwen_card_worthy": false,
+     "qwen_reason": "Celebrity news, not PC hardware or gaming.",
+     "tags": [
+      "idols",
+      "viral",
+      "music"
+     ],
+     "story": "Japanese idol group BIG ANGEL goes viral for weight-loss backstory.",
+     "sensitive": "gossip",
+     "x_bar": 2.2
+    }
+   ]
+  },
+  {
+   "story": "The pink Power Ranger hacktivist taking down voyeurs | One year after taking down the \"Tinder for Nazis,\" Martha Root infiltrated a voyeurism network—wiping 75,000 videos secretly filmed in restrooms ",
+   "sources": [
+    "reddit"
+   ],
+   "outlets": 1,
+   "x_bar": 2.0,
+   "posts": [
+    {
+     "source": "reddit",
+     "page": "r/technology",
+     "id": "rd-1yycgpd",
+     "text_head": "The pink Power Ranger hacktivist taking down voyeurs | One year after taking down the \"Tinder for Nazis,\" Martha Root infiltrated a voyeurism network—wiping 75,000 videos secretly filmed in restrooms ",
+     "url": "https://www.reddit.com/r/technology/comments/1yycgpd/the_pink_power_ranger_hacktivist_taking_down/",
+     "link": "",
+     "eng": 2349,
+     "comments": 43,
+     "age_h": 4.8,
+     "gain_4h": 1959,
+     "page_median": 580,
+     "vel_x": 3.4,
+     "x_bar": 2.0
+    }
+   ]
+  },
+  {
+   "story": "Arcades in Japan are now letting players win groceries from claw machines, with some saying it’s cheaper than supermarkets\n\nOne player won enough vegetables to make an entire curry and some machines e",
+   "sources": [
+    "x"
+   ],
+   "outlets": 1,
+   "x_bar": 2.0,
+   "posts": [
+    {
+     "source": "x",
+     "page": "@Dexerto",
+     "id": "x-2138712074674909604",
+     "text_head": "Arcades in Japan are now letting players win groceries from claw machines, with some saying it’s cheaper than supermarkets\n\nOne player won enough vegetables to make an entire curry and some machines e",
+     "url": "https://x.com/Dexerto/status/2138712074674909604",
+     "link": "",
+     "eng": 2790,
+     "comments": 59,
+     "age_h": 5.6,
+     "gain_4h": 2005,
+     "page_median": null,
+     "vel_x": null,
+     "followers": 1458428,
+     "x_bar": 2.0
+    }
+   ]
+  },
+  {
+   "story": "SSD prices could drop in early 2027, while RAM price increases are expected to slow down abccording to TrendForce:\n\n> SSD prices could fall by 3% to 8% in Q1 2027.\n> RAM prices could still increase by",
+   "sources": [
+    "x"
+   ],
+   "outlets": 1,
+   "x_bar": 1.9,
+   "posts": [
+    {
+     "source": "x",
+     "page": "@Pirat_Nation",
+     "id": "x-2138727642937369033",
+     "text_head": "SSD prices could drop in early 2027, while RAM price increases are expected to slow down abccording to TrendForce:\n\n> SSD prices could fall by 3% to 8% in Q1 2027.\n> RAM prices could still increase by",
+     "url": "https://x.com/Pirat_Nation/status/2138727642937369033",
+     "link": "",
+     "eng": 2157,
+     "comments": 38,
+     "age_h": 4.5,
+     "gain_4h": 1903,
+     "page_median": null,
+     "vel_x": null,
+     "followers": 387205,
+     "x_bar": 1.9
+    }
+   ]
+  },
+  {
+   "story": "GTX 1650 reportedly matches RTX 2070 after unlocking 1,408 dormant CUDA cores.",
+   "sources": [
+    "fb"
+   ],
+   "outlets": 1,
+   "x_bar": 1.8,
+   "posts": [
+    {
+     "source": "fb",
+     "page": "TweakTown",
+     "url": "https://www.facebook.com/TweakTown#img-994140301_1779994820838679_8562546665468",
+     "text_head": "A GTX 1650 owner's unlock lifted Cyberpu",
+     "eng": 915,
+     "prev_eng": 39,
+     "new_since_last_read": false,
+     "gain": 876,
+     "gain_4h": 877,
+     "page_median": 24,
+     "vel_x": 36.5,
+     "hit": true,
+     "id": "8c199cc250",
+     "image_local": "file:///desk/fbimg/8c199cc250.jpg",
+     "qwen_card_worthy": true,
+     "qwen_reason": "GTX 1650 unlocking dormant cores is a massive hardware hack.",
+     "tags": [
+      "Nvidia",
+      "PC Hardware",
+      "Modding"
+     ],
+     "story": "GTX 1650 reportedly matches RTX 2070 after unlocking 1,408 dormant CUDA cores.",
+     "sensitive": "none",
+     "x_bar": 1.8
+    }
+   ]
+  },
+  {
+   "story": "Sony Sues Trump Government To Get Its Full Tariff Refund Back",
+   "sources": [
+    "reddit"
+   ],
+   "outlets": 1,
+   "x_bar": 1.8,
+   "posts": [
+    {
+     "source": "reddit",
+     "page": "r/PS5",
+     "id": "rd-1yy6h5m",
+     "text_head": "Sony Sues Trump Government To Get Its Full Tariff Refund Back",
+     "url": "https://www.reddit.com/r/PS5/comments/1yy6h5m/sony_sues_trump_government_to_get_its_full_tariff/",
+     "link": "",
+     "eng": 4095,
+     "comments": 51,
+     "age_h": 9.2,
+     "gain_4h": 1778,
+     "page_median": 58,
+     "vel_x": 30.7,
+     "x_bar": 1.8
     }
    ]
   },
@@ -142,6 +672,92 @@
    ]
   },
   {
+   "story": "BF refuses to replace mouse",
+   "sources": [
+    "reddit"
+   ],
+   "outlets": 1,
+   "x_bar": 1.7,
+   "posts": [
+    {
+     "source": "reddit",
+     "page": "r/pcmasterrace",
+     "id": "rd-1yy2jjf",
+     "text_head": "BF refuses to replace mouse",
+     "url": "https://www.reddit.com/r/pcmasterrace/comments/1yy2jjf/bf_refuses_to_replace_mouse/",
+     "link": "",
+     "eng": 5228,
+     "comments": 4039,
+     "age_h": 12.5,
+     "gain_4h": 1674,
+     "page_median": 276,
+     "vel_x": 6.1,
+     "x_bar": 1.7
+    }
+   ]
+  },
+  {
+   "story": "Zack Shutt's personal post about spending time with Cal.",
+   "sources": [
+    "fb"
+   ],
+   "outlets": 1,
+   "x_bar": 1.3,
+   "posts": [
+    {
+     "source": "fb",
+     "page": "Meme Extreme",
+     "url": "https://www.facebook.com/memeextremeofficial/posts/pfbid02e113jh4XznXYC8LwbAHwUSNhxfcVeXhn4Yz2uDShsjMjbepTGqqbYx5B3WU3A9yzl",
+     "text_head": "Spending more time with Cal away from st",
+     "eng": 820,
+     "prev_eng": 188,
+     "new_since_last_read": false,
+     "gain": 632,
+     "gain_4h": 632,
+     "page_median": 123,
+     "vel_x": 5.1,
+     "hit": true,
+     "id": "c622ced756",
+     "image_local": null,
+     "qwen_card_worthy": false,
+     "qwen_reason": "Personal social media post, not PC hardware or tech news.",
+     "tags": [
+      "social",
+      "personal"
+     ],
+     "story": "Zack Shutt's personal post about spending time with Cal.",
+     "sensitive": "none",
+     "x_bar": 1.3
+    }
+   ]
+  },
+  {
+   "story": "Mega Man X Champion Class CC03 X Model Kit preorder is $27.99 at BBTS https://t.co/oeOWW5RjUZ https://t.co/Qv26VA2vtv",
+   "sources": [
+    "x"
+   ],
+   "outlets": 1,
+   "x_bar": 1.3,
+   "posts": [
+    {
+     "source": "x",
+     "page": "@Wario64",
+     "id": "x-2138741711371149471",
+     "text_head": "Mega Man X Champion Class CC03 X Model Kit preorder is $27.99 at BBTS https://t.co/oeOWW5RjUZ https://t.co/Qv26VA2vtv",
+     "url": "https://x.com/Wario64/status/2138741711371149471",
+     "link": "",
+     "eng": 1195,
+     "comments": 6,
+     "age_h": 3.6,
+     "gain_4h": 1327,
+     "page_median": null,
+     "vel_x": null,
+     "followers": 1687060,
+     "x_bar": 1.3
+    }
+   ]
+  },
+  {
    "story": "Sony has changed PlayStation's privacy policy to allow the use of players' personal data for AI training 🤖 The new policy has been in place since September 29, but players only started receiving notif",
    "sources": [
     "public"
@@ -177,6 +793,32 @@
    ]
   },
   {
+   "story": "Hackers are actively targeting iPhones through a security flaw in Apple’s Safari browser.\n\nThe attack uses a tool called d0wnp0ur, which was tested on real website visitors. Researchers found that the",
+   "sources": [
+    "x"
+   ],
+   "outlets": 1,
+   "x_bar": 1.2,
+   "posts": [
+    {
+     "source": "x",
+     "page": "@Pirat_Nation",
+     "id": "x-2138771431081066765",
+     "text_head": "Hackers are actively targeting iPhones through a security flaw in Apple’s Safari browser.\n\nThe attack uses a tool called d0wnp0ur, which was tested on real website visitors. Researchers found that the",
+     "url": "https://x.com/Pirat_Nation/status/2138771431081066765",
+     "link": "",
+     "eng": 501,
+     "comments": 9,
+     "age_h": 1.6,
+     "gain_4h": 1226,
+     "page_median": null,
+     "vel_x": null,
+     "followers": 387205,
+     "x_bar": 1.2
+    }
+   ]
+  },
+  {
    "story": "Brandon Sheffield hopes a generation of young men will learn the importance of respecting women by experiencing GTA 6's love story ❤️ The Demonschool director pointed out how one player on Twitch was ",
    "sources": [
     "public"
@@ -208,6 +850,32 @@
      "page_median": null,
      "vel_x": null,
      "x_bar": 1.2
+    }
+   ]
+  },
+  {
+   "story": "GTA 6's Big Mike Forbs thought he was in a mobile game: https://t.co/DJTgd6HpIg",
+   "sources": [
+    "x"
+   ],
+   "outlets": 1,
+   "x_bar": 1.1,
+   "posts": [
+    {
+     "source": "x",
+     "page": "@IGN",
+     "id": "x-2138768695757324385",
+     "text_head": "GTA 6's Big Mike Forbs thought he was in a mobile game: https://t.co/DJTgd6HpIg",
+     "url": "https://x.com/IGN/status/2138768695757324385",
+     "link": "",
+     "eng": 520,
+     "comments": 11,
+     "age_h": 1.8,
+     "gain_4h": 1146,
+     "page_median": null,
+     "vel_x": null,
+     "followers": 10364482,
+     "x_bar": 1.1
     }
    ]
   }
