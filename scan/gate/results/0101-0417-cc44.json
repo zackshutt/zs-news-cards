@@ -1,0 +1,40 @@
+{
+ "id": "0101-0417-cc44",
+ "card": "2027-01-01-cal-scary-maze-b-fb.png",
+ "round": 1,
+ "mode": "enforce",
+ "at": "2027-01-01T04:17:45+00:00",
+ "checks": {
+  "story": [
+   3,
+   "GTA 6 casting plus a viral meme figure gives tribal gamer appeal and it's a new chapter of the GTA 6 saga, but it has no direct stakes for the viewer's own PC/console/money and leans on absurd trivia"
+  ],
+  "subject": [
+   2,
+   "Real faces (the Scary Maze actor and Cal) fill the frame and read instantly; not game key art or a full-frame meme"
+  ],
+  "receipt": [
+   0,
+   "No readable receipt clip (tweet, article, screenshot) proves the actor plays Cal; just text labels and a broken-monitor graphic"
+  ],
+  "headline": [
+   2,
+   "Leads with 'CAL FROM GTA 6' and the monitor-punch stakes; big bold text is readable at phone size"
+  ],
+  "punch": [
+   2,
+   "High-contrast split screen, saturated yellow/white text, and the cracked monitor make it scroll-stopping at phone size"
+  ]
+ },
+ "score": 7.5,
+ "verdict": "maybe",
+ "one_line": "It stops the scroll with GTA 6 plus a famous meme face, but offers no receipt proving the casting claim, so it relies on assertion rather than proof.",
+ "fixes": [
+  "add a readable receipt clip (casting tweet/article or side-by-side proof) that confirms the actor plays Cal",
+  "if no receipt can be sourced, pick a stronger story with direct stakes since design can't save a trivia card",
+  "shrink the center broken-monitor overlay so it doesn't cover the faces or any added receipt"
+ ],
+ "closest_reference": "our GTA 6 Online modders banger (image 3); weaker because it lacks receipts and direct stakes, leaning more on absurd trivia than a provable grievance",
+ "refs": 7,
+ "secs": 80.9
+}
