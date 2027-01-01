@@ -1,0 +1,40 @@
+{
+ "id": "0101-2210-80e2",
+ "card": "2027-01-02-amazon-dummy-5090-v2-fb.png",
+ "round": 1,
+ "mode": "enforce",
+ "at": "2027-01-01T22:12:32+00:00",
+ "checks": {
+  "story": [
+   4,
+   "Gamers vs Amazon (company vs gamers), direct stakes to the viewer's money/PC, winning company-vs-gamers/PSA kind, and none of the loser categories"
+  ],
+  "subject": [
+   2,
+   "Real hardware (RTX 5090 shell in anti-static bag) plus a readable Amazon order screenshot; the 5090 text reads at a glance and the receipt overlay has its own area"
+  ],
+  "receipt": [
+   2,
+   "The Amazon.ca order page is a clear, readable proof clip: MSI RTX 5070, Sold by Amazon.ca, $1,369.99, return-eligible date"
+  ],
+  "headline": [
+   2,
+   "Leads with the villain AMAZON and the stakes (5070 box, empty 5090 shell), in big readable phone-size type"
+  ],
+  "punch": [
+   2,
+   "High-contrast yellow/white on dark, NEWS tag, Zack take chip; matches the house banger format rather than looking quieter or homemade"
+  ]
+ },
+ "score": 10.0,
+ "verdict": "banger",
+ "one_line": "It uses the proven villain-plus-receipt format (Amazon scam, readable order proof, big 5090 shell) that drives the page's best cards.",
+ "fixes": [
+  "Make the RTX 5090 shell less obscured by moving the Amazon overlay so the dummy card is fully readable at phone size",
+  "Circle or highlight the 'Sold by Amazon.ca' and price in the receipt clip so the scam proof is instant",
+  "Keep Zack's take as the bottom chip; it's already the right jab"
+ ],
+ "closest_reference": "Most like the PlayStation ratio/deleted-tweet banger (real platform post as receipt + company villain headline), but weaker because it lacks a famous face and uses an overlay receipt instead of circled engagement proof.",
+ "refs": 7,
+ "secs": 159.3
+}
