@@ -1,0 +1,400 @@
+{
+ "date": "2026-12-31",
+ "base": {
+  "pulled_at": "2027-01-01T05:08Z",
+  "fb_eng_med14": 404.5,
+  "fb_views_med14": 78169.5,
+  "fb_n14": 92,
+  "x_likes_med7": 62,
+  "x_n7": 7,
+  "errors": 0,
+  "fb_views_missing": 0
+ },
+ "summary": {
+  "headline": "Face with receipt wins; hardware and text-only cards stay below or flat",
+  "lessons": [
+   {
+    "text": "A known face at about half the frame with one readable receipt is a hit: lab-steam-220-ai hit 5.73x with the 220-of-321 AI receipt.",
+    "cards": [
+     "lab-steam-220-ai"
+    ],
+    "n": 1,
+    "lead": true
+   },
+   {
+    "text": "Hardware without a face, receipt, or tribal stakes stays below or flat: rtx20-usb-stick 0.73x, tweet-fridge-wifi 0.71x, asus-239-laptops 0.64x.",
+    "cards": [
+     "rtx20-usb-stick",
+     "tweet-fridge-wifi",
+     "asus-239-laptops"
+    ],
+    "n": 3,
+    "lead": false
+   },
+   {
+    "text": "Text-only self-promo and brand thanks miss or stay flat: you can officially fall asleep to my voi 0.02x and the WinRAR acknowledgment 1.0x.",
+    "cards": [
+     "you can officially fall asleep to my voi",
+     "Wow. Thank you @WinRAR_RARLAB absolute l"
+    ],
+    "n": 2,
+    "lead": true
+   }
+  ],
+  "photo_sources": "FB face-req n=6 median 2.74 beats face-lib n=26 median 0.82 and logo n=11 median 1.02.",
+  "watch_next": "Check whether adding a known face at about half the frame and one boxed receipt lifts flat and below hardware cards past the 1.3x band."
+ },
+ "table": [
+  {
+   "platform": "fb",
+   "photo_source": "face (source not logged)",
+   "n": 32,
+   "median_ratio": 1.34,
+   "best": 49.39,
+   "worst": 0.08
+  },
+  {
+   "platform": "fb",
+   "photo_source": "face-lib",
+   "n": 26,
+   "median_ratio": 0.82,
+   "best": 77.32,
+   "worst": 0.24
+  },
+  {
+   "platform": "fb",
+   "photo_source": "face-req",
+   "n": 6,
+   "median_ratio": 2.74,
+   "best": 26.82,
+   "worst": 0.64
+  },
+  {
+   "platform": "fb",
+   "photo_source": "game-character",
+   "n": 1,
+   "median_ratio": 0.96,
+   "best": 0.96,
+   "worst": 0.96
+  },
+  {
+   "platform": "fb",
+   "photo_source": "hardware",
+   "n": 56,
+   "median_ratio": 1.04,
+   "best": 102.77,
+   "worst": 0.07
+  },
+  {
+   "platform": "fb",
+   "photo_source": "infographic",
+   "n": 8,
+   "median_ratio": 0.89,
+   "best": 3.08,
+   "worst": 0.11
+  },
+  {
+   "platform": "fb",
+   "photo_source": "key-art",
+   "n": 16,
+   "median_ratio": 0.8,
+   "best": 61.42,
+   "worst": 0.06
+  },
+  {
+   "platform": "fb",
+   "photo_source": "logo",
+   "n": 11,
+   "median_ratio": 1.02,
+   "best": 61.5,
+   "worst": 0.17
+  },
+  {
+   "platform": "fb",
+   "photo_source": "meme",
+   "n": 5,
+   "median_ratio": 5.91,
+   "best": 40.32,
+   "worst": 0.51
+  },
+  {
+   "platform": "fb",
+   "photo_source": "scene",
+   "n": 23,
+   "median_ratio": 0.44,
+   "best": 106.02,
+   "worst": 0.06
+  },
+  {
+   "platform": "fb",
+   "photo_source": "text",
+   "n": 4,
+   "median_ratio": 0.95,
+   "best": 4.19,
+   "worst": 0.17
+  },
+  {
+   "platform": "fb",
+   "photo_source": "unknown",
+   "n": 2,
+   "median_ratio": 5.6,
+   "best": 10.98,
+   "worst": 0.22
+  },
+  {
+   "platform": "x",
+   "photo_source": "face-req",
+   "n": 1,
+   "median_ratio": 6.17,
+   "best": 6.17,
+   "worst": 6.17
+  },
+  {
+   "platform": "x",
+   "photo_source": "hardware",
+   "n": 12,
+   "median_ratio": 1.38,
+   "best": 36.35,
+   "worst": 0.17
+  },
+  {
+   "platform": "x",
+   "photo_source": "infographic",
+   "n": 3,
+   "median_ratio": 0.93,
+   "best": 1.44,
+   "worst": 0.65
+  },
+  {
+   "platform": "x",
+   "photo_source": "key-art",
+   "n": 5,
+   "median_ratio": 0.72,
+   "best": 2.04,
+   "worst": 0.31
+  },
+  {
+   "platform": "x",
+   "photo_source": "logo",
+   "n": 7,
+   "median_ratio": 0.82,
+   "best": 1.98,
+   "worst": 0.34
+  },
+  {
+   "platform": "x",
+   "photo_source": "meme",
+   "n": 2,
+   "median_ratio": 0.61,
+   "best": 0.61,
+   "worst": 0.61
+  },
+  {
+   "platform": "x",
+   "photo_source": "scene",
+   "n": 4,
+   "median_ratio": 0.72,
+   "best": 25.58,
+   "worst": 0.35
+  },
+  {
+   "platform": "x",
+   "photo_source": "text",
+   "n": 5,
+   "median_ratio": 0.93,
+   "best": 1.73,
+   "worst": 0.17
+  },
+  {
+   "platform": "x",
+   "photo_source": "unknown",
+   "n": 2,
+   "median_ratio": 1.04,
+   "best": 1.78,
+   "worst": 0.31
+  }
+ ],
+ "cards": {
+  "fb:656551117547269_122214039338913141": {
+   "subject": "face",
+   "face_person": "Gabe Newell",
+   "subject_fill": "about 60%",
+   "what_it_shows": "Gabe Newell's face on the right next to a big red 220 AI-disclosure number box, with a Zack Shutt 'hide AI' quote bubble at the bottom",
+   "verdict": "hit",
+   "why": "The card puts a known face at roughly half the frame like the SteamOS and Meta bangers, and the 220-of-321 AI receipt is large and readable, matching the high-engagement pattern. Its 1692 reactions and 80 shares beat the 404.5 reaction median, landing at 5.73x median engagement and 2.85x median views.",
+   "design_points": [
+    "Gabe Newell face fills the right side and reads in one glance",
+    "Big red 220 number acts as a readable receipt at phone size",
+    "Zack Shutt quote bubble with full name and small face anchors the take at the bottom",
+    "Steam logo and high-contrast yellow-white text on dark background keep it scannable"
+   ],
+   "one_change": null,
+   "had_image": true,
+   "judged": "2026-12-31",
+   "ratio_at_judge": 5.73
+  },
+  "x:2138409487233159175": {
+   "subject": "text",
+   "face_person": null,
+   "subject_fill": "unknown",
+   "what_it_shows": "a short thank-you to @WinRAR_RARLAB with a link, no image available to judge",
+   "verdict": "flat",
+   "why": "Likes are exactly 1.0x the X 7-day median (62 vs 62) with only 4 reposts and 6 replies on 5157 impressions, so it performed at baseline rather than breaking out. It is a polite brand acknowledgment with no face, receipt, strong take, or visual hook, unlike the X bangers that pair striking images with reader GPUs, number receipts, villain moves, or giveaway stories.",
+   "design_points": [
+    "Caption-only post has no image or face to stop a scroll",
+    "Direct @mention is courteous but low-stakes and generates little reply incentive",
+    "Link points off-platform, reducing on-platform engagement",
+    "No receipt, number, or controversy to drive reactions or reposts"
+   ],
+   "one_change": "Add a striking image or receipt, such as the WinRAR logo or a 40-year-free-trial screenshot, and replace pure thanks with a stronger take or question",
+   "had_image": false,
+   "judged": "2026-12-31",
+   "ratio_at_judge": 1.0
+  },
+  "fb:656551117547269_122213783204913141": {
+   "subject": "meme",
+   "face_person": null,
+   "subject_fill": "50%",
+   "what_it_shows": "A split meme: top band shows Bezos and Zuckerberg with Amazon and social icons next to a Chad figure under \"I WOULD NEVER SIMP FOR A BIG TECH MONOPOLY,\" bottom band shows Steam and Gabe Newell next to a muscular Chad under \"AT YOUR SERVICE, KING.\"",
+   "verdict": "hit",
+   "why": "It scored 2431 reactions, 240 comments, and 205 shares (2876 engagement, 7.11x median) because the tech-monopoly hypocrisy joke is instantly readable and tribal, letting Steam fans feel superior to Amazon/Meta. Against the bangers it has no receipt clip and its faces sit under half the frame, so the meme format itself carried the numbers rather than a strong face or proof image.",
+   "design_points": [
+    "Recognizable faces (Bezos, Zuckerberg, Gabe) plus the Chad meme give a one-second read.",
+    "The top/bottom split sets up the simp contrast clearly with big white text on dark bands.",
+    "No receipt or highlighted data means the claim rests entirely on the joke.",
+    "Faces and logos are smaller than the half-frame subject rule seen in the top bangers."
+   ],
+   "one_change": "Add a Steam receipt such as player count or revenue to prove the \"king\" claim, or enlarge Gabe and Chad to fill more of the frame.",
+   "had_image": true,
+   "judged": "2026-12-31",
+   "ratio_at_judge": 7.11
+  },
+  "fb:656551117547269_122213926568913141": {
+   "subject": "hardware",
+   "face_person": null,
+   "subject_fill": "about 85%",
+   "what_it_shows": "An RTX 2060 graphics card with a USB stick plugged in, showing a 65 FPS to 71 FPS boost comparison with a red circle around 71 FPS.",
+   "verdict": "flat",
+   "why": "The hardware fills nearly the whole photo area and the 65 to 71 FPS receipt is clear, which explains the strong views at 2.04x median. The story is a narrow technical boost for old cards with no face, tribe, or villain, so engagement stayed low at 0.73x the median.",
+   "design_points": [
+    "RTX 2060 fills roughly 85 percent of the photo area as a clean hardware hero",
+    "Big red circle around 71 FPS makes the receipt readable in one second",
+    "Zack Shutt appears only as a small bottom circle with the quote, not a main face",
+    "All-caps yellow and white headline has high contrast but the take is technical rather than tribal"
+   ],
+   "one_change": "Swap the hardware-only hero for a known face or reframe the take around Nvidia abandoning RTX 20 owners with a clearer villain and stakes.",
+   "had_image": true,
+   "judged": "2026-12-31",
+   "ratio_at_judge": 0.73
+  },
+  "fb:656551117547269_122213833874913141": {
+   "subject": "text",
+   "face_person": null,
+   "subject_fill": "0%",
+   "what_it_shows": "a text-only self-promo caption about a Spotify show with a fall-asleep-to-my-voice hook, no visible photo subject",
+   "verdict": "miss",
+   "why": "It earned 10 engagement (9 reactions, 1 comment, 0 shares) against a 404.5 median, a 0.02x ratio, because it is a self-promotional text post with no face, receipt, tribal stake, or scroll-stopping subject, while every banger pairs a known face at about half the frame with a receipt and a direct take. The 1540 views are also 0.02x the 78169.5 median views, confirming the card failed to stop a scroll at all.",
+   "design_points": [
+    "No image subject or famous face anchors the card, violating the banger pattern of a known face filling roughly half the photo area.",
+    "The caption leads with self-promotion (my show on Spotify) instead of a stake, saga chapter, or villain, giving scrollers no reason to react.",
+    "There are no receipts, highlighted numbers, or circled metrics to lend credibility or drive comments and shares.",
+    "Posted 35.1 hours ago with only 1540 views, far below the 78169.5 median, so it never gained algorithmic traction.",
+    "No image was available for this card, so this judgment is based on the caption and logged vars only."
+   ],
+   "one_change": "Replace the text-only self-promo with a face-led card using a known person at about half the frame, one readable receipt, and a direct-stakes headline, or do not run self-promotion as a news card at all.",
+   "had_image": false,
+   "judged": "2026-12-31",
+   "ratio_at_judge": 0.02
+  },
+  "fb:656551117547269_122213783066913141": {
+   "subject": "meme",
+   "face_person": null,
+   "subject_fill": "about 55%",
+   "what_it_shows": "A four-panel animal meme: Boomers (pitbull), Gen Alpha (puppy), Gen Z (screaming cat) on top, and a black dog with a red toolbox on a foggy road below labeled \"MILLENNIALS SHOWING UP TO FIX THE PRINTER,\" with a small Zack Shutt watermark in the top-left.",
+   "verdict": "above",
+   "why": "It scored 614 engagement, 1.52x the 14-day FB median of 404.5, so it clears the above threshold but misses hit status because it has only 479 reactions and 64 shares, short of the 1K-reaction or 100-share bar. The instantly readable animal-meme format and relatable printer joke drove reactions, while the generic meme structure, no receipt or villain stake, and truncated caption \"fixing t\" kept comments and shares well below the bangers.",
+   "design_points": [
+    "High-contrast white impact text on animal close-ups reads in one second and fills most of the top half of the frame.",
+    "The bottom foggy-road panel gives a clear focal point, but the dark dog and red toolbox are small against a bright background, reducing glance impact.",
+    "The Zack Shutt watermark is small, in the corner, and does not cover the bubble text, so it complies with the full-name watermark rule without hurting readability.",
+    "The caption is cut off mid-sentence, weakening the setup and likely capping comment and share velocity."
+   ],
+   "one_change": "Finish the caption and add a printer-error receipt or a first-person punchline to give comment bait and push reactions toward the 1K hit threshold.",
+   "had_image": true,
+   "judged": "2026-12-31",
+   "ratio_at_judge": 1.52
+  },
+  "fb:656551117547269_122213437226913141": {
+   "subject": "hardware",
+   "face_person": null,
+   "subject_fill": "35%",
+   "what_it_shows": "An all-caps tweet screenshot about a WiFi fridge above a kitchen photo with a stainless steel refrigerator on the left.",
+   "verdict": "flat",
+   "why": "The card landed at 0.71x the 14-day median engagement (287 vs 404.5) with 225 reactions, 49 comments, and 13 shares, which is inside the flat band and below the hit thresholds of 1K reactions or 100 shares. The take is relatable but low-stakes, the subject is a hardware fridge rather than a famous face or giant product, and there is no receipt or circled number to give scrollers a reason to stop and react.",
+   "design_points": [
+    "The tweet header consumes the top half of the frame, shrinking the photo area where the subject must do the stopping work.",
+    "The fridge is a hardware subject on the left edge filling only about a third of the photo area, not a face at half-frame or a full-frame product like the bangers.",
+    "There is no receipt clip, no highlighted number, and no clear villain or stake to drive reactions and shares.",
+    "The kitchen scene is clean and readable but generic, so a scroller gets the joke in one second and keeps scrolling."
+   ],
+   "one_change": "Swap the wide kitchen scene for a close-up of the fridge's smart display or WiFi panel filling most of the frame and add a receipt or one-line stake so the complaint has something to react to.",
+   "had_image": true,
+   "judged": "2026-12-31",
+   "ratio_at_judge": 0.71
+  },
+  "x:2138290298379792748": {
+   "subject": "infographic",
+   "face_person": null,
+   "subject_fill": "55%",
+   "what_it_shows": "Nvidia green background with the Nvidia logo at top and a white Scorpion's Rebar README card showing an RTX 2070 Dead Space remake table: 86 fps without, 101 fps with, plus an Up to 17% highlight.",
+   "verdict": "above",
+   "why": "It scored 89 likes against a 62-like X median, a 1.44x ratio, because the concrete 86-to-101 fps receipt and the Up to 17% promise give old-card owners a clear, testable payoff. It is only above rather than a hit because it relies on a logo and README screenshot instead of a face or the reader's own GPU hero shot that the top X hardware bangers use, and the caption's caveat about games getting slower softens the hook.",
+   "design_points": [
+    "The small Nvidia logo on a green brand background identifies the topic instantly in one second.",
+    "Yellow highlights on Up to 17%, so far, and 101 fps pull the eye to the payoff number.",
+    "The 86 vs 101 fps table is a clean, scannable receipt that proves the claim without reading the caption.",
+    "No recognizable face or reader hardware hero appears, so it lacks the personal story element found in the stronger X cards."
+   ],
+   "one_change": "Swap the README screenshot for the reader's own RTX 20-series card as the hero with a larger before/after number, or add a face/reaction, to match the higher-performing X hardware cards.",
+   "had_image": true,
+   "judged": "2026-12-31",
+   "ratio_at_judge": 1.44
+  },
+  "fb:656551117547269_122213805674913141": {
+   "subject": "hardware",
+   "face_person": null,
+   "subject_fill": "60%",
+   "what_it_shows": "an ASUS laptop with yellow DO NOT USE caution tape across the screen, two highlighted ASUS quote boxes, and a bold headline telling owners to stop using 239 models",
+   "verdict": "below",
+   "why": "It scored 260 engagement (185 reactions, 55 comments, 20 shares) on 57,476 views, which is 0.64x the 14-day FB median of 404.5, placing it in the below band. The design is legible and the stop-using-them take is direct, but it relies on a hardware subject and EOL/security quotes rather than a famous face at half the frame or a concrete reader receipt, and the caption is truncated mid-sentence, so it did not match the banger pattern of tribal stakes plus a readable receipt.",
+   "design_points": [
+    "The DO NOT USE tape across the laptop screen gives an instant one-second read of the warning.",
+    "Two highlighted ASUS quote boxes add authority and are readable at phone size.",
+    "The big bold headline carries the take without needing the caption.",
+    "The main subject is hardware only, no known face filling about half the frame, which the bangers show is weaker for engagement."
+   ],
+   "one_change": "Replace the laptop-only hero with a recognizable face or the reader's own ASUS laptop at about half the frame, add one concrete receipt such as an affected-model list or forum screenshot, and fix the truncated caption so the story completes in the feed.",
+   "had_image": true,
+   "judged": "2026-12-31",
+   "ratio_at_judge": 0.64
+  },
+  "fb:656551117547269_122213773502913141": {
+   "subject": "hardware",
+   "face_person": null,
+   "subject_fill": "unverifiable from caption; estimated 50%",
+   "what_it_shows": "Android/Google 24h wait-rule story with the take \"That was the whole reason to buy an Android\"; no image available to confirm the visual",
+   "verdict": "above",
+   "why": "Engagement of 622 (440 reactions, 117 comments, 65 shares) is 1.54x the 14-day FB median of 404.5, clearing the 1.3x \"above\" bar but missing hit status because reactions are under 1K and shares under 100. The opinionated take and direct stakes for Android buyers lifted it above median, while the serper/other photo source (no face, no receipt clip) and a Dec 30 holiday posting kept it below banger levels that use half-frame famous faces and receipts.",
+   "design_points": [
+    "No recognizable face; bg came from serper/other rather than the face library, so it lacks the half-frame subject that drives the top FB cards.",
+    "The take is strong and opinionated, matching the story-demand checklist and explaining the above-median reactions.",
+    "No receipt clip or circled evidence is logged, so the scroller gets a policy claim without proof.",
+    "Posted 2026-12-30 at 40.6h age, a holiday lull that caps reach versus the 5:45 to 8:50am banger window."
+   ],
+   "one_change": "Add a clear receipt of the Google 24h rule plus a half-frame Android-user face and repost in the 5:45 to 8:50am window instead of the holiday lull.",
+   "had_image": false,
+   "judged": "2026-12-31",
+   "ratio_at_judge": 1.54
+  }
+ }
+}
