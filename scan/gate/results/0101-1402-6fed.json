@@ -1,0 +1,40 @@
+{
+ "id": "0101-1402-6fed",
+ "card": "2027-01-01-claude-chat-titles-fb.png",
+ "round": 1,
+ "mode": "enforce",
+ "at": "2027-01-01T14:02:54+00:00",
+ "checks": {
+  "story": [
+   4,
+   "Tribal (users vs AI company they use), direct stakes (their own chat titles + phone location data sent off-device), winning kind (company vs users / villain admission), and not a loser category — it has a clear villain and personal data stakes."
+  ],
+  "subject": [
+   2,
+   "Dario Amodei, a known face/CEO, fills the left half of the frame and is instantly readable at phone size, while the right side still leaves room for the quote receipt."
+  ],
+  "receipt": [
+   1,
+   "Only one readable proof element: the stylized Anthropic admission quote bubble. It lacks the circled, screenshot-style receipt clips (Sift, the 2.5-year window, r/technology upvotes) that the winning references use to prove the claim."
+  ],
+  "headline": [
+   2,
+   "Starts with the famous name/brand (ANTHROPIC ... CLAUDE) plus the villain and stakes (your chat titles, outside company, 2.5 years) in big all-caps that reads at phone size."
+  ],
+  "punch": [
+   2,
+   "High-contrast blue field, saturated yellow NEWS tag and highlights, and a face filling the frame match the scroll-stop look of the bangers rather than looking quieter or homemade."
+  ]
+ },
+ "score": 9.2,
+ "verdict": "banger",
+ "one_line": "Strong CEO-face scandal framing, but the proof is just a quote bubble instead of circled receipt clips, so it falls just short of reference-level engagement.",
+ "fixes": [
+  "Add circled receipt clips proving the story: Sift, the June 2024–December 2026 window, and the r/technology 6.6K upvotes/angry comments.",
+  "Replace the weak Claude pun take with a direct jab, e.g. \"Anthropic threw your chat titles at a fraud company for 2.5 years.\"",
+  "Make the Anthropic admission look like a circled screenshot receipt rather than a designed quote bubble so it reads instantly at phone size."
+ ],
+ "closest_reference": "Most like the Sony CEO / PS6 can wait banger (image 2): known CEO face plus a quote. Weaker because its receipt is only a styled quote, not circled screenshot proof, and the stakes are data privacy rather than direct gaming hardware.",
+ "refs": 7,
+ "secs": 66.4
+}
