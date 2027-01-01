@@ -1,0 +1,146 @@
+{
+ "id": "0101-2156-fc86",
+ "rounds": {
+  "1": {
+   "1": {
+    "brain": {
+     "against": "It’s a stale, enthusiast-only mod of a discontinued RTX 2080 Ti that top comments say has been around for a while, offers no direct stakes for most viewers, and violates the niche/old-hardware cap for an 11:30am morning slot.",
+     "other_risks": [
+      "Headline implies 5080-rival performance while the story says it games like a 5060, so it overpromises and invites corrective comments.",
+      "Sources look like a single recirculated Tom’s Hardware/Eteknix item rather than a fresh receipt, lowering exclusivity and reaction potential."
+     ],
+     "kill": 8,
+     "better_angle": "Drop the dead 2080 Ti one-off; run a current widely owned card (e.g., RTX 3060/1650/4060) repair/unlock with a named modder, a dollar figure, and a “don’t trash it—fix it yourself” take instead."
+    },
+    "qwen": {
+     "against": "The story is stale news (recirculated from Dec 2026) and the headline's core claim—'more memory than an RTX 5080'—is factually misleading since the modded 22GB card performs like an RTX 5060, inviting immediate, damaging correction from the tech-savvy audience.",
+     "other_risks": [
+      "The 'outsider vs giant' angle is diluted because the modder is anonymous and the 'victory' is a niche hardware hack that doesn't apply to the average gamer's current rig.",
+      "Facebook's algorithm favors fresh engagement; posting a known/old story on Jan 1 risks low initial velocity, which kills distribution before the card can gain traction."
+     ],
+     "kill": 7,
+     "better_angle": ""
+    }
+   },
+   "2": {
+    "brain": {
+     "against": "It rests on one unconfirmed Reddit/WCCFTech report of an Amazon.ca swap with no Amazon response or independent verification, so running it as fact risks a correction if the post is fake, a third-party listing, or already resolved.",
+     "other_risks": [
+      "Top comments pivot to price/refund denial rather than an Amazon villain, so the take may not carry reactions; RTX 50-series launch-week stories can be stale or recirculated by tomorrow."
+     ],
+     "kill": 4,
+     "better_angle": "If the photo/receipt is verifiable, make it a consumer PSA: how to tell your new GPU box isn't a dummy before you accept it, with the return/refund number and check-returns angle, not just Amazon-blaming."
+    },
+    "qwen": {
+     "against": "The story is a single-instance fraud case with no systemic fix or industry-wide villain, making it a 'business news' dud that fails the 'winning kind' requirement because viewers cannot act on it.",
+     "other_risks": [
+      "The headline focuses on the 'RTX 5090' label inside the box, which is a misdirection; the actual purchase was an RTX 5070, confusing the viewer about the product in question.",
+      "The top comment ('paying 1,369 for a 5070 is crazy') attacks the price, not Amazon's negligence, shifting the tribal anger away from the platform and onto the consumer's bad deal."
+     ],
+     "kill": 7,
+     "better_angle": ""
+    }
+   },
+   "3": {
+    "brain": {
+     "against": "It is a single-game mod shutdown for Escape from Tarkov/SPT, so the niche cap locks demand at 4 and it lacks a broad viewer stake, readable receipt clip, or name/quote-led headline, making it unlikely to clear the 88.2K card baseline.",
+     "other_risks": [
+      "The legal-threat claim rests on secondary gaming articles rather than the C&D or SPT statement, so it could be stale, disputed, or delayed and embarrass Zack.",
+      "Framing Battlestate as hostile reads as industry/legal business news for one game’s players, not a viewer-facing PSA/fix, and may alienate Tarkov fans."
+     ],
+     "kill": 7,
+     "better_angle": "Only run if you can show the actual C&D/sites screenshot and reframe as a publisher-killing-offline-mods PSA with a hard deadline: “If you own Tarkov, grab SPT before Battlestate shuts it down Jan 14”; otherwise drop it."
+    },
+    "qwen": {
+     "against": "The story is already stale news that broke in the last 24-48 hours, meaning the 'breaking' shock value is gone and the audience has likely already reacted, leaving only a low-value recap slot.",
+     "other_risks": [
+      "The 'niche' penalty applies: while Tarkov is popular, the specific mechanic of a single-player mod is a secondary interest for the broader PC builder/gamer audience, capping demand at 4.",
+      "The take 'They already bought your game' is a common sentiment that has been exhausted in comments, offering no new insight or viral spark."
+     ],
+     "kill": 7,
+     "better_angle": ""
+    }
+   },
+   "4": {
+    "brain": {
+     "against": "It is a single-source, in-development Starfield mod with no release date and no readable receipt clip, so the “zero loading screens” claim is unverified and the audience is capped to one game’s players at demand 4, making a paid FB card likely to underperform and look like an overhyped recirc.",
+     "other_risks": [
+      "Headline leads with “One modder” instead of a name/quote and lacks a known face or hardware subject, weakening scroll-stop and tribal signal; framing Bethesda as having “had three years” risks alienating Starfield fans rather than joining the top comment’s positive take."
+     ],
+     "kill": 6,
+     "better_angle": "Only build if you can add a direct mod video/GIF receipt and rewrite the headline to start with Frederik Wessberg or a viewer quote, e.g. “Frederik Wessberg’s Starfield mod flies from orbit to surface with no loading screen—here’s the clip.”"
+    },
+    "qwen": {
+     "against": "The story is a stale recirculation of a mod that has been covered repeatedly without a release date or tangible benefit, failing the 'direct stakes' requirement because players cannot use it yet, making it pure industry gossip rather than a tribal win.",
+     "other_risks": [
+      "The 'Bethesda had three years' take is generic and lacks the specific villain quote or receipt clip needed to drive high engagement on Facebook.",
+      "Starfield is a niche audience relative to the broader PC building/gaming demographic, capping the demand score at 4 regardless of other strengths."
+     ],
+     "kill": 8,
+     "better_angle": ""
+    }
+   },
+   "5": {
+    "brain": {
+     "against": "It rests on a single, likely stale tech-press recirc about an unnamed user’s 817-day miner with no readable receipt, known face, or villain, so scrollers won’t react and Zack risks pushing unverified malware fear for a paid slot.",
+     "other_risks": [
+      "Headline doesn’t start with a name/quote and the take is a vague folder-check PSA rather than a fix or gamer win; if the WindowsService.exe claim is misidentified or debunked, it embarrasses the page."
+     ],
+     "kill": 6,
+     "better_angle": "Only build if verified fresh: a named victim/screenshot receipt with a removal PSA, e.g. “WindowsService.exe in AppData is mining crypto—check this folder and kill it now,” starting with the name/quote and leading with the fix."
+    },
+    "qwen": {
+     "against": "The story is a stale, single-source recirculation of a generic security scare that lacks a specific, recognizable villain or immediate hardware stakes, making it a low-demand 'business' piece that fails the tribal and direct stakes tests.",
+     "other_risks": [
+      "The 'survives a Windows reinstall' claim is technically dubious and likely to trigger immediate, negative correction from the PC building community in the comments, damaging credibility.",
+      "The sources are from Dec 2023/2024 era reporting recycled now; Facebook's algorithm favors fresh, breaking news over old security tips that have already been widely covered."
+     ],
+     "kill": 7,
+     "better_angle": "None; this is a low-value security tip that does not meet the 'Outsider vs Giant' or 'Direct Stakes' thresholds required for a paid slot."
+    }
+   },
+   "6": {
+    "brain": {
+     "against": "It rests on a single Wccftech/Akiba recirc of vague “AM4 support in 2027” wording, not an official AMD product roadmap, so the “buy once, use ten years” take overstates older-socket business news with no villain, no receipt clip, and a demand score capped at 4 for a niche/older-platform audience.",
+     "other_risks": [
+      "Headline starts with “AMD” rather than a name/quote and has no readable receipt, violating two demand checklist points; if AMD clarifies support means BIOS/security only, not new AM4 CPUs/boards, the card misleads and embarrasses the desk."
+     ],
+     "kill": 6,
+     "better_angle": "If verified, pivot to a specific still-available AM4 CPU/part with a screenshot of AMD’s support/CPU list and a price-vs-AM5 take, e.g. “The last AM4 CPU you can still buy in 2027 — and what it costs.”"
+    },
+    "qwen": {
+     "against": "The story is functionally dead because AM4 support was already confirmed and widely celebrated as a 'legendary' move in late 2025/early 2026, making this a stale recirculation that offers zero new stakes or tribal fuel to a gamer base that has already moved on to DDR5/AM5.",
+     "other_risks": [
+      "The 'take' ('Buy the board once. Use it for ten years.') is factually misleading and invites ridicule from the 'tech bro' crowd who know AM4 is EOL and lacks modern features, damaging Zack's credibility.",
+      "It triggers the 'Niche/Industry' penalty: it's a platform lifecycle update with no villain, no immediate financial loss, and no new hardware to buy, scoring poorly against the 'Outsider vs Giant' dial."
+     ],
+     "kill": 9,
+     "better_angle": ""
+    }
+   },
+   "7": {
+    "brain": {
+     "against": "It is a Linux-only, single-GPU driver benchmark for a card most of Zack's PC-builder audience doesn't own, so demand is only 3 and the niche audience cap makes a 2:30pm photo card likely to underperform and look like inside-baseball tech news.",
+     "other_risks": [
+      "Headline doesn't start with a name or quote and lacks a villain/PSA, losing demand points;",
+      "The 55% figure needs a readable receipt clip or it will scroll past as unverified tech press."
+     ],
+     "kill": 5,
+     "better_angle": "Reframe as price/performance value with a readable before/after driver-update receipt and explicitly state Linux-only up front, or drop it if there is no Windows/PC-builder angle."
+    },
+    "qwen": {
+     "against": "The story is Linux-only, which violates the 'direct stakes' rule for the core gamer audience and falls into the niche-audience cap (max score 4), making it a low-value engagement play that risks looking like insider tech news rather than a consumer win.",
+     "other_risks": [
+      "The '55% faster' claim is a driver-level regression fix, not a hardware upgrade, which often confuses viewers and leads to negative comments accusing the outlet of clickbait if they test it themselves.",
+      "Intel Arc is currently a polarizing topic; without a clear 'villain' or 'gamer win' narrative (like a price drop or a specific game fix), it reads as dry industry news."
+     ],
+     "kill": 7,
+     "better_angle": ""
+    }
+   }
+  }
+ },
+ "round": 1,
+ "at": "2027-01-01T22:01:38+00:00",
+ "secs": 255.0
+}
