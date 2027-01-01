@@ -1,10 +1,59 @@
 {
- "at": "2027-01-01T11:35:29+00:00",
- "health": [
-  "velocity-latest.json: stale, 429 min old",
-  "social-velocity.json: stale, 420 min old"
- ],
+ "at": "2027-01-01T12:35:07+00:00",
+ "health": [],
  "stories": [
+  {
+   "story": "Happy New Year, excited for what's ahead in 2027!",
+   "sources": [
+    "public",
+    "x"
+   ],
+   "outlets": 2,
+   "x_bar": 3.5,
+   "posts": [
+    {
+     "source": "x",
+     "page": "@geoffkeighley",
+     "id": "x-2138833270544695317",
+     "text_head": "Happy New Year, excited for what's ahead in 2027!",
+     "url": "https://x.com/geoffkeighley/status/2138833270544695317",
+     "link": "",
+     "eng": 8326,
+     "comments": 166,
+     "age_h": 9.5,
+     "gain_4h": 3492,
+     "page_median": null,
+     "vel_x": null,
+     "followers": 4029421,
+     "x_bar": 3.5
+    },
+    {
+     "source": "public",
+     "page": "It's FOSS",
+     "id": "fp-1480178970889818",
+     "url": "https://www.facebook.com/itsfoss/posts/pfbid0eLsvsoKgPaxEa1MpbiixMPSkVtKw7dBH9NR4PUkp8yoPf5um4LoYddGMd8gejfSBl",
+     "text_head": "Happy GNU Year 2027 🥳🎉",
+     "text": "Happy GNU Year 2027 🥳🎉",
+     "image": "https://scontent-phl2-1.xx.fbcdn.net/v/t51.82787-15/970718362_18506273500110468_4246066027902002091_n.jpg?stp=dst-jpg_s1080x2048_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=lNhWsH9jLeIQ7kNvwH6veMs&_nc_oc=AdoyqNA2Ogwfjo-JXIfjZedQbRyEr5IOb5qJ5JL-D9D-jOquvCBPzdvwlzQWGnyOx0g&_nc_zt=23&_nc_ht=scontent-phl2-1.xx&_nc_gid=77DC2FCuDX74DSc-ggzlCg&_nc_ss=78389&oh=00_AQa0t4SKtoevYa-hn_qKvntnOddaogFT7Z9-_vjmpV236w&oe=6B3D593A",
+     "top_comments": [
+      "More like\nmkdir 2027\nmv 2026/<important stuff> 2027\nrm -rf 2026"
+     ],
+     "reactions": 6325,
+     "comments": 137,
+     "shares": 1447,
+     "eng": 7909,
+     "posted_at": "2026-12-31T18:11:58.000Z",
+     "age_h": 17.4,
+     "gain_4h": 1818,
+     "gain_1h": null,
+     "fast": false,
+     "new_hit": false,
+     "page_median": null,
+     "vel_x": null,
+     "x_bar": 1.8
+    }
+   ]
+  },
   {
    "story": "I never thought I'd see the day when we'd go back to paper records and filing cabinets. Of all the companies I expected to benefit from the AI boom, Xerox was not one of them. Its stock surged 111% in",
    "sources": [
@@ -35,6 +84,57 @@
      "page_median": null,
      "vel_x": null,
      "x_bar": 8.9
+    }
+   ]
+  },
+  {
+   "story": "happy new year",
+   "sources": [
+    "reddit"
+   ],
+   "outlets": 1,
+   "x_bar": 5.9,
+   "posts": [
+    {
+     "source": "reddit",
+     "page": "r/gaming",
+     "id": "rd-1yykq8w",
+     "text_head": "happy new year",
+     "url": "https://www.reddit.com/r/gaming/comments/1yykq8w/happy_new_year/",
+     "link": "",
+     "eng": 13901,
+     "comments": 114,
+     "age_h": 9.4,
+     "gain_4h": 5925,
+     "page_median": 22,
+     "vel_x": 269.3,
+     "x_bar": 5.9
+    }
+   ]
+  },
+  {
+   "story": "A dog died on a flight just 22 minutes after takeoff\n\nIts heartbroken owner had to remain onboard for three more hours as the plane continued to Houston https://t.co/f5zSEa3zxH",
+   "sources": [
+    "x"
+   ],
+   "outlets": 1,
+   "x_bar": 5.1,
+   "posts": [
+    {
+     "source": "x",
+     "page": "@Dexerto",
+     "id": "x-2138832864670011686",
+     "text_head": "A dog died on a flight just 22 minutes after takeoff\n\nIts heartbroken owner had to remain onboard for three more hours as the plane continued to Houston https://t.co/f5zSEa3zxH",
+     "url": "https://x.com/Dexerto/status/2138832864670011686",
+     "link": "",
+     "eng": 12190,
+     "comments": 42,
+     "age_h": 9.6,
+     "gain_4h": 5099,
+     "page_median": null,
+     "vel_x": null,
+     "followers": 1458399,
+     "x_bar": 5.1
     }
    ]
   },
@@ -72,6 +172,177 @@
    ]
   },
   {
+   "story": "India bans Robert Eggers' Werewolf due to satanism and cannibalism.",
+   "sources": [
+    "fb"
+   ],
+   "outlets": 1,
+   "x_bar": 3.3,
+   "posts": [
+    {
+     "source": "fb",
+     "page": "IGN",
+     "url": "https://www.facebook.com/ign#img-989855046_1719441782950845_2016808307148",
+     "text_head": "Robert Eggers' Werwulf was too grim for",
+     "eng": 5456,
+     "prev_eng": 2185,
+     "new_since_last_read": false,
+     "gain": 3271,
+     "gain_4h": 1635,
+     "page_median": 331,
+     "vel_x": 4.9,
+     "hit": true,
+     "id": "82c5f4fdb1",
+     "image_local": "file:///desk/fbimg/82c5f4fdb1.jpg",
+     "qwen_card_worthy": false,
+     "qwen_reason": "Movie news, not PC hardware or gaming.",
+     "tags": [
+      "movies",
+      "censorship"
+     ],
+     "story": "India bans Robert Eggers' Werewolf due to satanism and cannibalism.",
+     "sensitive": "none",
+     "x_bar": 3.3
+    }
+   ]
+  },
+  {
+   "story": "Anthropic says it 'unintentionally' sent 2 years of user data to outside firm",
+   "sources": [
+    "reddit"
+   ],
+   "outlets": 1,
+   "x_bar": 3.1,
+   "posts": [
+    {
+     "source": "reddit",
+     "page": "r/technology",
+     "id": "rd-1yymwor",
+     "text_head": "Anthropic says it 'unintentionally' sent 2 years of user data to outside firm",
+     "url": "https://www.reddit.com/r/technology/comments/1yymwor/anthropic_says_it_unintentionally_sent_2_years_of/",
+     "link": "",
+     "eng": 5486,
+     "comments": 304,
+     "age_h": 7.1,
+     "gain_4h": 3076,
+     "page_median": 431,
+     "vel_x": 7.1,
+     "x_bar": 3.1
+    }
+   ]
+  },
+  {
+   "story": "Football star Erling Haaland says he’s surprised by his YouTube channel’s success after nearly reaching 5 million subscribers\n\nHe wanted to show fans his real personality and was inspired by creators ",
+   "sources": [
+    "x"
+   ],
+   "outlets": 1,
+   "x_bar": 3.0,
+   "posts": [
+    {
+     "source": "x",
+     "page": "@Dexerto",
+     "id": "x-2138953827403415967",
+     "text_head": "Football star Erling Haaland says he’s surprised by his YouTube channel’s success after nearly reaching 5 million subscribers\n\nHe wanted to show fans his real personality and was inspired by creators ",
+     "url": "https://x.com/Dexerto/status/2138953827403415967",
+     "link": "",
+     "eng": 1145,
+     "comments": 31,
+     "age_h": 1.6,
+     "gain_4h": 2951,
+     "page_median": null,
+     "vel_x": null,
+     "followers": 1458399,
+     "x_bar": 3.0
+    }
+   ]
+  },
+  {
+   "story": "A hacker in a Power Ranger costume took down a hidden camera video site.",
+   "sources": [
+    "fb"
+   ],
+   "outlets": 1,
+   "x_bar": 2.5,
+   "posts": [
+    {
+     "source": "fb",
+     "page": "Dexerto",
+     "url": "https://www.facebook.com/Dexerto#img-980980311_1564603102383032_7456462629816",
+     "text_head": "A female hacker dressed as the Pink Powe",
+     "eng": 12660,
+     "prev_eng": 10173,
+     "new_since_last_read": false,
+     "gain": 2487,
+     "gain_4h": 1243,
+     "page_median": 323,
+     "vel_x": 3.8,
+     "hit": true,
+     "id": "e2e99ef428",
+     "image_local": "file:///desk/fbimg/e2e99ef428.jpg",
+     "qwen_card_worthy": false,
+     "qwen_reason": "Not PC hardware, gaming, or big tech news.",
+     "tags": [
+      "cybersecurity",
+      "news"
+     ],
+     "story": "A hacker in a Power Ranger costume took down a hidden camera video site.",
+     "sensitive": "crime",
+     "x_bar": 2.5
+    }
+   ]
+  },
+  {
+   "story": "People for the love of god stop saying \"don't pick up the 55 Stanier you can't get rid of it!!!\"",
+   "sources": [
+    "reddit"
+   ],
+   "outlets": 1,
+   "x_bar": 2.2,
+   "posts": [
+    {
+     "source": "reddit",
+     "page": "r/GTA6",
+     "id": "rd-1yys2hb",
+     "text_head": "People for the love of god stop saying \"don't pick up the 55 Stanier you can't get rid of it!!!\"",
+     "url": "https://www.reddit.com/r/GTA6/comments/1yys2hb/people_for_the_love_of_god_stop_saying_dont_pick/",
+     "link": "",
+     "eng": 800,
+     "comments": 100,
+     "age_h": 1.5,
+     "gain_4h": 2189,
+     "page_median": 521,
+     "vel_x": 4.2,
+     "x_bar": 2.2
+    }
+   ]
+  },
+  {
+   "story": "European banks shut off online services as cyberattacks surge",
+   "sources": [
+    "reddit"
+   ],
+   "outlets": 1,
+   "x_bar": 2.2,
+   "posts": [
+    {
+     "source": "reddit",
+     "page": "r/technology",
+     "id": "rd-1yyifv8",
+     "text_head": "European banks shut off online services as cyberattacks surge",
+     "url": "https://www.reddit.com/r/technology/comments/1yyifv8/european_banks_shut_off_online_services_as/",
+     "link": "",
+     "eng": 6363,
+     "comments": 398,
+     "age_h": 11.7,
+     "gain_4h": 2182,
+     "page_median": 431,
+     "vel_x": 5.1,
+     "x_bar": 2.2
+    }
+   ]
+  },
+  {
    "story": "The FTC sued Roblox and CEO David Baszucki over explosive child safety concerns on the massive gaming platform. Federal regulators alleged children could still communicate with strangers even after pa",
    "sources": [
     "public"
@@ -105,37 +376,52 @@
    ]
   },
   {
-   "story": "Happy GNU Year 2027 🥳🎉",
+   "story": "Me to the car I have to delete to make room in my garages",
    "sources": [
-    "public"
+    "reddit"
    ],
    "outlets": 1,
-   "x_bar": 1.8,
+   "x_bar": 1.7,
    "posts": [
     {
-     "source": "public",
-     "page": "It's FOSS",
-     "id": "fp-1480178970889818",
-     "url": "https://www.facebook.com/itsfoss/posts/pfbid0eLsvsoKgPaxEa1MpbiixMPSkVtKw7dBH9NR4PUkp8yoPf5um4LoYddGMd8gejfSBl",
-     "text_head": "Happy GNU Year 2027 🥳🎉",
-     "text": "Happy GNU Year 2027 🥳🎉",
-     "image": "https://scontent-phl2-1.xx.fbcdn.net/v/t51.82787-15/970718362_18506273500110468_4246066027902002091_n.jpg?stp=dst-jpg_s1080x2048_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=lNhWsH9jLeIQ7kNvwH6veMs&_nc_oc=AdoyqNA2Ogwfjo-JXIfjZedQbRyEr5IOb5qJ5JL-D9D-jOquvCBPzdvwlzQWGnyOx0g&_nc_zt=23&_nc_ht=scontent-phl2-1.xx&_nc_gid=77DC2FCuDX74DSc-ggzlCg&_nc_ss=78389&oh=00_AQa0t4SKtoevYa-hn_qKvntnOddaogFT7Z9-_vjmpV236w&oe=6B3D593A",
-     "top_comments": [
-      "More like\nmkdir 2027\nmv 2026/<important stuff> 2027\nrm -rf 2026"
-     ],
-     "reactions": 6325,
-     "comments": 137,
-     "shares": 1447,
-     "eng": 7909,
-     "posted_at": "2026-12-31T18:11:58.000Z",
-     "age_h": 17.4,
-     "gain_4h": 1818,
-     "gain_1h": null,
-     "fast": false,
-     "new_hit": false,
-     "page_median": null,
-     "vel_x": null,
-     "x_bar": 1.8
+     "source": "reddit",
+     "page": "r/GTA6",
+     "id": "rd-1yyiru9",
+     "text_head": "Me to the car I have to delete to make room in my garages",
+     "url": "https://www.reddit.com/r/GTA6/comments/1yyiru9/me_to_the_car_i_have_to_delete_to_make_room_in_my/",
+     "link": "",
+     "eng": 4938,
+     "comments": 138,
+     "age_h": 11.4,
+     "gain_4h": 1740,
+     "page_median": 521,
+     "vel_x": 3.3,
+     "x_bar": 1.7
+    }
+   ]
+  },
+  {
+   "story": "We really need a new Deus Ex game",
+   "sources": [
+    "reddit"
+   ],
+   "outlets": 1,
+   "x_bar": 1.6,
+   "posts": [
+    {
+     "source": "reddit",
+     "page": "r/gaming",
+     "id": "rd-1yyr4d9",
+     "text_head": "We really need a new Deus Ex game",
+     "url": "https://www.reddit.com/r/gaming/comments/1yyr4d9/we_really_need_a_new_deus_ex_game/",
+     "link": "",
+     "eng": 992,
+     "comments": 29,
+     "age_h": 2.5,
+     "gain_4h": 1586,
+     "page_median": 22,
+     "vel_x": 72.1,
+     "x_bar": 1.6
     }
    ]
   },
@@ -202,6 +488,57 @@
      "page_median": null,
      "vel_x": null,
      "x_bar": 1.4
+    }
+   ]
+  },
+  {
+   "story": "Something Gen Z will probably not understand..",
+   "sources": [
+    "reddit"
+   ],
+   "outlets": 1,
+   "x_bar": 1.3,
+   "posts": [
+    {
+     "source": "reddit",
+     "page": "r/pcmasterrace",
+     "id": "rd-1yyqrtd",
+     "text_head": "Something Gen Z will probably not understand..",
+     "url": "https://www.reddit.com/r/pcmasterrace/comments/1yyqrtd/something_gen_z_will_probably_not_understand/",
+     "link": "",
+     "eng": 919,
+     "comments": 118,
+     "age_h": 2.9,
+     "gain_4h": 1271,
+     "page_median": 155,
+     "vel_x": 8.2,
+     "x_bar": 1.3
+    }
+   ]
+  },
+  {
+   "story": "Skyblivion finally has an official release date!\n\nThe fan-made remake of The Elder Scrolls IV: Oblivion, built using Skyrim’s engine, is officially launching on March 20, 2027.\n\nThe project was previo",
+   "sources": [
+    "x"
+   ],
+   "outlets": 1,
+   "x_bar": 1.2,
+   "posts": [
+    {
+     "source": "x",
+     "page": "@Pirat_Nation",
+     "id": "x-2138817988069343577",
+     "text_head": "Skyblivion finally has an official release date!\n\nThe fan-made remake of The Elder Scrolls IV: Oblivion, built using Skyrim’s engine, is officially launching on March 20, 2027.\n\nThe project was previo",
+     "url": "https://x.com/Pirat_Nation/status/2138817988069343577",
+     "link": "",
+     "eng": 3282,
+     "comments": 43,
+     "age_h": 10.5,
+     "gain_4h": 1245,
+     "page_median": null,
+     "vel_x": null,
+     "followers": 387318,
+     "x_bar": 1.2
     }
    ]
   }
