@@ -1,6 +1,6 @@
 {
- "at": "2027-01-01T04:26:08+00:00",
- "at_phoenix": "2026-12-31 21:26 MST",
+ "at": "2027-01-01T12:26:23+00:00",
+ "at_phoenix": "2027-01-01 05:26 MST",
  "by": "Voyager-1 webdesk (~/webdesk-src/fbpages.sh)",
  "note": "card_worthy is null: tools/inspo_fb.js has no card-worthy flag of its own; qwen_card_worthy is V1 qwen's call.",
  "pages": [
@@ -9,60 +9,59 @@
    "url": "https://www.facebook.com/rammcodes",
    "discovered": false,
    "posts_read": 21,
-   "median_eng": 290,
+   "median_eng": 191,
    "login_wall": false,
    "error": null,
    "standouts": [
     {
      "url": "https://www.facebook.com/rammcodes#img-981526197_1785466216335838_6874150916172",
      "text_head": "The C in C++ stands for Chad. \n… See more",
-     "eng": 1681,
-     "multiple_vs_median": 5.8,
+     "eng": 1683,
+     "multiple_vs_median": 8.81,
      "card_worthy": null,
      "qwen_card_worthy": false,
-     "qwen_reason": "It is a meme, not real news or a technical event.",
+     "qwen_reason": "Meme post, not real news or event.",
      "tags": [
-      "C++",
       "meme",
-      "programming"
+      "c++"
      ],
-     "story": "A joke post claiming the C in C++ stands for Chad.",
+     "story": "Joke post claiming the C in C++ stands for Chad.",
      "queued": false,
      "image_url_local_if_any": "file:///desk/fbimg/228a233a94.jpg"
     },
     {
-     "url": "https://www.facebook.com/rammcodes/posts/pfbid02NbZ51faK17y4JoAFdKKbxSAf5G8sj4S55LtbApRw2RHdq1npoyRECqU9fDWR7FQ2l",
-     "text_head": "This is why people love Gabe... ",
-     "eng": 786,
-     "multiple_vs_median": 2.71,
-     "card_worthy": null,
-     "qwen_card_worthy": true,
-     "qwen_reason": "Valve devs defend 30% cut after free server help.",
-     "tags": [
-      "Valve",
-      "Steam",
-      "Project Zomboid",
-      "Gaming"
-     ],
-     "story": "Project Zomboid developers defend Steam's 30% revenue cut after Valve provided free server support during early growth.",
-     "queued": false,
-     "image_url_local_if_any": "file:///desk/fbimg/ed52d20052.jpg"
-    },
-    {
-     "url": "https://www.facebook.com/rammcodes/posts/pfbid02N3fToFZ25XdZZfmUpHkHkmxoNwsP8StDq57ssFg1iD6xiJWVGT5g5o4qQeMK6rfzl",
-     "text_head": "WTF... the OpenCode just launched a Figma alternative in Blood and it's just 3.4 MiB. \nI… See more",
-     "eng": 746,
-     "multiple_vs_median": 2.57,
+     "url": "https://www.facebook.com/rammcodes/posts/pfbid0Pjr1H9Emo1iT3sSMTAgTWbALcYE9hGnHRN2PSj4wd1geRQdmHCT7qjnWhCkbRLR2l",
+     "text_head": "Some internet scientist built an Android Studio alternative in Blood \nIt… See more",
+     "eng": 1214,
+     "multiple_vs_median": 6.36,
      "card_worthy": null,
      "qwen_card_worthy": false,
-     "qwen_reason": "Pure software news, not PC hardware or gaming.",
+     "qwen_reason": "Software development tool, not PC hardware or gaming news.",
      "tags": [
       "software",
-      "design-tools"
+      "coding",
+      "android"
      ],
-     "story": "OpenCode launches Bleed, a lightweight browser-based Figma alternative.",
+     "story": "A developer created a Blood language-based Android Studio alternative called Bloodroid Studio.",
      "queued": true,
-     "image_url_local_if_any": "file:///desk/fbimg/3faf6a6f18.jpg"
+     "image_url_local_if_any": "file:///desk/fbimg/1133a56da8.jpg"
+    },
+    {
+     "url": "https://www.facebook.com/rammcodes/posts/pfbid0J24kKSMTQh1UyvNdDCzuL43SBt753m3yft5qmnzfEkm9PTcyhhzzLWS8PcTo6emel",
+     "text_head": "WTF... the OpenCode just launched a Figma alternative in Blood and it's just 3.4 MiB. \nI… See more",
+     "eng": 892,
+     "multiple_vs_median": 4.67,
+     "card_worthy": null,
+     "qwen_card_worthy": false,
+     "qwen_reason": "Pure software news, zero PC hardware or gaming angle.",
+     "tags": [
+      "software",
+      "design",
+      "web"
+     ],
+     "story": "OpenCode launches Bleed, a browser-based Figma alternative.",
+     "queued": false,
+     "image_url_local_if_any": "file:///desk/fbimg/9db0f5995b.jpg"
     }
    ]
   },
@@ -71,59 +70,59 @@
    "url": "https://www.facebook.com/TweakTown",
    "discovered": false,
    "posts_read": 26,
-   "median_eng": 18,
+   "median_eng": 28,
    "login_wall": false,
    "error": null,
    "standouts": [
     {
      "url": "https://www.facebook.com/TweakTown#img-990743334_1778854014286093_5153631449744",
      "text_head": "Epic CEO Tim Sweeney says AI can now substitute for traditional game development, leaving studios months - not years - t",
-     "eng": 1383,
-     "multiple_vs_median": 76.83,
+     "eng": 1426,
+     "multiple_vs_median": 50.93,
      "card_worthy": null,
      "qwen_card_worthy": true,
-     "qwen_reason": "AI replacing devs sparks massive industry debate.",
+     "qwen_reason": "Tim Sweeney's AI threat sparks massive developer debate.",
      "tags": [
       "AI",
       "Epic Games",
-      "Game Dev",
-      "Tim Sweeney"
+      "Gaming Industry"
      ],
-     "story": "Epic CEO Tim Sweeney claims AI can replace traditional game development, giving studios months to adapt.",
+     "story": "Epic CEO Tim Sweeney claims AI can replace traditional game dev, giving studios months to adapt.",
      "queued": false,
      "image_url_local_if_any": "file:///desk/fbimg/89291ed0c1.jpg"
     },
     {
      "url": "https://www.facebook.com/TweakTown#img-994140301_1779994820838679_8562546665468",
      "text_head": "A GTX 1650 owner's unlock lifted Cyberpunk 2077 performance from 20.19 to 71.39 FPS with DLSS Balanced, according to the",
-     "eng": 1060,
-     "multiple_vs_median": 58.89,
+     "eng": 1200,
+     "multiple_vs_median": 42.86,
      "card_worthy": null,
      "qwen_card_worthy": true,
-     "qwen_reason": "GTX 1650 unlocking dormant cores sparks massive debate.",
+     "qwen_reason": "GTX 1650 unlocking dormant cores is a massive hardware hack.",
      "tags": [
       "Nvidia",
-      "PC Hardware",
-      "Unlock"
+      "Hardware Hack",
+      "PC Gaming",
+      "GeForce"
      ],
-     "story": "GTX 1650 reportedly matches RTX 2070 after unlocking dormant CUDA cores.",
+     "story": "A GTX 1650 owner reportedly unlocked 1,408 dormant CUDA cores to match RTX 2070 performance.",
      "queued": false,
      "image_url_local_if_any": "file:///desk/fbimg/8c199cc250.jpg"
     },
     {
      "url": "https://www.facebook.com/TweakTown#img-981863461_1777251007779727_7368588676860",
      "text_head": "Red Dead Redemption 2 hit 100 - 110 displayed FPS on a PS4 Slim in tests shared by the developer. \n… See more",
-     "eng": 1047,
-     "multiple_vs_median": 58.17,
+     "eng": 1049,
+     "multiple_vs_median": 37.46,
      "card_worthy": null,
      "qwen_card_worthy": true,
-     "qwen_reason": "PS4 modding RDR2 to 110 FPS sparks console performance debate.",
+     "qwen_reason": "PS4 modding community pushing hardware limits sparks debate.",
      "tags": [
       "PS4 Modding",
-      "RDR2",
-      "Console Performance"
+      "Red Dead Redemption 2",
+      "Frame Generation"
      ],
-     "story": "Modders achieve 110 FPS on PS4 Slim for Red Dead Redemption 2 using frame generation.",
+     "story": "Modders use frame generation to hit 110 FPS on PS4 Slim.",
      "queued": false,
      "image_url_local_if_any": "file:///desk/fbimg/ea36f2666d.jpg"
     }
@@ -133,46 +132,44 @@
    "name": "VideoCardz",
    "url": "https://www.facebook.com/VideoCardz/",
    "discovered": false,
-   "posts_read": 30,
-   "median_eng": 28.5,
+   "posts_read": 29,
+   "median_eng": 51,
    "login_wall": false,
    "error": null,
    "standouts": [
     {
      "url": "https://www.facebook.com/VideoCardz/posts/pfbid024cvbNo7wrtoXNytARgRtJPWDkXHkgi7JVortJp8m9bngiehP65XqyW3KpGjFCUT6l",
      "text_head": "Intel Core Ultra 9 4990X BFC breaks 1,000-point single-thread barrier in leaked CPU-Z test \nhttps://videocardz.com/.../i",
-     "eng": 391,
-     "multiple_vs_median": 13.72,
+     "eng": 392,
+     "multiple_vs_median": 7.69,
      "card_worthy": null,
      "qwen_card_worthy": true,
-     "qwen_reason": "Intel beats AMD in single-thread benchmarks, sparking debate.",
+     "qwen_reason": "Intel finally beats AMD in single-thread performance.",
      "tags": [
       "Intel",
       "CPU",
-      "Benchmarks",
-      "AMD"
+      "Benchmark"
      ],
-     "story": "Leaked CPU-Z test shows Intel Core Ultra 9 4990X breaking 1,000-point single-thread barrier.",
+     "story": "Intel Core Ultra 9 4990X hits 1,000 CPU-Z single-thread score.",
      "queued": false,
      "image_url_local_if_any": "file:///desk/fbimg/65f1decb29.jpg"
     },
     {
-     "url": "https://www.facebook.com/VideoCardz/posts/pfbid0rAcG57fTnJXqWdU3euKEa1Zi9NJrFMm4PxX1iDRNox3mL7LuqwcrZ7vEu7vLbpCBl",
+     "url": "https://www.facebook.com/VideoCardz/posts/pfbid02uY6Sh925p5ekfrQeAujUg5zW5wS68sTzF68QDKFUvkLrt84DWJXsCpQhTgmZLr8hl",
      "text_head": "Moore Threads MTT S180 96GB delivers RTX 5060-class performance in 3DMark Speed Way \nhttps://videocardz.com/.../moore-th",
-     "eng": 243,
-     "multiple_vs_median": 8.53,
+     "eng": 247,
+     "multiple_vs_median": 4.84,
      "card_worthy": null,
      "qwen_card_worthy": true,
-     "qwen_reason": "Chinese GPU rivaling Nvidia sparks massive debate.",
+     "qwen_reason": "Chinese GPU rivaling Nvidia sparks immediate debate.",
      "tags": [
       "Moore Threads",
-      "Nvidia",
       "GPU War",
-      "China Tech"
+      "Nvidia Rival"
      ],
-     "story": "Moore Threads MTT S180 benchmark claims RTX 5060-level performance.",
+     "story": "Moore Threads MTT S180 benchmarks claim RTX 5060-level performance.",
      "queued": false,
-     "image_url_local_if_any": "file:///desk/fbimg/f12e06aaa2.jpg"
+     "image_url_local_if_any": "file:///desk/fbimg/5677d233b1.jpg"
     }
    ]
   },
@@ -180,26 +177,44 @@
    "name": "UFD Tech",
    "url": "https://www.facebook.com/UFDTech",
    "discovered": false,
-   "posts_read": 15,
-   "median_eng": 13,
+   "posts_read": 12,
+   "median_eng": 23.5,
    "login_wall": false,
    "error": null,
    "standouts": [
     {
      "url": "https://www.facebook.com/UFDTech/posts/pfbid02Gfyii5BLMSW4A47onooccmERVvJDAJcqBeFFZ4CoUiGpg7pZ7Nu7FPsuo3GTLQBXl",
      "text_head": "The GTX 1650 unlock also revived its RT and Tensor cores. Most 1650s use a smaller chip, so check GPU-Z first.… See more",
-     "eng": 725,
-     "multiple_vs_median": 55.77,
+     "eng": 1036,
+     "multiple_vs_median": 44.09,
      "card_worthy": null,
-     "qwen_card_worthy": false,
-     "qwen_reason": "Outdated 2019 news, not relevant to 2026.",
+     "qwen_card_worthy": true,
+     "qwen_reason": "GTX 1650 unlocking RTX 2070 cores sparks massive debate.",
      "tags": [
       "GTX 1650",
-      "Hardware"
+      "Nvidia",
+      "Hardware Hacks"
      ],
-     "story": "GTX 1650 owner unlocks cores to match RTX 2070.",
+     "story": "GTX 1650 owner unlocks all 2,304 cores, matching RTX 2070 performance.",
      "queued": false,
      "image_url_local_if_any": "file:///desk/fbimg/78077bea5d.jpg"
+    },
+    {
+     "url": "https://www.facebook.com/UFDTech/posts/pfbid0AonpBDidkbBGUHFpyotQbh84QMVcLekLTPzrCakKcnbsNjLFq1z6sdXTXiFR1tXRl",
+     "text_head": "The Grand Theft Auto remake swaps between 3D and top-down views anytime. A free Android version is planned.… See more",
+     "eng": 966,
+     "multiple_vs_median": 41.11,
+     "card_worthy": null,
+     "qwen_card_worthy": true,
+     "qwen_reason": "Modding community vs. official remakes sparks debate.",
+     "tags": [
+      "GTA",
+      "Modding",
+      "Remakes"
+     ],
+     "story": "Modder recreates 1997 GTA in 3D using assets from GTA III.",
+     "queued": true,
+     "image_url_local_if_any": "file:///desk/fbimg/ca6cc8d947.jpg"
     }
    ]
   },
@@ -208,51 +223,52 @@
    "url": "https://www.facebook.com/memeextremeofficial",
    "discovered": false,
    "posts_read": 21,
-   "median_eng": 174,
+   "median_eng": 280,
    "login_wall": false,
    "error": null,
    "standouts": [
     {
      "url": "https://www.facebook.com/memeextremeofficial/posts/pfbid02tP9Zbfj8t4eogYp5crvrupytNzt1BTbfD5nsc5fqM23jhk56p3QjDKCzDT65354vl",
      "text_head": "Servers capable of supporting up to 512 players are part of an unofficial GTA 6 multiplayer mode that modders have alrea",
-     "eng": 13432,
-     "multiple_vs_median": 77.2,
+     "eng": 13437,
+     "multiple_vs_median": 47.99,
      "card_worthy": null,
      "qwen_card_worthy": true,
-     "qwen_reason": "Modders bypassing Rockstar's multiplayer is a major controversy.",
+     "qwen_reason": "Modding community achievement beats official game limitations.",
      "tags": [
       "GTA 6",
       "Modding",
-      "Rockstar"
+      "PC Gaming"
      ],
-     "story": "Unofficial GTA 6 mod enables 512-player multiplayer servers ahead of official release.",
+     "story": "Modders have successfully created a 512-player multiplayer mode for GTA 6.",
      "queued": false,
      "image_url_local_if_any": "file:///desk/fbimg/15b5f5f800.jpg"
     },
     {
-     "url": "https://www.facebook.com/memeextremeofficial/posts/pfbid02XmdE34eJ2B3o1zV7G9rQis9BZSaxxSoXp8VgVbDBms3BToUNdw2HhqtL4cGDNtVCl",
+     "url": "https://www.facebook.com/memeextremeofficial/posts/pfbid0UDz37u1wArM8UQTTRZuPTTHhocuctzMPUqZ5SM8WV6249DLxkPh5KPnRncCLVV48l",
      "text_head": "Driving a second-hand car and not being a millionaire are two things Manni L. Perez revealed about herself just weeks be",
-     "eng": 11026,
-     "multiple_vs_median": 63.37,
+     "eng": 11029,
+     "multiple_vs_median": 39.39,
      "card_worthy": null,
      "qwen_card_worthy": false,
      "qwen_reason": "Celebrity lifestyle news, not PC hardware or gaming industry news.",
      "tags": [
       "GTA 6",
-      "Celebrity"
+      "Actress",
+      "Lifestyle"
      ],
-     "story": "GTA 6 actress Manni L. Perez reveals she drives a used car and is not a millionaire.",
+     "story": "GTA 6 actress Manni L. Perez reveals she drives a used car and isn't a millionaire.",
      "queued": false,
-     "image_url_local_if_any": "file:///desk/fbimg/a4a44ccf3f.jpg"
+     "image_url_local_if_any": "file:///desk/fbimg/99268ca281.jpg"
     },
     {
-     "url": "https://www.facebook.com/memeextremeofficial/posts/pfbid05H9bPiY8P8WpJtsQd7q5so3Z2qyJ8BhMpaoTBsbXPqVsV6eBNsXzxEE1bAoiP9c2l",
+     "url": "https://www.facebook.com/memeextremeofficial/posts/pfbid028edn1jtkQhU4uXNEkhos8jqkEzX7pwB7h79GRqdCyWxCy1BRjWWsrQwLHjnw7TRJl",
      "text_head": "Game developers have turned titles like God of War into a “feminist power fantasy” according to Asmongold \n… See more",
-     "eng": 3233,
-     "multiple_vs_median": 18.58,
+     "eng": 3244,
+     "multiple_vs_median": 11.59,
      "card_worthy": null,
      "qwen_card_worthy": true,
-     "qwen_reason": "Asmongold's controversial God of War take sparks debate.",
+     "qwen_reason": "Asmongold's controversial take on God of War sparks debate.",
      "tags": [
       "Asmongold",
       "God of War",
@@ -260,7 +276,7 @@
      ],
      "story": "Asmongold claims God of War is a feminist power fantasy.",
      "queued": false,
-     "image_url_local_if_any": "file:///desk/fbimg/6d46fe4e7e.jpg"
+     "image_url_local_if_any": "file:///desk/fbimg/a2bc703cc3.jpg"
     }
    ]
   },
@@ -282,12 +298,12 @@
      "qwen_card_worthy": true,
      "qwen_reason": "RTX 5090/5070 donation requests spark pricing debates.",
      "tags": [
+      "Nvidia",
       "RTX 5090",
-      "RTX 5070",
       "PC Hardware",
-      "Emails"
+      "Community"
      ],
-     "story": "Fan emails asking Nvidia for free RTX 5090 or 5070 cards to upgrade PCs.",
+     "story": "Fan emails requesting RTX 5090 or 5070 donations highlight unrealistic expectations.",
      "queued": false,
      "image_url_local_if_any": "file:///desk/fbimg/c16d815d6d.jpg"
     }
@@ -298,58 +314,58 @@
    "url": "https://www.facebook.com/itsfoss",
    "discovered": false,
    "posts_read": 21,
-   "median_eng": 1145,
+   "median_eng": 1146,
    "login_wall": false,
    "error": null,
    "standouts": [
     {
-     "url": "https://www.facebook.com/itsfoss/posts/pfbid029ejYEKmkTpjnxz319nurSuKJxfGmccNXnPjU3Q1fsppBeURnfoxcCWQRa1hayou6l",
+     "url": "https://www.facebook.com/itsfoss/posts/pfbid0676MKA9PcWCtY1SzZzpaVPZ4EsAR7in3ANe2jBrJ5cGoXb29GV8gueoTYwTy2Sssl",
      "text_head": "Happy 57th birthday to Linus Torvalds, the legend who gave us Linux and Git! \nW… See more",
-     "eng": 8289,
-     "multiple_vs_median": 7.24,
+     "eng": 8288,
+     "multiple_vs_median": 7.23,
      "card_worthy": null,
      "qwen_card_worthy": false,
-     "qwen_reason": "Birthday tribute is not a controversial news story.",
+     "qwen_reason": "Birthday post is not news or a debate.",
      "tags": [
       "Linus Torvalds",
       "Linux"
      ],
-     "story": "Linus Torvalds' birthday celebration post.",
+     "story": "Happy 57th birthday to Linus Torvalds.",
      "queued": false,
-     "image_url_local_if_any": "file:///desk/fbimg/12ac53aad9.jpg"
+     "image_url_local_if_any": "file:///desk/fbimg/b1da165121.jpg"
     },
     {
      "url": "https://www.facebook.com/itsfoss/posts/pfbid0eLsvsoKgPaxEa1MpbiixMPSkVtKw7dBH9NR4PUkp8yoPf5um4LoYddGMd8gejfSBl",
      "text_head": "Happy GNU Year 2027 ",
-     "eng": 7323,
-     "multiple_vs_median": 6.4,
+     "eng": 7839,
+     "multiple_vs_median": 6.84,
      "card_worthy": null,
      "qwen_card_worthy": false,
-     "qwen_reason": "Generic holiday meme, not real news or hardware discussion.",
+     "qwen_reason": "Generic holiday meme, not specific hardware or industry news.",
      "tags": [
       "meme",
       "linux",
-      "gnu"
+      "new-year"
      ],
-     "story": "Its FOSS wishing followers a Happy GNU Year 2027 with a terminal joke.",
+     "story": "Its FOSS wishes followers a Happy GNU Year 2027 with a terminal joke.",
      "queued": false,
      "image_url_local_if_any": "file:///desk/fbimg/bc9632f0ea.jpg"
     },
     {
      "url": "https://www.facebook.com/itsfoss/posts/pfbid02xFuKQkyKTwN2J5x1sSgAU1BQW7hnhUiKtdRpSNWNcnW9if5Xfi6aYB48Y1QcYh3hl",
      "text_head": "Back in August, LibreOffice 26.8 launched with the slogan “No AI is now a feature,” keeping AI integrations entirely opt",
-     "eng": 4776,
-     "multiple_vs_median": 4.17,
+     "eng": 4890,
+     "multiple_vs_median": 4.27,
      "card_worthy": null,
      "qwen_card_worthy": true,
-     "qwen_reason": "LibreOffice anti-AI backlash drives massive user growth.",
+     "qwen_reason": "LibreOffice 'No AI' policy drives massive user support.",
      "tags": [
       "LibreOffice",
       "AI",
       "Open Source",
       "Privacy"
      ],
-     "story": "LibreOffice hits record downloads and donations following its 'No AI' policy launch.",
+     "story": "LibreOffice sees record downloads and donations following its optional AI policy.",
      "queued": false,
      "image_url_local_if_any": "file:///desk/fbimg/d3278835af.jpg"
     }
@@ -360,56 +376,55 @@
    "url": "https://www.facebook.com/Dexerto",
    "discovered": false,
    "posts_read": 27,
-   "median_eng": 316,
+   "median_eng": 323,
    "login_wall": false,
    "error": null,
    "standouts": [
     {
      "url": "https://www.facebook.com/Dexerto#img-980980311_1564603102383032_7456462629816",
      "text_head": "A female hacker dressed as the Pink Power Ranger took down a website selling videos of women filmed by hidden cameras… S",
-     "eng": 10173,
-     "multiple_vs_median": 32.19,
+     "eng": 12660,
+     "multiple_vs_median": 39.2,
      "card_worthy": null,
      "qwen_card_worthy": false,
-     "qwen_reason": "Not in lane. Tech/gaming audience does not care about Power Rangers.",
+     "qwen_reason": "Not PC hardware, gaming, or big tech news.",
      "tags": [
-      "irrelevant",
-      "non-tech"
+      "cybersecurity",
+      "news"
      ],
-     "story": "A cosplayer dressed as the Pink Power Ranger is shown at an event.",
+     "story": "A hacker in a Power Ranger costume took down a hidden camera video site.",
      "queued": false,
      "image_url_local_if_any": "file:///desk/fbimg/e2e99ef428.jpg"
     },
     {
      "url": "https://www.facebook.com/Dexerto#img-990459804_1733421878192873_7581282751351",
      "text_head": "Japanese idol group BIG ANGEL has gone viral because their backstory is fallen angels who must lose weight to return to ",
-     "eng": 5292,
-     "multiple_vs_median": 16.75,
+     "eng": 5980,
+     "multiple_vs_median": 18.51,
      "card_worthy": null,
      "qwen_card_worthy": false,
      "qwen_reason": "Celebrity news, not PC hardware or gaming.",
      "tags": [
-      "idols",
-      "viral",
-      "music"
+      "celebrity",
+      "idol group"
      ],
-     "story": "Japanese idol group BIG ANGEL goes viral for weight-loss backstory.",
+     "story": "Japanese idol group BIG ANGEL goes viral for backstory.",
      "queued": false,
      "image_url_local_if_any": "file:///desk/fbimg/8a4eeab35f.jpg"
     },
     {
      "url": "https://www.facebook.com/Dexerto#img-980950859_1870807064119642_6066983612208",
      "text_head": "UK police are patrolling the streets for “mog-offs” after two teenagers were arrested… See more",
-     "eng": 2832,
-     "multiple_vs_median": 8.96,
+     "eng": 2833,
+     "multiple_vs_median": 8.77,
      "card_worthy": null,
      "qwen_card_worthy": false,
-     "qwen_reason": "Meme image, not a real news story.",
+     "qwen_reason": "Not real news. It is a South Park meme.",
      "tags": [
       "meme",
-      "south park"
+      "false"
      ],
-     "story": "South Park meme image of Kyle Broflovski.",
+     "story": "South Park meme of Kyle Broflovski looking angry.",
      "queued": false,
      "image_url_local_if_any": "file:///desk/fbimg/fa3b63e2d4.jpg"
     }
@@ -420,59 +435,59 @@
    "url": "https://www.facebook.com/ign",
    "discovered": false,
    "posts_read": 21,
-   "median_eng": 260,
+   "median_eng": 331,
    "login_wall": false,
    "error": null,
    "standouts": [
     {
+     "url": "https://www.facebook.com/ign#img-989855046_1719441782950845_2016808307148",
+     "text_head": "Robert Eggers' Werwulf was too grim for India’s Central Board of Film Certification, which has blocked its planned Janua",
+     "eng": 5456,
+     "multiple_vs_median": 16.48,
+     "card_worthy": null,
+     "qwen_card_worthy": false,
+     "qwen_reason": "Movie news, not PC hardware or gaming.",
+     "tags": [
+      "movies",
+      "censorship"
+     ],
+     "story": "India bans Robert Eggers' Werewolf due to satanism and cannibalism.",
+     "queued": false,
+     "image_url_local_if_any": "file:///desk/fbimg/82c5f4fdb1.jpg"
+    },
+    {
      "url": "https://www.facebook.com/ign#img-981276209_4702967693255593_8129736724960",
      "text_head": "Sony is suing the Trump Administration for its full tariff refund, but there's still no sign that PlayStation will pass ",
-     "eng": 3020,
-     "multiple_vs_median": 11.62,
+     "eng": 3621,
+     "multiple_vs_median": 10.94,
      "card_worthy": null,
      "qwen_card_worthy": true,
-     "qwen_reason": "Sony suing government over tariffs sparks consumer refund debate.",
+     "qwen_reason": "Sony suing government over tariffs while ignoring customers.",
      "tags": [
       "Sony",
       "Tariffs",
       "Gaming News"
      ],
-     "story": "Sony sues US government for tariff refund while refusing to pass savings to PS5 customers.",
+     "story": "Sony is suing the Trump Administration for a full tariff refund, but there is no sign PlayStation will pass the money back to customers.",
      "queued": false,
      "image_url_local_if_any": "file:///desk/fbimg/89bc49d803.jpg"
     },
     {
-     "url": "https://www.facebook.com/ign#img-989855046_1719441782950845_2016808307148",
-     "text_head": "Robert Eggers' Werwulf was too grim for India’s Central Board of Film Certification, which has blocked its planned Janua",
-     "eng": 2185,
-     "multiple_vs_median": 8.4,
+     "url": "https://www.facebook.com/ign#img-940669900_1187690637482731_5380655113073",
+     "text_head": "Alinea Analytics estimates that \"in total, GTA 6 has now sold through 65.4m copies, generating $5.7bn\" since it launched",
+     "eng": 1921,
+     "multiple_vs_median": 5.8,
      "card_worthy": null,
-     "qwen_card_worthy": false,
-     "qwen_reason": "Movie news, not PC hardware or gaming industry news.",
+     "qwen_card_worthy": true,
+     "qwen_reason": "Massive sales numbers spark debate on PC vs Console dominance.",
      "tags": [
-      "movies",
-      "censorship"
+      "GTA 6",
+      "Sales",
+      "Console Wars"
      ],
-     "story": "India blocks Robert Eggers' Werewolf release due to content.",
+     "story": "Alinea Analytics estimates GTA 6 has sold 65.4m copies generating $5.7bn.",
      "queued": true,
-     "image_url_local_if_any": "file:///desk/fbimg/82c5f4fdb1.jpg"
-    },
-    {
-     "url": "https://www.facebook.com/ign#img-983803435_1537254121582540_4664119863028",
-     "text_head": "From Avengers: Secret Wars and Man of Tomorrow to The Mummy: Book of the Dead and Shrek 5, here are the 43 biggest upcom",
-     "eng": 1938,
-     "multiple_vs_median": 7.45,
-     "card_worthy": null,
-     "qwen_card_worthy": false,
-     "qwen_reason": "Movie news is outside the PC hardware and gaming lane.",
-     "tags": [
-      "movies",
-      "ign",
-      "entertainment"
-     ],
-     "story": "IGN lists the biggest upcoming movies for 2027.",
-     "queued": false,
-     "image_url_local_if_any": "file:///desk/fbimg/f2c332dda7.jpg"
+     "image_url_local_if_any": "file:///desk/fbimg/ca0695f729.jpg"
     }
    ]
   },
@@ -488,36 +503,36 @@
     {
      "url": "https://www.facebook.com/pcgamermagazine/posts/pfbid02tGGWUuBLPs55byC599PdyfAEmZcS8wGWfF6a8pJYz4vA8xio48CJfhYKqcWRFx8Kl",
      "text_head": "Here's the thing: Deus Ex is one of the greatest games of all time. This is partly because it's one of very few entertai",
-     "eng": 300,
-     "multiple_vs_median": 5.17,
+     "eng": 302,
+     "multiple_vs_median": 5.21,
      "card_worthy": null,
      "qwen_card_worthy": true,
-     "qwen_reason": "GTA 6 launch controversy and PC hardware debate.",
+     "qwen_reason": "GTA 6 launch controversy fuels debate on PC gaming.",
      "tags": [
       "GTA 6",
-      "PC Gaming",
-      "Console War"
+      "Console Gaming",
+      "PC vs Console"
      ],
-     "story": "GTA 6 console launch sparks debate over PC hardware support.",
+     "story": "GTA 6 console launch sparks debate over PC gaming relevance.",
      "queued": false,
      "image_url_local_if_any": "file:///desk/fbimg/6340a7f3f1.jpg"
     },
     {
-     "url": "https://www.facebook.com/pcgamermagazine/posts/pfbid033gkn33sZxP13wagUe4cq8gMwEqecf8xZjBZYH7cPCW63ZKwfWHqryizqp7HbpLiHl",
+     "url": "https://www.facebook.com/pcgamermagazine/posts/pfbid0z97b7tFD7Hujf9WsFeELMM4LjozSbGm1EfKR9GfcYm19du5iR9twLNHNm1upaKitl",
      "text_head": "For the last week or so, Sony has been sending out emails to holders of PlayStation accounts informing them of an update",
-     "eng": 248,
-     "multiple_vs_median": 4.28,
+     "eng": 249,
+     "multiple_vs_median": 4.29,
      "card_worthy": null,
      "qwen_card_worthy": true,
-     "qwen_reason": "Privacy policy changes always spark user outrage.",
+     "qwen_reason": "Sony privacy changes spark immediate user privacy debates.",
      "tags": [
       "Sony",
       "Privacy",
-      "PS5"
+      "PlayStation"
      ],
-     "story": "Sony updates privacy policy, notifying PS5 and Xbox owners.",
+     "story": "Sony updates privacy policy, prompting user backlash and debate.",
      "queued": false,
-     "image_url_local_if_any": "file:///desk/fbimg/78699844d6.jpg"
+     "image_url_local_if_any": "file:///desk/fbimg/bb47136474.jpg"
     },
     {
      "url": "https://www.facebook.com/pcgamermagazine/posts/pfbid0RuSJ4yYVabW59jxCSoyiARLG9L4s4xzQ8fbUxejeiZ1ewhrSXjftJPi1SxNfueVhl",
@@ -526,13 +541,13 @@
      "multiple_vs_median": 3.6,
      "card_worthy": null,
      "qwen_card_worthy": true,
-     "qwen_reason": "AI art controversy in PC gaming sparks debate.",
+     "qwen_reason": "AI in game dev sparks massive community debate.",
      "tags": [
       "AI",
-      "PC Gaming",
+      "Game Dev",
       "Controversy"
      ],
-     "story": "Tabletop Simulator devs face backlash over suspected AI assets in 2.0 update.",
+     "story": "Tabletop Simulator devs address AI art suspicion in 2.0 update.",
      "queued": false,
      "image_url_local_if_any": "file:///desk/fbimg/108c13cce7.jpg"
     }
@@ -542,8 +557,8 @@
    "name": "Tom's Hardware",
    "url": "https://www.facebook.com/tomshardware",
    "discovered": false,
-   "posts_read": 28,
-   "median_eng": 13,
+   "posts_read": 27,
+   "median_eng": 12,
    "login_wall": false,
    "error": null,
    "standouts": []
@@ -553,61 +568,62 @@
    "url": "https://www.facebook.com/wccftech",
    "discovered": false,
    "posts_read": 27,
-   "median_eng": 701,
+   "median_eng": 837,
    "login_wall": false,
    "error": null,
    "standouts": [
     {
      "url": "https://www.facebook.com/wccftech#img-981359947_1193940653102794_4375706887229",
      "text_head": "Fallout 4's recent decompilation has already spawned an RT project that adds native DX12 draw calls, ray tracing, DLSS, ",
-     "eng": 10161,
-     "multiple_vs_median": 14.5,
+     "eng": 10162,
+     "multiple_vs_median": 12.14,
      "card_worthy": null,
      "qwen_card_worthy": true,
-     "qwen_reason": "Modding community outshines official tech support, sparking debate.",
+     "qwen_reason": "Modding war: Nvidia DLSS vs AMD FSR on a classic game.",
      "tags": [
       "Fallout 4",
       "Modding",
-      "PC Gaming"
+      "DLSS",
+      "AMD"
      ],
-     "story": "Fallout 4 modder adds DX12, ray tracing, and DLSS, doubling performance days after decompilation.",
+     "story": "Fallout 4 modder adds DLSS and ray tracing, sparking Nvidia vs AMD debate.",
      "queued": false,
      "image_url_local_if_any": "file:///desk/fbimg/9959d5dc37.jpg"
     },
     {
      "url": "https://www.facebook.com/wccftech#img-981467374_1148727631500082_5964392674754",
      "text_head": "DDR5 memory prices have finally dropped for the first time in months, falling 9.8% in December. NAND prices have also de",
-     "eng": 6177,
-     "multiple_vs_median": 8.81,
+     "eng": 8002,
+     "multiple_vs_median": 9.56,
      "card_worthy": null,
      "qwen_card_worthy": true,
-     "qwen_reason": "Price drops spark debates on supply chain and consumer impact.",
+     "qwen_reason": "Price drops spark debate on whether to buy now or wait.",
      "tags": [
       "DDR5",
       "NAND",
       "PC Hardware",
       "Prices"
      ],
-     "story": "DDR5 and NAND contract prices drop significantly after months of hikes.",
-     "queued": true,
+     "story": "DDR5 and NAND contract prices finally drop after 21 months of hikes.",
+     "queued": false,
      "image_url_local_if_any": "file:///desk/fbimg/f157cfc2e8.jpg"
     },
     {
-     "url": "https://www.facebook.com/wccftech/posts/pfbid02GmSRrCv4mgGQ2DgbRqeVJsbN8xqSxfLgnAbpFuMF7yffvppGV2h1zgsAivgjZD5Vl",
+     "url": "https://www.facebook.com/wccftech/posts/pfbid0DDoEw3HhvRBAjKwMiPPGu1LpoCLvE6EBeJxm4jqy1QHg5aWGwFvPWph9a6QDTXMdl",
      "text_head": "Epic Games CEO Tim Sweeney believes game developers have little time to adapt to AI, warning that the industry is moving",
-     "eng": 5244,
-     "multiple_vs_median": 7.48,
+     "eng": 5399,
+     "multiple_vs_median": 6.45,
      "card_worthy": null,
      "qwen_card_worthy": true,
-     "qwen_reason": "Epic CEO warns devs about rapid AI adoption.",
+     "qwen_reason": "Tim Sweeney's AI warning sparks developer debate.",
      "tags": [
-      "Epic Games",
       "AI",
+      "Epic Games",
       "Gaming Industry"
      ],
-     "story": "Tim Sweeney warns game developers have months, not years, to adapt to AI or risk becoming roadkill.",
+     "story": "Epic CEO Tim Sweeney warns developers they have months to adapt to AI or risk becoming roadkill.",
      "queued": false,
-     "image_url_local_if_any": "file:///desk/fbimg/1ad0d9cca6.jpg"
+     "image_url_local_if_any": "file:///desk/fbimg/7dad281a93.jpg"
     }
    ]
   },
@@ -633,16 +649,16 @@
     {
      "url": "https://www.facebook.com/verge#img-991255679_1567530298569771_7968361419033",
      "text_head": "In 2021, I spent four months sitting through Elizabeth Holmes’ trial for fraud. She was found guilty of one count of con",
-     "eng": 558,
-     "multiple_vs_median": 58.74,
+     "eng": 614,
+     "multiple_vs_median": 64.63,
      "card_worthy": null,
      "qwen_card_worthy": false,
-     "qwen_reason": "Documentary review, not PC hardware or gaming news.",
+     "qwen_reason": "Documentary review is not PC hardware or gaming news.",
      "tags": [
       "documentary",
       "media"
      ],
-     "story": "Review of a documentary about the Elizabeth Holmes trial.",
+     "story": "Elizabeth Lopatto reviews a documentary about the Elizabeth Holmes trial.",
      "queued": false,
      "image_url_local_if_any": "file:///desk/fbimg/96bc403f8c.jpg"
     }
@@ -652,460 +668,458 @@
    "name": "Kotaku",
    "url": "https://www.facebook.com/kotaku",
    "discovered": false,
-   "posts_read": 26,
-   "median_eng": 28.5,
+   "posts_read": 25,
+   "median_eng": 32,
    "login_wall": false,
    "error": null,
    "standouts": [
     {
      "url": "https://www.facebook.com/kotaku#img-989835773_1530805945587678_2530667145720",
      "text_head": "That Jurassic Park Survival Horror Game Is Still Coming As CEO Admits He’s ‘A Little Frustrated’ By How Long It’s Taking",
-     "eng": 833,
-     "multiple_vs_median": 29.23,
+     "eng": 845,
+     "multiple_vs_median": 26.41,
      "card_worthy": null,
-     "qwen_card_worthy": true,
-     "qwen_reason": "Delays spark developer accountability debates.",
+     "qwen_card_worthy": false,
+     "qwen_reason": "Pure gaming news, no hardware or big tech angle.",
      "tags": [
-      "Jurassic Park",
-      "Game Dev",
-      "Delays"
+      "gaming"
      ],
-     "story": "Jurassic Park survival horror game CEO admits frustration over development timeline.",
+     "story": "Jurassic Park survival horror game development update.",
      "queued": false,
      "image_url_local_if_any": "file:///desk/fbimg/d70faeebe4.jpg"
     },
     {
+     "url": "https://www.facebook.com/kotaku#img-983312770_1530751205593152_1527928651379",
+     "text_head": "Love And Deepspace Studio Bans The Word ‘Valko,’ Fuels Dumpster Fire ",
+     "eng": 572,
+     "multiple_vs_median": 17.88,
+     "card_worthy": null,
+     "qwen_card_worthy": false,
+     "qwen_reason": "Mobile game news, not PC hardware or console gaming.",
+     "tags": [
+      "mobile",
+      "gacha",
+      "community"
+     ],
+     "story": "Love And Deepspace studio bans 'Valko' term.",
+     "queued": false,
+     "image_url_local_if_any": "file:///desk/fbimg/299b1f57ba.jpg"
+    },
+    {
      "url": "https://www.facebook.com/kotaku#img-982480236_1530727785595494_8940631929274",
      "text_head": "Queen’s Domain 2 Isn’t Happening, Devs Say, But They Want To Make A Resident Evil-Like In The Same Universe ",
-     "eng": 553,
-     "multiple_vs_median": 19.4,
+     "eng": 570,
+     "multiple_vs_median": 17.81,
      "card_worthy": null,
      "qwen_card_worthy": true,
-     "qwen_reason": "Directly addresses PC gaming news and developer decisions.",
+     "qwen_reason": "Dev pivot sparks debate on game direction and studio priorities.",
      "tags": [
-      "PC Gaming",
-      "Indie Games",
-      "Developer News"
+      "Queen's Domain 2",
+      "Game Dev",
+      "PC Gaming"
      ],
-     "story": "Queen's Domain devs confirm no sequel but plan a Resident Evil-style game in the same universe.",
+     "story": "Queen's Domain devs cancel sequel to pivot to a Resident Evil-style game in same universe.",
      "queued": false,
      "image_url_local_if_any": "file:///desk/fbimg/46ba44dbd9.jpg"
-    },
-    {
-     "url": "https://www.facebook.com/kotaku#img-981384415_1530575148944091_6881696660664",
-     "text_head": "One Piece And Jujutsu Kaisen Director Politely Asks People Stop Using AI To Animate Anime, Or He’ll Quit ",
-     "eng": 532,
-     "multiple_vs_median": 18.67,
-     "card_worthy": null,
-     "qwen_card_worthy": false,
-     "qwen_reason": "Anime news is explicitly excluded from the allowed topics.",
-     "tags": [
-      "anime",
-      "ai"
-     ],
-     "story": "One Piece and Jujutsu Kaisen director asks people to stop using AI to animate anime or he'll quit",
-     "queued": false,
-     "image_url_local_if_any": "file:///desk/fbimg/c205b2b7d8.jpg"
     }
    ]
   },
   {
-   "name": "Gaming memes",
-   "url": "https://www.facebook.com/gamingmemes2020",
+   "name": "Gamer Things",
+   "url": "https://www.facebook.com/verybestgamers",
    "discovered": true,
    "posts_read": 20,
-   "median_eng": 440,
+   "median_eng": 390.5,
    "login_wall": false,
    "error": null,
    "standouts": [
     {
-     "url": "https://www.facebook.com/gamingmemes2020#img-981470934_1176666288489797_6267445410458",
-     "text_head": "Why does water at 3 AM taste like it came straight from the heavens? \n#… See more",
-     "eng": 3063,
-     "multiple_vs_median": 6.96,
-     "card_worthy": null,
-     "qwen_card_worthy": false,
-     "qwen_reason": "Relatable meme, not PC hardware or tech news.",
-     "tags": [
-      "Gaming Memes",
-      "GTA 6"
-     ],
-     "story": "GTA 6 meme about drinking water at 3 AM.",
-     "queued": false,
-     "image_url_local_if_any": "file:///desk/fbimg/75e7927947.jpg"
-    },
-    {
-     "url": "https://www.facebook.com/gamingmemes2020/posts/pfbid02Xdeq6GYkFYaRh7zRAvNCXTjNT7ZHq1pdznVfBEM2k63bor9AYU95jiLBkpfDtYhRl",
-     "text_head": "It’s 2001. Your parents tell you that you can pick ONE console and ONE game. \nW… See more",
-     "eng": 2442,
-     "multiple_vs_median": 5.55,
-     "card_worthy": null,
-     "qwen_card_worthy": false,
-     "qwen_reason": "Engagement bait meme, not real news or hardware analysis.",
-     "tags": [
-      "engagement bait",
-      "gaming nostalgia",
-      "meme"
-     ],
-     "story": "A nostalgic meme asking users to choose between four retro consoles.",
-     "queued": false,
-     "image_url_local_if_any": "file:///desk/fbimg/2a92c8aaad.jpg"
-    },
-    {
-     "url": "https://www.facebook.com/gamingmemes2020/posts/pfbid034aJWii7C9ZX8yjKXotXRTqWZQnE64LAGEz4gLsJB5hrRPSSwzPHkhrxFfETrNRzxl",
-     "text_head": "And we genuinely thought graphics could never get any better. \n#… See more",
-     "eng": 2031,
-     "multiple_vs_median": 4.62,
-     "card_worthy": null,
-     "qwen_card_worthy": false,
-     "qwen_reason": "It is a meme, not real news or a tech event.",
-     "tags": [
-      "meme",
-      "gaming"
-     ],
-     "story": "A meme comparing 90s game graphics to modern realism.",
-     "queued": false,
-     "image_url_local_if_any": "file:///desk/fbimg/f094ce4016.jpg"
-    }
-   ]
-  },
-  {
-   "name": "Apex Gaming",
-   "url": "https://www.facebook.com/apexclipz",
-   "discovered": true,
-   "posts_read": 22,
-   "median_eng": 443,
-   "login_wall": false,
-   "error": null,
-   "standouts": [
-    {
-     "url": "https://www.facebook.com/apexclipz/posts/pfbid07jfhxCU1uNBuvCXC5DVy2Rmbq7C4G2BvVW8W89EeNHtTVfcJ5cYxsV8XAFFQnEMdl",
-     "text_head": "The Halo franchise is officially closing in on 100 million copies sold worldwide, having crossed more than 90 million un",
-     "eng": 8882,
-     "multiple_vs_median": 20.05,
-     "card_worthy": null,
-     "qwen_card_worthy": false,
-     "qwen_reason": "Pure sales milestone, no controversy or tech angle.",
-     "tags": [
-      "Halo",
-      "Sales",
-      "Microsoft"
-     ],
-     "story": "Halo franchise approaching 100 million copies sold milestone.",
-     "queued": false,
-     "image_url_local_if_any": "file:///desk/fbimg/3490e62ba2.jpg"
-    },
-    {
-     "url": "https://www.facebook.com/apexclipz/posts/pfbid0hkDoc28RxNdXXcqed24ayzBSkR45EXhYptu7rvdSmkWGkhUXJLYsVVkop2QRNoswl",
-     "text_head": "Despite Grand Theft Auto VI’s sweeping victory at The Game Awards 2026 and its massive global sales, Japanese game maker",
-     "eng": 3662,
-     "multiple_vs_median": 8.27,
+     "url": "https://www.facebook.com/verybestgamers/posts/pfbid02zaZNQeZS9VPgJuwLnqyAVc8ngqJrFgDhvkcNBbRE2rHg9JumBjgVvZ3634x5xKy4l",
+     "text_head": "GTA 6 fans are hoping Rockstar gives players the option to hang out with Jason's best friend Cal during free roam \n… See",
+     "eng": 36233,
+     "multiple_vs_median": 92.79,
      "card_worthy": null,
      "qwen_card_worthy": true,
-     "qwen_reason": "GTA 6 vs Zelda rivalry sparks massive fan debate.",
-     "tags": [
-      "gaming",
-      "gta6",
-      "zelda",
-      "nintendo"
-     ],
-     "story": "Japan's game developers voted Zelda Ocarina of Time #1 over GTA 6.",
-     "queued": false,
-     "image_url_local_if_any": "file:///desk/fbimg/348d2887f0.jpg"
-    },
-    {
-     "url": "https://www.facebook.com/apexclipz/posts/pfbid0rCgfDSHP6vnLcgqGgQvuv8M3zD6M6X534bugxDMGaJZDFdT5jo6PkVC1wGoYZeU1l",
-     "text_head": "Grand Theft Auto VI fans have made one thing clear about any potential live-action film adaptation: Hollywood should lea",
-     "eng": 2040,
-     "multiple_vs_median": 4.6,
-     "card_worthy": null,
-     "qwen_card_worthy": false,
-     "qwen_reason": "Celebrity casting news, not PC hardware or tech.",
+     "qwen_reason": "GTA 6 gameplay feature debate sparks community discussion.",
      "tags": [
       "GTA 6",
-      "Movie News",
-      "Casting"
+      "Rockstar Games",
+      "Gameplay",
+      "Social"
      ],
-     "story": "Fans demand L. Perez and Dylan Rourke for GTA 6 movie.",
+     "story": "Players demand optional hangout mechanics with GTA 6 character Cal in free roam.",
      "queued": true,
-     "image_url_local_if_any": "file:///desk/fbimg/82eb9fddae.jpg"
-    }
-   ]
-  },
-  {
-   "name": "Lets go Gamers",
-   "url": "https://www.facebook.com/letsgogamers",
-   "discovered": true,
-   "posts_read": 22,
-   "median_eng": 75.5,
-   "login_wall": false,
-   "error": null,
-   "standouts": [
-    {
-     "url": "https://www.facebook.com/letsgogamers/posts/pfbid027LqpurU4HJtHbustb2h7zmBc2jy3v95Uhk9jRnf9LneQdvoBrYK7Qq2hScfcKrQvl",
-     "text_head": " Choice of entertainment… See more",
-     "eng": 15934,
-     "multiple_vs_median": 211.05,
-     "card_worthy": null,
-     "qwen_card_worthy": false,
-     "qwen_reason": "Celebrity news, not hardware or tech industry news.",
-     "tags": [
-      "Henry Cavill",
-      "Celebrity",
-      "Gaming"
-     ],
-     "story": "Henry Cavill prefers gaming at home to avoid paparazzi.",
-     "queued": false,
-     "image_url_local_if_any": "file:///desk/fbimg/bd2e85a585.jpg"
+     "image_url_local_if_any": "file:///desk/fbimg/7071451e03.jpg"
     },
     {
-     "url": "https://www.facebook.com/letsgogamers/posts/pfbid0gmYMvqRQ8axUqRENk1AwWaDrJfAacEQiCi7Vsz952Y2CF1u5vX7MeTyno328GwQ8l",
-     "text_head": " Mystery in Leonida… See more",
-     "eng": 2318,
-     "multiple_vs_median": 30.7,
-     "card_worthy": null,
-     "qwen_card_worthy": false,
-     "qwen_reason": "Speculative gaming lore, not hardware news or industry events.",
-     "tags": [
-      "gaming",
-      "speculation"
-     ],
-     "story": "Speculation about a GTA 6 ending file and player reactions.",
-     "queued": true,
-     "image_url_local_if_any": "file:///desk/fbimg/b8c8af784b.jpg"
-    },
-    {
-     "url": "https://www.facebook.com/letsgogamers/posts/pfbid0ZF8vojrtXZdtWx92AFWjEx4dYCVbWpenEXn7ZGjmUWKEAGkwBGfBP7odM6S1MowMl",
-     "text_head": " Launch details revealed… See more",
-     "eng": 1235,
-     "multiple_vs_median": 16.36,
-     "card_worthy": null,
-     "qwen_card_worthy": false,
-     "qwen_reason": "Promotional game news, not a controversy.",
-     "tags": [
-      "Squadron 42",
-      "Cloud Imperium",
-      "Henry Cavill"
-     ],
-     "story": "Squadron 42 gameplay length and single-player focus confirmed.",
-     "queued": true,
-     "image_url_local_if_any": "file:///desk/fbimg/6faaec8e7d.jpg"
-    }
-   ]
-  },
-  {
-   "name": "Eurogamer",
-   "url": "https://www.facebook.com/Eurogamer",
-   "discovered": true,
-   "posts_read": 32,
-   "median_eng": 52.5,
-   "login_wall": false,
-   "error": null,
-   "standouts": [
-    {
-     "url": "https://www.facebook.com/Eurogamer#img-984175263_4493847740839148_2389600970071",
-     "text_head": "Konami has confirmed it hopes to extend its Silent Hill revival with \"second and third waves\" of games. Link in comments",
-     "eng": 758,
-     "multiple_vs_median": 14.44,
+     "url": "https://www.facebook.com/verybestgamers/posts/pfbid02yanauSJf3DatgTUPynV9Mi7eCnVH363uAutE5Xjnfq9ybmtc4G9KwmccA5CWa1t9l",
+     "text_head": "Modders have beaten Rockstar to launching GTA 6 multiplayer, with their own version designed to support up to 512 player",
+     "eng": 16981,
+     "multiple_vs_median": 43.49,
      "card_worthy": null,
      "qwen_card_worthy": true,
-     "qwen_reason": "Silent Hill revival strategy sparks debate on quality vs quantity.",
-     "tags": [
-      "Konami",
-      "Silent Hill",
-      "PC Gaming",
-      "News"
-     ],
-     "story": "Konami confirms plans for second and third waves of Silent Hill games.",
-     "queued": true,
-     "image_url_local_if_any": "file:///desk/fbimg/fc04fff37a.jpg"
-    },
-    {
-     "url": "https://www.facebook.com/Eurogamer#img-983763074_2368659837317702_6639160282991",
-     "text_head": "It's happening: Kingdom Hearts 4 co-director Tai Yasue has confirmed that 2027 will be the year the hugely anticipated g",
-     "eng": 665,
-     "multiple_vs_median": 12.67,
-     "card_worthy": null,
-     "qwen_card_worthy": false,
-     "qwen_reason": "Game release news is not PC hardware or big tech news.",
-     "tags": [
-      "Kingdom Hearts",
-      "Square Enix",
-      "Gaming"
-     ],
-     "story": "Kingdom Hearts 4 co-director confirms 2027 launch date.",
-     "queued": true,
-     "image_url_local_if_any": "file:///desk/fbimg/cfffad47bb.jpg"
-    },
-    {
-     "url": "https://www.facebook.com/Eurogamer#img-981441489_1754575436255093_6552821041616",
-     "text_head": "Kingdom Hearts 4 will finish development and launch in 2027, says co-director. Link in comments for more.",
-     "eng": 644,
-     "multiple_vs_median": 12.27,
-     "card_worthy": null,
-     "qwen_card_worthy": false,
-     "qwen_reason": "Trailer drop and game announcement, not a debate.",
-     "tags": [
-      "Kingdom Hearts 4",
-      "Square Enix",
-      "Release Date"
-     ],
-     "story": "Kingdom Hearts 4 co-director confirms 2027 launch window.",
-     "queued": false,
-     "image_url_local_if_any": "file:///desk/fbimg/5633c6a250.jpg"
-    }
-   ]
-  },
-  {
-   "name": "Gizmodo",
-   "url": "https://www.facebook.com/gizmodo",
-   "discovered": true,
-   "posts_read": 21,
-   "median_eng": 4,
-   "login_wall": false,
-   "error": null,
-   "standouts": [
-    {
-     "url": "https://www.facebook.com/gizmodo#img-982480249_1631395148853613_5896188525505",
-     "text_head": "Online Sleuth Starts Reconstructing Shredded Epstein Files With ChatGPT-6.3 Astra ",
-     "eng": 389,
-     "multiple_vs_median": 97.25,
-     "card_worthy": null,
-     "qwen_card_worthy": true,
-     "qwen_reason": "AI reconstruction of evidence sparks massive privacy and ethics debate.",
-     "tags": [
-      "AI",
-      "Privacy",
-      "Epstein",
-      "ChatGPT"
-     ],
-     "story": "Online sleuth uses ChatGPT-6.3 Astra to reconstruct shredded Epstein files.",
-     "queued": true,
-     "image_url_local_if_any": "file:///desk/fbimg/08bcab0b3e.jpg"
-    }
-   ]
-  },
-  {
-   "name": "Zesty Supreme",
-   "url": "https://www.facebook.com/zestysupreme",
-   "discovered": true,
-   "posts_read": 21,
-   "median_eng": 504,
-   "login_wall": false,
-   "error": null,
-   "standouts": [
-    {
-     "url": "https://www.facebook.com/zestysupreme/posts/pfbid033Vj2NaeLC4VyTC3vcx9C5TQTSsLvaK9XR6MsQd5ApfYWmYjfdE5hAiWniFt1SZ5dl",
-     "text_head": "Players are asking Rockstar to give Jason the freedom to hang out with his best friend Cal whenever they're not completi",
-     "eng": 6110,
-     "multiple_vs_median": 12.12,
-     "card_worthy": null,
-     "qwen_card_worthy": true,
-     "qwen_reason": "GTA 6 gameplay debate sparks community argument.",
+     "qwen_reason": "Modders beating Rockstar on GTA 6 multiplayer is a huge win.",
      "tags": [
       "GTA 6",
-      "Rockstar",
-      "Gaming"
-     ],
-     "story": "Players demand free-time hangout mechanics with character Cal in GTA 6.",
-     "queued": true,
-     "image_url_local_if_any": "file:///desk/fbimg/21388357e0.jpg"
-    },
-    {
-     "url": "https://www.facebook.com/zestysupreme/posts/pfbid032dvfFQ8ChJVTGSzNAnL7qGXqz7eZACMtvCcfYsuAU5WA9j6mM6WzwRxe6ee4Mqwel",
-     "text_head": "Here are the 10 additions GTA 6 players most want to see Rockstar bring to the game in future updates \n… See more",
-     "eng": 4020,
-     "multiple_vs_median": 7.98,
-     "card_worthy": null,
-     "qwen_card_worthy": false,
-     "qwen_reason": "Fan wishlist, not confirmed news or real event.",
-     "tags": [
-      "GTA 6",
+      "Modding",
       "Rockstar"
      ],
-     "story": "Zesty Supreme lists 10 features fans want in GTA 6 updates.",
-     "queued": true,
-     "image_url_local_if_any": "file:///desk/fbimg/dffbd5234e.jpg"
+     "story": "Modders have successfully launched a GTA 6 multiplayer version supporting 512 players, beating the official release.",
+     "queued": false,
+     "image_url_local_if_any": "file:///desk/fbimg/b469f82e1c.jpg"
     },
     {
-     "url": "https://www.facebook.com/zestysupreme/posts/pfbid02WvvBJg2oy8ZNutduVKBgeMozB65HYxGUMz7VUPTYG76zxTBfX1LAoxrkPc5M6b4nl",
-     "text_head": "Hospitals in GTA 6 should become safe zones where violence is prohibited, according to an organisation representing 38,0",
-     "eng": 3454,
-     "multiple_vs_median": 6.85,
+     "url": "https://www.facebook.com/verybestgamers/posts/pfbid0etSWWNSYgxr7R4GVV9JgDE72dBwzpFELoxLFFFBJTVr3SuqbRQ2hn9x9JP8xTxiwl",
+     "text_head": "Michael Jai White, who stars in GTA 6, describes playing video games as a grown man as “the definition of wasted time” \n",
+     "eng": 13833,
+     "multiple_vs_median": 35.42,
      "card_worthy": null,
-     "qwen_card_worthy": true,
-     "qwen_reason": "Gaming news sparking debate on game design and safety.",
+     "qwen_card_worthy": false,
+     "qwen_reason": "Celebrity opinion, not hardware, pricing, or tech news.",
      "tags": [
       "GTA 6",
-      "Rockstar",
-      "Gaming News",
-      "Debate"
+      "Michael Jai White",
+      "Opinion"
      ],
-     "story": "US doctors lobby Rockstar to make GTA 6 hospitals safe zones.",
-     "queued": true,
-     "image_url_local_if_any": "file:///desk/fbimg/51b48ff789.jpg"
+     "story": "Actor Michael Jai White calls video games wasted time.",
+     "queued": false,
+     "image_url_local_if_any": "file:///desk/fbimg/93e6cb3488.jpg"
     }
    ]
   },
   {
-   "name": "PetaPixel",
-   "url": "https://www.facebook.com/petapixelcom",
+   "name": "Tech4Gamers",
+   "url": "https://www.facebook.com/tech4gamers",
    "discovered": true,
-   "posts_read": 27,
-   "median_eng": 81,
+   "posts_read": 22,
+   "median_eng": 315.5,
    "login_wall": false,
    "error": null,
    "standouts": [
     {
-     "url": "https://www.facebook.com/petapixelcom#img-989975630_1610559271102516_4364420778102",
-     "text_head": "The Library of Congress is nearly finished digitizing 175,000 photographs from the Farm Security Administration archive,",
-     "eng": 6045,
-     "multiple_vs_median": 74.63,
-     "card_worthy": null,
-     "qwen_card_worthy": false,
-     "qwen_reason": "History and photography, not PC hardware or gaming.",
-     "tags": [
-      "Library of Congress",
-      "History",
-      "Photography"
-     ],
-     "story": "Library of Congress completes digitization of 175,000 Farm Security Administration photos.",
-     "queued": true,
-     "image_url_local_if_any": "file:///desk/fbimg/d023f2c32d.jpg"
-    },
-    {
-     "url": "https://www.facebook.com/petapixelcom#img-982478200_1610477714444005_1766235794073",
-     "text_head": "New LinkedIn profile photo? A satellite caught NASA astronaut Anil Menon as he spacewalked outside the International Spa",
-     "eng": 5920,
-     "multiple_vs_median": 73.09,
-     "card_worthy": null,
-     "qwen_card_worthy": false,
-     "qwen_reason": "Purely space news; zero relevance to PC hardware or gaming.",
-     "tags": [
-      "space",
-      "astronaut",
-      "photo"
-     ],
-     "story": "Satellite captures photo of NASA astronaut Anil Menon spacewalking outside the ISS.",
-     "queued": true,
-     "image_url_local_if_any": "file:///desk/fbimg/3f0d198e70.jpg"
-    },
-    {
-     "url": "https://www.facebook.com/petapixelcom#img-981277207_1611479611010482_3131113413151",
-     "text_head": "Chinese image sensor company, Gpixel, has revealed a 52-megapixel Micro Four Thirds sensor with 8K video and high-speed ",
-     "eng": 535,
-     "multiple_vs_median": 6.6,
+     "url": "https://www.facebook.com/tech4gamers/posts/pfbid0bs3qA7ybZr1XV3LqzAHC2VhquQMSfXAbXAg66LywmKVm8X7J4ZmU8jripreTBGxNl",
+     "text_head": "Crimson Desert Dominates Steam Revenue Charts, Beating Resident Evil Requiem and Phantom Blade Zero \n… See more",
+     "eng": 2933,
+     "multiple_vs_median": 9.3,
      "card_worthy": null,
      "qwen_card_worthy": true,
-     "qwen_reason": "High-res MFT sensor threatens Sony/Canon dominance.",
+     "qwen_reason": "Steam revenue success sparks debate on game quality vs marketing.",
      "tags": [
-      "Gpixel",
-      "Micro Four Thirds",
-      "Hardware"
+      "Crimson Desert",
+      "Steam",
+      "Revenue",
+      "Gaming News"
      ],
-     "story": "Gpixel releases 52MP Micro Four Thirds sensor with 8K video.",
+     "story": "Crimson Desert tops 2026 Steam revenue charts with $330M.",
      "queued": true,
-     "image_url_local_if_any": "file:///desk/fbimg/1dbac130f4.jpg"
+     "image_url_local_if_any": "file:///desk/fbimg/807b64d6e2.jpg"
+    },
+    {
+     "url": "https://www.facebook.com/tech4gamers/posts/pfbid0m4RyLiTmtJebhmJfVt4RomXivAFPQ8dHsUMzsRLNdqmb9hfL7P19n9uw8MjqaDVPl",
+     "text_head": "Asmongold Says He Wants to Watch Cash-Grab Game Developers Fail and Their Careers Collapse \n… See more",
+     "eng": 2669,
+     "multiple_vs_median": 8.46,
+     "card_worthy": null,
+     "qwen_card_worthy": false,
+     "qwen_reason": "Asmongold is a streamer, not a hardware or tech company.",
+     "tags": [
+      "streamer",
+      "gaming"
+     ],
+     "story": "Asmongold wants game devs to fail and supports Gen AI.",
+     "queued": false,
+     "image_url_local_if_any": "file:///desk/fbimg/e40c942d16.jpg"
+    },
+    {
+     "url": "https://www.facebook.com/tech4gamers/posts/pfbid0ax5kVpvuJj5wqvy71unRiMFJnatuYAARZga1yrKorMgzrBoWR48V1Jrva7wFxmcXl",
+     "text_head": "Expedition 33’s Historic GOTY Success Proves Creativity Can Beat Massive Budgets, Shawn Layden Says \n… See more",
+     "eng": 1539,
+     "multiple_vs_median": 4.88,
+     "card_worthy": null,
+     "qwen_card_worthy": true,
+     "qwen_reason": "Shawn Layden's quote sparks debate on indie vs AAA budgets.",
+     "tags": [
+      "Expedition 33",
+      "Shawn Layden",
+      "GOTY",
+      "AAA vs Indie"
+     ],
+     "story": "Ex-PlayStation boss Shawn Layden claims Expedition 33's success proves creativity beats massive budgets.",
+     "queued": false,
+     "image_url_local_if_any": "file:///desk/fbimg/5a6c14c042.jpg"
+    }
+   ]
+  },
+  {
+   "name": "Game News Plus",
+   "url": "https://www.facebook.com/gamenewsplusnet",
+   "discovered": true,
+   "posts_read": 22,
+   "median_eng": 311.5,
+   "login_wall": false,
+   "error": null,
+   "standouts": [
+    {
+     "url": "https://www.facebook.com/gamenewsplusnet/posts/pfbid025NcGVs1oD3rF4GWJydUCWeyqzfSDm3ueREe8ni3w9yEVtpfy75SnEykrCg2PcZsKl",
+     "text_head": "Speaking to Famitsu, Hideaki Itsuno, the director behind Devil May Cry and Dragon’s Dogma, confirmed that development of",
+     "eng": 3595,
+     "multiple_vs_median": 11.54,
+     "card_worthy": null,
+     "qwen_card_worthy": false,
+     "qwen_reason": "Pure game announcement news, no hardware or tech angle.",
+     "tags": [
+      "gaming news"
+     ],
+     "story": "Devil May Cry director hopes to reveal new game in 2027.",
+     "queued": true,
+     "image_url_local_if_any": "file:///desk/fbimg/4d4e56c4bc.jpg"
+    },
+    {
+     "url": "https://www.facebook.com/gamenewsplusnet/posts/pfbid02atFyCGyXYaJFGWoWwpLvXEmd5cfrpdi328P9NtKZZ8DZu4EggScEBZySPaz7DA4rl",
+     "text_head": "According to GameSensor, Crimson Desert was Steam’s highest-grossing new game of 2026, with an estimated 5.8 million cop",
+     "eng": 2387,
+     "multiple_vs_median": 7.66,
+     "card_worthy": null,
+     "qwen_card_worthy": true,
+     "qwen_reason": "Crimson Desert beating GTA 6 is a massive controversy.",
+     "tags": [
+      "Crimson Desert",
+      "GTA 6",
+      "Steam Sales"
+     ],
+     "story": "Crimson Desert outsells GTA 6 as 2026's top new game.",
+     "queued": true,
+     "image_url_local_if_any": "file:///desk/fbimg/2ead4e77a2.jpg"
+    },
+    {
+     "url": "https://www.facebook.com/gamenewsplusnet/posts/pfbid02hs6pgoRArGeyfQz6jfj9zTiAx6Rr6R6WNks9EQEJ3JkU2idGj7uyYikhM4S8ZXPbl",
+     "text_head": "Speaking on the Kit & Krysta Podcast, former PlayStation executive Shawn Layden said he hopes Xbox becomes a strong comp",
+     "eng": 1569,
+     "multiple_vs_median": 5.04,
+     "card_worthy": null,
+     "qwen_card_worthy": true,
+     "qwen_reason": "Xbox vs PlayStation rivalry sparks immediate fan debate.",
+     "tags": [
+      "Xbox",
+      "PlayStation",
+      "Shawn Layden"
+     ],
+     "story": "Former PS exec Shawn Layden publicly hopes Xbox becomes a strong competitor again.",
+     "queued": true,
+     "image_url_local_if_any": "file:///desk/fbimg/9ce3b1288d.jpg"
+    }
+   ]
+  },
+  {
+   "name": "GameByte",
+   "url": "https://www.facebook.com/GameByte",
+   "discovered": true,
+   "posts_read": 22,
+   "median_eng": 126.5,
+   "login_wall": false,
+   "error": null,
+   "standouts": [
+    {
+     "url": "https://www.facebook.com/GameByte/posts/pfbid033XN37cxx7pSwoGtEuFBjFWHmePA6Q16WfAgK79CGZKbuKNYEXPiDCC6ND7jjZ1r4l",
+     "text_head": "NINJA CALLS OUT EPIC GAMES FOR REPLACING DEVS WITH AI: “IT’S DISGUSTING” … See more",
+     "eng": 4925,
+     "multiple_vs_median": 38.93,
+     "card_worthy": null,
+     "qwen_card_worthy": true,
+     "qwen_reason": "Epic Games AI controversy fits lane and sparks debate.",
+     "tags": [
+      "Epic Games",
+      "AI",
+      "Gaming News"
+     ],
+     "story": "Ninja criticizes Epic Games for replacing developers with AI.",
+     "queued": false,
+     "image_url_local_if_any": "file:///desk/fbimg/6b815b59b4.jpg"
+    },
+    {
+     "url": "https://www.facebook.com/GameByte/posts/pfbid02E8mG87SEkc2SRx3SsYmgcQT86yqKJZXrVnF34Ub1fbXsT9bXaGmg1DtMwqEFsAUFl",
+     "text_head": "He’s literally the co-lead of Grand Theft Auto 6 the biggest entertainment launch in history and he still lives at home ",
+     "eng": 3564,
+     "multiple_vs_median": 28.17,
+     "card_worthy": null,
+     "qwen_card_worthy": true,
+     "qwen_reason": "GTA 6 success fuels debate on developer lifestyle and industry wealth.",
+     "tags": [
+      "GTA 6",
+      "Rockstar Games",
+      "Industry Culture"
+     ],
+     "story": "GTA 6 co-lead Dylan Rourke still lives with parents despite game's massive success.",
+     "queued": true,
+     "image_url_local_if_any": "file:///desk/fbimg/2ad7f98e75.jpg"
+    },
+    {
+     "url": "https://www.facebook.com/GameByte/posts/pfbid0w9oDB1qmwrCXYN6kn4uUtd6XeGwv1EuQ78cKktjhaLfqv2Ktyao9VfzcZPRB4rX8l",
+     "text_head": " The most well behaved GTA run ever? \nG… See more",
+     "eng": 1069,
+     "multiple_vs_median": 8.45,
+     "card_worthy": null,
+     "qwen_card_worthy": true,
+     "qwen_reason": "GTA 6 gameplay achievement sparks debate on game design.",
+     "tags": [
+      "gta 6",
+      "gameplay",
+      "rockstar"
+     ],
+     "story": "A player completes the GTA 6 story mode without killing anyone.",
+     "queued": true,
+     "image_url_local_if_any": "file:///desk/fbimg/f1e16bc91f.jpg"
+    }
+   ]
+  },
+  {
+   "name": "Gamology - The Best of Gaming",
+   "url": "https://www.facebook.com/thebestofgaming1",
+   "discovered": true,
+   "posts_read": 23,
+   "median_eng": 111,
+   "login_wall": false,
+   "error": null,
+   "standouts": [
+    {
+     "url": "https://www.facebook.com/thebestofgaming1/posts/pfbid0FAHTDnfa9R5ojthHwNtyhsF3EufEBkGDNGzHWrFsXiVzdYKHRUFw1c3YCGsQ5szml",
+     "text_head": "Bad timing can be brutal, even when you make great games. Former Tekken chief Katsuhiro Harada reckons Capcom would have",
+     "eng": 3143,
+     "multiple_vs_median": 28.32,
+     "card_worthy": null,
+     "qwen_card_worthy": true,
+     "qwen_reason": "GTA 6 dominance sparks debate over Game Awards fairness.",
+     "tags": [
+      "GTA 6",
+      "Game Awards",
+      "Capcom"
+     ],
+     "story": "Former Tekken chief Katsuhiro Harada claims GTA 6's release prevented Capcom from winning more Game Awards.",
+     "queued": true,
+     "image_url_local_if_any": "file:///desk/fbimg/ecbb2255d7.jpg"
+    },
+    {
+     "url": "https://www.facebook.com/thebestofgaming1/posts/pfbid02nJcouTSe79arpaHFGUMpbChYJzwr5bXd8zsHCxw8oqx8RNhEyQX8sqTdieyt3vwLl",
+     "text_head": "Taking over a role this loved would make most actors sweat. Paapa Essiedu seems more interested in building something th",
+     "eng": 1988,
+     "multiple_vs_median": 17.91,
+     "card_worthy": null,
+     "qwen_card_worthy": false,
+     "qwen_reason": "Celebrity casting news, not PC hardware or gaming industry.",
+     "tags": [
+      "Harry Potter",
+      "Casting",
+      "Alan Rickman"
+     ],
+     "story": "New Snape actor Paapa Essiedu says he won't try to live up to Alan Rickman.",
+     "queued": true,
+     "image_url_local_if_any": "file:///desk/fbimg/063ef69c7e.jpg"
+    },
+    {
+     "url": "https://www.facebook.com/thebestofgaming1/posts/pfbid0DGRG7uQJCprRYiBG9u9boZxinjKouxUdn28qTPbctUJPGXTgvQPzZmjm5jptRGyfl",
+     "text_head": "Rockstar has finally unleashed Leonida, so let the wildly premature wishlist begin. What gets the studio's attention aft",
+     "eng": 1115,
+     "multiple_vs_median": 10.05,
+     "card_worthy": null,
+     "qwen_card_worthy": true,
+     "qwen_reason": "Rockstar's next project is the ultimate PC hardware debate.",
+     "tags": [
+      "Rockstar",
+      "GTA 6",
+      "PC Gaming"
+     ],
+     "story": "Discussion on whether Rockstar should develop a sequel or a new IP after GTA 6.",
+     "queued": true,
+     "image_url_local_if_any": "file:///desk/fbimg/23ecd5e2c5.jpg"
+    }
+   ]
+  },
+  {
+   "name": "Avin-96",
+   "url": "https://www.facebook.com/Avin96meitei",
+   "discovered": true,
+   "posts_read": 22,
+   "median_eng": 14,
+   "login_wall": false,
+   "error": null,
+   "standouts": [
+    {
+     "url": "https://www.facebook.com/Avin96meitei/posts/pfbid02MTNZ2rCtQwapPweCHRf1EbBUFi7MQQeKr7RzzfnkcZYZjBtQgDQxYWT2zdkVgW1Fl",
+     "text_head": "RESIDENT EVIL REQUIEM ENDS 2026 WITH 27 MAJOR AWARDS! \n Capcom's survival horror hit has earned recognition across some ",
+     "eng": 2080,
+     "multiple_vs_median": 148.57,
+     "card_worthy": null,
+     "qwen_card_worthy": false,
+     "qwen_reason": "Pure press release fluff, no controversy or debate.",
+     "tags": [
+      "Resident Evil",
+      "Awards"
+     ],
+     "story": "Resident Evil Requiem wins 27 awards in 2026.",
+     "queued": false,
+     "image_url_local_if_any": "file:///desk/fbimg/0e5cf74549.jpg"
+    },
+    {
+     "url": "https://www.facebook.com/Avin96meitei/posts/pfbid0VYDJKMpdAzw883NBz253tYB8bi3HDwzG8W6a6s8aapa33AtLaGgWc7WMdQd1bYLBl",
+     "text_head": "Valve helped Project Zomboid's developers when they were struggling to keep their growing game running, and they haven't",
+     "eng": 1448,
+     "multiple_vs_median": 103.43,
+     "card_worthy": null,
+     "qwen_card_worthy": true,
+     "qwen_reason": "Valve's 30% cut is a major industry controversy.",
+     "tags": [
+      "Valve",
+      "Steam",
+      "Project Zomboid",
+      "Game Dev"
+     ],
+     "story": "Valve's 30% Steam cut is justified by past Project Zomboid support.",
+     "queued": false,
+     "image_url_local_if_any": "file:///desk/fbimg/8e3cc78d61.jpg"
+    },
+    {
+     "url": "https://www.facebook.com/Avin96meitei#img-981871852_30343720051898781_279472760692",
+     "text_head": "Knee wants Deathmatches back in Tekken 8! \n When Joka asked him which feature from an older Tekken game he would bring b",
+     "eng": 271,
+     "multiple_vs_median": 19.36,
+     "card_worthy": null,
+     "qwen_card_worthy": false,
+     "qwen_reason": "Tekken is not PC hardware or big tech news.",
+     "tags": [
+      "Tekken",
+      "Gaming"
+     ],
+     "story": "Pro player Knee wants Deathmatches back in Tekken 8.",
+     "queued": true,
+     "image_url_local_if_any": "file:///desk/fbimg/c4377e2ba9.jpg"
+    }
+   ]
+  },
+  {
+   "name": "TheGamer",
+   "url": "https://www.facebook.com/thegamercom",
+   "discovered": true,
+   "posts_read": 27,
+   "median_eng": 7,
+   "login_wall": false,
+   "error": null,
+   "standouts": [
+    {
+     "url": "https://www.facebook.com/thegamercom#img-990374494_1168953139447252_3548416224929",
+     "text_head": "Love and Deepspace's rating in select Google Play Stores has returned to 4.0, alarming many players amidst a boycott.   ",
+     "eng": 558,
+     "multiple_vs_median": 79.71,
+     "card_worthy": null,
+     "qwen_card_worthy": false,
+     "qwen_reason": "Mobile game news, not PC hardware or console gaming.",
+     "tags": [
+      "mobile",
+      "love and deepspace",
+      "mobile gaming"
+     ],
+     "story": "Love and Deepspace rating recovery on Google Play.",
+     "queued": true,
+     "image_url_local_if_any": "file:///desk/fbimg/e3e00382ae.jpg"
     }
    ]
   }
@@ -1113,147 +1127,147 @@
  "totals": {
   "pages": 22,
   "pages_read": 22,
-  "posts_read": 520,
-  "standouts": 51,
+  "posts_read": 507,
+  "standouts": 52,
   "newly_queued": 15,
-  "qwen_card_worthy": 25,
+  "qwen_card_worthy": 32,
   "login_wall": false
  },
  "newly_queued": [
   {
-   "id": "3faf6a6f18",
+   "id": "1133a56da8",
    "page": "RammCodes",
-   "url": "https://www.facebook.com/rammcodes/posts/pfbid02N3fToFZ25XdZZfmUpHkHkmxoNwsP8StDq57ssFg1iD6xiJWVGT5g5o4qQeMK6rfzl",
-   "eng": 746,
-   "ratio": 2.57,
+   "url": "https://www.facebook.com/rammcodes/posts/pfbid0Pjr1H9Emo1iT3sSMTAgTWbALcYE9hGnHRN2PSj4wd1geRQdmHCT7qjnWhCkbRLR2l",
+   "eng": 1214,
+   "ratio": 6.36,
    "qwen_card_worthy": false,
-   "story": "OpenCode launches Bleed, a lightweight browser-based Figma alternative."
+   "story": "A developer created a Blood language-based Android Studio alternative called Bloodroid Studio."
   },
   {
-   "id": "82c5f4fdb1",
+   "id": "ca6cc8d947",
+   "page": "UFD Tech",
+   "url": "https://www.facebook.com/UFDTech/posts/pfbid0AonpBDidkbBGUHFpyotQbh84QMVcLekLTPzrCakKcnbsNjLFq1z6sdXTXiFR1tXRl",
+   "eng": 966,
+   "ratio": 41.11,
+   "qwen_card_worthy": true,
+   "story": "Modder recreates 1997 GTA in 3D using assets from GTA III."
+  },
+  {
+   "id": "ca0695f729",
    "page": "IGN",
-   "url": "https://www.facebook.com/ign#img-989855046_1719441782950845_2016808307148",
-   "eng": 2185,
-   "ratio": 8.4,
-   "qwen_card_worthy": false,
-   "story": "India blocks Robert Eggers' Werewolf release due to content."
-  },
-  {
-   "id": "f157cfc2e8",
-   "page": "Wccftech",
-   "url": "https://www.facebook.com/wccftech#img-981467374_1148727631500082_5964392674754",
-   "eng": 6177,
-   "ratio": 8.81,
+   "url": "https://www.facebook.com/ign#img-940669900_1187690637482731_5380655113073",
+   "eng": 1921,
+   "ratio": 5.8,
    "qwen_card_worthy": true,
-   "story": "DDR5 and NAND contract prices drop significantly after months of hikes."
+   "story": "Alinea Analytics estimates GTA 6 has sold 65.4m copies generating $5.7bn."
   },
   {
-   "id": "82eb9fddae",
-   "page": "Apex Gaming",
-   "url": "https://www.facebook.com/apexclipz/posts/pfbid0rCgfDSHP6vnLcgqGgQvuv8M3zD6M6X534bugxDMGaJZDFdT5jo6PkVC1wGoYZeU1l",
-   "eng": 2040,
-   "ratio": 4.6,
-   "qwen_card_worthy": false,
-   "story": "Fans demand L. Perez and Dylan Rourke for GTA 6 movie."
-  },
-  {
-   "id": "b8c8af784b",
-   "page": "Lets go Gamers",
-   "url": "https://www.facebook.com/letsgogamers/posts/pfbid0gmYMvqRQ8axUqRENk1AwWaDrJfAacEQiCi7Vsz952Y2CF1u5vX7MeTyno328GwQ8l",
-   "eng": 2318,
-   "ratio": 30.7,
-   "qwen_card_worthy": false,
-   "story": "Speculation about a GTA 6 ending file and player reactions."
-  },
-  {
-   "id": "6faaec8e7d",
-   "page": "Lets go Gamers",
-   "url": "https://www.facebook.com/letsgogamers/posts/pfbid0ZF8vojrtXZdtWx92AFWjEx4dYCVbWpenEXn7ZGjmUWKEAGkwBGfBP7odM6S1MowMl",
-   "eng": 1235,
-   "ratio": 16.36,
-   "qwen_card_worthy": false,
-   "story": "Squadron 42 gameplay length and single-player focus confirmed."
-  },
-  {
-   "id": "fc04fff37a",
-   "page": "Eurogamer",
-   "url": "https://www.facebook.com/Eurogamer#img-984175263_4493847740839148_2389600970071",
-   "eng": 758,
-   "ratio": 14.44,
+   "id": "7071451e03",
+   "page": "Gamer Things",
+   "url": "https://www.facebook.com/verybestgamers/posts/pfbid02zaZNQeZS9VPgJuwLnqyAVc8ngqJrFgDhvkcNBbRE2rHg9JumBjgVvZ3634x5xKy4l",
+   "eng": 36233,
+   "ratio": 92.79,
    "qwen_card_worthy": true,
-   "story": "Konami confirms plans for second and third waves of Silent Hill games."
+   "story": "Players demand optional hangout mechanics with GTA 6 character Cal in free roam."
   },
   {
-   "id": "cfffad47bb",
-   "page": "Eurogamer",
-   "url": "https://www.facebook.com/Eurogamer#img-983763074_2368659837317702_6639160282991",
-   "eng": 665,
-   "ratio": 12.67,
-   "qwen_card_worthy": false,
-   "story": "Kingdom Hearts 4 co-director confirms 2027 launch date."
-  },
-  {
-   "id": "08bcab0b3e",
-   "page": "Gizmodo",
-   "url": "https://www.facebook.com/gizmodo#img-982480249_1631395148853613_5896188525505",
-   "eng": 389,
-   "ratio": 97.25,
+   "id": "807b64d6e2",
+   "page": "Tech4Gamers",
+   "url": "https://www.facebook.com/tech4gamers/posts/pfbid0bs3qA7ybZr1XV3LqzAHC2VhquQMSfXAbXAg66LywmKVm8X7J4ZmU8jripreTBGxNl",
+   "eng": 2933,
+   "ratio": 9.3,
    "qwen_card_worthy": true,
-   "story": "Online sleuth uses ChatGPT-6.3 Astra to reconstruct shredded Epstein files."
+   "story": "Crimson Desert tops 2026 Steam revenue charts with $330M."
   },
   {
-   "id": "21388357e0",
-   "page": "Zesty Supreme",
-   "url": "https://www.facebook.com/zestysupreme/posts/pfbid033Vj2NaeLC4VyTC3vcx9C5TQTSsLvaK9XR6MsQd5ApfYWmYjfdE5hAiWniFt1SZ5dl",
-   "eng": 6110,
-   "ratio": 12.12,
-   "qwen_card_worthy": true,
-   "story": "Players demand free-time hangout mechanics with character Cal in GTA 6."
-  },
-  {
-   "id": "dffbd5234e",
-   "page": "Zesty Supreme",
-   "url": "https://www.facebook.com/zestysupreme/posts/pfbid032dvfFQ8ChJVTGSzNAnL7qGXqz7eZACMtvCcfYsuAU5WA9j6mM6WzwRxe6ee4Mqwel",
-   "eng": 4020,
-   "ratio": 7.98,
+   "id": "4d4e56c4bc",
+   "page": "Game News Plus",
+   "url": "https://www.facebook.com/gamenewsplusnet/posts/pfbid025NcGVs1oD3rF4GWJydUCWeyqzfSDm3ueREe8ni3w9yEVtpfy75SnEykrCg2PcZsKl",
+   "eng": 3595,
+   "ratio": 11.54,
    "qwen_card_worthy": false,
-   "story": "Zesty Supreme lists 10 features fans want in GTA 6 updates."
+   "story": "Devil May Cry director hopes to reveal new game in 2027."
   },
   {
-   "id": "51b48ff789",
-   "page": "Zesty Supreme",
-   "url": "https://www.facebook.com/zestysupreme/posts/pfbid02WvvBJg2oy8ZNutduVKBgeMozB65HYxGUMz7VUPTYG76zxTBfX1LAoxrkPc5M6b4nl",
-   "eng": 3454,
-   "ratio": 6.85,
+   "id": "2ead4e77a2",
+   "page": "Game News Plus",
+   "url": "https://www.facebook.com/gamenewsplusnet/posts/pfbid02atFyCGyXYaJFGWoWwpLvXEmd5cfrpdi328P9NtKZZ8DZu4EggScEBZySPaz7DA4rl",
+   "eng": 2387,
+   "ratio": 7.66,
    "qwen_card_worthy": true,
-   "story": "US doctors lobby Rockstar to make GTA 6 hospitals safe zones."
+   "story": "Crimson Desert outsells GTA 6 as 2026's top new game."
   },
   {
-   "id": "d023f2c32d",
-   "page": "PetaPixel",
-   "url": "https://www.facebook.com/petapixelcom#img-989975630_1610559271102516_4364420778102",
-   "eng": 6045,
-   "ratio": 74.63,
-   "qwen_card_worthy": false,
-   "story": "Library of Congress completes digitization of 175,000 Farm Security Administration photos."
-  },
-  {
-   "id": "3f0d198e70",
-   "page": "PetaPixel",
-   "url": "https://www.facebook.com/petapixelcom#img-982478200_1610477714444005_1766235794073",
-   "eng": 5920,
-   "ratio": 73.09,
-   "qwen_card_worthy": false,
-   "story": "Satellite captures photo of NASA astronaut Anil Menon spacewalking outside the ISS."
-  },
-  {
-   "id": "1dbac130f4",
-   "page": "PetaPixel",
-   "url": "https://www.facebook.com/petapixelcom#img-981277207_1611479611010482_3131113413151",
-   "eng": 535,
-   "ratio": 6.6,
+   "id": "9ce3b1288d",
+   "page": "Game News Plus",
+   "url": "https://www.facebook.com/gamenewsplusnet/posts/pfbid02hs6pgoRArGeyfQz6jfj9zTiAx6Rr6R6WNks9EQEJ3JkU2idGj7uyYikhM4S8ZXPbl",
+   "eng": 1569,
+   "ratio": 5.04,
    "qwen_card_worthy": true,
-   "story": "Gpixel releases 52MP Micro Four Thirds sensor with 8K video."
+   "story": "Former PS exec Shawn Layden publicly hopes Xbox becomes a strong competitor again."
+  },
+  {
+   "id": "2ad7f98e75",
+   "page": "GameByte",
+   "url": "https://www.facebook.com/GameByte/posts/pfbid02E8mG87SEkc2SRx3SsYmgcQT86yqKJZXrVnF34Ub1fbXsT9bXaGmg1DtMwqEFsAUFl",
+   "eng": 3564,
+   "ratio": 28.17,
+   "qwen_card_worthy": true,
+   "story": "GTA 6 co-lead Dylan Rourke still lives with parents despite game's massive success."
+  },
+  {
+   "id": "f1e16bc91f",
+   "page": "GameByte",
+   "url": "https://www.facebook.com/GameByte/posts/pfbid0w9oDB1qmwrCXYN6kn4uUtd6XeGwv1EuQ78cKktjhaLfqv2Ktyao9VfzcZPRB4rX8l",
+   "eng": 1069,
+   "ratio": 8.45,
+   "qwen_card_worthy": true,
+   "story": "A player completes the GTA 6 story mode without killing anyone."
+  },
+  {
+   "id": "ecbb2255d7",
+   "page": "Gamology - The Best of Gaming",
+   "url": "https://www.facebook.com/thebestofgaming1/posts/pfbid0FAHTDnfa9R5ojthHwNtyhsF3EufEBkGDNGzHWrFsXiVzdYKHRUFw1c3YCGsQ5szml",
+   "eng": 3143,
+   "ratio": 28.32,
+   "qwen_card_worthy": true,
+   "story": "Former Tekken chief Katsuhiro Harada claims GTA 6's release prevented Capcom from winning more Game Awards."
+  },
+  {
+   "id": "063ef69c7e",
+   "page": "Gamology - The Best of Gaming",
+   "url": "https://www.facebook.com/thebestofgaming1/posts/pfbid02nJcouTSe79arpaHFGUMpbChYJzwr5bXd8zsHCxw8oqx8RNhEyQX8sqTdieyt3vwLl",
+   "eng": 1988,
+   "ratio": 17.91,
+   "qwen_card_worthy": false,
+   "story": "New Snape actor Paapa Essiedu says he won't try to live up to Alan Rickman."
+  },
+  {
+   "id": "23ecd5e2c5",
+   "page": "Gamology - The Best of Gaming",
+   "url": "https://www.facebook.com/thebestofgaming1/posts/pfbid0DGRG7uQJCprRYiBG9u9boZxinjKouxUdn28qTPbctUJPGXTgvQPzZmjm5jptRGyfl",
+   "eng": 1115,
+   "ratio": 10.05,
+   "qwen_card_worthy": true,
+   "story": "Discussion on whether Rockstar should develop a sequel or a new IP after GTA 6."
+  },
+  {
+   "id": "c4377e2ba9",
+   "page": "Avin-96",
+   "url": "https://www.facebook.com/Avin96meitei#img-981871852_30343720051898781_279472760692",
+   "eng": 271,
+   "ratio": 19.36,
+   "qwen_card_worthy": false,
+   "story": "Pro player Knee wants Deathmatches back in Tekken 8."
+  },
+  {
+   "id": "e3e00382ae",
+   "page": "TheGamer",
+   "url": "https://www.facebook.com/thegamercom#img-990374494_1168953139447252_3548416224929",
+   "eng": 558,
+   "ratio": 79.71,
+   "qwen_card_worthy": false,
+   "story": "Love and Deepspace rating recovery on Google Play."
   }
  ]
 }
