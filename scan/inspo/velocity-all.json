@@ -1,7 +1,7 @@
 {
- "at": "2027-01-02T14:35:25+00:00",
+ "at": "2027-01-02T15:35:37+00:00",
  "health": [
-  "velocity-latest.json: stale, 129 min old"
+  "velocity-latest.json: stale, 189 min old"
  ],
  "stories": [
   {
@@ -10,40 +10,83 @@
     "reddit"
    ],
    "outlets": 1,
-   "x_bar": 4.7,
+   "x_bar": 4.6,
    "posts": [
     {
      "source": "reddit",
      "page": "r/pcmasterrace",
      "id": "rd-1yzffl7",
      "text_head": "Bare minimum btw",
-     "url": "https://www.reddit.com/r/pcmasterrace/comments/1yzffl7/bare_minimum_btw/",
+     "url": "https://www.reddit.com/r/pcmasterrace/comments/1yzffl7/",
      "link": "https://v.redd.it/8qx11ympc8bi1",
-     "eng": 9256,
-     "comments": 159,
-     "age_h": 7.9,
-     "gain_4h": 4666,
+     "eng": 10379,
+     "comments": 170,
+     "age_h": 8.9,
+     "gain_4h": 4645,
      "page_median": 266,
      "vel_x": 17.5,
      "top_comments": [
       {
        "text": "Being blind simulator 2027",
-       "score": 3185
+       "score": 3498
       },
       {
        "text": "Inverse culling",
-       "score": 2618
+       "score": 3034
       },
       {
        "text": "inclusion culling. theyll never see it coming.",
-       "score": 1462
+       "score": 1550
       },
       {
        "text": "Wait a minute…",
-       "score": 970
+       "score": 1055
       }
      ],
-     "x_bar": 4.7
+     "x_bar": 4.6
+    }
+   ]
+  },
+  {
+   "story": "These guys are the real MVPs",
+   "sources": [
+    "reddit"
+   ],
+   "outlets": 1,
+   "x_bar": 4.1,
+   "posts": [
+    {
+     "source": "reddit",
+     "page": "r/GTA6",
+     "id": "rd-1yzmkvf",
+     "text_head": "These guys are the real MVPs",
+     "url": "https://www.reddit.com/r/GTA6/comments/1yzmkvf/",
+     "link": "https://i.redd.it/zizdxzhyhabi1.jpeg",
+     "eng": 1771,
+     "comments": 22,
+     "age_h": 1.7,
+     "gain_4h": 4109,
+     "page_median": 572,
+     "vel_x": 7.2,
+     "top_comments": [
+      {
+       "text": "Honestly really silly that cops just let you keep your drugs after paying the impound fee. It’s convenient but I want a reason to break into the evidence locker",
+       "score": 46
+      },
+      {
+       "text": "Private property",
+       "score": 29
+      },
+      {
+       "text": "My bro delivering $500k in marked bills in my Kamacho, totally free as I have a premium subscription",
+       "score": 18
+      },
+      {
+       "text": "Trunk full of guns and explosives too",
+       "score": 5
+      }
+     ],
+     "x_bar": 4.1
     }
    ]
   },
@@ -53,66 +96,40 @@
     "reddit"
    ],
    "outlets": 1,
-   "x_bar": 2.6,
+   "x_bar": 2.7,
    "posts": [
     {
      "source": "reddit",
      "page": "r/GTA",
      "id": "rd-1yzhpht",
      "text_head": "How tf do I get rid of the beard on Lucia 😭😭😭 someone pls help me",
-     "url": "https://www.reddit.com/r/GTA/comments/1yzhpht/how_tf_do_i_get_rid_of_the_beard_on_lucia_someone/",
+     "url": "https://www.reddit.com/r/GTA/comments/1yzhpht/",
      "link": "https://i.redd.it/omfvlnrg09bi1.jpeg",
-     "eng": 3782,
-     "comments": 368,
-     "age_h": 5.7,
-     "gain_4h": 2647,
-     "page_median": 127,
-     "vel_x": 20.8,
+     "eng": 4575,
+     "comments": 410,
+     "age_h": 6.7,
+     "gain_4h": 2723,
+     "page_median": 118,
+     "vel_x": 23.1,
      "top_comments": [
       {
        "text": "That's not Lucia. That's the \"Lou\" Jason is always talking about",
-       "score": 1776
+       "score": 2164
       },
       {
        "text": "How tf you got a beard on lucia !!!",
-       "score": 400
+       "score": 488
       },
       {
        "text": "She's filipino now",
-       "score": 393
+       "score": 401
       },
       {
        "text": "Steroids are working",
-       "score": 263
+       "score": 298
       }
      ],
-     "x_bar": 2.6
-    }
-   ]
-  },
-  {
-   "story": "Iran hit by near-total internet blackout amid US-Israeli strikes",
-   "sources": [
-    "reddit"
-   ],
-   "outlets": 1,
-   "x_bar": 2.2,
-   "posts": [
-    {
-     "source": "reddit",
-     "page": "r/technology",
-     "id": "rd-1yz8sm2",
-     "text_head": "Iran hit by near-total internet blackout amid US-Israeli strikes",
-     "url": "https://www.reddit.com/r/technology/comments/1yz8sm2/iran_hit_by_neartotal_internet_blackout_amid/",
-     "link": "https://www.iranintl.com/en/202701015485",
-     "eng": 7649,
-     "comments": 537,
-     "age_h": 13.7,
-     "gain_4h": 2235,
-     "page_median": 254,
-     "vel_x": 8.8,
-     "top_comments": [],
-     "x_bar": 2.2
+     "x_bar": 2.7
     }
    ]
   },
@@ -129,30 +146,30 @@
      "page": "r/GTA6",
      "id": "rd-1yzdwzy",
      "text_head": "What’s the one thing you 100% thought would be functional in the game?",
-     "url": "https://www.reddit.com/r/GTA6/comments/1yzdwzy/whats_the_one_thing_you_100_thought_would_be/",
+     "url": "https://www.reddit.com/r/GTA6/comments/1yzdwzy/",
      "link": "https://i.redd.it/jpih3yjox7bi1.jpeg",
-     "eng": 4624,
-     "comments": 1722,
-     "age_h": 9.3,
-     "gain_4h": 1981,
-     "page_median": 482,
-     "vel_x": 4.1,
+     "eng": 5057,
+     "comments": 1873,
+     "age_h": 10.3,
+     "gain_4h": 1956,
+     "page_median": 572,
+     "vel_x": 3.4,
      "top_comments": [
       {
        "text": "Restaurants. I don’t want any more sandwiches",
-       "score": 3172
+       "score": 3441
       },
       {
        "text": "Bowling alley",
-       "score": 3040
+       "score": 3325
       },
       {
        "text": "Knocking out a worker and taking their outfit to blend in",
-       "score": 1709
+       "score": 1821
       },
       {
        "text": "Tennis courts. They developed the minigame in V, fully realized rackets and ball physics in VI, there are tennis courts dotted all around the map... But they never actually implemented the minigame.",
-       "score": 1472
+       "score": 1600
       }
      ],
      "x_bar": 2.0
@@ -165,40 +182,40 @@
     "reddit"
    ],
    "outlets": 1,
-   "x_bar": 1.7,
+   "x_bar": 1.8,
    "posts": [
     {
      "source": "reddit",
      "page": "r/technology",
      "id": "rd-1yzgjai",
      "text_head": "Greece becomes first EU country to ban social media for children under 15",
-     "url": "https://www.reddit.com/r/technology/comments/1yzgjai/greece_becomes_first_eu_country_to_ban_social/",
+     "url": "https://www.reddit.com/r/technology/comments/1yzgjai/",
      "link": "https://knews.kathimerini.com.cy/en/news/greece-becomes-first-eu-country-to-ban-social-media-for-children-under-15",
-     "eng": 2859,
-     "comments": 249,
-     "age_h": 6.9,
-     "gain_4h": 1659,
-     "page_median": 254,
-     "vel_x": 6.5,
+     "eng": 3614,
+     "comments": 275,
+     "age_h": 7.9,
+     "gain_4h": 1830,
+     "page_median": 314,
+     "vel_x": 5.8,
      "top_comments": [
       {
        "text": "The problem is how you enforce such a ban?",
-       "score": 293
+       "score": 358
       },
       {
        "text": "We shouldn't cheer on these bans. Lcking teens out doesn't actually protect them, it just strips away safe spaces and pushes them toward less moderated corners of the web. Laws built on moral panic rarely solve the real problem and quickly ",
-       "score": 154
+       "score": 166
       },
       {
        "text": "Facebook, Instagram, and TikTok will need to block users under the age limit, and it will be illegal for those users to use these platforms even if they are already on it.\n\n A parent's permission is not allowed. Parents and children will no",
-       "score": 100
+       "score": 112
       },
       {
        "text": "Yayyy surveillance state. You need to upload your ID for this :)",
-       "score": 85
+       "score": 96
       }
      ],
-     "x_bar": 1.7
+     "x_bar": 1.8
     }
    ]
   },
@@ -208,30 +225,32 @@
     "public"
    ],
    "outlets": 1,
-   "x_bar": 1.7,
+   "x_bar": 1.8,
    "posts": [
     {
      "source": "public",
      "page": "GamingHero",
-     "id": "fp-1492648016268570",
-     "url": "https://www.facebook.com/photo/?fbid=1492648016268570&set=a.341487228051327",
+     "id": "fp-1492648046268567",
+     "url": "https://www.facebook.com/GamingHeroFB/posts/pfbid0no1qD5VWS3ozAxtNGPzRFQkjsArZKVAQCzYaobitU65NPxMtpzNRtbaaacr1Nwjtl",
      "text_head": "Tony Hawk would love to see modern versions of his Underground games and has vowed to do whatever he can to get them remastered 🛹 Underground 1 and 2 would naturally follow the remasters of the first ",
      "text": "Tony Hawk would love to see modern versions of his Underground games and has vowed to do whatever he can to get them remastered 🛹 Underground 1 and 2 would naturally follow the remasters of the first four Pro Skater games, but Hawk explained that Activision ultimately makes that decision. Pro Skater 3 + 4 was downloaded an estimated 1.2 million times during launch week, with Activision still yet to confirm another remaster.",
-     "image": "https://scontent-sea5-2.xx.fbcdn.net/v/t39.99422-6/989414294_2716762325428233_74533840690752984_n.png?stp=dst-jpg_tt6&cstp=mx1346x1684&ctp=s1346x1684&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=Fv5stoPVJfMQ7kNvwEsBbV5&_nc_oc=AdpGNH9ndS0tM60IYbEI1Fa7PqhuznlZuK2aXeckJLg7JmwU5tq8G83OSBzc3vfpO0o&_nc_zt=14&_nc_ht=scontent-sea5-2.xx&_nc_gid=z4bK4-ONLGSqT6mkK-RYww&_nc_ss=78389&oh=00_AQZsOLfu6-fX93MXpvPlIvIgs-J5i4BNmcVn4NPkLkmiGg&oe=6B3EC454",
-     "top_comments": [],
-     "reactions": 8511,
-     "comments": 479,
-     "shares": 644,
-     "eng": 9634,
+     "image": "https://scontent-sea5-2.xx.fbcdn.net/v/t39.30808-6/981467424_1492627239603981_4703846108598844913_n.jpg?stp=dst-jpg_s1080x2048_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=XzWWkHh5HooQ7kNvwETCHOd&_nc_oc=AdqVNWnGhuO0aeC3a-P8zHQBsVx4GpxQVw69OuhFQtgiJPexvTNpasZSSnYEXFrqChw&_nc_zt=23&_nc_ht=scontent-sea5-2.xx&_nc_gid=VpapB_IdAT5f_djZkUZXBw&_nc_ss=70389&oh=00_AQYg0VdI_q-2v2bco9ed4jloilK_BxMP3fBDuLq_i618Hw&oe=6B3EEFDE",
+     "top_comments": [
+      "american wasteland would bring fans he didnt even know he had"
+     ],
+     "reactions": 9177,
+     "comments": 524,
+     "shares": 690,
+     "eng": 10391,
      "posted_at": "2027-01-01T16:00:08.000Z",
-     "age_h": 22.6,
-     "gain_4h": 1705,
-     "gain_1h": 432,
+     "age_h": 23.6,
+     "gain_4h": 1761,
+     "gain_1h": 755,
      "fast": true,
      "new_hit": false,
      "page_median": null,
      "vel_x": null,
-     "x_bar": 1.7
+     "x_bar": 1.8
     }
    ]
   },
@@ -248,33 +267,76 @@
      "page": "r/Minecraft",
      "id": "rd-1yzebbj",
      "text_head": "My idea for colored water",
-     "url": "https://www.reddit.com/r/Minecraft/comments/1yzebbj/my_idea_for_colored_water/",
+     "url": "https://www.reddit.com/r/Minecraft/comments/1yzebbj/",
      "link": "https://i.redd.it/9n7yi59k18bi1.png",
-     "eng": 3059,
-     "comments": 59,
-     "age_h": 9.0,
-     "gain_4h": 1364,
-     "page_median": 43,
-     "vel_x": 31.7,
+     "eng": 3437,
+     "comments": 61,
+     "age_h": 10.0,
+     "gain_4h": 1378,
+     "page_median": 64,
+     "vel_x": 21.4,
      "top_comments": [
       {
        "text": "love this but how would you cross streams",
-       "score": 747
+       "score": 789
       },
       {
        "text": "Would it be worth having the copper and iron work with their respective ores? Tht way thered be a chance for it to occur naturally",
-       "score": 335
+       "score": 461
       },
       {
        "text": "This is sooo cool! How does it interact with biome colors? Is this special colored water just not affected by biome?",
-       "score": 279
+       "score": 291
       },
       {
        "text": "Cool, and maybe you could also put water on top of mud to get dirty water",
-       "score": 89
+       "score": 97
       }
      ],
      "x_bar": 1.4
+    }
+   ]
+  },
+  {
+   "story": "How A.I. Coaxes Us to Turn Our Brains Off • The alarming consequences of offloading our cognitive tasks to machines.",
+   "sources": [
+    "reddit"
+   ],
+   "outlets": 1,
+   "x_bar": 1.3,
+   "posts": [
+    {
+     "source": "reddit",
+     "page": "r/technology",
+     "id": "rd-1yzna6i",
+     "text_head": "How A.I. Coaxes Us to Turn Our Brains Off • The alarming consequences of offloading our cognitive tasks to machines.",
+     "url": "https://www.reddit.com/r/technology/comments/1yzna6i/",
+     "link": "https://www.nytimes.com/2027/01/01/magazine/ai-brain-learning-thinking-research.html",
+     "eng": 375,
+     "comments": 127,
+     "age_h": 1.1,
+     "gain_4h": 1337,
+     "page_median": 314,
+     "vel_x": 4.3,
+     "top_comments": [
+      {
+       "text": "We should be redoubling efforts to train our brains to keep up in the AI age. The brain is like any other muscle - don't use it and it will deteriorate.",
+       "score": 138
+      },
+      {
+       "text": "This is why millennials are the last intelligent generation. Intelligence was trending up, peaked with millennials, then started declining thanks to social media and AI. Nobody has to think anymore. Scrolling and AI takes care of everything",
+       "score": 43
+      },
+      {
+       "text": "So basically we're about to begin our arc in Dune where the thinking machines are born",
+       "score": 41
+      },
+      {
+       "text": "Is that true @Grok?",
+       "score": 31
+      }
+     ],
+     "x_bar": 1.3
     }
    ]
   },
@@ -291,30 +353,30 @@
      "page": "r/technology",
      "id": "rd-1yzcmz9",
      "text_head": "We’re Drowning in AI. Time to Embrace Our Hobbies",
-     "url": "https://www.reddit.com/r/technology/comments/1yzcmz9/were_drowning_in_ai_time_to_embrace_our_hobbies/",
+     "url": "https://www.reddit.com/r/technology/comments/1yzcmz9/",
      "link": "https://thetyee.ca/Culture/2027/01/01/Were-Drowning-in-AI-Embrace-Hobbies/",
-     "eng": 3434,
-     "comments": 516,
-     "age_h": 10.5,
-     "gain_4h": 1309,
-     "page_median": 254,
-     "vel_x": 5.2,
+     "eng": 3753,
+     "comments": 543,
+     "age_h": 11.5,
+     "gain_4h": 1306,
+     "page_median": 314,
+     "vel_x": 4.2,
      "top_comments": [
       {
        "text": "I just spent the entire day gardening and it was glorious. Highly recommend",
-       "score": 1166
+       "score": 1247
       },
       {
        "text": "My hobbies were computer hardware...",
-       "score": 887
+       "score": 1013
       },
       {
        "text": "AI has really had me personally rejecting technology more and more. It’s just so much at once.",
-       "score": 754
+       "score": 799
       },
       {
        "text": "Time to bust out the Super Nintendo.",
-       "score": 442
+       "score": 473
       }
      ],
      "x_bar": 1.3
@@ -336,18 +398,18 @@
      "url": "https://www.facebook.com/cripplingthings/posts/pfbid02Fs8QMbgDm9FLXZ9M9orrUt4eKaJ4HZinH5WFFhTBxpwqHEtr1pNeVqcT2PCQCkwFl",
      "text_head": "Tony Hawk is hoping to see his Underground games remastered for modern consoles and says he'll do everything possible to make it happen 🛹 With the first four Pro Skater games already remastered, Hawk ",
      "text": "Tony Hawk is hoping to see his Underground games remastered for modern consoles and says he'll do everything possible to make it happen 🛹 With the first four Pro Skater games already remastered, Hawk confirmed that Underground 1 and 2 are next in the series, although it's up to Activision to approve them. Pro Skater 3 + 4 attracted an estimated 1.2 million downloads in its opening week, but another remaster is yet to be announced.",
-     "image": "https://scontent-lga3-3.xx.fbcdn.net/v/t39.30808-6/983143945_1749792103181828_781455322749101909_n.jpg?stp=dst-jpg_s1080x2048_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=4pp4EjCSVs0Q7kNvwHMG7Nv&_nc_oc=AdrjTlh6lgGykJchFUCgNnraGScJEEp57_pKdCFWLrIjFAjhCLZojW_Kn-eVHwGM76s&_nc_zt=23&_nc_ht=scontent-lga3-3.xx&_nc_gid=muyWKvYY2_Ftq6U7A1zSfg&_nc_ss=78389&oh=00_AQbHoS1Ib6_t0ZnaU6ddNKFPeV6upEv3X8KTv5RGX2Twbg&oe=6B3EECC8",
+     "image": "https://scontent-lga3-3.xx.fbcdn.net/v/t39.30808-6/983143945_1749792103181828_781455322749101909_n.jpg?stp=dst-jpg_s1080x2048_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=4pp4EjCSVs0Q7kNvwHynqXu&_nc_oc=AdrTK0V4DzQjU3SKSRcJDiHRVSPuSR6O9ZVspnSh8MrrzABY8LuzXpQzRfsb-zMWpPY&_nc_zt=23&_nc_ht=scontent-lga3-3.xx&_nc_gid=LOWSPdkVVzuJvsJsBk4-xg&_nc_ss=78389&oh=00_AQYuMPjg8e8K54NPP9EtaGyWgCTCJR6JNRbI6gUVod_-FQ&oe=6B3EECC8",
      "top_comments": [
       "Give me American wasteland and ill actually get excited"
      ],
-     "reactions": 5659,
-     "comments": 531,
+     "reactions": 5684,
+     "comments": 537,
      "shares": 578,
-     "eng": 6768,
+     "eng": 6799,
      "posted_at": "2027-01-01T16:00:18.000Z",
-     "age_h": 22.6,
-     "gain_4h": 1198,
-     "gain_1h": 37,
+     "age_h": 23.6,
+     "gain_4h": 1152,
+     "gain_1h": 31,
      "fast": false,
      "new_hit": false,
      "page_median": null,
@@ -369,32 +431,14 @@
      "page": "r/Minecraft",
      "id": "rd-1yzh3sa",
      "text_head": "why did it take me so long to realize in this painting the girl is painting a pig",
-     "url": "https://www.reddit.com/r/Minecraft/comments/1yzh3sa/why_did_it_take_me_so_long_to_realize_in_this/",
+     "url": "https://www.reddit.com/r/Minecraft/comments/1yzh3sa/",
      "link": "https://i.redd.it/zn3jamist8bi1.png",
-     "eng": 1709,
-     "comments": 111,
-     "age_h": 6.3,
-     "gain_4h": 1079,
-     "page_median": 43,
-     "vel_x": 25.1,
-     "top_comments": [
-      {
-       "text": "WTF I always thought she was holding the pig on her lap... 😭",
-       "score": 1128
-      },
-      {
-       "text": "I THOUGHT THE GIRL WAS RIDING A PIG FACED LAMA",
-       "score": 753
-      },
-      {
-       "text": "i thought it was a lion pig and she is sitting on the ladys lap",
-       "score": 173
-      },
-      {
-       "text": "Wdym she's not hugging a griffon-pig...",
-       "score": 153
-      }
-     ],
+     "eng": 2087,
+     "comments": 122,
+     "age_h": 7.3,
+     "gain_4h": 1137,
+     "page_median": 64,
+     "vel_x": 17.6,
      "x_bar": 1.1
     }
    ]
@@ -412,12 +456,12 @@
      "page": "r/pcmasterrace",
      "id": "rd-1yzeyxc",
      "text_head": "The next version of Windows will finally natively support NVME drives, dramatically improving SSD performance and reducing CPU usage",
-     "url": "https://www.reddit.com/r/pcmasterrace/comments/1yzeyxc/the_next_version_of_windows_will_finally_natively/",
+     "url": "https://www.reddit.com/r/pcmasterrace/comments/1yzeyxc/",
      "link": "https://www.windowscentral.com/microsoft/windows-11/the-next-version-of-windows-will-finally-natively-support-nvme-drives-dramatically-improving-ssd-performance-and-reducing-cpu-usage",
-     "eng": 2139,
-     "comments": 143,
-     "age_h": 8.4,
-     "gain_4h": 1021,
+     "eng": 2382,
+     "comments": 151,
+     "age_h": 9.4,
+     "gain_4h": 1016,
      "page_median": 266,
      "vel_x": 3.8,
      "x_bar": 1.0
