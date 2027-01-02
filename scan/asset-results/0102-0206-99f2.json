@@ -1,0 +1,63 @@
+{
+ "id": "0102-0206-99f2",
+ "subject": "Windows 11 Task Manager CPU usage high",
+ "rounds": [
+  {
+   "round": 1,
+   "searched": 60,
+   "sources": {
+    "brave": 72,
+    "commons": 27
+   },
+   "passed_gate": 22,
+   "scored": 20,
+   "best_score": 9.2,
+   "secs": 17.5,
+   "direction": "real, sharp, large screenshot or photo of a laptop showing Windows 11 Task Manager with the CPU at or near 100 percent, big readable window, dark mode preferred",
+   "candidates": [
+    {
+     "file": "assets/req/0102-0206-99f2/r1a.jpg",
+     "score": 9.2,
+     "match": 10,
+     "scroll_stop": 8,
+     "clean": 9,
+     "has_people": false,
+     "note": "Sharp dark-mode Task Manager screenshot showing a 32-core CPU with 64 threads at near 100% load; minor flaw is German UI labels and a small watermark-like text block in the corner.",
+     "source": "https://commons.wikimedia.org/wiki/File:2024-05-05_22_28_34%E2%80%93Task-Manager_Greenshot_crop.png",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/2024-05-05_22_28_34%E2%80%93Task-Manager_Greenshot_crop.png/1920px-2024-05-05_22_28_34%E2%80%93Task-Manager_Greenshot_crop.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "via": "commons",
+     "size": "1920x1233"
+    },
+    {
+     "file": "assets/req/0102-0206-99f2/r1b.jpg",
+     "score": 9.2,
+     "match": 10,
+     "scroll_stop": 8,
+     "clean": 9,
+     "has_people": false,
+     "note": "Sharp Windows 11 Task Manager CPU graph at high utilization in dark mode, slightly marred by a visible timestamp watermark in the bottom-right corner.",
+     "source": "https://www.tomshardware.com/software/windows/windows-11-task-manager-update-will-show-accurate-cpu-utilization-align-with-industry-standards",
+     "url": "https://cdn.mos.cms.futurecdn.net/A7GejjXuaSP95n3XHATERE.jpg",
+     "via": "brave",
+     "size": "1600x900"
+    },
+    {
+     "file": "assets/req/0102-0206-99f2/r1c.jpg",
+     "score": 8.7,
+     "match": 10,
+     "scroll_stop": 7,
+     "clean": 8,
+     "has_people": false,
+     "note": "Perfect subject match showing Windows 11 Task Manager with CPU usage at 100%, but the low contrast and dark green-on-black color scheme makes it less visually arresting than it could be for a social media stop.",
+     "source": "https://reddit.com/r/Windows11/comments/qkessq/cpu_usage_100_on_task_manager",
+     "url": "https://preview.redd.it/b4amc668wzw71.png?width=1915&format=png&auto=webp&s=79bf0ab31015883cca672f897bc97689ac26ac36",
+     "via": "brave",
+     "size": "1915x1079"
+    }
+   ]
+  }
+ ],
+ "round": 1,
+ "status": "answered",
+ "at": "2027-01-02T02:07:56+00:00"
+}
