@@ -1,10 +1,237 @@
 {
- "at": "2027-01-02T11:35:10+00:00",
+ "at": "2027-01-02T12:35:37+00:00",
  "health": [
-  "velocity-latest.json: stale, 429 min old",
-  "social-velocity.json: stale, 420 min old"
+  "social-velocity.json: x: Access forbidden. Your API key may not have the required permissions. [x-request-id: 5a08f863-fb2d-4fc2-ae0e-06293dc0a53"
  ],
  "stories": [
+  {
+   "story": "GTA 6 actor Bobby Moynihan is the same person as the viral monitor-punching YouTuber.",
+   "sources": [
+    "feed"
+   ],
+   "outlets": 1,
+   "x_bar": 24.5,
+   "posts": [
+    {
+     "source": "feed",
+     "page": "GameHero",
+     "url": "https://www.facebook.com/TopWarzoneMoments#img-989855042_1511814307160497_3974878718215",
+     "text_head": "GTA 6 players are only just realising th",
+     "eng": 62282,
+     "prev_eng": 13379,
+     "new_since_last_read": false,
+     "gain": 48903,
+     "gain_4h": 24455,
+     "page_median": 1431,
+     "vel_x": 17.1,
+     "hit": true,
+     "id": "c68d909417",
+     "image_local": "file:///desk/fbimg/c68d909417.jpg",
+     "qwen_card_worthy": false,
+     "qwen_reason": "Celebrity trivia, not hardware or industry news.",
+     "tags": [
+      "GTA 6",
+      "Bobby Moynihan",
+      "Trivia"
+     ],
+     "story": "GTA 6 actor Bobby Moynihan is the same person as the viral monitor-punching YouTuber.",
+     "sensitive": "none",
+     "x_bar": 24.5
+    }
+   ]
+  },
+  {
+   "story": "Developer Brandon Sheffield claims GTA 6's protagonists can teach young men respect.",
+   "sources": [
+    "feed"
+   ],
+   "outlets": 1,
+   "x_bar": 9.5,
+   "posts": [
+    {
+     "source": "feed",
+     "page": "GameHero",
+     "url": "https://www.facebook.com/TopWarzoneMoments/posts/pfbid0JMPu5JwZjPBs3Pk7Qv1CrDjEKem7UCdVNPAfqGQptP6CVtZbnbNbnpKSqndNoTYDl",
+     "text_head": "Game developer Brandon Sheffield says he",
+     "eng": 35395,
+     "prev_eng": 16371,
+     "new_since_last_read": false,
+     "gain": 19024,
+     "gain_4h": 9513,
+     "page_median": 1431,
+     "vel_x": 6.6,
+     "hit": true,
+     "id": "dba43e5705",
+     "image_local": "file:///desk/fbimg/dba43e5705.jpg",
+     "qwen_card_worthy": true,
+     "qwen_reason": "GTA 6 release sparks debate on developer's social commentary.",
+     "tags": [
+      "GTA 6",
+      "Rockstar Games",
+      "Gaming Culture",
+      "Social Issues"
+     ],
+     "story": "Developer Brandon Sheffield claims GTA 6's protagonists can teach young men respect.",
+     "sensitive": "politics",
+     "x_bar": 9.5
+    }
+   ]
+  },
+  {
+   "story": "Bare minimum btw",
+   "sources": [
+    "reddit"
+   ],
+   "outlets": 1,
+   "x_bar": 4.6,
+   "posts": [
+    {
+     "source": "reddit",
+     "page": "r/pcmasterrace",
+     "id": "rd-1yzffl7",
+     "text_head": "Bare minimum btw",
+     "url": "https://www.reddit.com/r/pcmasterrace/comments/1yzffl7/bare_minimum_btw/",
+     "link": "https://v.redd.it/8qx11ympc8bi1",
+     "eng": 7868,
+     "comments": 139,
+     "age_h": 6.8,
+     "gain_4h": 4635,
+     "page_median": 244,
+     "vel_x": 19.0,
+     "top_comments": [
+      {
+       "text": "Being blind simulator 2027",
+       "score": 2813
+      },
+      {
+       "text": "Inverse culling",
+       "score": 2102
+      },
+      {
+       "text": "inclusion culling. theyll never see it coming.",
+       "score": 1337
+      },
+      {
+       "text": "Wait a minute…",
+       "score": 823
+      }
+     ],
+     "x_bar": 4.6
+    }
+   ]
+  },
+  {
+   "story": "How tf do I get rid of the beard on Lucia 😭😭😭 someone pls help me",
+   "sources": [
+    "reddit"
+   ],
+   "outlets": 1,
+   "x_bar": 2.6,
+   "posts": [
+    {
+     "source": "reddit",
+     "page": "r/GTA",
+     "id": "rd-1yzhpht",
+     "text_head": "How tf do I get rid of the beard on Lucia 😭😭😭 someone pls help me",
+     "url": "https://www.reddit.com/r/GTA/comments/1yzhpht/how_tf_do_i_get_rid_of_the_beard_on_lucia_someone/",
+     "link": "https://i.redd.it/omfvlnrg09bi1.jpeg",
+     "eng": 2973,
+     "comments": 301,
+     "age_h": 4.6,
+     "gain_4h": 2602,
+     "page_median": 188,
+     "vel_x": 13.8,
+     "top_comments": [
+      {
+       "text": "That's not Lucia. That's the \"Lou\" Jason is always talking about",
+       "score": 1386
+      },
+      {
+       "text": "She's filipino now",
+       "score": 366
+      },
+      {
+       "text": "How tf you got a beard on lucia !!!",
+       "score": 321
+      },
+      {
+       "text": "Steroids are working",
+       "score": 230
+      }
+     ],
+     "x_bar": 2.6
+    }
+   ]
+  },
+  {
+   "story": "Iran hit by near-total internet blackout amid US-Israeli strikes",
+   "sources": [
+    "reddit"
+   ],
+   "outlets": 1,
+   "x_bar": 2.3,
+   "posts": [
+    {
+     "source": "reddit",
+     "page": "r/technology",
+     "id": "rd-1yz8sm2",
+     "text_head": "Iran hit by near-total internet blackout amid US-Israeli strikes",
+     "url": "https://www.reddit.com/r/technology/comments/1yz8sm2/iran_hit_by_neartotal_internet_blackout_amid/",
+     "link": "https://www.iranintl.com/en/202701015485",
+     "eng": 7306,
+     "comments": 518,
+     "age_h": 12.5,
+     "gain_4h": 2329,
+     "page_median": 190,
+     "vel_x": 12.3,
+     "top_comments": [],
+     "x_bar": 2.3
+    }
+   ]
+  },
+  {
+   "story": "What’s the one thing you 100% thought would be functional in the game?",
+   "sources": [
+    "reddit"
+   ],
+   "outlets": 1,
+   "x_bar": 2.0,
+   "posts": [
+    {
+     "source": "reddit",
+     "page": "r/GTA6",
+     "id": "rd-1yzdwzy",
+     "text_head": "What’s the one thing you 100% thought would be functional in the game?",
+     "url": "https://www.reddit.com/r/GTA6/comments/1yzdwzy/whats_the_one_thing_you_100_thought_would_be/",
+     "link": "https://i.redd.it/jpih3yjox7bi1.jpeg",
+     "eng": 4118,
+     "comments": 1556,
+     "age_h": 8.2,
+     "gain_4h": 2011,
+     "page_median": 428,
+     "vel_x": 4.7,
+     "top_comments": [
+      {
+       "text": "Restaurants. I don’t want any more sandwiches",
+       "score": 2884
+      },
+      {
+       "text": "Bowling alley",
+       "score": 2736
+      },
+      {
+       "text": "Knocking out a worker and taking their outfit to blend in",
+       "score": 1562
+      },
+      {
+       "text": "Tennis courts. They developed the minigame in V, fully realized rackets and ball physics in VI, there are tennis courts dotted all around the map... But they never actually implemented the minigame.",
+       "score": 1307
+      }
+     ],
+     "x_bar": 2.0
+    }
+   ]
+  },
   {
    "story": "Tony Hawk would love to see modern versions of his Underground games and has vowed to do whatever he can to get them remastered 🛹 Underground 1 and 2 would naturally follow the remasters of the first ",
    "sources": [
@@ -35,6 +262,75 @@
      "page_median": null,
      "vel_x": null,
      "x_bar": 1.7
+    }
+   ]
+  },
+  {
+   "story": "Greece becomes first EU country to ban social media for children under 15",
+   "sources": [
+    "reddit"
+   ],
+   "outlets": 1,
+   "x_bar": 1.4,
+   "posts": [
+    {
+     "source": "reddit",
+     "page": "r/technology",
+     "id": "rd-1yzgjai",
+     "text_head": "Greece becomes first EU country to ban social media for children under 15",
+     "url": "https://www.reddit.com/r/technology/comments/1yzgjai/greece_becomes_first_eu_country_to_ban_social/",
+     "link": "https://knews.kathimerini.com.cy/en/news/greece-becomes-first-eu-country-to-ban-social-media-for-children-under-15",
+     "eng": 2064,
+     "comments": 196,
+     "age_h": 5.7,
+     "gain_4h": 1436,
+     "page_median": 190,
+     "vel_x": 7.6,
+     "top_comments": [
+      {
+       "text": "The problem is how you enforce such a ban?",
+       "score": 214
+      },
+      {
+       "text": "We shouldn't cheer on these bans. Lcking teens out doesn't actually protect them, it just strips away safe spaces and pushes them toward less moderated corners of the web. Laws built on moral panic rarely solve the real problem and quickly ",
+       "score": 132
+      },
+      {
+       "text": "Facebook, Instagram, and TikTok will need to block users under the age limit, and it will be illegal for those users to use these platforms even if they are already on it.\n\n A parent's permission is not allowed. Parents and children will no",
+       "score": 87
+      },
+      {
+       "text": "Yayyy surveillance state. You need to upload your ID for this :)",
+       "score": 64
+      }
+     ],
+     "x_bar": 1.4
+    }
+   ]
+  },
+  {
+   "story": "My idea for colored water",
+   "sources": [
+    "reddit"
+   ],
+   "outlets": 1,
+   "x_bar": 1.4,
+   "posts": [
+    {
+     "source": "reddit",
+     "page": "r/Minecraft",
+     "id": "rd-1yzebbj",
+     "text_head": "My idea for colored water",
+     "url": "https://www.reddit.com/r/Minecraft/comments/1yzebbj/my_idea_for_colored_water/",
+     "link": "https://i.redd.it/9n7yi59k18bi1.png",
+     "eng": 2653,
+     "comments": 55,
+     "age_h": 7.8,
+     "gain_4h": 1356,
+     "page_median": 47,
+     "vel_x": 28.9,
+     "top_comments": [],
+     "x_bar": 1.4
     }
    ]
   },
@@ -70,6 +366,125 @@
      "page_median": null,
      "vel_x": null,
      "x_bar": 1.4
+    }
+   ]
+  },
+  {
+   "story": "My heart actually skipped a beat💀",
+   "sources": [
+    "reddit"
+   ],
+   "outlets": 1,
+   "x_bar": 1.3,
+   "posts": [
+    {
+     "source": "reddit",
+     "page": "r/GTA6",
+     "id": "rd-1yzc06a",
+     "text_head": "My heart actually skipped a beat💀",
+     "url": "https://www.reddit.com/r/GTA6/comments/1yzc06a/my_heart_actually_skipped_a_beat/",
+     "link": "https://v.redd.it/dewgca9ff7bi1",
+     "eng": 3312,
+     "comments": 99,
+     "age_h": 9.9,
+     "gain_4h": 1338,
+     "page_median": 428,
+     "vel_x": 3.1,
+     "top_comments": [],
+     "x_bar": 1.3
+    }
+   ]
+  },
+  {
+   "story": "We’re Drowning in AI. Time to Embrace Our Hobbies",
+   "sources": [
+    "reddit"
+   ],
+   "outlets": 1,
+   "x_bar": 1.3,
+   "posts": [
+    {
+     "source": "reddit",
+     "page": "r/technology",
+     "id": "rd-1yzcmz9",
+     "text_head": "We’re Drowning in AI. Time to Embrace Our Hobbies",
+     "url": "https://www.reddit.com/r/technology/comments/1yzcmz9/were_drowning_in_ai_time_to_embrace_our_hobbies/",
+     "link": "https://thetyee.ca/Culture/2027/01/01/Were-Drowning-in-AI-Embrace-Hobbies/",
+     "eng": 3083,
+     "comments": 478,
+     "age_h": 9.3,
+     "gain_4h": 1320,
+     "page_median": 190,
+     "vel_x": 6.9,
+     "top_comments": [
+      {
+       "text": "I just spent the entire day gardening and it was glorious. Highly recommend",
+       "score": 1059
+      },
+      {
+       "text": "My hobbies were computer hardware...",
+       "score": 728
+      },
+      {
+       "text": "AI has really had me personally rejecting technology more and more. It’s just so much at once.",
+       "score": 687
+      },
+      {
+       "text": "Time to bust out the Super Nintendo.",
+       "score": 414
+      }
+     ],
+     "x_bar": 1.3
+    }
+   ]
+  },
+  {
+   "story": "The next version of Windows will finally natively support NVME drives, dramatically improving SSD performance and reducing CPU usage",
+   "sources": [
+    "reddit"
+   ],
+   "outlets": 1,
+   "x_bar": 1.1,
+   "posts": [
+    {
+     "source": "reddit",
+     "page": "r/pcmasterrace",
+     "id": "rd-1yzeyxc",
+     "text_head": "The next version of Windows will finally natively support NVME drives, dramatically improving SSD performance and reducing CPU usage",
+     "url": "https://www.reddit.com/r/pcmasterrace/comments/1yzeyxc/the_next_version_of_windows_will_finally_natively/",
+     "link": "https://www.windowscentral.com/microsoft/windows-11/the-next-version-of-windows-will-finally-natively-support-nvme-drives-dramatically-improving-ssd-performance-and-reducing-cpu-usage",
+     "eng": 1904,
+     "comments": 137,
+     "age_h": 7.2,
+     "gain_4h": 1053,
+     "page_median": 244,
+     "vel_x": 4.3,
+     "x_bar": 1.1
+    }
+   ]
+  },
+  {
+   "story": "why did it take me so long to realize in this painting the girl is painting a pig",
+   "sources": [
+    "reddit"
+   ],
+   "outlets": 1,
+   "x_bar": 1.0,
+   "posts": [
+    {
+     "source": "reddit",
+     "page": "r/Minecraft",
+     "id": "rd-1yzh3sa",
+     "text_head": "why did it take me so long to realize in this painting the girl is painting a pig",
+     "url": "https://www.reddit.com/r/Minecraft/comments/1yzh3sa/why_did_it_take_me_so_long_to_realize_in_this/",
+     "link": "https://i.redd.it/zn3jamist8bi1.png",
+     "eng": 1305,
+     "comments": 98,
+     "age_h": 5.2,
+     "gain_4h": 1006,
+     "page_median": 47,
+     "vel_x": 21.4,
+     "x_bar": 1.0
     }
    ]
   }
