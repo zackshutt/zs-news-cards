@@ -1,0 +1,40 @@
+{
+ "id": "0102-0204-34d3",
+ "card": "2027-01-02-cryptominer-817-days-e-fb.png",
+ "round": 1,
+ "mode": "enforce",
+ "at": "2027-01-02T02:04:32+00:00",
+ "checks": {
+  "story": [
+   3,
+   "Direct stakes (viewer's own laptop, hardware, power, money), PSA/warning winning kind, and not a loser category; tribal is weak (hacker vs user, not gamers vs a hated brand)."
+  ],
+  "subject": [
+   0,
+   "Generic Windows 11 bloom wallpaper fills the frame; not a known face, real screenshot, or readable hardware—key art/meme filling frame scores 0."
+  ],
+  "receipt": [
+   2,
+   "Two highlighted Reddit r/Malware clips prove the 817 days and the reinstall survival and are readable at phone size."
+  ],
+  "headline": [
+   1,
+   "States the stakes but opens with generic 'FAKE WINDOWS FILE' rather than a famous name, quote, or villain in the first words."
+  ],
+  "punch": [
+   1,
+   "Yellow highlights pop but the pastel wallpaper is busy and the stacked Reddit screenshots look homemade next to the bangers."
+  ]
+ },
+ "score": 5.8,
+ "verdict": "maybe",
+ "one_line": "A strong malware PSA is buried under a generic Windows wallpaper with no face or real screenshot, so it scrolls past like IT content.",
+ "fixes": [
+  "Swap the Windows bloom wallpaper for a real screenshot of Task Manager/Process Explorer showing the fake WindowsService.exe miner or a known face to own the subject area.",
+  "Add a second readable receipt clip (Task Manager CPU/GPU or the suspicious process) so the proof is undeniable.",
+  "Rewrite the headline to lead with the villain/stakes (e.g., the hacker or 'your laptop') instead of a generic 'FAKE WINDOWS FILE.'"
+ ],
+ "closest_reference": "Most like the competitor hidden-setting post (image 6) but weaker—same open-loop problem framing, yet it has no face and a generic wallpaper instead of an in-game grievance visual.",
+ "refs": 7,
+ "secs": 76.6
+}
