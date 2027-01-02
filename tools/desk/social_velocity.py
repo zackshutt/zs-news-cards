@@ -7,9 +7,9 @@
 #   Reddit hit: under 14 h old, 1,000+ upvotes per 4 h, and 3x that sub's normal hot post.
 #   X hit: under 14 h old, 1,000+ likes+reposts+replies+quotes per 4 h.
 # X reads are paid per post: 1 search x 50 posts a run. Don't raise X_MAX without asking Zack.
-# PAID REDDIT BACKUP (Zack's OK Jan 1 2027, up to $25 a month): a sub is read free first. Only when Reddit refuses it, the
-# same list comes from ScrapeCreators at $0.001 a call; the biggest Reddit hits also get their top comments that way.
-# The cap is RD_RUN_CALLS a run: 34 x 21 runs a day x 31 days = about 22,100 calls = $22. RD_MONTH_CALLS is the second stop.
+# PAID REDDIT BACKUP (Zack's OK Jan 1 2027, with a monthly cap): a sub is read free first. Only when Reddit refuses it, the
+# same list comes from ScrapeCreators, paid per call; the biggest Reddit hits also get their top comments that way.
+# The cap is RD_RUN_CALLS a run: 34 x 21 runs a day x 31 days = about 22,100 calls, inside the cap. RD_MONTH_CALLS is the second stop.
 # Adding runs or raising either number needs Zack. Turn it off: RD_RUN_CALLS = 0.
 import datetime as dt, json, statistics, threading, time, urllib.request
 from concurrent.futures import ThreadPoolExecutor
