@@ -1,0 +1,40 @@
+{
+ "id": "0102-0238-04dd",
+ "card": "2027-01-02-gta6-trimet-phone-b-fb.png",
+ "round": 1,
+ "mode": "enforce",
+ "at": "2027-01-02T02:39:00+00:00",
+ "checks": {
+  "story": [
+   3,
+   "GTA 6 running saga plus Rockstar vs a real agency gives tribal stakes, but it does not hit the viewer's own PC/console/money, so direct stakes is weak"
+  ],
+  "subject": [
+   1,
+   "It is a real in-game screenshot/bus, but the critical detail—the phone number—is inside a small blurry red box and not readable at phone size"
+  ],
+  "receipt": [
+   1,
+   "The TriMet 'we have questions' overlay is readable, but the actual number clip is too small/cluttered to prove the story"
+  ],
+  "headline": [
+   2,
+   "Rockstar leads the first words with clear villain/stakes and is large enough to read on a phone"
+  ],
+  "punch": [
+   1,
+   "Bright daytime photo with layered overlays is busier and less high-contrast/saturated than the dark saturated banger references"
+  ]
+ },
+ "score": 6.7,
+ "verdict": "maybe",
+ "one_line": "The whole story hinges on a phone number that is too blurry to read at phone size, so the proof is missing.",
+ "fixes": [
+  "crop or zoom the bus sign so the real phone number is legible in a receipt clip",
+  "darken the photo or put the headline on a saturated black field so the text pops on scroll",
+  "add a Zack take line (the top reply would say) instead of only a NEWS tag"
+ ],
+ "closest_reference": "most like the GTA 6 modders banger (image 3), but weaker because its key visual proof is unreadable and it lacks a face or take",
+ "refs": 7,
+ "secs": 77.4
+}
