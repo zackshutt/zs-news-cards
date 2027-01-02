@@ -1,9 +1,104 @@
 {
- "at": "2027-01-01T23:34:45+00:00",
+ "at": "2027-01-02T00:35:47+00:00",
  "health": [
-  "velocity-latest.json: stale, 189 min old"
+  "velocity-latest.json: stale, 250 min old",
+  "social-velocity.json: reddit: HTTP 429 on this read; Reddit rows carried over from 2027-01-01T22:43:33+00:00"
  ],
  "stories": [
+  {
+   "story": "A laptop owner discovered a hidden crypto miner had been secretly using their PC for 817 days\n\nIt even survived a Windows reinstall and disguised itself as a Windows process https://t.co/riRPzsenH3",
+   "sources": [
+    "x"
+   ],
+   "outlets": 2,
+   "x_bar": 19.7,
+   "posts": [
+    {
+     "source": "x",
+     "page": "@Dexerto",
+     "id": "x-2139119521075978242",
+     "text_head": "A laptop owner discovered a hidden crypto miner had been secretly using their PC for 817 days\n\nIt even survived a Windows reinstall and disguised itself as a Windows process https://t.co/riRPzsenH3",
+     "url": "https://x.com/Dexerto/status/2139119521075978242",
+     "link": "",
+     "eng": 12696,
+     "comments": 98,
+     "age_h": 2.6,
+     "gain_4h": 19668,
+     "page_median": null,
+     "vel_x": null,
+     "followers": 1458567,
+     "x_bar": 19.7
+    },
+    {
+     "source": "x",
+     "page": "@Pirat_Nation",
+     "id": "x-2139115699364663330",
+     "text_head": "A hidden crypto miner  ran on a Windows 11 laptop for 817 days without the owner noticing.\n\nThe malware disguised itself as a normal Windows file and secretly used the laptop's power to mine cryptocur",
+     "url": "https://x.com/Pirat_Nation/status/2139115699364663330",
+     "link": "",
+     "eng": 713,
+     "comments": 20,
+     "age_h": 2.8,
+     "gain_4h": 1006,
+     "page_median": null,
+     "vel_x": null,
+     "followers": 387547,
+     "x_bar": 1.0
+    }
+   ]
+  },
+  {
+   "story": "Ryan Trahan announced he will be quitting YouTube for good at the end of 2027\n\nHe says money, success and fame did not fulfill him in the way he hoped, and he wants to focus on starting a family https",
+   "sources": [
+    "x"
+   ],
+   "outlets": 1,
+   "x_bar": 11.1,
+   "posts": [
+    {
+     "source": "x",
+     "page": "@Dexerto",
+     "id": "x-2139096917199946075",
+     "text_head": "Ryan Trahan announced he will be quitting YouTube for good at the end of 2027\n\nHe says money, success and fame did not fulfill him in the way he hoped, and he wants to focus on starting a family https",
+     "url": "https://x.com/Dexerto/status/2139096917199946075",
+     "link": "",
+     "eng": 11270,
+     "comments": 178,
+     "age_h": 4.1,
+     "gain_4h": 11052,
+     "page_median": null,
+     "vel_x": null,
+     "followers": 1458567,
+     "x_bar": 11.1
+    }
+   ]
+  },
+  {
+   "story": "Pépito’s 24/7 cat cam caught a mystery cat sneaking into his house on New Year’s Day\n \nThe bot’s X account announced “Pépito is back home” before being hit with a Community Note, with fans dubbing the",
+   "sources": [
+    "x"
+   ],
+   "outlets": 1,
+   "x_bar": 7.6,
+   "posts": [
+    {
+     "source": "x",
+     "page": "@Dexerto",
+     "id": "x-2139111946360062464",
+     "text_head": "Pépito’s 24/7 cat cam caught a mystery cat sneaking into his house on New Year’s Day\n \nThe bot’s X account announced “Pépito is back home” before being hit with a Community Note, with fans dubbing the",
+     "url": "https://x.com/Dexerto/status/2139111946360062464",
+     "link": "",
+     "eng": 5878,
+     "comments": 62,
+     "age_h": 3.1,
+     "gain_4h": 7624,
+     "page_median": null,
+     "vel_x": null,
+     "followers": 1458567,
+     "x_bar": 7.6
+    }
+   ]
+  },
   {
    "story": "Hahahaha yeah that checks out",
    "sources": [
@@ -75,6 +170,32 @@
      "gain_4h": 3497,
      "page_median": 754,
      "vel_x": 4.6,
+     "x_bar": 3.5
+    }
+   ]
+  },
+  {
+   "story": "Fake five-star Google Maps reviews have tricked tourists into visiting a puddle in England, believing it was a waterfall\n\nVisitors were lured in by AI-generated photos and glowing reviews describing “",
+   "sources": [
+    "x"
+   ],
+   "outlets": 1,
+   "x_bar": 3.5,
+   "posts": [
+    {
+     "source": "x",
+     "page": "@Dexerto",
+     "id": "x-2139089467231105147",
+     "text_head": "Fake five-star Google Maps reviews have tricked tourists into visiting a puddle in England, believing it was a waterfall\n\nVisitors were lured in by AI-generated photos and glowing reviews describing “",
+     "url": "https://x.com/Dexerto/status/2139089467231105147",
+     "link": "",
+     "eng": 3988,
+     "comments": 68,
+     "age_h": 4.6,
+     "gain_4h": 3489,
+     "page_median": null,
+     "vel_x": null,
+     "followers": 1458567,
      "x_bar": 3.5
     }
    ]
@@ -210,6 +331,32 @@
      "gain_4h": 2189,
      "page_median": 14,
      "vel_x": 156.4,
+     "x_bar": 2.2
+    }
+   ]
+  },
+  {
+   "story": "A YouTuber has brought the abandoned KFC Console to life by turning an air fryer into a gaming PC\n\nTrashBench says it uses heat from an RTX 5050 to keep fried chicken warm while you play https://t.co/",
+   "sources": [
+    "x"
+   ],
+   "outlets": 1,
+   "x_bar": 2.2,
+   "posts": [
+    {
+     "source": "x",
+     "page": "@Dexerto",
+     "id": "x-2139104482889732117",
+     "text_head": "A YouTuber has brought the abandoned KFC Console to life by turning an air fryer into a gaming PC\n\nTrashBench says it uses heat from an RTX 5050 to keep fried chicken warm while you play https://t.co/",
+     "url": "https://x.com/Dexerto/status/2139104482889732117",
+     "link": "",
+     "eng": 1928,
+     "comments": 41,
+     "age_h": 3.6,
+     "gain_4h": 2155,
+     "page_median": null,
+     "vel_x": null,
+     "followers": 1458567,
      "x_bar": 2.2
     }
    ]
@@ -379,6 +526,32 @@
      "page_median": 378,
      "vel_x": 3.8,
      "x_bar": 1.4
+    }
+   ]
+  },
+  {
+   "story": "If you've finished GTA VI, start your second playthrough. Trust me\n\nGoing back to Chapter 1 feels too GOOD https://t.co/3E6k8aLed9",
+   "sources": [
+    "x"
+   ],
+   "outlets": 1,
+   "x_bar": 1.3,
+   "posts": [
+    {
+     "source": "x",
+     "page": "@NikTek",
+     "id": "x-2139076379689820391",
+     "text_head": "If you've finished GTA VI, start your second playthrough. Trust me\n\nGoing back to Chapter 1 feels too GOOD https://t.co/3E6k8aLed9",
+     "url": "https://x.com/NikTek/status/2139076379689820391",
+     "link": "",
+     "eng": 1774,
+     "comments": 52,
+     "age_h": 5.4,
+     "gain_4h": 1305,
+     "page_median": null,
+     "vel_x": null,
+     "followers": 85693,
+     "x_bar": 1.3
     }
    ]
   },
