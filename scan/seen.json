@@ -38304,11 +38304,59 @@
   "note": "Quick run, 28 calls, 0 errors, 0 new hits, nothing built. No live held keys. FB count not recounted."
  },
  {
-  "key": "cryptominer-817-days-velocity-building",
-  "flagged": "2027-01-02T00:42:00Z",
-  "lane": "velocity",
-  "found_via": [
-   "velocity"
-  ]
+  "key": "cryptominer-817-days-velocity-held-gate-no-answer",
+  "date": "2027-01-02",
+  "ts": "2027-01-02T00:55:00Z",
+  "source": "https://x.com/Dexerto/status/2139119521075978242",
+  "note": "HELD, NOT SCHEDULED. 3 finished cards, fact gate SIGN-OFF (4 claims, 0 fixed), but Voyager never answered the pre-post gate. Next run: git pull, then `python3 tools/gate.py wait <id>` on the SAME ids before asking again. Pick the joke first (C: SpongeBob and Patrick mining inside the laptop), score second. Floor 7.0 under T8 (19.7x bar). Target Sat Jan 2 6:25am Phoenix (epoch 1798896300), hit card 2 of 2 allowed in advance. Recount FB and check dupes first. The go link laptop-crypto-miner is NOT made yet (Dub, to the Dexerto article).",
+  "gate_ids": {
+   "C": "0102-0040-00fb",
+   "B": "0102-0040-be31",
+   "A": "0102-0040-36a4"
+  },
+  "cards": [
+   "2027-01-02-cryptominer-817-days-c-fb.png",
+   "2027-01-02-cryptominer-817-days-b-fb.png",
+   "2027-01-02-cryptominer-817-days-a-fb.png"
+  ],
+  "caption": "A Windows 11 user says a hidden crypto miner ran on their laptop for 817 days, disguised as a file called WindowsService.exe. It lived through a Windows reinstall because they kept their old user files. If your PC runs hot while you're not doing anything, open Task Scheduler and look for something called Windows Service Task.\n\nRead more: go.zackshutt.com/laptop-crypto-miner",
+  "go_url": "https://www.dexerto.com/gaming/hidden-crypto-miner-runs-on-laptop-for-817-days-and-survives-a-windows-reinstall-3441329/",
+  "original": "https://www.reddit.com/r/Malware/comments/1yyauel/hidden_cryptominer_on_windows_11_for_817_days/"
+ },
+ {
+  "key": "ryan-trahan-quits-youtube-velocity-skip",
+  "date": "2027-01-02",
+  "ts": "2027-01-02T00:55:00Z",
+  "note": "celebrity, not our lane"
+ },
+ {
+  "key": "kfc-console-air-fryer-pc-velocity-skip",
+  "date": "2027-01-02",
+  "ts": "2027-01-02T00:55:00Z",
+  "note": "one-off build"
+ },
+ {
+  "key": "france-id-site-breach-velocity-skip",
+  "date": "2027-01-02",
+  "ts": "2027-01-02T00:55:00Z",
+  "note": "not our lane"
+ },
+ {
+  "key": "steam-burned-on-screen-velocity-skip",
+  "date": "2027-01-02",
+  "ts": "2027-01-02T00:55:00Z",
+  "note": "small one-off"
+ },
+ {
+  "key": "fake-google-maps-reviews-puddle-velocity-skip",
+  "date": "2027-01-02",
+  "ts": "2027-01-02T00:55:00Z",
+  "note": "not our lane"
+ },
+ {
+  "key": "jan1-533pm-velocity-status",
+  "date": "2027-01-02",
+  "ts": "2027-01-02T00:55:00Z",
+  "note": "Full run. X read fine; Reddit 429 (rows carried from 22:43 UTC); Voyager FB read stale since 1:26pm Phoenix and gate unanswered, last Voyager commit 22:15 UTC. 1 live held key: cryptominer-817-days-velocity-held-gate-no-answer. Jan 1 FB full."
  }
 ]
