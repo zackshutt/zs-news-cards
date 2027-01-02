@@ -1,0 +1,40 @@
+{
+ "id": "0102-0040-be31",
+ "card": "2027-01-02-cryptominer-817-days-b-fb.png",
+ "round": 1,
+ "mode": "enforce",
+ "at": "2027-01-02T02:00:36+00:00",
+ "checks": {
+  "story": [
+   4,
+   "Direct stakes (viewer's own laptop/power/hardware), clear villain (hidden miner/hacker), PSA/warning winning kind, and not a loser category"
+  ],
+  "subject": [
+   0,
+   "Minecraft Steve cartoon meme fills the frame instead of a known face, real screenshot, or the actual hardware; explicitly a loser"
+  ],
+  "receipt": [
+   1,
+   "One r/Malware receipt clip is present but small and cluttered at phone size; only partly readable"
+  ],
+  "headline": [
+   1,
+   "Has the number and stakes but opens with 'Somebody else' rather than a famous name/quote or the villain up front"
+  ],
+  "punch": [
+   1,
+   "Busy, homemade-feeling composition with a cartoon dominating; quieter and less scroll-stopping than the references"
+  ]
+ },
+ "score": 5.8,
+ "verdict": "maybe",
+ "one_line": "The story is strong but the Minecraft Steve subject and tiny receipt make it look like a meme card next to face/hardware bangers.",
+ "fixes": [
+  "Replace Minecraft Steve with a real screenshot of WindowsService.exe/Task Manager or the actual laptop hardware to win the subject check",
+  "Blow up the r/Malware receipt into one or two large, readable highlighted clips proving 817 days and the reinstall survival",
+  "Lead the headline with the villain/stakes (e.g., 'WindowsService.exe mined crypto for 817 days and survived a reinstall')"
+ ],
+ "closest_reference": "Most like the PlayStation receipt banger (image 4), but weaker because it uses a meme subject instead of a famous face and the receipt is too small.",
+ "refs": 7,
+ "secs": 97.1
+}
