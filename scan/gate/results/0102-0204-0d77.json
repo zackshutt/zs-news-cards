@@ -1,0 +1,40 @@
+{
+ "id": "0102-0204-0d77",
+ "card": "2027-01-02-cryptominer-817-days-d-fb.png",
+ "round": 1,
+ "mode": "enforce",
+ "at": "2027-01-02T02:04:32+00:00",
+ "checks": {
+  "story": [
+   4,
+   "Tribal (PC owner vs hacker/malware), direct stakes (viewer's own laptop, power, data), winning kind (PSA/warning + fix angle), and none of the loser categories"
+  ],
+  "subject": [
+   0,
+   "Generic Windows 11 bloom wallpaper plus a SpongeBob/Patrick meme inset; not a known face, real malware screenshot, or readable hardware, and it reads as clip-art/gradient subject which Zack's rules reject"
+  ],
+  "receipt": [
+   2,
+   "Two readable r/Malware receipt clips proving 817 days and survival of a Windows reinstall"
+  ],
+  "headline": [
+   1,
+   "Readable and states the villain/stakes (fake Windows file, 817 days, reinstall didn't kill it), but doesn't open with a famous name or quote"
+  ],
+  "punch": [
+   1,
+   "Vivid colors but the composition feels busier/homemade next to the clean real-face/hardware bangers; the meme inset undercuts scroll-stopping authority"
+  ]
+ },
+ "score": 6.7,
+ "verdict": "maybe",
+ "one_line": "The story is a strong PC-owner PSA, but the generic Windows wallpaper plus SpongeBob meme subject violates the no-clip-art rule and won't stop a scroll like the real-face/hardware bangers.",
+ "fixes": [
+  "Replace the wallpaper/SpongeBob subject with a real screenshot of WindowsService.exe in Task Manager or a worried laptop/PC-owner photo filling the frame",
+  "Lead with the take or a quote/villain in the first words of the headline instead of a generic summary",
+  "Keep the two receipt clips but enlarge them so the '817 days' and 'survived reinstall' lines are unmistakable at phone size"
+ ],
+ "closest_reference": "Most like the Competitor Meme Supply GTA 6 hidden-setting card, which shows the exact problem in a real screenshot; this draft is weaker because it substitutes a cartoon meme and generic wallpaper for real proof.",
+ "refs": 7,
+ "secs": 66.1
+}
