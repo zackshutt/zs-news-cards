@@ -1,0 +1,40 @@
+{
+ "id": "0102-0209-249f",
+ "card": "2027-01-02-cryptominer-817-days-f-fb.png",
+ "round": 1,
+ "mode": "enforce",
+ "at": "2027-01-02T02:09:31+00:00",
+ "checks": {
+  "story": [
+   3,
+   "direct stakes (the viewer's own PC, power, hardware, and a reinstall that failed) plus a PSA/fix winning kind, and it is not a loser category; tribal is weak because there is no named villain or loved brand"
+  ],
+  "subject": [
+   1,
+   "a real r/Malware screenshot is present but unreadable at phone size, and the SpongeBob inset is cartoon/clip art rather than a known face or hardware"
+  ],
+  "receipt": [
+   1,
+   "it highlights '817 days' and 'survived a reinstall,' but there is no readable receipt clip and the screenshot text is too small to prove anything at a glance"
+  ],
+  "headline": [
+   1,
+   "big and readable with real stakes, but it opens with 'FAKE WINDOWS FILE'—no famous name or quote in the first words and no villain named"
+  ],
+  "punch": [
+   1,
+   "dark/yellow contrast is decent, but the layout is a busy Reddit-screenshot with a cartoon meme, quieter and more homemade than the face/hardware bangers"
+  ]
+ },
+ "score": 5.8,
+ "verdict": "maybe",
+ "one_line": "It has real stakes (your PC, your failed reinstall) but buries them in an unreadable screenshot and a cartoon meme with no villain quote, so it will not stop a scroll.",
+ "fixes": [
+  "make the subject a real face or hardware (laptop/owner) filling the frame instead of the tiny Reddit screenshot and SpongeBob meme",
+  "add one readable receipt clip (Task Manager or the %LocalAppData%\\Updates path) large enough to read at phone size",
+  "lead the headline with the villain/stakes, e.g. 'Windows mined crypto for 817 days and survived a reinstall'"
+ ],
+ "closest_reference": "competitor meme supply (image 6) — same hidden-problem premise, but weaker: no face, no readable receipt, and no scroll-stopping contrast",
+ "refs": 7,
+ "secs": 58.1
+}
