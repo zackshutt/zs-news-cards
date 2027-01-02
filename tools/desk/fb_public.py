@@ -19,14 +19,15 @@ FB = "https://www.facebook.com/"
 # no hits in the log; those three are still in the 5 logged-in reads. Sixteen 50 Plays returns nothing without a login.
 # Dec 26 (3-day read): most in-lane 5K+ posts came from gaming fan pages only the home feed showed, up to 25 h late, so six of them
 # were added. IGN and Kotaku went to 1 call: IGN's hits here were nearly all movies and TV, Kotaku had none.
+# Jan 2 (one week in): Videogamemes and Gamology had no in-lane hits, swapped for GamingHero and Technology Innovation (home feed finds).
 PAGES = [("IGN", "ign", 1), ("Dexerto", "Dexerto", 2), ("Wccftech", "wccftech", 2), ("Kotaku", "kotaku", 1),
          ("Meme Extreme", "memeextremeofficial", 1), ("Crippling Things", "cripplingthings", 1), ("RammCodes", "rammcodes", 1),
          ("TweakTown", "TweakTown", 1), ("VideoCardz", "VideoCardz", 1), ("UFD Tech", "UFDTech", 1), ("Apex Gaming", "apexclipz", 1),
          ("It's FOSS", "itsfoss", 1), ("PC Gamer", "pcgamermagazine", 1), ("Gamer Things", "verybestgamers", 1),
          ("TCMFGames", "TCMFGames", 1), ("The Verge", "verge", 1), ("SXVXN", "sxvxnplays", 1),
          ("Ali-A", "AliAarmy", 1), ("GameByte", "GameByte", 1),
-         ("GameHero", "TopWarzoneMoments", 1), ("Videogamemes", "videogamemesog", 1), ("Epic Warz", "EpicWarzYT", 1),
-         ("Gamology", "thebestofgaming1", 1), ("Gaming memes", "gamingmemes2020", 1), ("Hell Hub", "hellhubofficial", 1)]
+         ("GameHero", "TopWarzoneMoments", 1), ("GamingHero", "GamingHeroFB", 1), ("Epic Warz", "EpicWarzYT", 1),
+         ("Technology Innovation", "TechnologyInnovation1", 1), ("Gaming memes", "gamingmemes2020", 1), ("Hell Hub", "hellhubofficial", 1)]
 MAX_AGE_H, MIN_GAIN_4H, MIN_ENG, MIN_GAIN_1H = 24, 1000, 500, 400
 fp_now = dt.datetime.now(dt.timezone.utc)
 fp_errors, fp_calls = [], [0]
